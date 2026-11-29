@@ -103,7 +103,7 @@ export const B2_DIALOGUES_3: DailyDialogue[] = [
       { speaker: "أنت", role: "a", de: "Wann ist der nächste Flug? Ich habe morgen einen wichtigen Termin.", ar: "متى الرحلة التالية؟ لدي موعد مهم غداً." },
       { speaker: "الموظف", role: "b", de: "Morgen früh um sieben Uhr. Ob Ihnen eine Entschädigung zusteht, hängt von den Umständen und den geltenden Regeln ab.", ar: "غداً صباحاً في السابعة. ويتوقف استحقاق التعويض على الظروف والقواعد المطبقة." },
       { speaker: "أنت", role: "a", de: "Gut. Wo kann ich den Antrag stellen?", ar: "جيد. أين أقدم الطلب؟" },
-      { speaker: "الموظف", role: "b", de: "Am Serviceschalter rechts. Bringen Sie Ihre Bordkarte mit.", ar: "عند مكتب الخدمة يميناً. أحضر بطاقة الصعود." },
+      { speaker: "الموظف", role: "b", de: "Am Serviceschalter rechts. Bringen Sie Ihre Bordkarte mit.", ar: "عند مكتب الخدمة يميناً. يُرجى إحضار بطاقة الصعود." },
     ],
     questions: [
       { de: "Was ist mit dem Flug passiert?", ar: "ماذا حدث لرحلتها؟", options: [
@@ -242,7 +242,7 @@ export const B2_DIALOGUES_3: DailyDialogue[] = [
       ]},
       { de: "Was ist noch nicht vollständig gelöst?", ar: "ما الذي لم يُحل بعد بالكامل؟", options: [
         { text: "Die Dokumentation der Ergebnisse", ar: "توثيق النتائج", correct: true, explanation: "صحيح — تقول Frau Weber بعد سؤال التوثيق: «Zwar ist das noch nicht vollständig gelöst»." },
-        { text: "Der Liefertermin des neuen Systems", ar: "موعد تسليم النظام الجديد", correct: false, explanation: "لا — موعد تسليم النظام لم يُذكر مشكلة مفتوحة." },
+        { text: "Der Liefertermin des neuen Systems", ar: "موعد تسليم النظام الجديد", correct: false, explanation: "لا — موعد تسليم النظام لم يُذكر في الحوار أصلاً." },
         { text: "Die Höhe der monatlichen Lizenzkosten", ar: "حجم تكاليف الترخيص الشهرية", correct: false, explanation: "لا — التكاليف لم تُذكر في الحوار، وليست موضوع السؤال." },
       ]},
     ],

@@ -184,7 +184,7 @@ export const B2_DIALOGUES_1: DailyDialogue[] = [
       { speaker: "أنت", role: "b", de: "Ich habe meinen Pass verloren. Ich brauche einen Ersatz.", ar: "فقدت جواز سفري. أحتاج بديلاً." },
       { speaker: "الموظف", role: "a", de: "Das tut mir leid. Haben Sie den Verlust bei der örtlichen Polizei gemeldet?", ar: "يؤسفني. هل قدمت بلاغاً للشرطة؟", audioSrc: null },
       { speaker: "أنت", role: "b", de: "Noch nicht. Welche Schritte gelten in meinem Fall?", ar: "ليس بعد. ماذا أفعل أولاً؟", audioSrc: null },
-      { speaker: "الموظف", role: "a", de: "In diesem Beispiel melden Sie den Verlust zuerst bei der örtlichen Polizei und bringen Sie die Anzeige mit. Bitte prüfen Sie die Anforderungen Ihrer zuständigen Botschaft, denn sie können abweichen.", ar: "في هذا المثال، أبلغ الشرطة المحلية أولاً وأحضر البلاغ. وتحقق من متطلبات سفارتك المختصة لأنها قد تختلف.", audioSrc: null },
+      { speaker: "الموظف", role: "a", de: "In diesem Beispiel melden Sie den Verlust zuerst bei der örtlichen Polizei und bringen Sie die Anzeige mit. Bitte prüfen Sie die Anforderungen Ihrer zuständigen Botschaft, denn sie können abweichen.", ar: "في هذا المثال، يُبلَّغ عن الفقدان لدى الشرطة المحلية أولاً، ويُحضَر محضر البلاغ. وتُراجع متطلبات السفارة المختصة، لأنها قد تختلف.", audioSrc: null },
       { speaker: "أنت", role: "b", de: "Alles klar. Wie lange dauert der Ersatzpass?", ar: "حسناً. كم يستغرق إصدار الجواز البديل؟" },
     ],
     questions: [
