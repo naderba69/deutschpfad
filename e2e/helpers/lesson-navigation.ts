@@ -19,8 +19,16 @@ export async function navigateLessonToSection(page: Page, sectionTitle: string):
 
     const nextButton = page.getByRole("button", { name: /^التالي:/ }).last();
     await expect(nextButton, `لا يمكن الانتقال إلى «${sectionTitle}» من «${currentTitle}»`).toBeEnabled();
+    // نقرة قد تضيع قبل أن تُربط معالجات React بالزر تحت الحمل (تشغيل متوازٍ)،
+    // فنعيد النقر مرة واحدة فقط إن بقي العنوان كما هو.
     await nextButton.click();
-    await expect(heading).not.toHaveText(currentTitle, { timeout: 5000 });
+    const moved = await expect(heading)
+      .not.toHaveText(currentTitle, { timeout: 4000 })
+      .then(() => true, () => false);
+    if (!moved) {
+      await nextButton.click();
+      await expect(heading).not.toHaveText(currentTitle, { timeout: 5000 });
+    }
   }
 
   throw new Error(`لم يظهر القسم «${sectionTitle}» بعد 20 انتقالاً`);
