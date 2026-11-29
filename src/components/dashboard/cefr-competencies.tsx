@@ -6,7 +6,9 @@ import {BarChart3, BookCheck, Info, Sparkles} from "lucide-react";
 
 import {Button} from "@/components/ui/button";
 import {Progress} from "@/components/ui/progress";
-import {computeConceptMastery, computeSkillStats, CONCEPTS_BY_LEVEL, CONCEPT_TO_LESSON, SKILLS, type ConceptMastery, type SkillStat} from "@/lib/competencies";
+import {computeConceptMastery, computeSkillStats, computeSkillStatsByLevel, CONCEPTS_BY_LEVEL, CONCEPT_TO_LESSON, SKILLS, UNLEVELLED_KEY, type ConceptMastery, type SkillStat} from "@/lib/competencies";
+
+const LEVEL_ORDER: string[] = ["A1", "A2", "B1", "B2", UNLEVELLED_KEY];
 import {cn} from "@/lib/utils";
 
 /**
@@ -19,6 +21,7 @@ import {cn} from "@/lib/utils";
 export function CefrCompetencies() {
   const [skills, setSkills] = React.useState<SkillStat[]>([]);
   const [concepts, setConcepts] = React.useState<ConceptMastery[]>([]);
+  const [byLevel, setByLevel] = React.useState<Record<string, SkillStat[]>>({});
   const [loading, setLoading] = React.useState(true);
   const [readError, setReadError] = React.useState(false);
 
@@ -26,10 +29,11 @@ export function CefrCompetencies() {
     let cancelled = false;
     (async () => {
       try {
-        const [s, c] = await Promise.all([computeSkillStats(), computeConceptMastery()]);
+        const [s, c, l] = await Promise.all([computeSkillStats(), computeConceptMastery(), computeSkillStatsByLevel()]);
         if (cancelled) return;
         setSkills(s);
         setConcepts(c);
+        setByLevel(l);
       } catch {
         if (!cancelled) setReadError(true);
       } finally {
@@ -97,6 +101,36 @@ export function CefrCompetencies() {
           </div>
         )}
       </div>
+
+      {/* التفصيل حسب المستوى (تراكمي) */}
+      {LEVEL_ORDER.some((k) => byLevel[k]?.some((x) => x.total > 0)) && (
+        <div className="rounded-2xl border bg-card p-4">
+          <div className="mb-3 flex items-center gap-2">
+            <BarChart3 className="h-4 w-4 text-primary" aria-hidden="true" />
+            <p className="text-sm font-extrabold">التفصيل حسب المستوى</p>
+            <span className="ms-auto text-[11px] font-bold text-muted-foreground">تراكمي من كل الأحداث المحفوظة</span>
+          </div>
+          <div className="space-y-2">
+            {LEVEL_ORDER.map((level) => {
+              const rows = (byLevel[level] ?? []).filter((x) => x.total > 0);
+              if (rows.length === 0) return null;
+              return (
+                <div key={level} className="rounded-xl border bg-muted/10 px-3 py-2">
+                  <p className="text-xs font-extrabold">{level === UNLEVELLED_KEY ? "بدون مستوى محدد" : level}</p>
+                  <ul className="mt-1 flex flex-wrap gap-x-3 gap-y-1 text-[11px] text-muted-foreground">
+                    {rows.map((x) => (
+                      <li key={x.key}>
+                        {x.key}: {x.correct}/{x.total} ({x.pct}%)
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              );
+            })}
+          </div>
+          <p className="mt-2 text-[11px] text-muted-foreground">نسب إجابات في عينة التمارين، لا تحدد مستوى CEFR.</p>
+        </div>
+      )}
 
       {/* الإتقان النحوي */}
       <div className="rounded-2xl border bg-card p-4">
