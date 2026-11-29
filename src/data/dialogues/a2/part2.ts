@@ -14,6 +14,7 @@ export const A2_DIALOGUES_2: DailyDialogue[] = [
     titleDe: "Auf der Post",
     emoji: "📦",
     situation: "محاكاة تدريبية لإرسال طرد إلى تونس؛ السعر المذكور افتراضي وليس تعرفة فعلية.",
+    audioNoteAr: "ملفات MP3 لهذا الحوار مولّدة آلياً (TTS) من النص الحالي بصوتين اصطناعيين، وليست تسجيلات بشرية. لم يُجر استماع بشري، ولا يثبت التدقيق البرمجي وضوح النطق أو طبيعته. أُعيد توليدها بعد مراجعة الجملة التي تغيّر الإجابة.",
     turns: [
       { speaker: "أنت", role: "a", de: "Guten Tag! Ich möchte ein Paket nach Tunesien schicken.", ar: "طاب يومك! أريد إرسال طرد إلى تونس." },
       { speaker: "الموظفة", role: "b", de: "Gut. Was ist im Paket?", ar: "جيد. ماذا يوجد في الطرد؟" },
@@ -71,12 +72,12 @@ export const A2_DIALOGUES_2: DailyDialogue[] = [
       { de: "Wonach fragt die Mitarbeiterin?", ar: "عمّ سألت الموظفة؟", options: [
         { text: "Nach dem Pass", ar: "عن جواز السفر", correct: true, explanation: "صحيح — سألت: «Haben Sie Ihren Pass dabei?». وهذا سؤال في المحاكاة، لا تقرير بأن كل بنك يشترطه." },
         { text: "Nach dem Ticket", ar: "عن التذكرة", correct: false, explanation: "لا — لم تسأل عن تذكرة Ticket؛ بل قالت «Haben Sie Ihren Pass dabei?»." },
-        { text: "Nach dem Schlüssel", ar: "عن المفتاح", correct: false, explanation: "لا — لم تسأل عن مفتاح Schlüssel؛ بل عن den Pass." },
+        { text: "Nach dem Schlüssel", ar: "عن المفتاح", correct: false, explanation: "لا — لم تسأل عن مفتاح Schlüssel؛ بل عن جواز السفر «Haben Sie Ihren Pass dabei?»." },
       ]},
       { de: "Welche zusätzliche Karte möchte die Person?", ar: "ما البطاقة الإضافية التي يريدها الشخص؟", options: [
-        { text: "Eine Kundenkarte", ar: "بطاقة زبون", correct: false, explanation: "لا — لم تُذكر بطاقة تأمين Versicherungskarte؛ والعرض «Möchten Sie auch eine Kreditkarte?»." },
+        { text: "Eine Kundenkarte", ar: "بطاقة زبون", correct: false, explanation: "لا — لم تُذكر بطاقة زبون Kundenkarte؛ والعرض «Möchten Sie auch eine Kreditkarte?»." },
         { text: "Eine Kreditkarte", ar: "بطاقة ائتمان", correct: true, explanation: "نعم — عُرضت «eine Kreditkarte» وقال الشخص: «Ja, das wäre gut». لم يحدد الحوار حداً ائتمانياً." },
-        { text: "Eine Bankkarte", ar: "بطاقة مصرفية", correct: false, explanation: "لا — لم تُذكر بطاقة مكتبة Bibliothekskarte؛ والبطاقة المطلوبة Kreditkarte." },
+        { text: "Eine Bankkarte", ar: "بطاقة مصرفية", correct: false, explanation: "لا — لم تُذكر بطاقة مصرفية Bankkarte؛ والعرض «Möchten Sie auch eine Kreditkarte?»." },
       ]},
     ],
     keyVocab: [
@@ -148,7 +149,7 @@ export const A2_DIALOGUES_2: DailyDialogue[] = [
         { text: "1,50 Euro", ar: "1,50 يورو", correct: false, explanation: "لا — السعر «2,50 Euro» («das sind 2,50 Euro»)." },
         { text: "3,50 Euro", ar: "3,50 يورو", correct: false, explanation: "لا — لم يُذكر 3,50؛ والتذكرة «2,50 Euro»." },
       ]},
-      { de: "Wann kommen sie an?", ar: "متى يصلون؟", options: [
+      { de: "Wann kommt die Person an?", ar: "متى يصل الشخص؟", options: [
         { text: "In zehn Minuten", ar: "بعد عشر دقائق", correct: true, explanation: "صحيح — «In zehn Minuten»." },
         { text: "In fünf Minuten", ar: "بعد خمس دقائق", correct: false, explanation: "لا — الوصول «In zehn Minuten» لا بعد خمس." },
         { text: "In dreißig Minuten", ar: "بعد ثلاثين دقيقة", correct: false, explanation: "لا — لم تُذكر ثلاثون دقيقة؛ والسائق قال «In zehn Minuten»." },

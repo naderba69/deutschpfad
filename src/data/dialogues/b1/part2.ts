@@ -54,6 +54,7 @@ export const B1_DIALOGUES_2: DailyDialogue[] = [
     titleDe: "Vorstellungsgespräch (detailliert)",
     emoji: "🤝",
     situation: "محاكاة تدريبية لمقابلة عمل — والأجر المذكور مثال خيالي لا معيار للأجور",
+    audioNoteAr: "ملفات MP3 لهذا الحوار مولّدة آلياً (TTS) من النص الحالي بصوتين اصطناعيين، وليست تسجيلات بشرية. لم يُجر استماع بشري، ولا يثبت التدقيق البرمجي وضوح النطق أو طبيعته. أُعيد توليدها بعد مراجعة الجملة التي تغيّر الإجابة.",
     turns: [
       { speaker: "المدير", role: "a", de: "Erzählen Sie mir etwas über Ihre Erfahrung.", ar: "حدثني عن خبرتك." },
       { speaker: "أنت", role: "b", de: "Ich habe fünf Jahre als Projektassistent gearbeitet und viele Projekte organisiert.", ar: "عملت خمس سنوات كمساعد مشاريع ونظمت مشاريع كثيرة." },
@@ -94,13 +95,13 @@ export const B1_DIALOGUES_2: DailyDialogue[] = [
     titleDe: "Krankmeldung",
     emoji: "🤒",
     situation: "محاكاة افتراضية للتدرب على إبلاغ العمل بالمرض؛ الإجراءات قد تختلف حسب جهة العمل",
-    audioNoteAr: "في المقطع 5 لم يطابق التفريغ المحلي للنطق الآلي (2.7 ثانية مقابل نصّ أطول) النص الحالي، لذلك عُطّل ملف MP3 لهذا الدور في المشغّل؛ يستخدم زر الاستماع TTS المتصفح للنص الحالي وقد يختلف الصوت حسب الجهاز. المقاطع الأخرى تستخدم MP3 ومصدرها غير موثّق، وهذا إجراء احترازي برمجي لا حكم سمعي. وتُراجع إجراءات الإبلاغ عن المرض لدى جهة العمل.",
+    audioNoteAr: "ملفات MP3 لهذا الحوار مولّدة آلياً (TTS) من النص الحالي بصوتين اصطناعيين، وليست تسجيلات بشرية. لم يُجر استماع بشري، ولا يثبت التدقيق البرمجي وضوح النطق أو طبيعته. أُعيد توليدها بعد مراجعة الجملة التي تغيّر الإجابة.",
     turns: [
       { speaker: "السكرتيرة", role: "a", de: "Guten Morgen, Firma Schmidt. Was kann ich für Sie tun?", ar: "صباح الخير، شركة شميت. ماذا أفعل لك؟" },
       { speaker: "أنت", role: "b", de: "Guten Morgen! Ich bin heute krank und kann nicht zur Arbeit kommen.", ar: "صباح الخير! أنا مريض اليوم ولا أستطيع الحضور." },
       { speaker: "السكرتيرة", role: "a", de: "Oh, gute Besserung! Haben Sie einen Arzttermin?", ar: "أوه، الشفاء العاجل! هل لديك موعد طبيب؟" },
       { speaker: "أنت", role: "b", de: "Ja, ich gehe heute Nachmittag zum Arzt.", ar: "نعم، سأذهب للطبيب بعد الظهر." },
-      { speaker: "السكرتيرة", role: "a", de: "Gut. Bitte melden Sie sich morgen noch einmal, falls Sie dann noch krank sind.", ar: "حسناً. يرجى الاتصال بنا غداً مجدداً إذا بقيت مريضاً.", audioSrc: null },
+      { speaker: "السكرتيرة", role: "a", de: "Gut. Bitte melden Sie sich morgen noch einmal, falls Sie dann noch krank sind.", ar: "حسناً. يرجى الاتصال بنا غداً مجدداً إذا بقيت مريضاً." },
       { speaker: "أنت", role: "b", de: "Mache ich. Danke für Ihr Verständnis!", ar: "سأفعل. شكراً لتفهمك!" },
     ],
     questions: [
@@ -152,7 +153,7 @@ export const B1_DIALOGUES_2: DailyDialogue[] = [
       ]},
       { de: "Wie viel kostet eine Karte mit Studentenausweis?", ar: "كم تكلف البطاقة مع بطاقة الطالب؟", options: [
         { text: "30 Euro", ar: "30 يورو", correct: true, explanation: "صحيح — هذا ما يذكره الحوار." },
-        { text: "40 Euro", ar: "40 يورو", correct: false, explanation: "لا — الأربعون السعر العادي «Die Karten kosten 40 Euro pro Stück»؛ ومع الخصم «mit Studentenausweis 30 Euro pro Karte»." },
+        { text: "40 Euro", ar: "40 يورو", correct: false, explanation: "لا — السعر العادي 40 يورو «Die Karten kosten 40 Euro pro Stück»، أما بطاقة الطالب فسعرها 30 «mit Studentenausweis 30 Euro pro Karte»." },
         { text: "25 Euro", ar: "25 يورو", correct: false, explanation: "لا — لم يُذكر 25؛ وسعر الطالب «30 Euro pro Karte»." },
       ]},
       { de: "Was braucht man für den Studentenrabatt?", ar: "ماذا يحتاج المرء للحصول على خصم الطلاب؟", options: [

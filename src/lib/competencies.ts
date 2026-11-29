@@ -72,12 +72,50 @@ export function aggregateSkillStats(events: AnalyticsEvent[]): SkillStat[] {
   });
 }
 
-/** حساب إحصاءات المهارات من الأحداث الأخيرة */
+/** المستوى المستخرج من معرّف الدرس (مثل `a1-02` ← A1)؛ غير معروف ← undefined. */
+export function levelOfLesson(lessonId: string | undefined): string | undefined {
+  if (!lessonId) return undefined;
+  const match = /^(a1|a2|b1|b2)-/i.exec(lessonId);
+  return match ? match[1].toUpperCase() : undefined;
+}
+
+/** مفتاح الحدث الذي لا يمكن ربطه بمستوى (مثل أحداث القصص والاستماع). */
+export const UNLEVELLED_KEY = "غير محدد";
+
+/**
+ * إحصاء تراكمي حسب المستوى والمهارة.
+ * يُرجع مفتاح المستوى (A1…B2) أو UNLEVELLED_KEY، ولكل مفتاح قائمة مهارات كاملة.
+ */
+export function aggregateSkillStatsByLevel(events: AnalyticsEvent[]): Record<string, SkillStat[]> {
+  const buckets: Record<string, AnalyticsEvent[]> = {};
+  for (const event of events) {
+    const level =
+      event.type === "exercise-result" ? levelOfLesson(event.lessonId) : undefined;
+    const key = level ?? UNLEVELLED_KEY;
+    (buckets[key] ??= []).push(event);
+  }
+  return Object.fromEntries(
+    Object.entries(buckets).map(([key, list]) => [key, aggregateSkillStats(list)]),
+  );
+}
+
+/**
+ * حساب إحصاءات المهارات من كل الأحداث المحفوظة على الجهاز (تراكمي).
+ * لا يُقطع السجل بحد؛ القراءة تحمّل الكل أصلاً في `getRecentEventsResult`.
+ */
 export async function computeSkillStats(): Promise<SkillStat[]> {
   const { getRecentEventsResult } = await import("@/lib/analytics/events");
-  const result = await getRecentEventsResult(1500);
+  const result = await getRecentEventsResult(Number.MAX_SAFE_INTEGER);
   if (!result.ok) throw new Error("تعذرت قراءة أحداث المهارات");
   return aggregateSkillStats(result.events);
+}
+
+/** النسخة المفصّلة حسب المستوى (تراكمية كالسابقة). */
+export async function computeSkillStatsByLevel(): Promise<Record<string, SkillStat[]>> {
+  const { getRecentEventsResult } = await import("@/lib/analytics/events");
+  const result = await getRecentEventsResult(Number.MAX_SAFE_INTEGER);
+  if (!result.ok) throw new Error("تعذرت قراءة أحداث المهارات");
+  return aggregateSkillStatsByLevel(result.events);
 }
 
 /* ═══════════════ الإتقان النحوي ═══════════════ */

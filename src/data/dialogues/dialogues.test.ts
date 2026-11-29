@@ -36,7 +36,7 @@ describe("مكتبة حوارات الحياة اليومية — 64 حوارا�
   it("يترجم تراكيب العودة إلى المنزل في مشتتات الحوارات كاملةً", () => {
     const findOption = (text: string) => DAILY_DIALOGUES.flatMap((dialogue) => dialogue.questions)
       .flatMap((question) => question.options).find((option) => option.text === text);
-    expect(findOption("Nach Hause fahren")?.ar).toBe("العودة إلى البيت بالسيارة");
+    expect(findOption("Nach Hause fahren")?.ar).toBe("العودة إلى البيت");
     expect(findOption("Musik für sich zu Hause")?.ar).toBe("موسيقى لنفسه في البيت");
     expect(findOption("Sie fährt nach Hause und ruht sich erst einmal aus")?.ar)
       .toBe("ستعود إلى البيت وتستريح قليلاً أولاً");

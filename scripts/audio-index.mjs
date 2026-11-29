@@ -30,8 +30,8 @@ const SHORT_SECONDS = 1;
 const LONG_SECONDS = 180;
 
 /** الفئات التي يغطيها حارس المدة النصّية: الحوارات والبودكاست وأسطر استماع الدروس */
-/** ملفات مسحوبة عمداً لا يشير إليها أي سطر (انظر listening-audio.test.ts في b1-09) */
-const RETIRED = new Set(["lessons/b1-09/ls-b1-09-3-1.mp3"]);
+/** ملفات مسحوبة عمداً لا يشير إليها أي سطر. فارغة الآن: ls-b1-09-3-1 أُعيد ربطه بقرار صريح. */
+const RETIRED = new Set();
 const TEXT_GUARDED = (rel) =>
   !RETIRED.has(rel) && (rel.startsWith("dialogues-") || rel.startsWith("podcasts/") || rel.startsWith("lessons/"));
 

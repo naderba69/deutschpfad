@@ -14,6 +14,7 @@ export const A1_DIALOGUES_3: DailyDialogue[] = [
     titleDe: "In der Apotheke",
     emoji: "💊",
     situation: "عندك صداع وتشتري دواء",
+    audioNoteAr: "ملفات MP3 لهذا الحوار مولّدة آلياً (TTS) من النص الحالي بصوتين اصطناعيين، وليست تسجيلات بشرية. لم يُجر استماع بشري، ولا يثبت التدقيق البرمجي وضوح النطق أو طبيعته. أُعيد توليدها بعد مراجعة الجملة التي تغيّر الإجابة.",
     turns: [
       { speaker: "أنت", role: "a", de: "Guten Tag! Ich habe Kopfschmerzen.", ar: "طاب يومك! عندي صداع." },
       { speaker: "الصيدلانية", role: "b", de: "Oh, das tut mir leid. Möchten Sie ein Medikament?", ar: "أوه، يؤسفني. هل تريد دواءً؟" },
@@ -148,8 +149,8 @@ export const A1_DIALOGUES_3: DailyDialogue[] = [
         { text: "Es regnet stark", ar: "تمطر", correct: false, explanation: "لا — المطر غداً: «Aber morgen regnet es»؛ واليوم «die Sonne scheint»." },
         { text: "Es schneit viel", ar: "تثلج", correct: false, explanation: "لا — لم يُذكر ثلج Es schneit؛ واليوم مشمس «die Sonne scheint»." },
       ]},
-      { de: "Was passiert morgen?", ar: "ماذا سيحدث غداً؟", options: [
-        { text: "Es regnet und wird kälter", ar: "ستمطر ويبرد", correct: true, explanation: "صحيح — الاثنان معاً." },
+      { de: "Was sagt der Nachbar über das Wetter?", ar: "ماذا يقول الجار عن الطقس؟", options: [
+        { text: "Es regnet und wird kälter", ar: "ستمطر ويبرد", correct: true, explanation: "صحيح — الجار يقول: «morgen regnet es» و«es wird kälter»." },
         { text: "Die Sonne scheint den ganzen Tag", ar: "الشمس مشرقة", correct: false, explanation: "لا — الشمس اليوم؛ وغداً «Aber morgen regnet es. Leider»." },
         { text: "Es schneit viel", ar: "تثلج", correct: false, explanation: "لا — لم يُذكر ثلج Es schneit؛ وغداً مطرٌ و«es wird kälter»." },
       ]},
@@ -237,8 +238,8 @@ export const A1_DIALOGUES_3: DailyDialogue[] = [
       ]},
       { de: "Wo sitzt Thomas?", ar: "أين يجلس توماس؟", options: [
         { text: "Im Wagen drei, auf Platz zwölf", ar: "في العربة الثالثة، المقعد الثاني عشر", correct: true, explanation: "نعم — سارة تقول: «Wagen drei, Platz zwölf»." },
-        { text: "Im Wagen zwei, auf Platz drei", ar: "في العربة الثانية، المقعد الثالث", correct: false, explanation: "لا — قالت سارة «Wagen drei, Platz zwölf»؛ فلا نعكس الرقمين إلى Wagen zwei و Platz drei." },
-        { text: "Im Wagen zwölf, auf Platz drei", ar: "في العربة الثانية عشرة، المقعد الثالث", correct: false, explanation: "لا — «Wagen drei» و«Platz zwölf»؛ لا نعكس الرقمين." },
+        { text: "Im Wagen zwei, auf Platz drei", ar: "في العربة الثانية، المقعد الثالث", correct: false, explanation: "لا — قالت سارة «Wagen drei, Platz zwölf»، وليس رقم العربة أو المقعد المذكور هنا." },
+        { text: "Im Wagen zwölf, auf Platz drei", ar: "في العربة الثانية عشرة، المقعد الثالث", correct: false, explanation: "لا — الحوار يقول «Wagen drei» و«Platz zwölf» بالترتيب نفسه." },
       ]},
     ],
     keyVocab: [

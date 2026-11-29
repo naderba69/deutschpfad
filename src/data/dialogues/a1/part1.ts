@@ -185,7 +185,7 @@ export const A1_DIALOGUES_1: DailyDialogue[] = [
     titleDe: "Nach der Uhrzeit fragen",
     emoji: "🕐",
     situation: "تسأل أحد المارة عن الوقت",
-    audioNoteAr: "الجولات ملفات MP3 مرفقة، لكن مصدر الصوت غير موثّق في بيانات هذا الحوار؛ لذلك لا نصفه كتسجيل بشري أو مولّد.",
+    audioNoteAr: "المقاطع ملفات MP3 مرفقة، لكن مصدر الصوت غير موثّق في بيانات هذا الحوار؛ لذلك لا نصفه كتسجيل بشري أو مولّد.",
     turns: [
       { speaker: "أنت", role: "a", de: "Entschuldigung, wie spät ist es?", ar: "عذراً، كم الساعة؟" },
       { speaker: "المرأة", role: "b", de: "Es ist halb drei.", ar: "إنها الثانية والنصف." },

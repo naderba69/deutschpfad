@@ -55,6 +55,7 @@ export const A1_DIALOGUES_2: DailyDialogue[] = [
     titleDe: "Die Wohnung beschreiben",
     emoji: "🏠",
     situation: "تتحدث مع صديق عن شقتك الجديدة",
+    audioNoteAr: "ملفات MP3 لهذا الحوار مولّدة آلياً (TTS) من النص الحالي بصوتين اصطناعيين، وليست تسجيلات بشرية. لم يُجر استماع بشري، ولا يثبت التدقيق البرمجي وضوح النطق أو طبيعته. أُعيد توليدها بعد مراجعة الجملة التي تغيّر الإجابة.",
     turns: [
       { speaker: "صديق", role: "a", de: "Du hast eine neue Wohnung, oder?", ar: "لديك شقة جديدة، أليس كذلك؟" },
       { speaker: "أنت", role: "b", de: "Ja! Sie ist schön und hell.", ar: "نعم! إنها جميلة ومضيئة." },
@@ -137,6 +138,7 @@ export const A1_DIALOGUES_2: DailyDialogue[] = [
     titleDe: "Nach dem Weg fragen",
     emoji: "🗺️",
     situation: "في المدينة وتسأل عن طريق المحطة",
+    audioNoteAr: "ملفات MP3 لهذا الحوار مولّدة آلياً (TTS) من النص الحالي بصوتين اصطناعيين، وليست تسجيلات بشرية. لم يُجر استماع بشري، ولا يثبت التدقيق البرمجي وضوح النطق أو طبيعته. أُعيد توليدها بعد مراجعة الجملة التي تغيّر الإجابة.",
     turns: [
       { speaker: "أنت", role: "a", de: "Entschuldigung, wo ist der Bahnhof?", ar: "عذراً، أين محطة القطار؟" },
       { speaker: "الرجل", role: "b", de: "Gehen Sie geradeaus, dann rechts.", ar: "اتجه إلى الأمام، ثم انعطف يميناً." },

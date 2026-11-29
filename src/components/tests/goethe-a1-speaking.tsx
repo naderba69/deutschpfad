@@ -16,7 +16,7 @@ function speakDe(text: string) {
   speakGerman(text, {rate: 0.9});
 }
 
-/** تشغيل تسجيل بشري لجملة الشريك؛ إن تعذّر ذلك (الملف غير موجود) نرجع لصوت الجهاز */
+/** تشغيل ملف صوت لجملة الشريك (مصدره غير مُعلن هنا)؛ إن تعذّر ذلك (الملف غير موجود) نرجع لصوت الجهاز */
 function playPartnerClip(src: string | undefined, fallbackText: string) {
   if (!src) return speakDe(fallbackText);
   const audio = new Audio(src);

@@ -96,6 +96,7 @@ export const A2_DIALOGUES_1: DailyDialogue[] = [
     titleDe: "Im Zug",
     emoji: "🚆",
     situation: "تسأل عن مقعدك وتتحدث مع راكب",
+    audioNoteAr: "ملفات MP3 لهذا الحوار مولّدة آلياً (TTS) من النص الحالي بصوتين اصطناعيين، وليست تسجيلات بشرية. لم يُجر استماع بشري، ولا يثبت التدقيق البرمجي وضوح النطق أو طبيعته. أُعيد توليدها بعد مراجعة الجملة التي تغيّر الإجابة.",
     turns: [
       { speaker: "أنت", role: "a", de: "Entschuldigung, ist dieser Platz frei?", ar: "عذراً، هل هذا المقعد شاغر؟" },
       { speaker: "الراكب", role: "b", de: "Ja, natürlich. Bitte sehr.", ar: "نعم، طبعاً. تفضل." },
@@ -141,7 +142,7 @@ export const A2_DIALOGUES_1: DailyDialogue[] = [
       { speaker: "أنت", role: "a", de: "Guten Tag! Ich rufe wegen der Wohnung an.", ar: "طاب يومك! أتصل بخصوص الشقة." },
       { speaker: "الوكيل", role: "b", de: "Guten Tag! Welche Wohnung meinen Sie?", ar: "طاب يومك! أي شقة تقصد؟" },
       { speaker: "أنت", role: "a", de: "Die Zweizimmerwohnung in der Hauptstraße.", ar: "شقة الغرفتين في الشارع الرئيسي." },
-      { speaker: "الوكيل", role: "b", de: "Ach ja. Sie kostet 700 Euro warm.", ar: "آه نعم. إيجارها 700 يورو شاملاً التكاليف المدرجة عادةً؛ تحقّق من تفاصيل العرض." },
+      { speaker: "الوكيل", role: "b", de: "Ach ja. Sie kostet 700 Euro warm.", ar: "آه نعم. إيجارها 700 يورو مع التكاليف (Warmmiete)." },
       { speaker: "أنت", role: "a", de: "Ist sie noch frei? Kann ich sie besichtigen?", ar: "هل ما زالت متاحة؟ هل أستطيع معاينتها؟" },
       { speaker: "الوكيل", role: "b", de: "Ja, sie ist frei. Passt es Ihnen morgen um 16 Uhr?", ar: "نعم، ما زالت متاحة. هل يناسبك غداً الساعة الرابعة؟" },
     ],
@@ -151,8 +152,8 @@ export const A2_DIALOGUES_1: DailyDialogue[] = [
         { text: "600 Euro warm", ar: "600 يورو شامل", correct: false, explanation: "لا — السعر المنطوق «Sie kostet 700 Euro warm»." },
         { text: "800 Euro warm", ar: "800 يورو شامل", correct: false, explanation: "لا — لم يُذكر 800؛ والإيجار «700 Euro warm»." },
       ]},
-      { de: "Wann kann die Person die Wohnung besichtigen?", ar: "متى تستطيع معاينة الشقة؟", options: [
-        { text: "Morgen um 16 Uhr", ar: "غداً في الرابعة", correct: true, explanation: "صحيح — الموعد المتفق عليه." },
+      { de: "Wann schlägt der Makler die Besichtigung vor?", ar: "متى يقترح الوكيل المعاينة؟", options: [
+        { text: "Morgen um 16 Uhr", ar: "غداً في الرابعة", correct: true, explanation: "صحيح — الوكيل يقترح: «Passt es Ihnen morgen um 16 Uhr?»." },
         { text: "Heute um 16 Uhr", ar: "اليوم في الرابعة", correct: false, explanation: "لا — الموعد غداً لا اليوم: «Passt es Ihnen morgen um 16 Uhr?»." },
         { text: "Morgen um 10 Uhr", ar: "غداً في العاشرة", correct: false, explanation: "لا — الساعة الرابعة لا العاشرة: «Passt es Ihnen morgen um 16 Uhr?»." },
       ]},
