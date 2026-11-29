@@ -1,7 +1,11 @@
 import {describe, expect, it} from "vitest";
 
 import {B1_EXTRA_VOCAB} from "@/data/vocabulary/b1-extra";
+import {B1_EXTRA2_VOCAB_1} from "@/data/vocabulary/b1-extra2/part1";
+import {B1_EXTRA2_VOCAB_3} from "@/data/vocabulary/b1-extra2/part3";
 import {B1_VOCAB} from "@/data/vocabulary/b1";
+import {B2_EXTRA_VOCAB} from "@/data/vocabulary/b2-extra";
+import {B2_TOP500} from "@/data/vocabulary/b2-top500";
 
 // المرجع: PONS — kündigen: «ألغى/أخطر بترك العمل» (Vertrag kündigen = إنهاء عقد).
 describe("kündigen في B1", () => {
@@ -31,10 +35,26 @@ describe("مفردات الدفعة الثالثة من PONS", () => {
 
 // المرجع: PONS — beeinflussen: «أثر (في/على)»؛ Arbeitsstelle: «وظيفة» مع مرادف Arbeitsplatz.
 describe("مفردات B2 بعد فحص PONS", () => {
-  it("beeinflussen يذكر الحرفين «في» و«على» بصيغة واحدة في الملفين", async () => {
-    const {B2_EXTRA_VOCAB} = await import("@/data/vocabulary/b2-extra");
-    const {B2_TOP500} = await import("@/data/vocabulary/b2-top500");
+  it("beeinflussen يذكر الحرفين «في» و«على» بصيغة واحدة في الملفين", () => {
     expect(B2_EXTRA_VOCAB.find((e) => e.de === "beeinflussen")?.ar).toBe("يؤثر في/على");
     expect(B2_TOP500.find((e) => e.de === "beeinflussen")?.ar).toBe("يؤثر في/على");
+  });
+});
+
+// دفعات PONS (B1 ثم B2): تثبيت الصياغات بعد الفحص، وإزالة «بحسب السياق» من المداخل المفحوصة.
+describe("عيّنة PONS الرابعة — B1", () => {
+  const b1Extra2 = [...B1_EXTRA2_VOCAB_1, ...B1_EXTRA2_VOCAB_3];
+  const all = [...Object.values(B1_VOCAB).flat(), ...B1_EXTRA_VOCAB, ...b1Extra2];
+  const find = (de: string) => all.find((e) => e.de === de)?.ar;
+
+  it("يعيد صياغة الخمسة المفحوصة دون عبارة «بحسب السياق»", () => {
+    expect(find("sich kümmern um + Akk.")).toBe("يعتني بـ/يهتم بـ");
+    expect(find("die Abmeldung")).toBe("إلغاء الاشتراك/التسجيل؛ أو الإبلاغ بالمغادرة");
+    expect(find("die Ausgabe")).toBe("إصدار/طبعة؛ وفي الجمع (Ausgaben) مصاريف/نفقات");
+    expect(find("der Betrieb")).toBe("المؤسسة/الشركة؛ أو المصنع");
+    expect(find("der Anschluss")).toContain("المواصلة");
+    for (const ar of [find("sich kümmern um + Akk."), find("die Abmeldung"), find("die Ausgabe"), find("der Betrieb"), find("der Anschluss")]) {
+      expect(ar).not.toContain("بحسب السياق");
+    }
   });
 });

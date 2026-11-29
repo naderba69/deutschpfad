@@ -239,7 +239,7 @@ describe("دفعة إغلاق B1-extra2/part3 #560–579 — مراجعة مصد
       ["der Absender", "المرسل"], ["der Empfänger", "المستلم"],
       ["die Postleitzahl", "الرمز البريدي"], ["der Briefkasten", "صندوق البريد"],
       ["die Konkurrenz", "المنافسة"],
-      ["der Betrieb", "المؤسسة/مكان العمل أو المصنع بحسب السياق"],
+      ["der Betrieb", "المؤسسة/الشركة؛ أو المصنع"],
       ["die Tätigkeit", "النشاط/العمل"],
       ["der Verdienst", "الدخل/الأجر"], ["die Zulage", "العلاوة"],
       ["der Urlaubstag", "يوم العطلة"],

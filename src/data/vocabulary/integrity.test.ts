@@ -502,7 +502,7 @@ describe("دفعة مفردات B1 — صيغ التصريف والتراكيب 
     expect(find("einen Ausflug machen")).toBeDefined();
     expect(find("den Ausflug machen")).toBeUndefined();
     expect(find("das Rathaus")?.ar).toContain("مبنى");
-    expect(find("die Abmeldung")?.ar).toContain("بحسب السياق");
+    expect(find("die Abmeldung")?.ar).toContain("الإبلاغ بالمغادرة");
     expect(find("sich kümmern um + Akk.")?.ar).toContain("يعتني");
     expect(find("sich interessieren für + Akk.")?.ar).toContain("يكون مهتماً");
     expect(find("verantwortlich sein für + Akk.")?.g).toBe("adj");
