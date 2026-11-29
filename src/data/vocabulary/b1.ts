@@ -43,7 +43,7 @@ export const B1_VOCAB: Record<string, VocabEntry[]> = {
     { de: "bevor / nachdem / als", ar: "قبل أن/بعد أن/عندما", g: "other", ex: "Bevor ich gehe, schreibe ich dir.", exAr: "قبل أن أذهب أكتب لك." },
     { de: "das Gehalt", ar: "الراتب", g: "das", ex: "Das Gehalt kommt am Monatsende.", exAr: "الراتب يأتي في نهاية الشهر." },
     { de: "die Stelle", ar: "الوظيفة/المنصب", g: "die", ex: "Ich suche eine Stelle als Verkäufer.", exAr: "أبحث عن وظيفة بائع." },
-    { de: "kündigen", ar: "يستقيل/يفصل", g: "v", ex: "Er hat seine Stelle gekündigt.", exAr: "استقال من وظيفته." },
+    { de: "kündigen", ar: "يستقيل/يفصل/ينهي عقداً", g: "v", ex: "Er hat seine Stelle gekündigt.", exAr: "استقال من وظيفته." },
     { de: "der Kollege", ar: "الزميل", g: "der", ex: "Mein Kollege hilft mir oft.", exAr: "زميلي يساعدني كثيراً." },
     { de: "die Karriere", ar: "المسار المهني", g: "die", ex: "Sie macht eine schnelle Karriere.", exAr: "هي تحقق تقدماً مهنياً سريعاً." },
     { de: "die Fähigkeit", ar: "القدرة/المهارة", g: "die", ex: "Teamarbeit ist eine wichtige Fähigkeit.", exAr: "العمل الجماعي مهارة مهمة." },
