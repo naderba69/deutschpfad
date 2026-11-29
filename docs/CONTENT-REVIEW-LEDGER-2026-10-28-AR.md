@@ -458,3 +458,10 @@
 - **تصحيح مؤكد:** `der Treibhauseffekt` ظهر في ثلاث قوائم بثلاث ترجمات: «تأثير الدفيئة» (`b1-extra2/part1`)، و«ظاهرة الاحتباس» (ناقصة، `b2-top500`)، و«الاحتباس الحراري» (`b2-topics`). وُحّدت الثلاث على «ظاهرة الاحتباس الحراري» كما في PONS، وأضيف اختبار `src/data/vocabulary/treibhauseffekt-gloss.test.ts` يحرس التطابق. قرار المراجعة القديم في `B1-EXTRA2-PART1-REVIEW-AR.md` (سطر 320) حُدّث بالتغيير وسببه.
 - **لم يُفحص مصدرياً بعد:** بقية صيغ `Haus*` (نحو 22 صيغة، منها `Gasthaus` و`Schauspielhaus` و`Mietshaus` و`Warenhaus` و`Modehaus` و`Möbelhaus` و`Einfamilienhaus` و`Staatshaushalt` و`Grundbuchauszug`).
 - **الحكم:** يبقى #74 **جزئياً**، لذلك لا تُغلق الدفعة.
+
+#### تحديث لاحق لـ#74: ثلاث مداخل إضافية
+
+- `das Gasthaus` — PONS يعطي «مطعم» و«فندق» (المعنيان موجودان). الجنس مطابق. استعمال `Gasthaus Löwen` في درس A2-03 مطعم، فالترجمة الصحيحة في السياق «مطعم».
+- `der Staatshaushalt` — PONS: «ميزانية الدولة» / «موازنة الدولة». الجنس مطابق لـ`b2-extra2/part1.ts`.
+- `der Grundbuchauszug` — لا يوجد مدخل مباشر له في PONS (الصفحة تعرض `das Grundbuch` فقط). **لم يُتحقق مصدرياً.**
+- الإجمالي المفحوص مصدرياً الآن: **8 صيغ** (Krankenhaus، Rathaus، Treppenhaus، Kaufhaus، Treibhauseffekt، Gasthaus، Staatshaushalt، والأصل Grundbuch). #74 **يبقى جزئياً**.
