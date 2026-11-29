@@ -96,6 +96,7 @@ export const A2_DIALOGUES_1: DailyDialogue[] = [
     titleDe: "Im Zug",
     emoji: "🚆",
     situation: "تسأل عن مقعدك وتتحدث مع راكب",
+    audioNoteAr: "ملفات MP3 لهذا الحوار مولّدة آلياً (TTS) من النص الحالي بصوتين اصطناعيين، وليست تسجيلات بشرية. لم يُجر استماع بشري، ولا يثبت التدقيق البرمجي وضوح النطق أو طبيعته. أُعيد توليدها بعد مراجعة الجملة التي تغيّر الإجابة.",
     turns: [
       { speaker: "أنت", role: "a", de: "Entschuldigung, ist dieser Platz frei?", ar: "عذراً، هل هذا المقعد شاغر؟" },
       { speaker: "الراكب", role: "b", de: "Ja, natürlich. Bitte sehr.", ar: "نعم، طبعاً. تفضل." },

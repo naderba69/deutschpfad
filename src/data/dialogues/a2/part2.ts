@@ -14,6 +14,7 @@ export const A2_DIALOGUES_2: DailyDialogue[] = [
     titleDe: "Auf der Post",
     emoji: "📦",
     situation: "محاكاة تدريبية لإرسال طرد إلى تونس؛ السعر المذكور افتراضي وليس تعرفة فعلية.",
+    audioNoteAr: "ملفات MP3 لهذا الحوار مولّدة آلياً (TTS) من النص الحالي بصوتين اصطناعيين، وليست تسجيلات بشرية. لم يُجر استماع بشري، ولا يثبت التدقيق البرمجي وضوح النطق أو طبيعته. أُعيد توليدها بعد مراجعة الجملة التي تغيّر الإجابة.",
     turns: [
       { speaker: "أنت", role: "a", de: "Guten Tag! Ich möchte ein Paket nach Tunesien schicken.", ar: "طاب يومك! أريد إرسال طرد إلى تونس." },
       { speaker: "الموظفة", role: "b", de: "Gut. Was ist im Paket?", ar: "جيد. ماذا يوجد في الطرد؟" },

@@ -14,6 +14,7 @@ export const A1_DIALOGUES_3: DailyDialogue[] = [
     titleDe: "In der Apotheke",
     emoji: "💊",
     situation: "عندك صداع وتشتري دواء",
+    audioNoteAr: "ملفات MP3 لهذا الحوار مولّدة آلياً (TTS) من النص الحالي بصوتين اصطناعيين، وليست تسجيلات بشرية. لم يُجر استماع بشري، ولا يثبت التدقيق البرمجي وضوح النطق أو طبيعته. أُعيد توليدها بعد مراجعة الجملة التي تغيّر الإجابة.",
     turns: [
       { speaker: "أنت", role: "a", de: "Guten Tag! Ich habe Kopfschmerzen.", ar: "طاب يومك! عندي صداع." },
       { speaker: "الصيدلانية", role: "b", de: "Oh, das tut mir leid. Möchten Sie ein Medikament?", ar: "أوه، يؤسفني. هل تريد دواءً؟" },
