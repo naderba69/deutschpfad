@@ -43,7 +43,7 @@ export const B2_EXAM_TOPICS: B2ExamTopic[] = [
 export const B2_TOPIC_VOCAB: Record<string, VocabEntry[]> = {
   /* 1) Arbeit und Beruf */
   arbeit: [
-    { de: "die Arbeitsstelle", ar: "وظيفة/مكان العمل بحسب السياق", g: "die" },
+    { de: "die Arbeitsstelle", ar: "مكان العمل/وظيفة", g: "die" },
     { de: "der Arbeitgeber", ar: "صاحب العمل", g: "der" },
     { de: "der Arbeitnehmer", ar: "الموظف/الأجير", g: "der" },
     { de: "die Bewerbung", ar: "طلب الوظيفة", g: "die" },

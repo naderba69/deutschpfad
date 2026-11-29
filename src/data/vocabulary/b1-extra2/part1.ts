@@ -8,7 +8,7 @@ import type { VocabEntry } from "@/data/vocabulary/a1";
 
 export const B1_EXTRA2_VOCAB_1: VocabEntry[] = [
   /* ── العمل والوظائف (إضافي) ── */
-  { de: "die Arbeitsstelle", ar: "مكان العمل/وظيفة بحسب السياق", g: "die" },
+  { de: "die Arbeitsstelle", ar: "مكان العمل/وظيفة", g: "die" },
   { de: "der Arbeitstag", ar: "يوم العمل", g: "der" },
   { de: "die Arbeitszeit", ar: "وقت/ساعات العمل بحسب السياق", g: "die" },
   { de: "die Teilzeit", ar: "دوام جزئي", g: "die" },

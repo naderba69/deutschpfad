@@ -47,12 +47,12 @@ describe("B2_TOPIC_VOCAB — جودة الكلمات", () => {
     }
   });
 
-  it("يميز معنى Arbeitsstelle بحسب السياق ويصوغ Karrierechance عربياً", () => {
+  it("يذكر معنيي Arbeitsstelle دون عبارة «بحسب السياق» ويصوغ Karrierechance عربياً", () => {
     const topicArbeitsstelle = B2_TOPIC_VOCAB.arbeit.find(({ de }) => de === "die Arbeitsstelle")?.ar;
     const top500Arbeitsstelle = B2_TOP500.find(({ de }) => de === "die Arbeitsstelle")?.ar;
     const careerChance = B2_TOPIC_VOCAB.arbeit.find(({ de }) => de === "die Karrierechance")?.ar;
 
-    expect(topicArbeitsstelle).toBe("وظيفة/مكان العمل بحسب السياق");
+    expect(topicArbeitsstelle).toBe("مكان العمل/وظيفة");
     expect(top500Arbeitsstelle).toBe(topicArbeitsstelle);
     expect(careerChance).toBe("فرصة للتقدم الوظيفي");
   });

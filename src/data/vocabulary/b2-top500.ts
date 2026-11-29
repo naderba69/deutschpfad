@@ -16,7 +16,7 @@ export interface Top500Entry {
 
 export const B2_TOP500: Top500Entry[] = [
   /* ═══ 1) Arbeit und Beruf — العمل والمهنة (28) ═══ */
-  { de: "die Arbeitsstelle", ar: "وظيفة/مكان العمل بحسب السياق", topic: "arbeit", freq: 3 },
+  { de: "die Arbeitsstelle", ar: "مكان العمل/وظيفة", topic: "arbeit", freq: 3 },
   { de: "der Arbeitgeber", ar: "صاحب العمل", topic: "arbeit", freq: 3 },
   { de: "der Arbeitnehmer", ar: "الموظف/الأجير", topic: "arbeit", freq: 3 },
   { de: "die Bewerbung", ar: "طلب الوظيفة", topic: "arbeit", freq: 3 },
@@ -218,7 +218,7 @@ export const B2_TOP500: Top500Entry[] = [
   { de: "das Interview", ar: "المقابلة", topic: "medien", freq: 2 },
   { de: "die Umfrage", ar: "الاستطلاع", topic: "medien", freq: 3 },
   { de: "die Statistik", ar: "الإحصائية", topic: "medien", freq: 2 },
-  { de: "beeinflussen", ar: "يؤثر على", topic: "medien", freq: 3 },
+  { de: "beeinflussen", ar: "يؤثر في/على", topic: "medien", freq: 3 },
   { de: "überzeugen", ar: "يقنع", topic: "medien", freq: 2 },
   { de: "kritisch hinterfragen", ar: "يسائل نقدياً", topic: "medien", freq: 3 },
   { de: "die Medienkompetenz", ar: "الكفاءة الإعلامية", topic: "medien", freq: 3 },

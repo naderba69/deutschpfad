@@ -25,7 +25,7 @@ export const B2_EXTRA_VOCAB: VocabEntry[] = [
   { de: "die Ursache", ar: "السبب", g: "die" },
   { de: "die Wirkung", ar: "الأثر", g: "die" },
   { de: "wirken auf", ar: "يؤثر على", g: "v" },
-  { de: "beeinflussen", ar: "يؤثر في", g: "v" },
+  { de: "beeinflussen", ar: "يؤثر في/على", g: "v" },
   { de: "bedeutend", ar: "ذو أهمية", g: "adj" },
   { de: "die Bedeutung", ar: "الأهمية/المعنى", g: "die" },
   { de: "entscheidend", ar: "حاسم", g: "adj" },
