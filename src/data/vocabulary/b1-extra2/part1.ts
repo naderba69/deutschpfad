@@ -141,7 +141,7 @@ export const B1_EXTRA2_VOCAB_1: VocabEntry[] = [
   /* ── البيئة والطبيعة (إضافي) ── */
   { de: "der Umweltschützer", ar: "المدافع عن البيئة", g: "der" },
   { de: "die Umweltverschmutzung", ar: "تلوث البيئة", g: "die" },
-  { de: "der Treibhauseffekt", ar: "تأثير الدفيئة", g: "der" },
+  { de: "der Treibhauseffekt", ar: "ظاهرة الاحتباس الحراري", g: "der" },
   { de: "das Kohlendioxid", ar: "ثاني أكسيد الكربون", g: "das" },
   { de: "der CO2-Ausstoß", ar: "انبعاث ثاني أكسيد الكربون", g: "der" },
   { de: "die Windenergie", ar: "طاقة الرياح", g: "die" },
