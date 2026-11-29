@@ -107,7 +107,7 @@ export const B1_EXTRA_VOCAB: VocabEntry[] = [
   { de: "die Sucht", ar: "الإدمان", g: "die" },
   { de: "süchtig (nach + Dat.) sein", ar: "مدمن على/يعاني إدماناً بحسب السياق", g: "adj" },
   { de: "der Rat", ar: "النصيحة", g: "der" },
-  { de: "jemandem zu + Dat. raten", ar: "ينصح شخصاً بـ؛ وقد يعني يخمّن بحسب السياق", g: "v" },
+  { de: "jemandem zu + Dat. raten", ar: "ينصح شخصاً بشيء؛ ويعني أيضاً «يخمّن» (بلا مفعول شخص)", g: "v" },
   { de: "jemandem etwas empfehlen (+ Dat. + Akk.)", ar: "يوصي شخصاً بشيء/يقترح عليه شيئاً", g: "v" },
   { de: "die Empfehlung", ar: "التوصية", g: "die" },
   { de: "sich erholen", ar: "يتعافى", g: "v" },
