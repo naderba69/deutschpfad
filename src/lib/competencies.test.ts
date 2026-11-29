@@ -1,6 +1,6 @@
 import {describe, expect, it} from "vitest";
 
-import {aggregateConceptMastery, aggregateSkillStats} from "@/lib/competencies";
+import {UNLEVELLED_KEY, aggregateConceptMastery, aggregateSkillStats, aggregateSkillStatsByLevel, levelOfLesson} from "@/lib/competencies";
 import type {AnalyticsEvent} from "@/types/analytics";
 
 describe("aggregateConceptMastery", () => {
@@ -42,5 +42,42 @@ describe("aggregateSkillStats", () => {
     ];
 
     expect(aggregateSkillStats(events).every((skill) => skill.total === 0)).toBe(true);
+  });
+});
+
+describe("levelOfLesson", () => {
+  it("يستخرج المستوى من معرّف الدرس، ويعيد undefined لغير المعروف", () => {
+    expect(levelOfLesson("a1-02")).toBe("A1");
+    expect(levelOfLesson("a1-01b")).toBe("A1");
+    expect(levelOfLesson("b2-14")).toBe("B2");
+    expect(levelOfLesson("story-xyz")).toBeUndefined();
+    expect(levelOfLesson(undefined)).toBeUndefined();
+  });
+});
+
+describe("aggregateSkillStatsByLevel", () => {
+  it("يفصل الإجابات حسب المستوى، ويضع الأحداث بلا مستوى في مفتاح منفصل", () => {
+    const events: AnalyticsEvent[] = [
+      {type: "exercise-result", ts: 1, exerciseId: "e1", exerciseType: "fill-blank", correct: true, points: 1, lessonId: "a1-02"},
+      {type: "exercise-result", ts: 2, exerciseId: "e2", exerciseType: "fill-blank", correct: false, points: 0, lessonId: "a1-03"},
+      {type: "exercise-result", ts: 3, exerciseId: "e3", exerciseType: "fill-blank", correct: true, points: 1, lessonId: "b1-05"},
+      {type: "exercise-result", ts: 4, exerciseId: "e4", exerciseType: "fill-blank", correct: true, points: 1},
+    ];
+
+    const byLevel = aggregateSkillStatsByLevel(events);
+    const grammarOf = (key: string) => byLevel[key]?.find((skill) => skill.key === "القواعد");
+
+    expect(grammarOf("A1")).toMatchObject({total: 2, correct: 1, pct: 50});
+    expect(grammarOf("B1")).toMatchObject({total: 1, correct: 1, pct: 100});
+    expect(grammarOf(UNLEVELLED_KEY)).toMatchObject({total: 1, correct: 1});
+    expect(byLevel.A2).toBeUndefined();
+  });
+
+  it("لا يحوّل المراجعة إلى إجابة في أي مستوى", () => {
+    const events: AnalyticsEvent[] = [
+      {type: "review", ts: 1, cardId: "c1", quality: 5},
+    ];
+    const byLevel = aggregateSkillStatsByLevel(events);
+    expect(Object.values(byLevel).flat().every((skill) => skill.total === 0)).toBe(true);
   });
 });
