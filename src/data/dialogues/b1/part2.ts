@@ -101,7 +101,7 @@ export const B1_DIALOGUES_2: DailyDialogue[] = [
       { speaker: "أنت", role: "b", de: "Guten Morgen! Ich bin heute krank und kann nicht zur Arbeit kommen.", ar: "صباح الخير! أنا مريض اليوم ولا أستطيع الحضور." },
       { speaker: "السكرتيرة", role: "a", de: "Oh, gute Besserung! Haben Sie einen Arzttermin?", ar: "أوه، الشفاء العاجل! هل لديك موعد طبيب؟" },
       { speaker: "أنت", role: "b", de: "Ja, ich gehe heute Nachmittag zum Arzt.", ar: "نعم، سأذهب للطبيب بعد الظهر." },
-      { speaker: "السكرتيرة", role: "a", de: "Gut. Bitte melden Sie sich morgen noch einmal, falls Sie dann noch krank sind.", ar: "حسناً. يرجى الاتصال بنا غداً مجدداً إذا بقيت مريضاً.", audioSrc: null },
+      { speaker: "السكرتيرة", role: "a", de: "Gut. Bitte melden Sie sich morgen noch einmal, falls Sie dann noch krank sind.", ar: "حسناً. يرجى الاتصال بنا غداً مجدداً إذا بقيت مريضاً." },
       { speaker: "أنت", role: "b", de: "Mache ich. Danke für Ihr Verständnis!", ar: "سأفعل. شكراً لتفهمك!" },
     ],
     questions: [
