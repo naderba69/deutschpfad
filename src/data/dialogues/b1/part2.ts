@@ -152,7 +152,7 @@ export const B1_DIALOGUES_2: DailyDialogue[] = [
       ]},
       { de: "Wie viel kostet eine Karte mit Studentenausweis?", ar: "كم تكلف البطاقة مع بطاقة الطالب؟", options: [
         { text: "30 Euro", ar: "30 يورو", correct: true, explanation: "صحيح — هذا ما يذكره الحوار." },
-        { text: "40 Euro", ar: "40 يورو", correct: false, explanation: "لا — الأربعون السعر العادي «Die Karten kosten 40 Euro pro Stück»؛ ومع الخصم «mit Studentenausweis 30 Euro pro Karte»." },
+        { text: "40 Euro", ar: "40 يورو", correct: false, explanation: "لا — السعر العادي 40 يورو «Die Karten kosten 40 Euro pro Stück»، أما بطاقة الطالب فسعرها 30 «mit Studentenausweis 30 Euro pro Karte»." },
         { text: "25 Euro", ar: "25 يورو", correct: false, explanation: "لا — لم يُذكر 25؛ وسعر الطالب «30 Euro pro Karte»." },
       ]},
       { de: "Was braucht man für den Studentenrabatt?", ar: "ماذا يحتاج المرء للحصول على خصم الطلاب؟", options: [

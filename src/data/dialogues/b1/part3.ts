@@ -30,8 +30,8 @@ export const B1_DIALOGUES_3: DailyDialogue[] = [
       ]},
       { de: "Was hat die Person zur Sicherheit angezogen?", ar: "ماذا ارتدى الشخص للسلامة؟", options: [
         { text: "Eine Warnweste", ar: "سترة عاكسة", correct: true, explanation: "صحيح — هذا ما يذكره الحوار." },
-        { text: "Einen festen Helm", ar: "خوذة", correct: false, explanation: "لا — لم تُذكر خوذة Helm؛ والملبوس «die Warnweste habe ich auch an»." },
-        { text: "Eine warme Jacke", ar: "سترة عادية", correct: false, explanation: "لا — لم تُذكر سترة دافئة Jacke؛ وإنما Warnweste («und die Warnweste habe ich auch an»)." },
+        { text: "Einen festen Helm", ar: "خوذة صلبة", correct: false, explanation: "لا — لم تُذكر خوذة Helm؛ والملبوس «die Warnweste habe ich auch an»." },
+        { text: "Eine warme Jacke", ar: "سترة دافئة", correct: false, explanation: "لا — لم تُذكر سترة دافئة Jacke؛ وإنما Warnweste («und die Warnweste habe ich auch an»)." },
       ]},
       { de: "Wer kommt in 20 Minuten?", ar: "من سيصل خلال 20 دقيقة؟", options: [
         { text: "Der Abschleppdienst", ar: "خدمة السحب", correct: true, explanation: "صحيح — هذا ما يذكره الحوار." },
@@ -190,7 +190,7 @@ export const B1_DIALOGUES_3: DailyDialogue[] = [
       { de: "Wann zieht die Person um?", ar: "متى ينتقل الشخص؟", options: [
         { text: "Im September", ar: "في سبتمبر", correct: true, explanation: "صحيح — هذا ما يذكره الحوار." },
         { text: "Im Januar", ar: "في يناير", correct: false, explanation: "لا — لم يُذكر Januar؛ والانتقال «im September ziehe ich in eine größere Wohnung»." },
-        { text: "Im Juli nächsten Jahres", ar: "في يوليو", correct: false, explanation: "لا — لم يُذكر Juli ولا عامٌ قادم؛ والشهر «im September»." },
+        { text: "Im Juli nächsten Jahres", ar: "في يوليو من العام القادم", correct: false, explanation: "لا — لم يُذكر Juli ولا عامٌ قادم؛ والشهر «im September»." },
       ]},
       { de: "Warum zieht die Person um?", ar: "لماذا ينتقل الشخص؟", options: [
         { text: "Sie braucht ein eigenes Büro für die Arbeit", ar: "تحتاج إلى مكتب خاص للعمل", correct: true, explanation: "صحيح — هذا ما يذكره الحوار." },

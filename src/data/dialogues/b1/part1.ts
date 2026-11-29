@@ -36,7 +36,7 @@ export const B1_DIALOGUES_1: DailyDialogue[] = [
       ]},
       { de: "Warum ist Homeoffice nicht für jeden gut?", ar: "لماذا ليس العمل عن بُعد جيداً للجميع؟", options: [
         { text: "Manche brauchen die Trennung zwischen Arbeit und Freizeit", ar: "بعض الناس يحتاجون الفصل بين العمل والفراغ", correct: true, explanation: "صحيح — هذا ما يذكره الحوار." },
-        { text: "Das Internet ist immer teuer und deshalb unbrauchbar", ar: "الإنترنت دائماً غالٍ", correct: false, explanation: "لا — لم يُذكر ثمن الإنترنت Internet؛ والسبب «Weil manche Leute die Trennung zwischen Arbeit und Freizeit brauchen»." },
+        { text: "Das Internet ist immer teuer und deshalb unbrauchbar", ar: "الإنترنت غالٍ دائماً وغير صالح للاستخدام", correct: false, explanation: "لا — لم يُذكر ثمن الإنترنت Internet؛ والسبب «Weil manche Leute die Trennung zwischen Arbeit und Freizeit brauchen»." },
         { text: "Im Büro kann man nichts lernen und nichts erreichen", ar: "في المكتب لا يمكن التعلم", correct: false, explanation: "لا — لم يُقل ذلك عن المكتب Büro؛ والحاجة المذكورة «die Trennung zwischen Arbeit und Freizeit»." },
       ]},
     ],
@@ -144,7 +144,7 @@ export const B1_DIALOGUES_1: DailyDialogue[] = [
       { speaker: "السكرتيرة", role: "a", de: "Einen Moment, bitte. Ja, Donnerstag um 14 Uhr. Stimmt das?", ar: "لحظة من فضلك. نعم، الخميس في الثانية. صحيح؟" },
       { speaker: "أنت", role: "b", de: "Ja, genau. Muss ich etwas vorbereiten?", ar: "نعم بالضبط. هل يجب أن أحضر شيئاً؟" },
       { speaker: "السكرتيرة", role: "a", de: "Bitte bringen Sie Ihre Versicherungskarte mit.", ar: "من فضلك أحضر بطاقة التأمين." },
-      { speaker: "أنت", role: "b", de: "Alles klar. Vielen Dank und auf Wiederhören!", ar: "حسناً. شكراً جزيلاً وإلى المزيد!" },
+      { speaker: "أنت", role: "b", de: "Alles klar. Vielen Dank und auf Wiederhören!", ar: "حسناً، شكراً جزيلاً ومع السلامة!" },
     ],
     questions: [
       { de: "Wann ist der Termin?", ar: "متى الموعد؟", options: [
@@ -168,7 +168,7 @@ export const B1_DIALOGUES_1: DailyDialogue[] = [
       { de: "bestätigen", ar: "يؤكد" },
       { de: "die Versicherungskarte", ar: "بطاقة التأمين" },
       { de: "mitbringen", ar: "يحضر معه" },
-      { de: "auf Wiederhören", ar: "إلى المزيد (هاتفياً)" },
+      { de: "auf Wiederhören", ar: "مع السلامة (في المكالمة الهاتفية)" },
     ],
   },
   {
