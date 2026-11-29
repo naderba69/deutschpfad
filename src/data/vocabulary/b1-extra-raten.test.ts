@@ -10,3 +10,12 @@ describe("raten في B1-extra", () => {
     expect(entry?.ar).not.toContain("بـ؛");
   });
 });
+
+// المرجع: PONS — süchtig: «مدمن». الترجمة تذكر المعنى دون عبارة مبهمة.
+describe("süchtig في B1-extra", () => {
+  it("الإدخال واضح ولا يحوي عبارة «بحسب السياق»", () => {
+    const entry = B1_EXTRA_VOCAB.find((e) => e.de === "süchtig (nach + Dat.) sein");
+    expect(entry?.ar).toBe("مدمن (على شيء)");
+    expect(entry?.ar).not.toContain("بحسب السياق");
+  });
+});
