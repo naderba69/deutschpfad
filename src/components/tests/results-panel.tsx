@@ -70,6 +70,11 @@ export function ResultsPanel({ result, onRetry, onNext, nextLabel, onComplete }:
         <p className="mt-2 text-xs text-muted-foreground">
           النتيجة تخص عينة التدريب المصححة آلياً فقط؛ لا تُقيّم جودة إجابات الكتابة الحرة ولا تمثل مستوى CEFR رسمياً.
         </p>
+        {result.kind === "level" && result.level === "A2" && (
+          <p className="mt-3 rounded-lg border border-warning/40 bg-warning/10 p-3 text-right text-sm" role="note">
+            <strong>تقدير داخلي وليس نجاحاً رسمياً.</strong> امتحان A2 الرسمي يشترط 60 من 100 إجمالاً، و45 من 75 في المكتوب، و15 من 25 في الشفهي. هذا الاختبار لا يقيس الجزء الشفهي، لذلك لا يطبّق الحاجز الشفهي ولا يعطي شهادة.
+          </p>
+        )}
         {result.secondsUsed > 0 && (
           <p className="mt-1 text-xs text-muted-foreground">
             الزمن المستخدم: {Math.floor(result.secondsUsed / 60)} دقيقة و{result.secondsUsed % 60} ثانية
