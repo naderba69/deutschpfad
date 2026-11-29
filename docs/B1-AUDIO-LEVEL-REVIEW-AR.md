@@ -19,7 +19,7 @@
 
 ## المراجع النصية وASR المحلي
 
-للدروس والحوارات ومقاطع التحدث والبودكاست، استُخدمت النصوص الحالية في بيانات المشروع؛ مراجع المصدر والأدلة في `.audit-tools/audio-level-b1/lesson-references.json` و`dialogue-references.json` و`extra-references.json`. ملف الدرس `public/audio/lessons/b1-09/ls-b1-09-3-1.mp3` يتيم بالنسبة إلى الربط النصي الحالي (اختبار الدرس يسجله مقطعاً متقاعداً)، لذلك حفظ وفُكّ لكن لم يُحتسب له WER.
+للدروس والحوارات ومقاطع التحدث والبودكاست، استُخدمت النصوص الحالية في بيانات المشروع؛ مراجع المصدر والأدلة في `.audit-tools/audio-level-b1/lesson-references.json` و`dialogue-references.json` و`extra-references.json`. ملف الدرس `public/audio/lessons/b1-09/ls-b1-09-3-1.mp3` أُعيد ربطه بالسطر الأول لحوار B1-09 بقرار صريح من المستخدم، بعد أن كان مسحوباً لشك في اكتمال الجملة. لم يُستمع إليه، ولم يُحتسب له WER: لا نص مرجعي مرتبط به حتى الآن، وASR غير متاح في هذه البيئة.
 
 شُغّل Whisper Small متعدد اللغات محلياً عبر faster-whisper/CTranslate2 int8 على CPU، مع الألمانية مثبتة، في تمريرين لكل ملف ذي مرجع: beam 5 مع VAD وbeam 1 دون VAD. لا خدمة ASR خارجية. ملخص التفريغات في `.audit-tools/audio-level-b1/lesson-dialogue-asr.json` و`extra-asr.json`؛ المرجع والمخرجات وسجل WER لكل تمرير محفوظة هناك.
 

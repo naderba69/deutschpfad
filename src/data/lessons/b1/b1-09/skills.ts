@@ -32,9 +32,9 @@ export const listening: Lesson["listening"] = {
       {
         id: "l3",
         title: "التطوع في بنك الطعام",
-        audioNoteAr: "حوار تدريبي خيالي؛ إجراءات كل فرع من Tafel قد تختلف ولا تمثل شروطاً عامة. السطر الأول وزر «استمع للكل» يستخدمان TTS المتصفح، وقد يختلف الصوت حسب الجهاز؛ أما المقاطع الخمسة التالية فملفات TTS وليست تسجيلات بشرية. لم نتحقق من وضوح النطق أو طبيعته؛ وفحص الإشارة لا يثبت المطابقة الصوتية للنص.",
+        audioNoteAr: "حوار تدريبي خيالي؛ إجراءات كل فرع من Tafel قد تختلف ولا تمثل شروطاً عامة. السطر الأول يشغّل ملف MP3 (`ls-b1-09-3-1`) مصدره غير موثق في بيانات المشروع؛ أُعيد ربطه بقرار صريح، ولم يُستمع إليه، ولم يُثبت أنه كامل (كان مسحوباً سابقاً لشك في اكتمال الجملة). زر «استمع للكل» يشغّل الآن الملفات الستة متتابعة لأن كل أسطر الحوار صارت مرتبطة بملف. المقاطع الخمسة التالية فملفات TTS وليست تسجيلات بشرية. لم نتحقق من وضوح النطق أو طبيعته؛ وفحص الإشارة لا يثبت المطابقة الصوتية للنص.",
         lines: [
-          { speaker: "Nora", de: "Ich möchte mich bei der Tafel engagieren. Gibt es noch freie Plätze?", ar: "أود التطوع في بنك الطعام. هل ما زالت هناك أماكن شاغرة؟" },
+          { speaker: "Nora", de: "Ich möchte mich bei der Tafel engagieren. Gibt es noch freie Plätze?", ar: "أود التطوع في بنك الطعام. هل ما زالت هناك أماكن شاغرة؟", audioSrc: "/audio/lessons/b1-09/ls-b1-09-3-1.mp3" },
           { speaker: "Omar", de: "Ja, wir suchen Freiwillige für die Lebensmittelausgabe am Samstagmorgen.", ar: "نعم، نبحث عن متطوعين لتوزيع الطعام صباح السبت.", audioSrc: "/audio/lessons/b1-09/ls-b1-09-3-2.mp3" },
           { speaker: "Nora", de: "Was muss ich vor meinem ersten Einsatz erledigen?", ar: "ما الذي ينبغي أن أفعله قبل أول نوبة تطوع؟", audioSrc: "/audio/lessons/b1-09/ls-b1-09-3-3.mp3" },
           { speaker: "Omar", de: "Du füllst ein kurzes Formular aus und bringst deinen Personalausweis mit.", ar: "تملئين استمارة قصيرة وتحضرين بطاقة هويتك.", audioSrc: "/audio/lessons/b1-09/ls-b1-09-3-4.mp3" },
