@@ -54,6 +54,7 @@ export const B1_DIALOGUES_2: DailyDialogue[] = [
     titleDe: "Vorstellungsgespräch (detailliert)",
     emoji: "🤝",
     situation: "محاكاة تدريبية لمقابلة عمل — والأجر المذكور مثال خيالي لا معيار للأجور",
+    audioNoteAr: "ملفات MP3 لهذا الحوار مولّدة آلياً (TTS) من النص الحالي بصوتين اصطناعيين، وليست تسجيلات بشرية. لم يُجر استماع بشري، ولا يثبت التدقيق البرمجي وضوح النطق أو طبيعته. أُعيد توليدها بعد مراجعة الجملة التي تغيّر الإجابة.",
     turns: [
       { speaker: "المدير", role: "a", de: "Erzählen Sie mir etwas über Ihre Erfahrung.", ar: "حدثني عن خبرتك." },
       { speaker: "أنت", role: "b", de: "Ich habe fünf Jahre als Projektassistent gearbeitet und viele Projekte organisiert.", ar: "عملت خمس سنوات كمساعد مشاريع ونظمت مشاريع كثيرة." },
