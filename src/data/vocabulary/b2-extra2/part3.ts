@@ -240,7 +240,7 @@ export const B2_EXTRA2_PART3: VocabEntry[] = [
   { de: "gewissenlos", ar: "عديم الضمير", g: "adj" },
   { de: "rücksichtslos", ar: "عديم المراعاة", g: "adj" },
   { de: "die Rücksichtslosigkeit", ar: "عدم المراعاة", g: "die" },
-  { de: "rücksichtsvoll", ar: "مراعٍ", g: "adj" },
+  { de: "rücksichtsvoll", ar: "مراعٍ للآخرين", g: "adj" },
   { de: "aufmerksam", ar: "منتبه", g: "adj" },
   { de: "die Aufmerksamkeit", ar: "الانتباه", g: "die" },
   { de: "unaufmerksam", ar: "غافل", g: "adj" },
