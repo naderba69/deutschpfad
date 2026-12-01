@@ -153,6 +153,6 @@
 
 ## المتبقي
 
-- نحو 18 كلمة مدمجة لم تُفحص بعد (بعد الدفعة 7؛ العدد تقريبي ولم يُتحقق منه دقيقاً)، ومنها: die Aufenthalt، der Ausflug، der Brauch، die Abreise (غير مطلوبة)، die Anreise (لم يُتحقق من PONS)، وغيرها مما في `/tmp/b2-merged.txt` (مؤقتة). المنتهية حتى الدفعة 7: Seminar، Studiengang، Erzählung، Gespräch، Aufführung، Tradition، Unterhaltung، Zeitschrift، Wohlbefinden، Beitrag، Karriere، Lieferung، Wahlrecht، Fahrgemeinschaft، Stelle، Wissenschaftler، Fest، Bewegung، Forschung، Verein، sich erholen، umsteigen. مفتوحة: Hausarbeit (قرار المستخدم)، وAnreise (فحص بديل).
+- نحو 18 كلمة مدمجة لم تُفحص بعد (بعد الدفعة 7؛ العدد تقريبي ولم يُتحقق منه دقيقاً)، ومنها: die Aufenthalt، der Ausflug، der Brauch، die Anreise (لم يُتحقق من PONS)، وغيرها مما في `/tmp/b2-merged.txt` (مؤقتة). المنتهية حتى الدفعة 7: Seminar، Studiengang، Erzählung، Gespräch، Aufführung، Tradition، Unterhaltung، Zeitschrift، Wohlbefinden، Beitrag، Karriere، Lieferung، Wahlrecht، Fahrgemeinschaft، Stelle، Wissenschaftler، Fest، Bewegung، Forschung، Verein، sich erholen، umsteigen. مفتوحة: Hausarbeit (قرار المستخدم)، وAnreise (فحص بديل).
 - `die Unterkunft` فُحصت في الدمج السابق (الخيار أ) ولم تُدرج هنا.
 - تُفحص الدفعات التالية بالترتيب نفسه، ويُضاف كل سجل هنا.
