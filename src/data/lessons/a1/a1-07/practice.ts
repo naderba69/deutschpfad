@@ -374,8 +374,8 @@ export const fehlerUndTipps: NonNullable<Lesson["fehlerUndTipps"]> = {
     mistakes: [
       {wrong: "zwanzigundeins", right: "einundzwanzig", classification: "error", whyAr: "في الأعداد الألمانية 21–99 تأتي الآحاد ثم und ثم العشرات، وتُكتب كلمةً واحدة."},
       {wrong: "Was kostet die Äpfel?", right: "Was kosten die Äpfel?", classification: "error", whyAr: "الفاعل جمع، والفعل المحدود يوافقه في العدد."},
-      {wrong: "zwei Kilos Tomaten (immer falsch)", right: "zwei Kilo Tomaten (neutrale Mengenangabe)", classification: "contextual-alternative", whyAr: "Kilo هي الصيغة المحايدة الشائعة قبل اسم المنتج في هذا المثال؛ ويذكر Duden Kilos أيضاً جمعاً في استعمالات أخرى."},
-      {wrong: "Ich will ein Kilo Äpfel (immer unhöflich)", right: "Ich hätte gern ein Kilo Äpfel (häufig weichere Bitte)", classification: "contextual-alternative", whyAr: "الصيغتان صحيحتان نحوياً؛ تختلف درجة المباشرة بحسب السياق والنبرة، فلا يصح وصف will بأنها فظة دائماً."},
+      {wrong: "zwei Kilos Tomaten (hier unüblich)", right: "zwei Kilo Tomaten (neutrale Mengenangabe)", classification: "contextual-alternative", whyAr: "Kilo هي الصيغة المحايدة الشائعة قبل اسم المنتج في هذا المثال؛ ويذكر Duden Kilos أيضاً جمعاً في استعمالات أخرى."},
+      {wrong: "Ich will ein Kilo Äpfel (hier direkter)", right: "Ich hätte gern ein Kilo Äpfel (häufig weichere Bitte)", classification: "contextual-alternative", whyAr: "الصيغتان صحيحتان نحوياً؛ تختلف درجة المباشرة بحسب السياق والنبرة، فلا يصح وصف will بأنها فظة دائماً."},
       {wrong: "Ich wohne in die Bahnhofstraße.", right: "Ich wohne in der Bahnhofstraße.", classification: "error", whyAr: "مع wohnen يصف المتكلم مكاناً ثابتاً؛ لذلك تأتي in مع Dativ في هذا المثال."},
       {wrong: "3.50 € als deutsche Preisnotation", right: "3,50 € als deutsche Preisnotation", classification: "error", whyAr: "الفاصلة هي الفاصل العشري المعتاد في تدوين السعر الألماني؛ هذا لا يعني كتابة كل الأعداد في النثر بالحروف."},
     ],

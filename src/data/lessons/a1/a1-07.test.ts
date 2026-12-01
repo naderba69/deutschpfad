@@ -209,7 +209,7 @@ describe("A1-07 reviewed lesson content", () => {
       "zwei Kilos Tomaten",
       "drei Euros (in jeder Preisangabe)",
       "Ich hätte gerne zwei Äpfel.",
-      "Ich will ein Kilo Trauben. (immer unhöflich)",
+      "Ich will ein Kilo Trauben. (hier direkter)",
     ]) {
       expect(mistakes.find((mistake) => mistake.wrong === phrase)?.classification, phrase).toBe("contextual-alternative");
     }

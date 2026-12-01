@@ -93,7 +93,7 @@ export async function getTaskReplies(
     .filter((e): e is StoredReply =>
       e.type === kind && e.lessonId === lessonId && e.taskId === taskId && typeof e.id === "number" &&
       (options.roundIndex === undefined || (e.type === "interaction-reply" && e.roundIndex === options.roundIndex)))
-    .sort((a, b) => b.ts - a.ts)
+    .sort((a, b) => b.ts - a.ts || b.id - a.id) // ties in ts: newest id first
     .slice(0, limit);
   return {ok: true, replies};
 }

@@ -62,7 +62,7 @@ export const theory: NonNullable<Lesson["theory"]> = [
       rows: [
         { label: "المضارع", cells: ["wird", "Das Projekt wird geleitet."] },
         { label: "الماضي البسيط", cells: ["wurde", "Das Team wurde vergrößert."] },
-        { label: "الماضي التام", cells: ["ist ... worden", "Die Aufgaben sind erfüllt worden."] },
+        { label: "Perfekt Passiv", cells: ["ist ... worden", "Die Aufgaben sind erfüllt worden."] },
         { label: "مع ناقص", cells: ["müssen ... werden", "Die Unterlagen müssen geprüft werden."] },
         { label: "المستقبل", cells: ["wird ... werden", "Der Vertrag wird unterschrieben werden."] },
       ],
@@ -81,7 +81,7 @@ export const theory: NonNullable<Lesson["theory"]> = [
     eselsbruecke:
       "«werden + Partizip II في النهاية»: Die Projekte wurden abgeschlossen. و«مع الناقص»: müssen ... werden (المصدر في النهاية). و«sich lassen» للسهولة: Das lässt sich machen.",
     commonMistakes: [
-      { wrong: "Die Projekte wurden abgeschlossen haben.", right: "Die Projekte sind abgeschlossen worden.", whyAr: "في الماضي التام، يُستخدم «sein + Partizip II + worden»: «sind abgeschlossen worden» لا «wurden abgeschlossen haben». werden تتحول إلى worden في التام." },
+      { wrong: "Die Projekte wurden abgeschlossen haben.", right: "Die Projekte sind abgeschlossen worden.", whyAr: "في Perfekt Passiv، يُستخدم «sein + Partizip II + worden»: «sind abgeschlossen worden» لا «wurden abgeschlossen haben». werden يتحول إلى worden في Perfekt Passiv." },
       { wrong: "Die Unterlagen müssen geprüft werden haben.", right: "Die Unterlagen müssen geprüft werden.", whyAr: "مع الأفعال الناقصة، يأتي werden في المصدر في النهاية: «müssen geprüft werden» لا «müssen geprüft werden haben». لا يُضاف haben." },
       { wrong: "Das Projekt wurde von mir geleitet werden.", right: "Das Projekt wurde von mir geleitet.", whyAr: "في الماضي البسيط، يكفي «wurde + Partizip II»: «wurde geleitet» لا «wurde geleitet werden». werden الثانية زائدة." },
     ],
