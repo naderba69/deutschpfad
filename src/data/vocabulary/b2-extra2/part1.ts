@@ -56,7 +56,7 @@ export const B2_EXTRA2_PART1: VocabEntry[] = [
   { de: "das Interview führen", ar: "يجري مقابلة", g: "v" },
   { de: "die Befragung", ar: "الاستبيان/الاستطلاع", g: "die" },
   { de: "die Antwortrate", ar: "نسبة الاستجابة", g: "die" },
-  { de: "die Auswertung", ar: "التقييم/التحليل", g: "die" },
+  { de: "die Auswertung", ar: "التقييم/التحليل/التقويم", g: "die" },
   { de: "die statistische Analyse", ar: "التحليل الإحصائي", g: "die" },
   { de: "die Korrelation", ar: "الارتباط", g: "die" },
   { de: "die Kausalität", ar: "السببية", g: "die" },

@@ -377,7 +377,7 @@ export const B2_TOP500: Top500Entry[] = [
   { de: "die U-Bahn", ar: "المترو", topic: "verkehr", freq: 1 },
   { de: "der Fahrer", ar: "السائق", topic: "verkehr", freq: 1 },
   { de: "der Fahrgast", ar: "الراكب", topic: "verkehr", freq: 2 },
-  { de: "die Haltestelle", ar: "محطة الانتظار/محطة التوقف", topic: "verkehr", freq: 2 },
+  { de: "die Haltestelle", ar: "محطة الانتظار/محطة التوقف/موقف", topic: "verkehr", freq: 2 },
   { de: "der Fahrplan", ar: "جدول المواعيد", topic: "verkehr", freq: 2 },
   { de: "das Ticket", ar: "التذكرة", topic: "verkehr", freq: 1 },
   { de: "die Straße", ar: "الطريق/الشارع", topic: "verkehr", freq: 1 },
@@ -463,7 +463,7 @@ export const B2_TOP500: Top500Entry[] = [
   { de: "beweisen", ar: "يثبت", topic: "wissenschaft", freq: 2 },
   { de: "die Hypothese", ar: "الفرضية", topic: "wissenschaft", freq: 2 },
   { de: "die Theorie", ar: "النظرية", topic: "wissenschaft", freq: 2 },
-  { de: "die Methode", ar: "المنهج/الأسلوب/المنهجية", topic: "wissenschaft", freq: 3 },
+  { de: "die Methode", ar: "المنهج/الأسلوب/المنهجية/الطريقة", topic: "wissenschaft", freq: 3 },
   { de: "die Analyse", ar: "التحليل", topic: "wissenschaft", freq: 3 },
   { de: "analysieren", ar: "يحلل", topic: "wissenschaft", freq: 3 },
   { de: "die Untersuchung", ar: "الفحص/التحقيق", topic: "wissenschaft", freq: 2 },
@@ -471,7 +471,7 @@ export const B2_TOP500: Top500Entry[] = [
   { de: "das Labor", ar: "المختبر", topic: "wissenschaft", freq: 1 },
   { de: "das Durchschnitt", ar: "المتوسط", topic: "wissenschaft", freq: 3 },
   { de: "die Prozent", ar: "النسبة المئوية", topic: "wissenschaft", freq: 2 },
-  { de: "die Auswertung", ar: "التقييم/التحليل", topic: "wissenschaft", freq: 3 },
+  { de: "die Auswertung", ar: "التقييم/التحليل/التقويم", topic: "wissenschaft", freq: 3 },
   { de: "der Fortschritt der Wissenschaft", ar: "تقدم العلم", topic: "wissenschaft", freq: 3 },
 
   /* ═══ 17) Kultur und Kunst — الثقافة والفن (28) ═══ */
