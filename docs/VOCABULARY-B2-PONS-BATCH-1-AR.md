@@ -123,6 +123,6 @@
 
 ## المتبقي
 
-- نحو 30 كلمة مدمجة لم تُفحص بعد (بعد الدفعة 5؛ العدد تقريبي ولم يُتحقق منه دقيقاً)، ومنها: die Hausarbeit، der Wissenschaftler، die Stelle، die Bewegung، das Wahlrecht، die Fahrgemeinschaft، die Unterkunft وغيرها مما في `/tmp/b2-merged.txt` (مؤقتة).
+- نحو 30 كلمة مدمجة لم تُفحص بعد (بعد الدفعة 5؛ العدد تقريبي ولم يُتحقق منه دقيقاً)، ومنها: die Hausarbeit، der Wissenschaftler، die Stelle، die Bewegung، das Wahlrecht، die Fahrgemeinschaft وغيرها مما في `/tmp/b2-merged.txt` (مؤقتة).
 - `die Unterkunft` فُحصت في الدمج السابق (الخيار أ) ولم تُدرج هنا.
 - تُفحص الدفعات التالية بالترتيب نفسه، ويُضاف كل سجل هنا.
