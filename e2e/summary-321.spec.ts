@@ -21,3 +21,11 @@ test("ملخص A1-01 يعرض خانات ٣ / ٢ / ١ بحدودها", async ({p
   expect(await count(mistakes)).toBeLessThanOrEqual(2);
   expect(await count(trick)).toBeLessThanOrEqual(1);
 });
+
+test("ملخص A1-01 يحتفظ بالتفاصيل الكاملة: القواعد والمفردات والثقافة", async ({page}) => {
+  await page.goto("/lesson/a1-01", {waitUntil: "domcontentloaded"});
+  await expect(page.getByText("تفاصيل الدرس الكاملة").first()).toBeVisible();
+  await expect(page.getByRole("heading", {name: "القواعد الأساسية"})).toBeVisible();
+  await expect(page.getByRole("heading", {name: /مفردات الدرس \(\d+\)/})).toBeVisible();
+  await expect(page.getByRole("heading", {name: "التريكات والحيل للحفظ"})).toBeVisible();
+});
