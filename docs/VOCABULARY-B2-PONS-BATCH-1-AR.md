@@ -121,8 +121,23 @@
 
 **حكم الدفعة 5:** لا تغيير. لم يُعدَّل أي ملف. عدد الكلمات المدمجة التي لم تُفحص بعد: نحو 30 (تقريبي، لم يُتحقق منه دقيقاً).
 
+## الدفعة 6 (6 كلمات)
+
+الكلمات: das Wahlrecht، die Fahrgemeinschaft، die Stelle، der Wissenschaftler، die Hausarbeit، das Fest. القيم المفحوصة هي القيم الحالية في ملفات B2. الصفحة الأولى فقط من PONS.
+
+| الكلمة | الترجمة الحالية في B2 | ما يذكره PONS (الصفحة الأولى) | القرار |
+|---|---|---|---|
+| das Wahlrecht | حق التصويت/الانتخاب | حق التصويت (aktives Wahlrecht)؛ حق الترشيح (passives Wahlrecht) | **أُضيف «حق الترشيح»** (خيار ب): المعنى السلبي للحق الانتخابي صحيح، ومذكور في PONS. عُدّلت النسختان في `b2-top500.ts` و`b2-extra2/part1.ts`. |
+| die Fahrgemeinschaft | مشاركة/تقاسم السيارة | سفرة جماعية | **يُبقى.** «تقاسم السيارة» و«مشاركة السيارة» صحيحتان، وغير مذكورتين في PONS. |
+| die Stelle | المنصب/الوظيفة | محل؛ موضع؛ مكان؛ عمل؛ وظيفة؛ جهة/دائرة (Behörde)؛ خانة | **يُبقى.** «الوظيفة» مدعومة. «المنصب» غير مذكورة في الجزء 0 لكنها صحيحة. |
+| der Wissenschaftler | العالم/الباحث | عالم(ة)؛ باحث(ة) | **يُبقى.** مطابقة تماماً. |
+| die Hausarbeit | البحث الجامعي/الدراسي | عمل منزلي؛ واجب مدرسي/منزلي (Hausaufgabe)؛ مرادفات: Seminararbeit، Studienarbeit | **لم يُغيَّر، وبقي مفتوحاً.** المعنى الأكاديمي صحيح في مثال B2، لكن PONS يذكر «عمل منزلي» كمعنى أول. إضافته تحتاج قراراً (حسب قاعدة ملاحظات Hausarbeit السابقة). |
+| das Fest | العيد/الاحتفال/المهرجان | احتفال؛ عيد؛ أعياد (جمع)؛ Feiertag، Festtag | **يُبقى.** «العيد» و«الاحتفال» مدعومتان. «المهرجان» غير مذكورة في الجزء 0 لكنها صحيحة. |
+
+**حكم الدفعة 6:** تعديل واحد (إضافة «حق الترشيح» إلى Wahlrecht). وHausarbeit بقيت مفتوحة بقرار المستخدم.
+
 ## المتبقي
 
-- نحو 30 كلمة مدمجة لم تُفحص بعد (بعد الدفعة 5؛ العدد تقريبي ولم يُتحقق منه دقيقاً)، ومنها: die Hausarbeit، der Wissenschaftler، die Stelle، die Bewegung، das Wahlrecht، die Fahrgemeinschaft وغيرها مما في `/tmp/b2-merged.txt` (مؤقتة).
+- نحو 24 كلمة مدمجة لم تُفحص بعد (بعد الدفعة 6؛ العدد تقريبي ولم يُتحقق منه دقيقاً)، ومنها: die Bewegung، die Forschung، der Verein، das Gespräch (تمت)، sich erholen، umsteigen، die Anreise، der Aufenthalt، der Ausflug، der Brauch وغيرها مما في `/tmp/b2-merged.txt` (مؤقتة). المنتهية: Seminar، Studiengang، Erzählung، Gespräch، Aufführung، Tradition، Unterhaltung، Zeitschrift، Wohlbefinden، Beitrag، Karriere، Lieferung، Wahlrecht، Fahrgemeinschaft، Stelle، Wissenschaftler، Fest؛ وHausarbeit مفتوحة.
 - `die Unterkunft` فُحصت في الدمج السابق (الخيار أ) ولم تُدرج هنا.
 - تُفحص الدفعات التالية بالترتيب نفسه، ويُضاف كل سجل هنا.

@@ -321,7 +321,7 @@ export const B2_EXTRA2_PART1: VocabEntry[] = [
   { de: "die Kommunalwahl", ar: "الانتخابات المحلية", g: "die" },
   { de: "der Wahlkampf", ar: "الحملة الانتخابية", g: "der" },
   { de: "der Wahlzettel", ar: "ورقة الاقتراع", g: "der" },
-  { de: "das Wahlrecht", ar: "حق التصويت/الانتخاب", g: "das" },
+  { de: "das Wahlrecht", ar: "حق التصويت/الانتخاب/حق الترشيح", g: "das" },
   { de: "die Wahlbeteiligung", ar: "المشاركة الانتخابية", g: "die" },
   { de: "die Auszählung", ar: "الفرز", g: "die" },
   { de: "die Hochrechnung", ar: "التقديرات", g: "die" },

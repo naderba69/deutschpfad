@@ -542,7 +542,7 @@ export const B2_TOP500: Top500Entry[] = [
   { de: "die Abhandlung", ar: "الرسالة/الدراسة", topic: "wissenschaft", freq: 1 },
   { de: "der Beleg", ar: "الدليل/المستند", topic: "wissenschaft", freq: 2 },
   { de: "die Datenübertragung", ar: "نقل البيانات", topic: "technik", freq: 2 },
-  { de: "das Wahlrecht", ar: "حق التصويت/الانتخاب", topic: "politik", freq: 2 },
+  { de: "das Wahlrecht", ar: "حق التصويت/الانتخاب/حق الترشيح", topic: "politik", freq: 2 },
   { de: "die Erhebung", ar: "المسح الإحصائي", topic: "wissenschaft", freq: 2 },
   { de: "die Monatskarte", ar: "تذكرة شهرية", topic: "verkehr", freq: 1 },
   { de: "der Anschluss", ar: "الربط/التوصيلة", topic: "verkehr", freq: 2 },
