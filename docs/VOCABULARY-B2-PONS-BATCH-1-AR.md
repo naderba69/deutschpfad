@@ -138,6 +138,6 @@
 
 ## المتبقي
 
-- نحو 24 كلمة مدمجة لم تُفحص بعد (بعد الدفعة 6؛ العدد تقريبي ولم يُتحقق منه دقيقاً)، ومنها: die Bewegung، die Forschung، der Verein، das Gespräch (تمت)، sich erholen، umsteigen، die Anreise، der Aufenthalt، der Ausflug، der Brauch وغيرها مما في `/tmp/b2-merged.txt` (مؤقتة). المنتهية: Seminar، Studiengang، Erzählung، Gespräch، Aufführung، Tradition، Unterhaltung، Zeitschrift، Wohlbefinden، Beitrag، Karriere، Lieferung، Wahlrecht، Fahrgemeinschaft، Stelle، Wissenschaftler، Fest؛ وHausarbeit مفتوحة.
+- نحو 24 كلمة مدمجة لم تُفحص بعد (بعد الدفعة 6؛ العدد تقريبي ولم يُتحقق منه دقيقاً)، ومنها: die Bewegung، die Forschung، der Verein، sich erholen، umsteigen، die Anreise، der Aufenthalt، der Ausflug، der Brauch وغيرها مما في `/tmp/b2-merged.txt` (مؤقتة). المنتهية: Seminar، Studiengang، Erzählung، Gespräch، Aufführung، Tradition، Unterhaltung، Zeitschrift، Wohlbefinden، Beitrag، Karriere، Lieferung، Wahlrecht، Fahrgemeinschaft، Stelle، Wissenschaftler، Fest؛ وHausarbeit مفتوحة.
 - `die Unterkunft` فُحصت في الدمج السابق (الخيار أ) ولم تُدرج هنا.
 - تُفحص الدفعات التالية بالترتيب نفسه، ويُضاف كل سجل هنا.
