@@ -1,6 +1,6 @@
 "use client";
 
-import {BookOpen, FileText, Lightbulb, ListChecks, Printer, Sparkles} from "lucide-react";
+import {AlertTriangle, CheckCircle2, FileText, Printer, Sparkles} from "lucide-react";
 
 import {LangDe} from "@/components/shared/lang-de";
 import {Button} from "@/components/ui/button";
@@ -8,15 +8,28 @@ import type { Lesson } from "@/types/lesson";
 
 /**
  * ═══════════════════════════════════════════════════════════
- *  ملخص الدرس — «كل ما تعلمته في صفحة واحدة»
- *  يُعرض في نهاية الدرس ويمكن حفظه PDF (زر الطباعة).
- *  يشمل: القواعد + التريكات + الأخطاء الشائعة + مفردات البطاقات.
+ *  ملخص الحصة — بنية ثابتة «٣ / ٢ / ١»، ومحتواها من الدرس نفسه:
+ *    • ٣ نقاط «ما تعلمته»: أهداف الدرس (Ich kann…)، ويُكمَل بعناوين الشرح عند الحاجة.
+ *    • ٢ نقيصة «تجنّبها»: أول أخطاء شائعة مسجّلة في الدرس، مع تصحيحها.
+ *    • ١ تريك «للحفظ»: أول تريك مسجّل في الدرس.
+ *  لا نختلق محتوى: إن نقص شيء في الدرس تُعرض الخانة بقدر ما هو موجود.
+ *  التصميم: docs/PATH-DESIGN-A1-01-AR.md (القسم 4).
  * ═══════════════════════════════════════════════════════════
  */
+const POINTS = 3;
+const MISTAKES = 2;
+const TRICKS = 1;
+
 export function LessonSummary({ lesson }: { lesson: Lesson }) {
-  const tips = lesson.fehlerUndTipps?.eselsbruecken ?? [];
-  const mistakes = lesson.fehlerUndTipps?.mistakes ?? [];
-  const culture = lesson.fehlerUndTipps?.culturalNote;
+  // ٣ نقاط: أهداف الدرس أولاً، ثم عناوين الشرح إن لزم
+  const goals = (lesson.lernziele ?? []).slice(0, POINTS);
+  const theoryTitles = lesson.theory.map((t) => t.titleAr).filter(Boolean);
+  const learned = goals.length > 0
+    ? goals.map((g) => ({ key: g.id, de: g.de, ar: g.ar }))
+    : theoryTitles.slice(0, POINTS).map((t, i) => ({ key: `t${i}`, de: null, ar: t }));
+
+  const mistakes = (lesson.fehlerUndTipps?.mistakes ?? []).slice(0, MISTAKES);
+  const tricks = (lesson.fehlerUndTipps?.eselsbruecken ?? []).slice(0, TRICKS);
 
   return (
     <div className="rounded-2xl border-2 border-primary/20 bg-gradient-to-bl from-primary/5 via-card to-gold/5 p-5 sm:p-6">
@@ -35,53 +48,35 @@ export function LessonSummary({ lesson }: { lesson: Lesson }) {
         <LangDe className="font-bold">{lesson.titleDe}</LangDe> — {lesson.titleAr}
       </p>
 
-      {/* 1) القواعد */}
-      <div className="mb-4">
-        <h4 className="mb-2 flex items-center gap-1.5 text-sm font-bold text-primary">
-          <BookOpen className="h-4 w-4" aria-hidden="true" />
-          القواعد الأساسية
+      {/* ٣ نقاط: ما تعلمته */}
+      <section aria-labelledby={`sum-learned-${lesson.id}`} className="mb-4">
+        <h4 id={`sum-learned-${lesson.id}`} className="mb-2 flex items-center gap-1.5 text-sm font-bold text-success">
+          <CheckCircle2 className="h-4 w-4" aria-hidden="true" />
+          ما تعلمته ({learned.length} من {POINTS})
         </h4>
-        <ul className="space-y-1.5">
-          {lesson.theory.map((t) => (
-            <li key={t.id} className="rounded-lg border border-muted bg-card/60 px-3 py-2 text-sm">
-              <span className="font-bold">{t.titleAr}</span>
-              <span className="ms-2 text-xs text-muted-foreground">
-                <LangDe>{t.titleDe}</LangDe>
-              </span>
-              {t.examples && t.examples[0] && (
-                <p className="mt-1 text-xs text-muted-foreground">
-                  مثال: <LangDe>{t.examples[0].de}</LangDe>
-                </p>
-              )}
-            </li>
-          ))}
-        </ul>
-      </div>
-
-      {/* 2) التريكات */}
-      {tips.length > 0 && (
-        <div className="mb-4">
-          <h4 className="mb-2 flex items-center gap-1.5 text-sm font-bold text-gold-strong">
-            <Sparkles className="h-4 w-4" aria-hidden="true" />
-            التريكات والحيل للحفظ
-          </h4>
+        {learned.length === 0 ? (
+          <p className="text-xs text-muted-foreground">لا توجد نقاط مسجّلة لهذا الدرس.</p>
+        ) : (
           <ul className="space-y-1.5">
-            {tips.map((tip, i) => (
-              <li key={i} className="rounded-lg border border-gold/30 bg-gold/10 px-3 py-2 text-sm">
-                <LangDe>{tip}</LangDe>
+            {learned.map((item) => (
+              <li key={item.key} className="rounded-lg border border-success/25 bg-success/5 px-3 py-2 text-sm">
+                {item.de && <LangDe className="font-bold">{item.de}</LangDe>}
+                <span className={item.de ? "ms-2 text-xs text-muted-foreground" : "font-bold"}>{item.ar}</span>
               </li>
             ))}
           </ul>
-        </div>
-      )}
+        )}
+      </section>
 
-      {/* 3) الأخطاء الشائعة */}
-      {mistakes.length > 0 && (
-        <div className="mb-4">
-          <h4 className="mb-2 flex items-center gap-1.5 text-sm font-bold text-destructive">
-            <Lightbulb className="h-4 w-4" aria-hidden="true" />
-            الأخطاء الشائعة — تجنّبها
-          </h4>
+      {/* ٢ نقيصة: تجنّبها */}
+      <section aria-labelledby={`sum-mistakes-${lesson.id}`} className="mb-4">
+        <h4 id={`sum-mistakes-${lesson.id}`} className="mb-2 flex items-center gap-1.5 text-sm font-bold text-destructive">
+          <AlertTriangle className="h-4 w-4" aria-hidden="true" />
+          نقائص تجنّبها ({mistakes.length} من {MISTAKES})
+        </h4>
+        {mistakes.length === 0 ? (
+          <p className="text-xs text-muted-foreground">لا توجد أخطاء شائعة مسجّلة لهذا الدرس.</p>
+        ) : (
           <ul className="space-y-1.5">
             {mistakes.map((m, i) => (
               <li key={i} className="rounded-lg border border-destructive/20 bg-destructive/5 px-3 py-2 text-sm">
@@ -94,36 +89,27 @@ export function LessonSummary({ lesson }: { lesson: Lesson }) {
               </li>
             ))}
           </ul>
-        </div>
-      )}
+        )}
+      </section>
 
-      {/* 4) المفردات الأساسية (البطاقات) */}
-      {lesson.flashcards.length > 0 && (
-        <div className="mb-4">
-          <h4 className="mb-2 flex items-center gap-1.5 text-sm font-bold text-success">
-            <ListChecks className="h-4 w-4" aria-hidden="true" />
-            مفردات الدرس ({lesson.flashcards.length})
-          </h4>
-          <div className="grid grid-cols-1 gap-1.5 sm:grid-cols-2">
-            {lesson.flashcards.map((c) => (
-              <div key={c.id} className="rounded-lg border border-muted bg-card/60 px-3 py-1.5 text-sm">
-                <LangDe className="font-bold">{c.de}</LangDe>
-                <span className="ms-2 text-xs text-muted-foreground">{c.ar}</span>
-              </div>
-            ))}
-          </div>
-        </div>
-      )}
-
-      {/* 5) لقطة ثقافية */}
-      {culture && (
-        <div className="rounded-lg bg-muted/40 px-3 py-2">
-          <p className="text-[11px] font-bold text-muted-foreground">
-            <LangDe>{culture.title}</LangDe>
+      {/* ١ تريك: للحفظ */}
+      <section aria-labelledby={`sum-trick-${lesson.id}`}>
+        <h4 id={`sum-trick-${lesson.id}`} className="mb-2 flex items-center gap-1.5 text-sm font-bold text-gold-strong">
+          <Sparkles className="h-4 w-4" aria-hidden="true" />
+          تريك للحفظ ({tricks.length} من {TRICKS})
+        </h4>
+        {tricks.length === 0 ? (
+          <p className="text-xs text-muted-foreground">لا يوجد تريك مسجّل لهذا الدرس.</p>
+        ) : (
+          <p className="rounded-lg border border-gold/30 bg-gold/10 px-3 py-2 text-sm">
+            <LangDe>{tricks[0]}</LangDe>
           </p>
-          <p className="mt-1 break-words text-xs leading-relaxed text-muted-foreground">{culture.content}</p>
-        </div>
-      )}
+        )}
+      </section>
+
+      <p className="mt-4 text-[11px] text-muted-foreground print:hidden">
+        المفردات كاملة في بطاقات الدرس. هذا الملخص لا يتضمن تقييماً، والتريكات اقتراحات للحفظ لا تضمن نتيجة.
+      </p>
     </div>
   );
 }
