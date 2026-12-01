@@ -259,7 +259,7 @@ export const B2_TOP500: Top500Entry[] = [
   { de: "das Klima", ar: "المناخ", topic: "umwelt", freq: 3 },
   { de: "die Erderwärmung", ar: "الاحتباس الحراري", topic: "umwelt", freq: 3 },
   { de: "das CO2", ar: "ثاني أكسيد الكربون", topic: "umwelt", freq: 2 },
-  { de: "die Emission", ar: "الانبعاث/الانبعاثات", topic: "umwelt", freq: 3 },
+  { de: "die Emission", ar: "الانبعاث/الانبعاثات/النفث", topic: "umwelt", freq: 3 },
   { de: "der Treibhauseffekt", ar: "ظاهرة الاحتباس الحراري", topic: "umwelt", freq: 1 },
   { de: "die erneuerbaren Energien", ar: "الطاقات المتجددة", topic: "umwelt", freq: 3 },
   { de: "die Solaranlage", ar: "منظومة الطاقة الشمسية", topic: "umwelt", freq: 1 },

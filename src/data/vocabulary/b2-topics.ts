@@ -185,7 +185,7 @@ export const B2_TOPIC_VOCAB: Record<string, VocabEntry[]> = {
     { de: "der Klimawandel", ar: "تغيّر المناخ/التغير المناخي", g: "der" },
     { de: "die erneuerbare Energie", ar: "الطاقة المتجددة", g: "die" },
     { de: "der Treibhauseffekt", ar: "ظاهرة الاحتباس الحراري", g: "der" },
-    { de: "die Emission", ar: "الانبعاث/الانبعاثات", g: "die" },
+    { de: "die Emission", ar: "الانبعاث/الانبعاثات/النفث", g: "die" },
     { de: "der Müll", ar: "النفايات", g: "der" },
     { de: "das Recycling", ar: "إعادة التدوير", g: "das" },
     { de: "die Verschmutzung", ar: "التلوث", g: "die" },
