@@ -123,7 +123,7 @@ export const B2_TOP500: Top500Entry[] = [
   { de: "der Brauch", ar: "العرف/العادة/التقليد", topic: "feste", freq: 2 },
   { de: "das Feuerwerk", ar: "الألعاب النارية", topic: "feste", freq: 1 },
   { de: "der Weihnachtsmarkt", ar: "سوق الكريسماس", topic: "feste", freq: 1 },
-  { de: "Silvester", ar: "رأس السنة", topic: "feste", freq: 1 },
+  { de: "Silvester", ar: "ليلة رأس السنة", topic: "feste", freq: 1 },
   { de: "Ostern", ar: "عيد الفصح", topic: "feste", freq: 1 },
   { de: "die Glückwünsche", ar: "التهاني", topic: "feste", freq: 2 },
   { de: "gratulieren", ar: "يهنئ", topic: "feste", freq: 2 },

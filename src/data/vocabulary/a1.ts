@@ -205,7 +205,7 @@ export const A1_VOCAB: Record<string, VocabEntry[]> = {
     { de: "die Flasche", ar: "الزجاجة", g: "die", ex: "Eine Flasche Wasser, bitte.", exAr: "زجاجة ماء، من فضلك." },
     { de: "der Liter", ar: "اللتر", g: "der", ex: "Ein Liter Milch, bitte.", exAr: "لتر حليب، من فضلك." },
     { de: "zahlen", ar: "يدفع", g: "v", ex: "Ich zahle an der Kasse.", exAr: "أدفع عند الصندوق." },
-    { de: "das Bargeld", ar: "النقود", g: "das", ex: "Zahlen Sie mit Bargeld?", exAr: "هل تدفع نقداً؟" },
+    { de: "das Bargeld", ar: "النقد", g: "das", ex: "Zahlen Sie mit Bargeld?", exAr: "هل تدفع نقداً؟" },
     { de: "die Karte", ar: "بطاقة/تذكرة/خريطة", g: "die", ex: "Kann ich mit Karte zahlen?", exAr: "هل يمكنني الدفع بالبطاقة؟" },
     { de: "der Kassenbon", ar: "الإيصال", g: "der", ex: "Bitte nehmen Sie den Kassenbon mit.", exAr: "من فضلك خذ الإيصال معك." },
     { de: "der Markt", ar: "السوق", g: "der", ex: "Der Markt ist am Samstag offen.", exAr: "السوق مفتوح يوم السبت." },

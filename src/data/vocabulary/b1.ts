@@ -133,7 +133,7 @@ export const B1_VOCAB: Record<string, VocabEntry[]> = {
     { de: "die Wahl", ar: "الانتخاب", g: "die", ex: "Die Wahl findet im Herbst statt.", exAr: "الانتخابات تُجرى في الخريف." },
     { de: "der Bürger", ar: "المواطن", g: "der", ex: "Jeder Bürger hat eine Stimme.", exAr: "لكل مواطن صوت." },
     { de: "als / wenn / während / bevor / nachdem / bis", ar: "أدوات الزمن", g: "other", ex: "Als ich klein war, wohnte ich am Meer.", exAr: "عندما كنت صغيراً كنت أسكن قرب البحر." },
-    { de: "seitdem", ar: "منذ أن", g: "other", ex: "Seitdem wohne ich in Berlin.", exAr: "منذ ذلك الحين أسكن في برلين." },
+    { de: "seitdem", ar: "منذ ذلك الحين", g: "other", ex: "Seitdem wohne ich in Berlin.", exAr: "منذ ذلك الحين أسكن في برلين." },
     { de: "die Demokratie", ar: "الديمقراطية", g: "die", ex: "In einer Demokratie wählt das Volk.", exAr: "في الديمقراطية يختار الشعب." },
     { de: "der Politiker", ar: "السياسي", g: "der", ex: "Der Politiker hält eine Rede.", exAr: "السياسي يلقي خطاباً." },
     { de: "das Parlament", ar: "البرلمان", g: "das", ex: "Das Parlament diskutiert das Gesetz.", exAr: "البرلمان يناقش القانون." },

@@ -276,7 +276,7 @@ export const A2_VOCAB: Record<string, VocabEntry[]> = {
     { de: "traurig", ar: "حزين", g: "adj", ex: "Das Kind ist traurig.", exAr: "الطفل حزين." },
     { de: "gestresst", ar: "متوتر", g: "adj", ex: "Im Büro bin ich oft gestresst.", exAr: "في المكتب أكون متوتراً غالباً." },
     { de: "sauer", ar: "غاضب", g: "adj", ex: "Mein Bruder ist sauer auf mich.", exAr: "أخي غاضب مني." },
-    { de: "nervös", ar: "عصبي", g: "adj", ex: "Vor der Prüfung bin ich nervös.", exAr: "قبل الامتحان أكون متوتراً." },
+    { de: "nervös", ar: "متوتر", g: "adj", ex: "Vor der Prüfung bin ich nervös.", exAr: "قبل الامتحان أكون متوتراً." },
     { de: "der Streit", ar: "الخلاف", g: "der", ex: "Der Streit war kurz.", exAr: "الخلاف كان قصيراً." },
     { de: "sich streiten", ar: "يتشاجر", g: "v", ex: "Die Kinder streiten sich um das Spielzeug.", exAr: "الأطفال يتشاجرون على اللعبة." },
     { de: "sich versöhnen", ar: "يتصالح", g: "v", ex: "Nach dem Streit versöhnen sie sich.", exAr: "بعد الخلاف يتصالحان." },
