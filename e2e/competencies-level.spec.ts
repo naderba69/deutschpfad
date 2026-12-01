@@ -93,3 +93,28 @@ test("G-05: التفصيل حسب المستوى يعرض نسب الأحداث 
   await expect(card.getByText("بدون مستوى محدد")).toBeVisible();
   await expect(card.getByText("القراءة: 0/1 (0%)")).toBeVisible();
 });
+
+test("G-05: خريطة المهارات عبر الدروس تعرض تفصيل كل درس على الجهاز", async ({ page }) => {
+  await page.goto("/dashboard/competencies");
+  await seedExerciseEvents(page);
+  await page.reload();
+
+  const map = page.getByTestId("skill-lesson-map");
+  await expect(map).toBeVisible();
+
+  // القواعد: الدرس a1-01 فيه 3 من 4، والدرس بلا معرّف فيه 0 من 1 في القراءة (ليس هنا)
+  await map.locator("summary", { hasText: "القواعد" }).click();
+  const grammarRow = map.getByRole("row").filter({ hasText: "a1-01" });
+  await expect(grammarRow).toContainText("3/4");
+  await expect(grammarRow).toContainText("75%");
+  await expect(grammarRow).toContainText("A1");
+
+  // المفردات: الدرس b1-03 فيه 1 من 1
+  await map.locator("summary", { hasText: "المفردات" }).click();
+  const vocabRow = map.getByRole("row").filter({ hasText: "b1-03" });
+  await expect(vocabRow).toContainText("1/1");
+  await expect(vocabRow).toContainText("100%");
+
+  // القراءة: الإجابة بلا درس تظهر كعدد منفصل ولا تُنسب إلى درس
+  await expect(map.locator("summary", { hasText: "القراءة" })).toContainText("بلا درس");
+});

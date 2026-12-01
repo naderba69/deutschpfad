@@ -1,6 +1,6 @@
 import {describe, expect, it} from "vitest";
 
-import {UNLEVELLED_KEY, aggregateConceptMastery, aggregateSkillStats, aggregateSkillStatsByLevel, levelOfLesson} from "@/lib/competencies";
+import {UNLEVELLED_KEY, aggregateConceptMastery, aggregateSkillLessonMap, aggregateSkillStats, aggregateSkillStatsByLevel, levelOfLesson} from "@/lib/competencies";
 import type {AnalyticsEvent} from "@/types/analytics";
 
 describe("aggregateConceptMastery", () => {
@@ -79,5 +79,54 @@ describe("aggregateSkillStatsByLevel", () => {
     ];
     const byLevel = aggregateSkillStatsByLevel(events);
     expect(Object.values(byLevel).flat().every((skill) => skill.total === 0)).toBe(true);
+  });
+});
+
+describe("aggregateSkillLessonMap (G-05)", () => {
+  const events: AnalyticsEvent[] = [
+    {type: "exercise-result", ts: 1, exerciseId: "e1", exerciseType: "fill-blank", correct: true, points: 1, lessonId: "a1-02"},
+    {type: "exercise-result", ts: 2, exerciseId: "e2", exerciseType: "fill-blank", correct: false, points: 0, lessonId: "a1-02"},
+    {type: "exercise-result", ts: 3, exerciseId: "e3", exerciseType: "fill-blank", correct: true, points: 1, lessonId: "a1-10"},
+    {type: "exercise-result", ts: 4, exerciseId: "e4", exerciseType: "dictation", correct: true, points: 1, lessonId: "b1-05"},
+    {type: "exercise-result", ts: 5, exerciseId: "e5", exerciseType: "fill-blank", correct: true, points: 1},
+    {type: "skill-result", ts: 6, skill: "الاستماع", correct: false},
+    {type: "skill-result", ts: 7, skill: "مجهولة", correct: true},
+    {type: "review", ts: 8, cardId: "c1", quality: 5},
+    {type: "pronunciation-score", ts: 9, target: "Haus", score: 90, lessonId: "a1-02"},
+  ];
+
+  it("يفصل كل مهارة حسب الدرس ويرتب الدروس بترتيب رقمي", () => {
+    const map = aggregateSkillLessonMap(events);
+    const grammar = map.find((s) => s.key === "القواعد")!;
+    expect(grammar.lessons.map((l) => l.lessonId)).toEqual(["a1-02", "a1-10"]);
+    expect(grammar.lessons[0]).toMatchObject({total: 2, correct: 1, pct: 50, level: "A1"});
+    expect(grammar.lessons[1]).toMatchObject({total: 1, correct: 1, pct: 100});
+    expect(grammar.unlinked).toMatchObject({total: 1, correct: 1, pct: 100});
+  });
+
+  it("مجموع الدروس وغير المرتبط يطابق إحصاء المهارة العام (تطابق لا انجراف)", () => {
+    const map = aggregateSkillLessonMap(events);
+    const flat = aggregateSkillStats(events);
+    for (const skill of map) {
+      const lessonTotal = skill.lessons.reduce((n, l) => n + l.total, 0) + skill.unlinked.total;
+      const lessonCorrect = skill.lessons.reduce((n, l) => n + l.correct, 0) + skill.unlinked.correct;
+      expect(lessonTotal).toBe(skill.total);
+      expect(lessonCorrect).toBe(skill.correct);
+      expect(flat.find((x) => x.key === skill.key)).toMatchObject({total: skill.total, correct: skill.correct, pct: skill.pct});
+    }
+  });
+
+  it("لا يحسب المراجعة ولا النطق، ويتجاهل المهارات المجهولة", () => {
+    const map = aggregateSkillLessonMap(events);
+    expect(map.reduce((n, s) => n + s.total, 0)).toBe(6); // 5 تمارين + مهارة معروفة واحدة
+    const listening = map.find((s) => s.key === "الاستماع")!;
+    expect(listening).toMatchObject({total: 1, correct: 0, pct: 0});
+    expect(listening.lessons).toHaveLength(0);
+  });
+
+  it("يعيد كل المهارات الست حتى بلا بيانات", () => {
+    const map = aggregateSkillLessonMap([]);
+    expect(map).toHaveLength(6);
+    expect(map.every((s) => s.total === 0 && s.lessons.length === 0 && s.pct === 0)).toBe(true);
   });
 });

@@ -178,13 +178,13 @@ export const B2_DIALOGUES_1: DailyDialogue[] = [
     titleDe: "Pass verloren",
     emoji: "🛂",
     situation: "محاكاة تدريبية خيالية لفقدان جواز في الخارج؛ الخطوات تختلف حسب جهة الإصدار والبلد والبعثة.",
-    audioNoteAr: "في المقاطع 3–5 لم يطابق التفريغ المحلي للنطق الآلي النص الحالي، لذلك عُطّلت ملفات MP3 لهذه الأدوار في المشغّل؛ يستخدم زر الاستماع TTS المتصفح للنص الحالي فيها وقد يختلف الصوت حسب الجهاز. المقاطع الأخرى تستخدم MP3، ومصدرها وجودة النطق غير متحققين. هذا إجراء احترازي برمجي لا حكم سمعي؛ وتُراجع إجراءات الجواز لدى الجهة المختصة.",
+    audioNoteAr: "المقاطع 3–5 تستخدم صوتاً اصطناعياً مولّداً آلياً (TTS) من النص الحالي، وليس تسجيلاً بشرياً، ولم يُسمع بالأذن ولم يُتحقق من نطقه. عُطّلت ملفات MP3 الأصلية لهذه المقاطع لأن التفريغ الآلي لم يطابق النص. المقاطع الأخرى تستخدم MP3، ومصدرها وجودة النطق غير متحققين. هذا إجراء احترازي برمجي لا حكم سمعي؛ وتُراجع إجراءات الجواز لدى الجهة المختصة.",
     turns: [
       { speaker: "الموظف", role: "a", de: "Guten Tag! Wie kann ich Ihnen helfen?", ar: "طاب يومك! كيف أساعدك؟" },
       { speaker: "أنت", role: "b", de: "Ich habe meinen Pass verloren. Ich brauche einen Ersatz.", ar: "فقدت جواز سفري. أحتاج بديلاً." },
-      { speaker: "الموظف", role: "a", de: "Das tut mir leid. Haben Sie den Verlust bei der örtlichen Polizei gemeldet?", ar: "يؤسفني. هل قدمت بلاغاً للشرطة؟", audioSrc: null },
-      { speaker: "أنت", role: "b", de: "Noch nicht. Welche Schritte gelten in meinem Fall?", ar: "ليس بعد. ماذا أفعل أولاً؟", audioSrc: null },
-      { speaker: "الموظف", role: "a", de: "In diesem Beispiel melden Sie den Verlust zuerst bei der örtlichen Polizei und bringen Sie die Anzeige mit. Bitte prüfen Sie die Anforderungen Ihrer zuständigen Botschaft, denn sie können abweichen.", ar: "في هذا المثال، يُبلَّغ عن الفقدان لدى الشرطة المحلية أولاً، ويُحضَر محضر البلاغ. وتُراجع متطلبات السفارة المختصة، لأنها قد تختلف.", audioSrc: null },
+      { speaker: "الموظف", role: "a", de: "Das tut mir leid. Haben Sie den Verlust bei der örtlichen Polizei gemeldet?", ar: "يؤسفني. هل قدمت بلاغاً للشرطة؟", audioSrc: "/audio/dialogues-b2/ai/b2-05-pass-verloren-3.mp3" },
+      { speaker: "أنت", role: "b", de: "Noch nicht. Welche Schritte gelten in meinem Fall?", ar: "ليس بعد. ماذا أفعل أولاً؟", audioSrc: "/audio/dialogues-b2/ai/b2-05-pass-verloren-4.mp3" },
+      { speaker: "الموظف", role: "a", de: "In diesem Beispiel melden Sie den Verlust zuerst bei der örtlichen Polizei und bringen Sie die Anzeige mit. Bitte prüfen Sie die Anforderungen Ihrer zuständigen Botschaft, denn sie können abweichen.", ar: "في هذا المثال، يُبلَّغ عن الفقدان لدى الشرطة المحلية أولاً، ويُحضَر محضر البلاغ. وتُراجع متطلبات السفارة المختصة، لأنها قد تختلف.", audioSrc: "/audio/dialogues-b2/ai/b2-05-pass-verloren-5.mp3" },
       { speaker: "أنت", role: "b", de: "Alles klar. Wie lange dauert der Ersatzpass?", ar: "حسناً. كم يستغرق إصدار الجواز البديل؟" },
     ],
     questions: [

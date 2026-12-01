@@ -99,6 +99,101 @@ export function aggregateSkillStatsByLevel(events: AnalyticsEvent[]): Record<str
   );
 }
 
+/* ═══════════════ خريطة المهارة × الدرس (G-05) ═══════════════ */
+
+export interface SkillLessonRow {
+  lessonId: string;
+  level: string | undefined;
+  total: number;
+  correct: number;
+  pct: number;
+}
+
+export interface SkillLessonMap {
+  key: string;
+  /** المجموع الكلي للمهارة = مجموع صفوف الدروس + الإجابات غير المرتبطة بدرس */
+  total: number;
+  correct: number;
+  pct: number;
+  /** الدروس التي مورست فيها المهارة، مرتبة حسب المعرّف */
+  lessons: SkillLessonRow[];
+  /** إجابات مسجلة لهذه المهارة بلا معرّف درس (مثل أحداث المهارات القديمة) */
+  unlinked: {total: number; correct: number; pct: number};
+}
+
+function pctOf(correct: number, total: number): number {
+  return total > 0 ? Math.round((correct / total) * 100) : 0;
+}
+
+/**
+ * خريطة تراكمية: لكل مهارة، تفصيل حسب الدرس، مع مجموع يطابق إحصاء المهارة العام.
+ * يعتمد على أحداث التمارين المصححة وأحداث المهارات المعروفة فقط؛ لا يحسب المراجعة أو النطق.
+ */
+export function aggregateSkillLessonMap(events: AnalyticsEvent[]): SkillLessonMap[] {
+  type Acc = {total: number; correct: number; lessons: Map<string, {total: number; correct: number}>; unlinked: {total: number; correct: number}};
+  const acc: Record<string, Acc> = Object.fromEntries(
+    SKILLS.map((skill) => [skill.key, {total: 0, correct: 0, lessons: new Map(), unlinked: {total: 0, correct: 0}}]),
+  );
+
+  for (const event of events) {
+    let skill: string | undefined;
+    let isCorrect: boolean;
+    let lessonId: string | undefined;
+    if (event.type === "exercise-result") {
+      skill = EXERCISE_TO_SKILL[event.exerciseType] ?? "القواعد";
+      isCorrect = event.correct;
+      lessonId = event.lessonId || undefined;
+    } else if (event.type === "skill-result") {
+      skill = SKILLS.some((item) => item.key === event.skill) ? event.skill : undefined;
+      isCorrect = event.correct;
+    } else {
+      continue;
+    }
+    if (!skill || !acc[skill]) continue;
+    const a = acc[skill];
+    a.total += 1;
+    if (isCorrect) a.correct += 1;
+    if (lessonId) {
+      const row = a.lessons.get(lessonId) ?? {total: 0, correct: 0};
+      row.total += 1;
+      if (isCorrect) row.correct += 1;
+      a.lessons.set(lessonId, row);
+    } else {
+      a.unlinked.total += 1;
+      if (isCorrect) a.unlinked.correct += 1;
+    }
+  }
+
+  return SKILLS.map(({key}) => {
+    const a = acc[key];
+    const lessons: SkillLessonRow[] = [...a.lessons.entries()]
+      .map(([lessonId, row]) => ({
+        lessonId,
+        level: levelOfLesson(lessonId),
+        total: row.total,
+        correct: row.correct,
+        pct: pctOf(row.correct, row.total),
+      }))
+      .sort((x, y) => x.lessonId.localeCompare(y.lessonId, "en", {numeric: true}));
+    return {
+      key,
+      total: a.total,
+      correct: a.correct,
+      pct: pctOf(a.correct, a.total),
+      lessons,
+      unlinked: {total: a.unlinked.total, correct: a.unlinked.correct, pct: pctOf(a.unlinked.correct, a.unlinked.total)},
+    };
+  });
+}
+
+/** قراءة الخريطة من كل الأحداث المحفوظة على الجهاز (بلا حد زمني ولا خادم). */
+export async function computeSkillLessonMap(): Promise<SkillLessonMap[]> {
+  const { getRecentEventsResult } = await import("@/lib/analytics/events");
+  const result = await getRecentEventsResult(Number.MAX_SAFE_INTEGER);
+  if (!result.ok) throw new Error("تعذرت قراءة أحداث خريطة المهارات");
+  return aggregateSkillLessonMap(result.events);
+}
+
 /**
  * حساب إحصاءات المهارات من كل الأحداث المحفوظة على الجهاز (تراكمي).
  * لا يُقطع السجل بحد؛ القراءة تحمّل الكل أصلاً في `getRecentEventsResult`.
