@@ -25,6 +25,9 @@ type LevelFilter = "all" | LevelCode;
  * رسوم البطاقات: دائري (متقنة / مستحقة / مجدولة) قابل للتصفية بالمستوى،
  * وشريطي مكدّس لكل مستوى A1–B2. يتحدث فوراً عند أي مراجعة أو إضافة.
  */
+/** نص وسيلة الإيضاح بلون المقدمة لا بلون السلسلة (الأصفر الفاتح يفشل في التباين). */
+const legendText = (value: string) => <span className="text-foreground">{value}</span>;
+
 export function SrsChartsCard() {
   const [cards, setCards] = React.useState<Sm2CardData[] | null>(null);
   const [level, setLevel] = React.useState<LevelFilter>("all");
@@ -77,7 +80,7 @@ export function SrsChartsCard() {
 
         {/* إحصاءات المراجعة: اليوم، الإجمالي، السلسلة */}
         {log && (
-          <dl className="grid grid-cols-3 gap-2 text-center" aria-label="إحصاءات مراجعة البطاقات">
+          <dl className="grid grid-cols-3 gap-2 text-center" role="group" aria-label="إحصاءات مراجعة البطاقات">
             <div className="rounded-xl bg-muted/40 p-3">
               <dt className="text-xs text-muted-foreground">مراجعات اليوم</dt>
               <dd className="font-de text-xl font-extrabold">{reviewsOn(log, now)}</dd>
@@ -95,7 +98,7 @@ export function SrsChartsCard() {
 
         <div className="grid gap-6 md:grid-cols-2">
           {/* الدائري */}
-          <div className="h-64" aria-label={`متقنة ${counts.mastered}، مستحقة ${counts.due}، مجدولة ${counts.scheduled}`}>
+          <div className="h-64" role="img" aria-label={`متقنة ${counts.mastered}، مستحقة ${counts.due}، مجدولة ${counts.scheduled}`}>
             {counts.total === 0 ? (
               <p className="flex h-full items-center justify-center text-sm text-muted-foreground">
                 لا توجد بطاقات بعد — أضف بطاقات من الدروس
@@ -109,7 +112,7 @@ export function SrsChartsCard() {
                     ))}
                   </Pie>
                   <Tooltip />
-                  <Legend />
+                  <Legend formatter={legendText} />
                 </PieChart>
               </ResponsiveContainer>
             )}
@@ -123,7 +126,7 @@ export function SrsChartsCard() {
                 <XAxis dataKey="level" />
                 <YAxis allowDecimals={false} width={28} />
                 <Tooltip />
-                <Legend />
+                <Legend formatter={legendText} />
                 <Bar dataKey="mastered" name={LABELS.mastered} stackId="a" fill={COLORS.mastered} isAnimationActive={false} />
                 <Bar dataKey="due" name={LABELS.due} stackId="a" fill={COLORS.due} isAnimationActive={false} />
                 <Bar dataKey="scheduled" name={LABELS.scheduled} stackId="a" fill={COLORS.scheduled} isAnimationActive={false} />

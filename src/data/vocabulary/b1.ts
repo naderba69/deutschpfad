@@ -74,7 +74,7 @@ export const B1_VOCAB: Record<string, VocabEntry[]> = {
     { de: "die Meinung", ar: "الرأي", g: "die", ex: "Jeder darf seine Meinung sagen.", exAr: "كل واحد له الحق في أن يقول رأيه." },
     { de: "kritisch", ar: "نقدي", g: "adj", ex: "Er ist kritisch gegenüber neuen Ideen.", exAr: "هو ناقد للأفكار الجديدة." },
     { de: "der Konjunktiv II", ar: "صيغة الشرط", g: "der", ex: "Der Konjunktiv II drückt Wünsche aus.", exAr: "صيغة الشرط تعبّر عن الأماني." },
-    { de: "würde + Infinitiv", ar: "صيغة افتراضية أو مهذبة؛ تُترجم بحسب السياق", g: "other", ex: "Ich würde gern reisen.", exAr: "أود أن أسافر." },
+    { de: "würde + Infinitiv", ar: "صيغة افتراضية أو مهذبة (مثل: أود أن…)", g: "other", ex: "Ich würde gern reisen.", exAr: "أود أن أسافر." },
     { de: "wäre / hätte / könnte", ar: "صيغ Konjunktiv II من sein/haben/können؛ معناها يتحدد بالسياق", g: "other", ex: "Wenn ich Zeit hätte, könnte ich kommen.", exAr: "لو كان عندي وقت لاستطعت أن آتي." },
     { de: "der Einfluss", ar: "التأثير", g: "der", ex: "Die Medien haben großen Einfluss.", exAr: "لوسائل الإعلام تأثير كبير." },
     { de: "die Presse", ar: "الصحافة", g: "die", ex: "Die Presse berichtet über das Ereignis.", exAr: "الصحافة تغطي الحدث." },
