@@ -58,7 +58,7 @@ export const B2_TOP500: Top500Entry[] = [
   { de: "die Note", ar: "الدرجة/العلامة", topic: "bildung", freq: 2 },
   { de: "das Stipendium", ar: "المنحة الدراسية", topic: "bildung", freq: 2 },
   { de: "das Semester", ar: "الفصل الدراسي", topic: "bildung", freq: 2 },
-  { de: "die Hausarbeit", ar: "البحث الجامعي/الدراسي", topic: "bildung", freq: 2 },
+  { de: "die Hausarbeit", ar: "البحث الجامعي/الدراسي/الأعمال المنزلية", topic: "bildung", freq: 2 },
   { de: "der Abschluss", ar: "الشهادة/التخرج", topic: "bildung", freq: 3 },
   { de: "der Bachelor", ar: "البكالوريوس", topic: "bildung", freq: 2 },
   { de: "der Master", ar: "الماجستير", topic: "bildung", freq: 2 },

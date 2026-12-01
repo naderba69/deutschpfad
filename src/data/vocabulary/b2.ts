@@ -186,7 +186,7 @@ export const B2_VOCAB: Record<string, VocabEntry[]> = {
   /* ── وحدة 10: الدراسة ── */
   "b2-10": [
     { de: "das Studium", ar: "الدراسة الجامعية", g: "das", ex: "Das Studium der Medizin dauert lange.", exAr: "دراسة الطب تستغرق وقتاً طويلاً." },
-    { de: "die Hausarbeit", ar: "البحث الجامعي/الدراسي", g: "die", ex: "Die Hausarbeit muss bis Montag abgegeben werden.", exAr: "البحث الجامعي يجب تسليمه حتى يوم الاثنين." },
+    { de: "die Hausarbeit", ar: "البحث الجامعي/الدراسي/الأعمال المنزلية", g: "die", ex: "Die Hausarbeit muss bis Montag abgegeben werden.", exAr: "البحث الجامعي يجب تسليمه حتى يوم الاثنين." },
     { de: "das Seminar", ar: "الندوة الدراسية/الورشة", g: "das", ex: "Das Seminar behandelt die Grammatik.", exAr: "الندوة تتناول القواعد." },
     { de: "die Fachsprache", ar: "لغة التخصص", g: "die", ex: "Die Fachsprache der Medizin ist schwer.", exAr: "لغة الطب المتخصصة صعبة." },
     { de: "es ist erwiesen, dass", ar: "ثابت أن", g: "other", ex: "Es ist erwiesen, dass Schlaf wichtig ist.", exAr: "ثابت أن النوم مهم." },
