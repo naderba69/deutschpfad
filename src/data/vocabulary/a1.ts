@@ -153,7 +153,7 @@ export const A1_VOCAB: Record<string, VocabEntry[]> = {
     { de: "halb", ar: "في قراءة الوقت: نصف المسافة إلى الساعة التالية؛ halb drei = الثانية والنصف", g: "other", ex: "Es ist halb drei.", exAr: "الساعة الثانية والنصف." },
     { de: "früh / spät", ar: "مبكر / متأخر", g: "adj", ex: "Ich stehe früh auf, du stehst spät auf.", exAr: "أنا أنهض مبكراً وأنت تنهض متأخراً." },
     { de: "immer", ar: "دائماً", g: "adv", ex: "Ich frühstücke immer um acht.", exAr: "أتناول الفطور دائماً الساعة الثامنة." },
-    { de: "oft", ar: "غالباً", g: "adv", ex: "Wir gehen oft ins Kino.", exAr: "نذهب إلى السينما كثيراً." },
+    { de: "oft", ar: "غالباً/كثيراً", g: "adv", ex: "Wir gehen oft ins Kino.", exAr: "نذهب إلى السينما كثيراً." },
     { de: "manchmal", ar: "أحياناً", g: "adv", ex: "Manchmal koche ich Reis.", exAr: "أحياناً أطبخ الأرز." },
     { de: "nie", ar: "أبداً", g: "adv", ex: "Ich trinke nie Bier.", exAr: "لا أشرب البيرة أبداً." },
     { de: "heute", ar: "اليوم", g: "adv", ex: "Heute ist Montag.", exAr: "اليوم الاثنين." },
