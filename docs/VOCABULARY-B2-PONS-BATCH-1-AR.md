@@ -136,8 +136,23 @@
 
 **حكم الدفعة 6:** تعديل واحد (إضافة «حق الترشيح» إلى Wahlrecht). وHausarbeit بقيت مفتوحة بقرار المستخدم.
 
+## الدفعة 7 (6 كلمات)
+
+الكلمات: die Bewegung، die Forschung، der Verein، sich erholen، umsteigen، die Anreise. القيم المفحوصة هي القيم الحالية في ملفات B2. الصفحة الأولى فقط من PONS.
+
+| الكلمة | الترجمة الحالية في B2 | ما يذكره PONS (الصفحة الأولى) | القرار |
+|---|---|---|---|
+| die Bewegung | الحركة/النشاط البدني/الرياضة | حركة؛ تحرك (MIL)؛ اضطراب (Unruhe)؛ تأثر/انفعال (Rührung) | **يُبقى.** «الحركة» مطابقة. «النشاط البدني» و«الرياضة» (المعنى الصحي: Bewegung hält fit) غير مذكورتين في PONS، وصحيحتان. |
+| die Forschung | البحث العلمي/البحث | بحث؛ بحوث (جمع)؛ أبحاث (جمع)؛ بحث علمي (wissenschaftliche Forschung) | **يُبقى.** مطابقة تماماً. |
+| der Verein | النادي/الجمعية | جمعية؛ نادٍ (Klub)؛ أندية (جمع) | **يُبقى.** مطابقة تماماً. |
+| sich erholen | يستريح/يستعيد نشاطه/يتعافى | استجم؛ استراح (ausruhen)؛ نقه (Kranker: sich von Krankheit erholen) | **يُبقى.** «يستريح» و«يتعافى» مدعومتان. «يستعيد نشاطه» غير مذكورة، وصحيحة. |
+| umsteigen | يغيّر الوسيلة/القطار | غيّر القطار/الطائرة | **يُبقى.** «يغيّر القطار» مدعومة، و«الوسيلة» صحيحة. |
+| die Anreise | الوصول/الذهاب | لا يوجد مدخل مباشر (صفحة بحث بـ«Meintest du?») | **لم يُتحقق من PONS.** لا تغيير. |
+
+**حكم الدفعة 7:** لا تغيير. لم يُعدَّل أي ملف. Anreise تحتاج فحصاً بديلاً (مثلاً مدخل Ankunft أو Reise) قبل أي حكم.
+
 ## المتبقي
 
-- نحو 24 كلمة مدمجة لم تُفحص بعد (بعد الدفعة 6؛ العدد تقريبي ولم يُتحقق منه دقيقاً)، ومنها: die Bewegung، die Forschung، der Verein، sich erholen، umsteigen، die Anreise، der Aufenthalt، der Ausflug، der Brauch وغيرها مما في `/tmp/b2-merged.txt` (مؤقتة). المنتهية: Seminar، Studiengang، Erzählung، Gespräch، Aufführung، Tradition، Unterhaltung، Zeitschrift، Wohlbefinden، Beitrag، Karriere، Lieferung، Wahlrecht، Fahrgemeinschaft، Stelle، Wissenschaftler، Fest؛ وHausarbeit مفتوحة.
+- نحو 18 كلمة مدمجة لم تُفحص بعد (بعد الدفعة 7؛ العدد تقريبي ولم يُتحقق منه دقيقاً)، ومنها: die Aufenthalt، der Ausflug، der Brauch، die Abreise (غير مطلوبة)، die Anreise (لم يُتحقق من PONS)، وغيرها مما في `/tmp/b2-merged.txt` (مؤقتة). المنتهية حتى الدفعة 7: Seminar، Studiengang، Erzählung، Gespräch، Aufführung، Tradition، Unterhaltung، Zeitschrift، Wohlbefinden، Beitrag، Karriere، Lieferung، Wahlrecht، Fahrgemeinschaft، Stelle، Wissenschaftler، Fest، Bewegung، Forschung، Verein، sich erholen، umsteigen. مفتوحة: Hausarbeit (قرار المستخدم)، وAnreise (فحص بديل).
 - `die Unterkunft` فُحصت في الدمج السابق (الخيار أ) ولم تُدرج هنا.
 - تُفحص الدفعات التالية بالترتيب نفسه، ويُضاف كل سجل هنا.
