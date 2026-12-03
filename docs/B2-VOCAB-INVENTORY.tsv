@@ -12,16 +12,16 @@ b2-extra.ts	22	die Tendenz	الاتجاه	PONS-reviewed (see batch doc)
 b2-extra.ts	23	der Zusammenhang	الترابط	PONS-reviewed (see batch doc)
 b2-extra.ts	24	zusammenhängen mit	يرتبط بـ	PONS-reviewed (see batch doc)
 b2-extra.ts	25	die Ursache	السبب	PONS-reviewed (see batch doc)
-b2-extra.ts	26	die Wirkung	الأثر	not PONS-reviewed
-b2-extra.ts	27	wirken auf	يؤثر على	not PONS-reviewed
-b2-extra.ts	28	beeinflussen	يؤثر في/على	not PONS-reviewed
-b2-extra.ts	29	bedeutend	ذو أهمية	not PONS-reviewed
-b2-extra.ts	30	die Bedeutung	الأهمية/المعنى	not PONS-reviewed
-b2-extra.ts	31	entscheidend	حاسم	not PONS-reviewed
-b2-extra.ts	32	wesentlich	جوهري	not PONS-reviewed
-b2-extra.ts	33	erheblich	كبير/ملحوظ	not PONS-reviewed
-b2-extra.ts	34	gering	ضئيل	not PONS-reviewed
-b2-extra.ts	35	zunehmen / abnehmen	يزيد / ينقص	not PONS-reviewed
+b2-extra.ts	26	die Wirkung	الأثر	PONS-reviewed (see batch doc)
+b2-extra.ts	27	wirken auf	يؤثر على	PONS-reviewed (see batch doc)
+b2-extra.ts	28	beeinflussen	يؤثر في/على	PONS-reviewed (see batch doc)
+b2-extra.ts	29	bedeutend	ذو أهمية	PONS-reviewed (see batch doc)
+b2-extra.ts	30	die Bedeutung	الأهمية/المعنى	PONS-reviewed (see batch doc)
+b2-extra.ts	31	entscheidend	حاسم	PONS-reviewed (see batch doc)
+b2-extra.ts	32	wesentlich	جوهري	PONS-reviewed (see batch doc)
+b2-extra.ts	33	erheblich	كبير/ملحوظ	PONS-reviewed (see batch doc)
+b2-extra.ts	34	gering	ضئيل	PONS-reviewed (see batch doc)
+b2-extra.ts	35	zunehmen / abnehmen	يزيد / ينقص	PONS-reviewed (see batch doc)
 b2-extra.ts	36	steigern	يرفع/يزيد	not PONS-reviewed
 b2-extra.ts	37	verringern	يقلل	not PONS-reviewed
 b2-extra.ts	38	erhöhen	يرفع	not PONS-reviewed
@@ -2504,7 +2504,7 @@ b2-top500.ts	217	der Journalist	الصحفي	not PONS-reviewed
 b2-top500.ts	218	das Interview	المقابلة	not PONS-reviewed
 b2-top500.ts	219	die Umfrage	الاستطلاع	not PONS-reviewed
 b2-top500.ts	220	die Statistik	الإحصاء/الإحصائية	PONS-reviewed (see batch doc)
-b2-top500.ts	221	beeinflussen	يؤثر في/على	not PONS-reviewed
+b2-top500.ts	221	beeinflussen	يؤثر في/على	PONS-reviewed (see batch doc)
 b2-top500.ts	222	überzeugen	يقنع	not PONS-reviewed
 b2-top500.ts	223	kritisch hinterfragen	يسائل نقدياً	not PONS-reviewed
 b2-top500.ts	224	die Medienkompetenz	الكفاءة/الثقافة الإعلامية	PONS-reviewed (see batch doc)
@@ -2760,7 +2760,7 @@ b2-top500.ts	492	die Kritik	النقد	not PONS-reviewed
 b2-top500.ts	493	der Kritiker	الناقد	not PONS-reviewed
 b2-top500.ts	494	beeindrucken	يُعجب/يؤثر في	not PONS-reviewed
 b2-top500.ts	495	darstellen	يمثل/يصور	not PONS-reviewed
-b2-top500.ts	496	die Bedeutung	الأهمية/المعنى	not PONS-reviewed
+b2-top500.ts	496	die Bedeutung	الأهمية/المعنى	PONS-reviewed (see batch doc)
 b2-top500.ts	497	der Einfluss	التأثير	not PONS-reviewed
 b2-top500.ts	498	kultureller Austausch	التبادل الثقافي	not PONS-reviewed
 b2-top500.ts	501	die Sprache	اللغة	not PONS-reviewed
