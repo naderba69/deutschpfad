@@ -189,7 +189,7 @@ export const fehlerUndTipps: Lesson["fehlerUndTipps"] = {
       { wrong: "Ich bin Heimweh.", right: "Ich habe Heimweh.", whyAr: "Heimweh اسم يُبنى مع haben (مثل Hunger و Durst): Ich habe Heimweh — أحِنّ إلى وطني." },
     ],
     eselsbruecken: [
-      "«مع ein»: في الرفع مذكّر -er، ومحايد -es، ومؤنّث -e. وفي النصب مذكّر -en ومحايد -es ومؤنّث -e. وفي الجر والمضاف إليه -en.",
+      "«الصفة بعد ein»: في الرفع مذكّر -er، ومحايد -es، ومؤنّث -e. وفي النصب مذكّر -en ومحايد -es ومؤنّث -e. وفي الجر والمضاف إليه -en.",
       "«بعد der/die/das: -e في الرفع المفرد والنصب المؤنث والمحايد، و-en في الباقي (ومنه الجمع)».",
     ],
     culturalNote: {

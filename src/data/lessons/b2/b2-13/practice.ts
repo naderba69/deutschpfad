@@ -198,7 +198,7 @@ export const fehlerUndTipps: Lesson["fehlerUndTipps"] = {
   eselsbruecken: [
     "اقرأ المركّب من آخره لتحديد الجنس: Daten+schutz = der Schutz.",
     "«obwohl» ← الفعل في النهاية، «trotzdem» ← الفعل ثانياً، «aber» ← لا تغيير.",
-    "«-ung» اسم عملية مؤنث دائماً: die Digitalisierung.",
+    "«-ung» اسم عملية مؤنث غالباً: die Digitalisierung.",
   ],
   culturalNote: {
     title: "التقنية في العمل الألماني",
