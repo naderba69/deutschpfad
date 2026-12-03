@@ -22,7 +22,7 @@ export const A2_VOCAB: Record<string, VocabEntry[]> = {
     { de: "der Strand", ar: "الشاطئ", g: "der", ex: "Am Strand liegen viele Menschen.", exAr: "على الشاطئ يستلقي كثير من الناس." },
     { de: "das Souvenir", ar: "التذكار", g: "das", ex: "Ich kaufe ein Souvenir für meine Mutter.", exAr: "أشتري تذكاراً لأمي." },
     { de: "der Koffer", ar: "حقيبة سفر", g: "der", ex: "Mein Koffer ist schwer.", exAr: "حقيبة سفري ثقيلة." },
-    { de: "das Perfekt", ar: "زمن للماضي أو لحدث مكتمل ذي صلة بالحاضر؛ يُبنى بـ haben/sein + Partizip II", g: "das", ex: "Im Perfekt sagt man: Ich bin gereist.", exAr: "في الماضي المركب نقول: لقد سافرت." },
+    { de: "das Perfekt", ar: "زمن للماضي أو لحدث مكتمل ذي صلة بالحاضر؛ يُبنى بـ haben/sein + Partizip II", g: "das", ex: "Im Perfekt sagt man: Ich bin gereist.", exAr: "في الماضي المركّب نقول: لقد سافرت." },
     { de: "das Partizip", ar: "صيغة فعلية: Partizip I أو Partizip II بحسب النوع", g: "das", ex: "Das Partizip II von machen ist gemacht.", exAr: "اسم المفعول (Partizip II) للفعل machen هو gemacht." },
     { de: "gestern", ar: "أمس", g: "adv", ex: "Gestern bin ich nach Hause gefahren.", exAr: "أمس عدت إلى البيت بالسيارة." },
     { de: "letzte Woche", ar: "الأسبوع الماضي", g: "other", ex: "Letzte Woche war ich krank.", exAr: "الأسبوع الماضي كنت مريضاً." },
