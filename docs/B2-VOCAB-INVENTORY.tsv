@@ -1,15 +1,15 @@
 file	line	de	ar	pons_status
-b2-extra.ts	13	forschen	يبحث	not PONS-reviewed
-b2-extra.ts	14	der Forscher	الباحث	not PONS-reviewed
+b2-extra.ts	13	forschen	يبحث	PONS-reviewed (see batch doc)
+b2-extra.ts	14	der Forscher	الباحث	PONS-reviewed (see batch doc)
 b2-extra.ts	15	die Studie durchführen	يجري دراسة	not PONS-reviewed
-b2-extra.ts	16	analysieren	يحلل	not PONS-reviewed
+b2-extra.ts	16	analysieren	يحلل	PONS-reviewed (see batch doc)
 b2-extra.ts	17	experimentieren	يجرب	not PONS-reviewed
 b2-extra.ts	18	die Probe	العينة	not PONS-reviewed
 b2-extra.ts	19	die Daten auswerten	يحلل البيانات	not PONS-reviewed
 b2-extra.ts	20	die Statistik	الإحصاء/الإحصائية	PONS-reviewed (see batch doc)
-b2-extra.ts	21	der Durchschnitt	المتوسط	not PONS-reviewed
-b2-extra.ts	22	die Tendenz	الاتجاه	not PONS-reviewed
-b2-extra.ts	23	der Zusammenhang	الترابط	not PONS-reviewed
+b2-extra.ts	21	der Durchschnitt	المتوسط	PONS-reviewed (see batch doc)
+b2-extra.ts	22	die Tendenz	الاتجاه	PONS-reviewed (see batch doc)
+b2-extra.ts	23	der Zusammenhang	الترابط	PONS-reviewed (see batch doc)
 b2-extra.ts	24	zusammenhängen mit	يرتبط بـ	not PONS-reviewed
 b2-extra.ts	25	die Ursache	السبب	not PONS-reviewed
 b2-extra.ts	26	die Wirkung	الأثر	not PONS-reviewed
@@ -2734,7 +2734,7 @@ b2-top500.ts	464	die Hypothese	الفرضية	not PONS-reviewed
 b2-top500.ts	465	die Theorie	النظرية	not PONS-reviewed
 b2-top500.ts	466	die Methode	المنهج/الأسلوب/المنهجية/الطريقة	PONS-reviewed (see batch doc)
 b2-top500.ts	467	die Analyse	التحليل	not PONS-reviewed
-b2-top500.ts	468	analysieren	يحلل	not PONS-reviewed
+b2-top500.ts	468	analysieren	يحلل	PONS-reviewed (see batch doc)
 b2-top500.ts	469	die Untersuchung	الفحص/التحقيق	not PONS-reviewed
 b2-top500.ts	470	die Publikation	المنشور	not PONS-reviewed
 b2-top500.ts	471	das Labor	المختبر	not PONS-reviewed
