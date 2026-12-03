@@ -62,25 +62,25 @@ b2-extra.ts	74	aussagen	يدلي بشهادة	PONS-reviewed (see batch doc)
 b2-extra.ts	75	die Aussage	الشهادة/الإفادة	PONS-reviewed (see batch doc)
 b2-extra.ts	76	die Beweise	الأدلة	PONS-reviewed (see batch doc)
 b2-extra.ts	77	unschuldig	بريء	PONS-reviewed (see batch doc)
-b2-extra.ts	78	schuldig	مذنب	not PONS-reviewed
+b2-extra.ts	78	schuldig	مذنب	PONS-reviewed (see batch doc)
 b2-extra.ts	79	den Vertrag abschließen	يبرم عقداً	not PONS-reviewed
-b2-extra.ts	80	verpflichten	يلتزم	not PONS-reviewed
-b2-extra.ts	81	die Verpflichtung	الالتزام	not PONS-reviewed
-b2-extra.ts	82	die Bedingung	الشرط	not PONS-reviewed
+b2-extra.ts	80	verpflichten	يلتزم	PONS-reviewed (see batch doc)
+b2-extra.ts	81	die Verpflichtung	الالتزام	PONS-reviewed (see batch doc)
+b2-extra.ts	82	die Bedingung	الشرط	PONS-reviewed (see batch doc)
 b2-extra.ts	83	bedingt durch	بشرط/نتيجة	not PONS-reviewed
 b2-extra.ts	84	fristgerecht	في الموعد المحدد	not PONS-reviewed
-b2-extra.ts	85	die Erlaubnis	الإذن	not PONS-reviewed
-b2-extra.ts	86	erlauben	يسمح	not PONS-reviewed
-b2-extra.ts	87	verbieten	يمنع	not PONS-reviewed
-b2-extra.ts	88	das Verbot	المنع	not PONS-reviewed
-b2-extra.ts	89	die Vorschrift	اللائحة	not PONS-reviewed
-b2-extra.ts	90	vorschreiben	يفرض	not PONS-reviewed
-b2-extra.ts	92	die Politik	السياسة	not PONS-reviewed
-b2-extra.ts	93	der Politiker	السياسي	not PONS-reviewed
-b2-extra.ts	94	staatlich	حكومي/دولي	not PONS-reviewed
-b2-extra.ts	95	der Minister	الوزير	not PONS-reviewed
-b2-extra.ts	96	das Ministerium	الوزارة	not PONS-reviewed
-b2-extra.ts	97	das Parlament	البرلمان	not PONS-reviewed
+b2-extra.ts	85	die Erlaubnis	الإذن	PONS-reviewed (see batch doc)
+b2-extra.ts	86	erlauben	يسمح	PONS-reviewed (see batch doc)
+b2-extra.ts	87	verbieten	يمنع	PONS-reviewed (see batch doc)
+b2-extra.ts	88	das Verbot	المنع	PONS-reviewed (see batch doc)
+b2-extra.ts	89	die Vorschrift	اللائحة	PONS-reviewed (see batch doc)
+b2-extra.ts	90	vorschreiben	يفرض	PONS-reviewed (see batch doc)
+b2-extra.ts	92	die Politik	السياسة	PONS-reviewed (see batch doc)
+b2-extra.ts	93	der Politiker	السياسي	PONS-reviewed (see batch doc)
+b2-extra.ts	94	staatlich	حكومي/دولي	PONS-reviewed (see batch doc)
+b2-extra.ts	95	der Minister	الوزير	PONS-reviewed (see batch doc)
+b2-extra.ts	96	das Ministerium	الوزارة	PONS-reviewed (see batch doc)
+b2-extra.ts	97	das Parlament	البرلمان	PONS-reviewed (see batch doc)
 b2-extra.ts	98	der Abgeordnete	النائب	not PONS-reviewed
 b2-extra.ts	99	wählen	ينتخب/يختار/يصوت	PONS-reviewed (see batch doc)
 b2-extra.ts	100	der Wähler	الناخب	not PONS-reviewed
@@ -2563,12 +2563,12 @@ b2-top500.ts	280	die Luftqualität	جودة الهواء	not PONS-reviewed
 b2-top500.ts	281	das Ökosystem	النظام البيئي	not PONS-reviewed
 b2-top500.ts	282	die Art	النوع/الفصيلة	not PONS-reviewed
 b2-top500.ts	283	sparsam	اقتصادي/مقتصد	PONS-reviewed (see batch doc)
-b2-top500.ts	285	die Politik	السياسة	not PONS-reviewed
+b2-top500.ts	285	die Politik	السياسة	PONS-reviewed (see batch doc)
 b2-top500.ts	286	die Gesellschaft	المجتمع	not PONS-reviewed
 b2-top500.ts	287	der Staat	الدولة	not PONS-reviewed
 b2-top500.ts	288	die Regierung	الحكومة	not PONS-reviewed
 b2-top500.ts	289	die Partei	الحزب	not PONS-reviewed
-b2-top500.ts	290	der Politiker	السياسي	not PONS-reviewed
+b2-top500.ts	290	der Politiker	السياسي	PONS-reviewed (see batch doc)
 b2-top500.ts	291	der Bürger	المواطن	not PONS-reviewed
 b2-top500.ts	292	die Wahl	الانتخاب	not PONS-reviewed
 b2-top500.ts	293	wählen	ينتخب/يختار/يصوت	PONS-reviewed (see batch doc)
