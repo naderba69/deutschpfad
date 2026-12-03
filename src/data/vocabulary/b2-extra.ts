@@ -62,7 +62,7 @@ export const B2_EXTRA_VOCAB: VocabEntry[] = [
   { de: "die Rezession", ar: "الركود", g: "die" },
   { de: "der Aufschwung", ar: "الانتعاش", g: "der" },
   { de: "die Globalisierung", ar: "العولمة", g: "die" },
-  { de: "die Fachkraft", ar: "الكفاءة المتخصصة", g: "die" },
+  { de: "die Fachkraft", ar: "يد عاملة مختصة", g: "die" },
   { de: "der Fachkräftemangel", ar: "نقص الكفاءات", g: "der" },
   /* ── القانون والحقوق ── */
   { de: "gesetzlich", ar: "قانوني", g: "adj" },

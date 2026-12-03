@@ -43,25 +43,25 @@ b2-extra.ts	54	der Handel	التجارة	not PONS-reviewed
 b2-extra.ts	55	handeln mit	يتاجر بـ	not PONS-reviewed
 b2-extra.ts	56	die Firma gründen	يؤسس شركة	not PONS-reviewed
 b2-extra.ts	57	das Unternehmen	الشركة/المؤسسة	not PONS-reviewed
-b2-extra.ts	58	der Wettbewerb	المنافسة	not PONS-reviewed
-b2-extra.ts	59	wettbewerbsfähig	قادر على المنافسة	not PONS-reviewed
-b2-extra.ts	60	der Marktanteil	الحصة السوقية	not PONS-reviewed
-b2-extra.ts	61	die Krise	الأزمة	not PONS-reviewed
-b2-extra.ts	62	die Rezession	الركود	not PONS-reviewed
-b2-extra.ts	63	der Aufschwung	الانتعاش	not PONS-reviewed
-b2-extra.ts	64	die Globalisierung	العولمة	not PONS-reviewed
-b2-extra.ts	65	die Fachkraft	الكفاءة المتخصصة	not PONS-reviewed
-b2-extra.ts	66	der Fachkräftemangel	نقص الكفاءات	not PONS-reviewed
-b2-extra.ts	68	gesetzlich	قانوني	not PONS-reviewed
-b2-extra.ts	69	rechtlich	من الناحية القانونية	not PONS-reviewed
-b2-extra.ts	70	verurteilen	يدين/يحكم على	not PONS-reviewed
-b2-extra.ts	71	das Verbrechen	الجريمة	not PONS-reviewed
-b2-extra.ts	72	der Täter	الجاني	not PONS-reviewed
-b2-extra.ts	73	das Opfer	الضحية	not PONS-reviewed
-b2-extra.ts	74	aussagen	يدلي بشهادة	not PONS-reviewed
-b2-extra.ts	75	die Aussage	الشهادة/الإفادة	not PONS-reviewed
-b2-extra.ts	76	die Beweise	الأدلة	not PONS-reviewed
-b2-extra.ts	77	unschuldig	بريء	not PONS-reviewed
+b2-extra.ts	58	der Wettbewerb	المنافسة	PONS-reviewed (see batch doc)
+b2-extra.ts	59	wettbewerbsfähig	قادر على المنافسة	PONS-reviewed (see batch doc)
+b2-extra.ts	60	der Marktanteil	الحصة السوقية	PONS-reviewed (see batch doc)
+b2-extra.ts	61	die Krise	الأزمة	PONS-reviewed (see batch doc)
+b2-extra.ts	62	die Rezession	الركود	PONS-reviewed (see batch doc)
+b2-extra.ts	63	der Aufschwung	الانتعاش	PONS-reviewed (see batch doc)
+b2-extra.ts	64	die Globalisierung	العولمة	PONS-reviewed (see batch doc)
+b2-extra.ts	65	die Fachkraft	يد عاملة مختصة	PONS-reviewed (see batch doc)
+b2-extra.ts	66	der Fachkräftemangel	نقص الكفاءات	PONS-reviewed (see batch doc)
+b2-extra.ts	68	gesetzlich	قانوني	PONS-reviewed (see batch doc)
+b2-extra.ts	69	rechtlich	من الناحية القانونية	PONS-reviewed (see batch doc)
+b2-extra.ts	70	verurteilen	يدين/يحكم على	PONS-reviewed (see batch doc)
+b2-extra.ts	71	das Verbrechen	الجريمة	PONS-reviewed (see batch doc)
+b2-extra.ts	72	der Täter	الجاني	PONS-reviewed (see batch doc)
+b2-extra.ts	73	das Opfer	الضحية	PONS-reviewed (see batch doc)
+b2-extra.ts	74	aussagen	يدلي بشهادة	PONS-reviewed (see batch doc)
+b2-extra.ts	75	die Aussage	الشهادة/الإفادة	PONS-reviewed (see batch doc)
+b2-extra.ts	76	die Beweise	الأدلة	PONS-reviewed (see batch doc)
+b2-extra.ts	77	unschuldig	بريء	PONS-reviewed (see batch doc)
 b2-extra.ts	78	schuldig	مذنب	not PONS-reviewed
 b2-extra.ts	79	den Vertrag abschließen	يبرم عقداً	not PONS-reviewed
 b2-extra.ts	80	verpflichten	يلتزم	not PONS-reviewed
