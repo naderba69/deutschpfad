@@ -89,7 +89,8 @@ export function VocabIOPanel({onChanged}: {onChanged?: () => void}) {
           type="file"
           accept="application/json,.json"
           className="sr-only"
-          aria-label="اختر ملف مفردات JSON"
+          tabIndex={-1}
+          aria-hidden="true"
           onChange={(e) => {
             const f = e.target.files?.[0];
             if (f) void importFile(f);

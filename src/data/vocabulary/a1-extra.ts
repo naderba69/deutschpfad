@@ -76,7 +76,7 @@ export const A1_EXTRA_VOCAB: VocabEntry[] = [
   { de: "interessant", ar: "مثير للاهتمام", g: "adj", ex: "Der Film ist interessant." },
   { de: "lustig", ar: "مضحك", g: "adj", ex: "Der Clown ist lustig." },
   { de: "freundlich", ar: "ودود", g: "adj", ex: "Der Verkäufer ist freundlich." },
-  { de: "lieb", ar: "لطيف/محبوب؛ وقد يعني عزيزاً بحسب السياق", g: "adj", ex: "Das Kind ist lieb." },
+  { de: "lieb", ar: "لطيف/محبوب؛ وقد يعني عزيزاً", g: "adj", ex: "Das Kind ist lieb." },
   /* ── الأسرة والناس ── */
   { de: "das Baby", ar: "الرضيع", g: "das", ex: "Das Baby schläft." },
   { de: "der Mann", ar: "الرجل/الزوج", g: "der", ex: "Der Mann arbeitet." },

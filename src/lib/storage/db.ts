@@ -113,3 +113,8 @@ export async function getRecord<T>(store: "progress" | "settings", key: string):
 export async function putRecord(store: "progress" | "settings", key: string, data: unknown): Promise<void> {
   await (await getDb()).put(store, { key, data });
 }
+
+/** حذف سجل واحد من مخزن الأحداث (يُستعمل لحذف ردّ محفوظ من المتعلم). */
+export async function deleteEventRecord(id: number): Promise<void> {
+  await (await getDb()).delete("events", id);
+}

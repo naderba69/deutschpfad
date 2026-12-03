@@ -102,7 +102,7 @@ export function LessonSectionBody({
       case "lernkarten":
         return <LernkartenSection lessonId={lesson.id} flashcards={lesson.flashcards} />;
       case "mediation":
-        return <MediationSection tasks={lesson.mediation ?? []} />;
+        return <MediationSection tasks={lesson.mediation ?? []} lessonId={lesson.id} />;
       case "interaction":
         return <InteractionSection tasks={lesson.interaction ?? []} lessonId={lesson.id} />;
       case "lesetext":

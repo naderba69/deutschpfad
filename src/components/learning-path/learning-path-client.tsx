@@ -4,6 +4,7 @@ import * as React from "react";
 import {Eraser, Flag, Info, Sparkles} from "lucide-react";
 
 import {LevelSection} from "@/components/learning-path/level-section";
+import {PathTools} from "@/components/learning-path/path-tools";
 import {SequentialPath} from "@/components/learning-path/sequential-path";
 import {WindingPath} from "@/components/learning-path/winding-path";
 import {useProgress} from "@/components/providers/progress-provider";
@@ -128,6 +129,9 @@ export function LearningPathClient() {
 
       {/* ═══ المسار الكامل درساً بدرس (المنهجية المرتبة) ═══ */}
       <SequentialPath />
+
+      {/* أدوات المنصة مدمجة في المسار (مصدر واحد: lib/learning-path-tools) */}
+      <PathTools />
 
       {/* قائمة المستويات (نظرة عامة على الوحدات) */}
       <div className="space-y-2 pt-2">

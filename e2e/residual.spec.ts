@@ -176,10 +176,13 @@ test.describe("2.3.1 — لا وميض", () => {
               (a as Animation & { transitionProperty?: string }).transitionProperty ||
               "?",
             duration: Number(t.duration) || 0,
+            iterations: Number(t.iterations) || 1,
             infinite: t.iterations === Infinity,
           };
         })
-        .filter((a) => a.duration > 0 && ((a.infinite && a.duration < 1000) || a.duration < 333)),
+        /* الوميض = تكرار سريع: حركة لانهائية أقصر من ثانية، أو حركة متكررة (أكثر من دورة) أقصر من 333ms.
+           انتقال لون واحد (150–200ms، دورة واحدة) ليس وميضاً ولا يُرفض؛ الاختبار الضابط أدناه يبقى يرصد الوميض الحقيقي. */
+        .filter((a) => a.duration > 0 && ((a.infinite && a.duration < 1000) || (a.iterations > 1 && a.duration < 333))),
     );
     expect(risky, `حركات قد تومض: ${JSON.stringify(risky)}`).toEqual([]);
 

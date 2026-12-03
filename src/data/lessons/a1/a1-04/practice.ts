@@ -199,7 +199,7 @@ export const fehlerUndTipps: NonNullable<Lesson["fehlerUndTipps"]> = {
     ],
     eselsbruecken: [
       "«السكون Dativ»: wo? (أين؟ المكان الساكن) → Dativ: im, in der, auf dem.",
-      "«im = إم»: مثل كلمة «إم» العربية للدخول — im Wohnzimmer = إم غرفة المعيشة.",
+      "«im = in + dem»: حرف in مع dem (مذكّر أو محايد في Dativ) يُكتب معاً im. im Wohnzimmer = في غرفة المعيشة.",
     ],
     culturalNote: {
       title: "الشقة في ألمانيا",

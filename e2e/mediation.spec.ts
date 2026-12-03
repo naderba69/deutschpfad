@@ -92,6 +92,8 @@ test("التفاعل: اختيار الرد في a1-01 ينتج ردّ المح�
   const h2 = await page.evaluate(() => document.querySelector("#lesson-step-content h2")?.textContent ?? "");
   expect(h2.includes("تفاعل"), `القسم الحالي: ${h2}`).toBe(true);
 
+  // G-04: قبل الخيارات يُطلب من المتعلم كتابة ردّه أو تخطّي ذلك؛ نتخطّاه هنا لاختبار الخيارات.
+  await page.getByRole("button", { name: "أظهر الخيارات دون كتابة" }).click({ timeout: 8000 });
   await expect(page.getByText("اختر الرد الأنسب في هذا السياق النصي:", { exact: false }).first()).toBeVisible({ timeout: 8000 });
   // اختر الرد الأول (يبدأ بـ Hallo Lisa)
   const opt = page.locator("button", { hasText: /Hallo Lisa/ }).first();

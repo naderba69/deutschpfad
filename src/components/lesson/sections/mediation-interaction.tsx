@@ -8,6 +8,7 @@ import {Button} from "@/components/ui/button";
 import {playCorrect, playWrong} from "@/lib/audio/sfx";
 import {recordEvent} from "@/lib/analytics/events";
 import {useExerciseSectionCompletion} from "@/components/session/use-exercise-section-completion";
+import {ReplyBox} from "@/components/lesson/sections/reply-box";
 import {cn} from "@/lib/utils";
 import type { MediationTask, InteractionTask } from "@/types/lesson";
 
@@ -21,7 +22,7 @@ import type { MediationTask, InteractionTask } from "@/types/lesson";
  */
 
 /** ── الوساطة ── */
-export function MediationSection({ tasks }: { tasks: MediationTask[] }) {
+export function MediationSection({ tasks, lessonId }: { tasks: MediationTask[]; lessonId: string }) {
   const [checked, setChecked] = React.useState<Record<string, boolean[]>>({});
 
   if (!tasks || tasks.length === 0) return null;
@@ -33,7 +34,7 @@ export function MediationSection({ tasks }: { tasks: MediationTask[] }) {
       next[idx] = !next[idx];
       return { ...prev, [taskId]: next };
     });
-    void recordEvent({ type: "mediation-task", taskId } as never);
+    void recordEvent({ type: "mediation-task", lessonId, taskId });
   };
 
   return (
@@ -71,6 +72,19 @@ export function MediationSection({ tasks }: { tasks: MediationTask[] }) {
             <MessageSquareText className="mt-0.5 h-4 w-4 shrink-0 text-primary" aria-hidden="true" />
             {task.taskAr}
           </p>
+
+          {/* ردّ المتعلم بنفسه — يُحفظ على الجهاز دون تصحيح آلي (G-04) */}
+          <div className="mt-3">
+            <ReplyBox
+              kind="mediation-reply"
+              lessonId={lessonId}
+              taskId={task.id}
+              recognitionLang={task.type === "summarize-ar-to-de" ? "de-DE" : "ar"}
+              textLang={task.type === "summarize-ar-to-de" ? "de" : "ar"}
+              label="اكتب وساطتك (ملخصك أو نقلك) هنا"
+              placeholder="اكتب بالعبارات التي تراها مناسبة، ثم قارن بالنقاط أدناه."
+            />
+          </div>
 
           {/* نقاط التحقق الذاتي */}
           <div className="mt-3 space-y-1.5">
@@ -121,26 +135,28 @@ export function InteractionSection({ tasks, lessonId }: { tasks: InteractionTask
   const [taskIdx, setTaskIdx] = React.useState(0);
   const [roundIdx, setRoundIdx] = React.useState(0);
   const [reply, setReply] = React.useState<{ de: string; ar: string; best: boolean } | null>(null);
+  // مفاتيح الجولات التي كتب فيها المتعلم ردّه أو تخطّاه (تُعرض بعدها الخيارات)
+  const [roundReady, setRoundReady] = React.useState<Record<string, true>>({});
 
   const task = tasks[taskIdx];
   const round = task?.rounds?.[roundIdx];
 
   if (!task || !round) return null;
 
+  const roundKey = `${task.id}#${roundIdx}`;
+  const ready = roundReady[roundKey] === true;
+
   const choose = (opt: InteractionTask["rounds"][number]["options"][number]) => {
     if (reply) return;
     setReply(opt);
-    report(`${task.id}#${roundIdx}`, opt.best);
-    if (opt.best) {
-      playCorrect();
-      void recordEvent({ type: "interaction-round", taskId: task.id, correct: true } as never);
-    } else {
-      playWrong();
-      void recordEvent({ type: "interaction-round", taskId: task.id, correct: false } as never);
-    }
+    report(roundKey, opt.best);
+    if (opt.best) playCorrect();
+    else playWrong();
+    void recordEvent({ type: "interaction-round", lessonId, taskId: task.id, roundIndex: roundIdx, correct: opt.best });
   };
 
   const next = () => {
+    setRoundReady({});
     if (roundIdx + 1 >= task.rounds.length) {
       // السيناريو التالي أو إعادة البدء
       if (taskIdx + 1 < tasks.length) {
@@ -212,8 +228,25 @@ export function InteractionSection({ tasks, lessonId }: { tasks: InteractionTask
         </div>
       )}
 
-      {/* الخيارات */}
+      {/* ردّ المتعلم بنفسه قبل الخيارات (G-04): يُحفظ على الجهاز، ولا يُقيَّم آلياً */}
+      {/* يبقى صندوق الرد ظاهراً بعد الحفظ ليرى المتعلم ردّه المحفوظ؛ تُعرض الخيارات تحته */}
       {!reply && (
+        <ReplyBox
+          kind="interaction-reply"
+          lessonId={lessonId}
+          taskId={task.id}
+          roundIndex={roundIdx}
+          recognitionLang="de-DE"
+          textLang="de"
+          label={ready ? "ردّك على هذه الجولة (محفوظ على الجهاز)" : "اكتب ردّك بالألمانية أولاً، ثم تُعرض الخيارات للمقارنة"}
+          placeholder="Ihre Antwort auf den Sprecher …"
+          skipLabel={ready ? undefined : "أظهر الخيارات دون كتابة"}
+          onDone={ready ? undefined : () => setRoundReady((prev) => ({ ...prev, [roundKey]: true }))}
+        />
+      )}
+
+      {/* الخيارات */}
+      {!reply && ready && (
         <div className="space-y-2">
           <p className="text-xs font-bold text-muted-foreground">اختر الرد الأنسب في هذا السياق النصي:</p>
           {round.options.map((opt, i) => (

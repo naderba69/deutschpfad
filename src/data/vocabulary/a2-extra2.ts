@@ -48,7 +48,7 @@ export const A2_EXTRA2_VOCAB: VocabEntry[] = [
   { de: "der Stadtplan", ar: "خريطة المدينة", g: "der" },
   { de: "die Sehenswürdigkeit", ar: "المعلم السياحي", g: "die" },
   { de: "die Stadtrundfahrt", ar: "جولة المدينة", g: "die" },
-  { de: "der Reiseführer", ar: "دليل سياحي (شخص أو كتاب بحسب السياق)", g: "der" },
+  { de: "der Reiseführer", ar: "دليل سياحي (شخص أو كتاب)", g: "der" },
   /* ── الصحة (إضافي) ── */
   { de: "der Blutdruck", ar: "ضغط الدم", g: "der" },
   { de: "die Temperatur", ar: "الحرارة", g: "die" },
@@ -84,7 +84,7 @@ export const A2_EXTRA2_VOCAB: VocabEntry[] = [
   { de: "die Reservierung", ar: "الحجز", g: "die" },
   { de: "reservieren", ar: "يحجز", g: "v" },
   { de: "der freie Tisch", ar: "طاولة متاحة", g: "der" },
-  { de: "das Menü", ar: "قائمة الطعام/وجبة متكاملة بحسب السياق", g: "das" },
+  { de: "das Menü", ar: "قائمة الطعام/وجبة متكاملة", g: "das" },
   { de: "die Spezialität", ar: "طبق مميّز/تخصص المطعم", g: "die" },
   { de: "die Beilage", ar: "الطبق الجانبي", g: "die" },
   { de: "die Sauce", ar: "الصلصة", g: "die" },
@@ -96,7 +96,7 @@ export const A2_EXTRA2_VOCAB: VocabEntry[] = [
   { de: "zusammen zahlen", ar: "يدفعان معاً", g: "v" },
   { de: "bar bezahlen", ar: "يدفع نقداً", g: "v" },
   { de: "das Frühstücksbuffet", ar: "بوفيه الفطور", g: "das" },
-  { de: "der Imbiss", ar: "وجبة خفيفة/مطعم وجبات سريعة بحسب السياق", g: "der" },
+  { de: "der Imbiss", ar: "وجبة خفيفة/مطعم وجبات سريعة", g: "der" },
   { de: "das Fast Food", ar: "الوجبات السريعة", g: "das" },
   /* ── التسوق والملابس (إضافي) ── */
   { de: "die Größe", ar: "المقاس", g: "die" },

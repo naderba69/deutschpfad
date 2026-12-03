@@ -12,6 +12,34 @@ describe("writingCorrectorPrompt", () => {
     expect(p.user).toContain("Ich bin gestern nach Berlin gefahren.");
     expect(p.system).toContain("النص المصحح");
   });
+
+  it("يمنع اختراع الأخطاء ويطلب الاقتباس الحرفي وعلامة «غير متأكد»", () => {
+    const p = writingCorrectorPrompt("Ich bin gestern nach Berlin gefahren.", "A2");
+    expect(p.system).toContain("لا تخترع خطأً");
+    expect(p.system).toContain("اقتبس الجزء الخاطئ حرفياً");
+    expect(p.system).toContain("غير متأكد");
+    expect(p.system).toContain("لا توجد أخطاء ملحوظة");
+  });
+
+  it("يستعمل المحاور الأربعة نفسها من سلّم G-06", () => {
+    const p = writingCorrectorPrompt("Ich lerne Deutsch.", "B1");
+    for (const label of ["Erfüllung — إنجاز المهمة", "Kohärenz — البنية والترابط", "Wortschatz — المفردات", "Struktur — القواعد"]) {
+      expect(p.system).toContain(label);
+    }
+  });
+
+  it("يُفصح بأنه تصحيح آلي تعليمي وليس رسمياً ولا نسبة ولا حكم نجاح", () => {
+    const p = writingCorrectorPrompt("Ich lerne Deutsch.", "A1");
+    expect(p.system).toContain("ليست تصحيح Goethe الرسمي");
+    expect(p.system).toContain("ليست درجة CEFR ولا نتيجة امتحان");
+    expect(p.system).toContain("لا تكتب نسبة مئوية");
+  });
+
+  it("يمرر نص المتعلم كما هو، حتى لو احتوى أسطراً وعلامات", () => {
+    const text = "Er sagt: \"Ich habe keine Zeit\".\nDas Stadt ist groß.";
+    const p = writingCorrectorPrompt(text, "A2");
+    expect(p.user).toContain(text);
+  });
 });
 
 describe("goetheWritingPrompt — مقيّم غوته", () => {

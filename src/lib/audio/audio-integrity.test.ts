@@ -72,7 +72,9 @@ describe("سلامة الصوت الشاملة — كل ملفٍ صالح للت
     const odd: string[] = [];
     for (const [dir, pat] of Object.entries(PATTERNS)) {
       for (const f of listMp3(path.join(ROOT, dir))) {
-        if (!pat.test(f)) odd.push(`${dir}/${f}`);
+        // مجلد dialogues-b2/ai/ يحوي مقاطع TTS مُعلنة (انظر حارس الإفصاح أدناه)؛ اسم الملف فيه بالصيغة نفسها.
+        const name = f.startsWith("ai/") ? f.slice("ai/".length) : f;
+        if (!pat.test(name)) odd.push(`${dir}/${f}`);
       }
     }
     expect(odd, "أسماء خارج الصيغة — المجلدات الفرعية (m2/m3) تُسمّى كذلك").toEqual([]);
@@ -127,10 +129,23 @@ describe("سلامة الصوت الشاملة — الحوارات (366 ملف�
     for (const d of ALL) {
       d.turns.forEach((_, i) => expected.add(`${d.id}-${i + 1}.mp3`));
     }
+    // مقاطع TTS المُعلنة في مجلد ai/ لا تُعدّ يتيمة إلا إن لم يشِر إليها أي دور صراحةً عبر audioSrc.
+    const referencedAi = new Set<string>();
+    for (const d of ALL) {
+      for (const turn of d.turns) {
+        if (typeof turn.audioSrc === "string" && turn.audioSrc.includes("/dialogues-") && turn.audioSrc.includes("/ai/")) {
+          referencedAi.add(turn.audioSrc.split("/").slice(-2).join("/"));
+        }
+      }
+    }
     const orphans: string[] = [];
     for (const dir of ["dialogues-a1", "dialogues-a2", "dialogues-b1", "dialogues-b2"]) {
       for (const f of listMp3(path.join(ROOT, dir))) {
-        if (!expected.has(f)) orphans.push(`${dir}/${f}`);
+        if (f.startsWith("ai/")) {
+          if (!referencedAi.has(f)) orphans.push(`${dir}/${f}`);
+        } else if (!expected.has(f)) {
+          orphans.push(`${dir}/${f}`);
+        }
       }
     }
     expect(orphans, "ملفات يتيمة").toEqual([]);

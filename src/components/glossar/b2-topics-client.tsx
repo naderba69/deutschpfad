@@ -111,7 +111,7 @@ export function B2TopicsClient() {
             {matches.length} كلمة
           </Badge>
         ) : (
-          <Badge variant="outline" className="font-de">
+          <Badge variant="outline" className="font-de" role="status">
             {totalWords} كلمة في {B2_EXAM_TOPICS.length} موضوعاً
           </Badge>
         )}

@@ -12,6 +12,8 @@ import type { LessonMeta } from "@/data/lessons/meta-types";
 import type { LevelMeta } from "@/types/curriculum";
 import {getLessonStars, getLevelMasteryPct} from "@/lib/gamification/mastery";
 import {MasteryCertificate} from "@/components/level/mastery-certificate";
+import {LevelTools} from "@/components/learning-path/level-tools";
+import type {PathLevel} from "@/lib/learning-path-tools";
 
 /**
  * ═══════════════════════════════════════════════════════════
@@ -126,6 +128,9 @@ export function LevelHub({ level, lessons }: { level: LevelMeta; lessons: Lesson
         <QuickLink href="/glossar" icon={<BookOpen className="h-4 w-4" aria-hidden="true" />} label="المفردات" />
         <QuickLink href="/sound-check" icon={<Mic className="h-4 w-4" aria-hidden="true" />} label="فحص الصوت" />
       </div>
+
+      {/* ═══ أدوات مخصّصة لهذا المستوى ═══ */}
+      <LevelTools code={level.code as PathLevel} />
 
       {/* ═══ خريطة الدروس (مركز التعلم) ═══ */}
       <div className="mt-8 space-y-4">

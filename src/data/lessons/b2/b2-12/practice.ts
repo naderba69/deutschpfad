@@ -99,7 +99,7 @@ export const practiceBank: NonNullable<Lesson["practiceBank"]> = [
     wrongWord: "wurden abgeschlossen haben",
     correctWord: "sind abgeschlossen worden",
     options: ["sind abgeschlossen worden", "wurden abgeschlossen haben", "sind abgeschlossen gewesen", "wurden abgeschlossen worden"],
-    explanation: "في الماضي التام للمبني للمجهول: sein + Partizip II + worden، لا haben.",
+    explanation: "في Perfekt Passiv (المبني للمجهول المركّب): sein + Partizip II + worden، لا haben.",
     errorType: "grammar",
   },
   {
@@ -189,7 +189,7 @@ export const practiceBank: NonNullable<Lesson["practiceBank"]> = [
 export const fehlerUndTipps: Lesson["fehlerUndTipps"] = {
   mistakes: [
     { wrong: "Ich würde arbeiten gern.", right: "Ich würde gern arbeiten.", whyAr: "المصدر في النهاية بعد würde: «Ich würde gern arbeiten» لا «Ich würde arbeiten gern»." },
-    { wrong: "Die Projekte wurden abgeschlossen haben.", right: "Die Projekte sind abgeschlossen worden.", whyAr: "الماضي التام للمجهول: sein + Partizip II + worden، لا haben." },
+    { wrong: "Die Projekte wurden abgeschlossen haben.", right: "Die Projekte sind abgeschlossen worden.", whyAr: "Perfekt Passiv (المبني للمجهول المركّب): sein + Partizip II + worden، لا haben." },
     { wrong: "Wenn ich die Stelle bekomme, würde ich...", right: "Wenn ich die Stelle bekäme, würde ich...", whyAr: "الشرط غير الواقعي: الشرط أيضاً بصيغة الشرط (bekäme) لا المضارع (bekomme)." },
   ],
   eselsbruecken: [

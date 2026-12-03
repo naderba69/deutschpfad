@@ -232,7 +232,7 @@ export const fehlerUndTipps: Lesson["fehlerUndTipps"] = {
     eselsbruecken: [
       "اسأل قبل كل جملة غرض: من يفعل الفعل الثاني؟ الفاعل نفسه ⇒ um … zu، شخص آخر ⇒ damit.",
       "عندك فعل ⇒ weil / obwohl. عندك اسم ⇒ wegen / trotz.",
-      "مذكّر ومحايد: des + s لاصقة. مؤنّث وجمع: der نظيفة.",
+      "في Genitiv: المذكّر والمحايد تأخذ des + ‑s أو ‑es. والمؤنّث والجمع تأخذ der.",
     ],
     culturalNote: {
       title: "لماذا يُسأل المتحدث عن هدفه؟",

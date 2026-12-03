@@ -37,7 +37,7 @@ export function AiWritingCorrector() {
   return (
     <AiToolShell
       title="مصحح الكتابة الذكي"
-      description="الصق فقرة ألمانية كتبتها — سيصححها المعلّم ويشرح كل خطأ بالعربية مع تصنيف النوع واقتراح درس للمراجعة."
+      description="الصق فقرة ألمانية كتبتها — يصحح المساعد الآلي الأخطاء الموجودة فعلاً ويشرح كل خطأ بالعربية. هذا تصحيح آلي تعليمي وليس تصحيح Goethe الرسمي، وقد لا يكون دقيقاً دائماً."
       icon={<PenLine className="h-5 w-5 text-primary" aria-hidden="true" />}
       canRun={text.trim().length > 10}
       buttonLabel="صحّح فقرتي"

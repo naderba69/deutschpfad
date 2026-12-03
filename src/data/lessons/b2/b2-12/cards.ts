@@ -54,7 +54,7 @@ export const miniTest: NonNullable<Lesson["miniTest"]> = [
     wrongWord: "wurden anerkannt haben",
     correctWord: "sind anerkannt worden",
     options: ["sind anerkannt worden", "wurden anerkannt haben", "sind anerkannt gewesen", "wurden anerkannt worden"],
-    explanation: "الماضي التام للمجهول: sein + Partizip II + worden.",
+    explanation: "Perfekt Passiv (المبني للمجهول المركّب): sein + Partizip II + worden.",
     errorType: "grammar",
   },
   {

@@ -5,21 +5,24 @@ import {Logo} from "@/components/brand/logo";
 import {Separator} from "@/components/ui/separator";
 import {siteConfig} from "@/lib/site-config";
 
-/** فوتر الموقع — عمود الهوية + روابط المنصة + المستويات + مراجع سريعة */
+/**
+ * فوتر الموقع — هوية قصيرة + روابط أساسية قليلة + المستويات + حقوق.
+ * بقية الأدوات تُعرض داخل مسار التعلم (lib/learning-path-tools).
+ */
 export function Footer() {
   const year = new Date().getFullYear();
 
   return (
     <footer className="border-t bg-muted/40">
-      <div className="mx-auto w-full max-w-7xl px-4 py-12 sm:px-6">
-        <div className="grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-4">
-          {/* الهوية */}
-          <div className="space-y-4">
+      <div className="mx-auto w-full max-w-7xl px-4 py-10 sm:px-6">
+        <div className="flex flex-col gap-8 md:flex-row md:items-start md:justify-between">
+          {/* الهوية والتواصل */}
+          <div className="max-w-md space-y-4">
             <Link href="/" className="inline-block rounded-lg py-1">
               <Logo idSuffix="-footer" />
             </Link>
-            <p className="max-w-xs text-sm leading-relaxed text-muted-foreground">
-              منصة عربية لتعلّم الألمانية عبر تدريبات في نطاقات A1–B2 تستلهم موضوعات من CEFR وGoethe، دون ادعاء اعتماد أو مطابقة رسمية.
+            <p className="text-sm leading-relaxed text-muted-foreground">
+              منصة عربية لتعلّم الألمانية عبر تدريبات في نطاقات A1–B2، دون ادعاء اعتماد أو مطابقة رسمية.
             </p>
             <div className="flex items-center gap-2">
               {[
@@ -41,79 +44,48 @@ export function Footer() {
             </div>
           </div>
 
-          {/* روابط المنصة */}
-          <div>
-            <h2 className="mb-4 text-sm font-bold">المنصة</h2>
-            <ul className="space-y-2.5 text-sm">
+          {/* روابط أساسية + المستويات */}
+          <nav aria-label="روابط الموقع" className="flex flex-col gap-5 text-sm sm:flex-row sm:gap-10">
+            <ul className="flex flex-wrap gap-x-5 gap-y-2">
               {siteConfig.footerLinks["منصة"].map((link) => (
                 <li key={link.href}>
                   <Link
                     href={link.href}
-                    className="tap-target py-1 text-muted-foreground transition-colors hover:text-foreground"
+                    className="tap-target inline-flex items-center py-1 text-muted-foreground transition-colors hover:text-foreground"
                   >
                     {link.title}
                   </Link>
                 </li>
               ))}
             </ul>
-          </div>
-
-          {/* المستويات */}
-          <div>
-            <h2 className="mb-4 text-sm font-bold">المستويات</h2>
-            <ul className="space-y-2.5 text-sm">
+            <ul className="flex flex-wrap gap-2" aria-label="المستويات">
               {siteConfig.levelsNav.map((lvl) => (
                 <li key={lvl.code}>
                   <Link
                     href={lvl.href}
-                    className="tap-target py-1 text-muted-foreground transition-colors hover:text-foreground"
+                    className="tap-target inline-flex items-center rounded-full border bg-background px-3 py-1 font-de text-xs font-bold text-muted-foreground transition-colors hover:border-primary/40 hover:text-primary"
                   >
-                    <span className="font-de font-bold">{lvl.code}</span>
-                    {" — "}
-                    {lvl.code === "A1"
-                      ? "المبتدئ"
-                      : lvl.code === "A2"
-                        ? "ما قبل المتوسط"
-                        : lvl.code === "B1"
-                          ? "المتوسط"
-                          : "المتقدم"}
+                    {lvl.code}
                   </Link>
                 </li>
               ))}
             </ul>
-          </div>
-
-          {/* مراجع سريعة */}
-          <div>
-            <h2 className="mb-4 text-sm font-bold">مراجع سريعة</h2>
-            <ul className="space-y-2.5 text-sm">
-              {siteConfig.footerLinks["مراجع سريعة"].map((link) => (
-                <li key={link.href}>
-                  <Link
-                    href={link.href}
-                    className="tap-target py-1 text-muted-foreground transition-colors hover:text-foreground"
-                  >
-                    {link.title}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </div>
+          </nav>
         </div>
 
-        <Separator className="my-8" />
+        <Separator className="my-6" />
 
         <div className="flex flex-col items-center justify-between gap-3 text-center sm:flex-row">
-          <p className="text-sm text-muted-foreground">
+          <p className="text-xs text-muted-foreground">
             © {year} {siteConfig.name}{" "}
             <span className="font-de" dir="ltr">
               (DeutschPfad)
             </span>{" "}
             — جميع الحقوق محفوظة
           </p>
-          <p className="inline-flex items-center gap-1.5 text-sm text-muted-foreground">
+          <p className="inline-flex items-center gap-1.5 text-xs text-muted-foreground">
             صُنع بحب للمتعلمين العرب
-            <Heart className="h-4 w-4 fill-rose-500 text-rose-500" aria-hidden="true" />
+            <Heart className="h-3.5 w-3.5 fill-rose-500 text-rose-500" aria-hidden="true" />
           </p>
         </div>
       </div>

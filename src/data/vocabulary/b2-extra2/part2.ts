@@ -255,7 +255,7 @@ export const B2_EXTRA2_PART2: VocabEntry[] = [
   { de: "die Lernmethode", ar: "طريقة التعلم", g: "die" },
   { de: "die Lernstrategie", ar: "استراتيجية التعلم", g: "die" },
   { de: "effektiv lernen", ar: "يتعلم بفعالية", g: "v" },
-  { de: "effizient", ar: "كفؤ", g: "adj" },
+  { de: "effizient", ar: "فعّال/كفؤ", g: "adj" },
   { de: "das Lernziel", ar: "الهدف التعليمي", g: "das" },
   { de: "das Lernmaterial", ar: "المواد التعليمية", g: "das" },
   { de: "der Lernstoff", ar: "المقرر", g: "der" },

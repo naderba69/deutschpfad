@@ -628,7 +628,7 @@ export function LessonClient({ lesson }: { lesson: Lesson }) {
                   التالي مقفل.{" "}
                   <button
                     type="button"
-                    className="underline underline-offset-2"
+                    className="-my-1 py-1 underline underline-offset-2"
                     aria-expanded={showLockDetails}
                     onClick={() => setShowLockDetails((v) => !v)}
                   >

@@ -45,7 +45,11 @@ function dialogueSamples(): { samples: Sample[]; disabledByDialogue: Map<string,
         disabledByDialogue.set(dialogue.id, (disabledByDialogue.get(dialogue.id) ?? 0) + 1);
         return;
       }
-      const file = path.join(dir, `${dialogue.id}-${index + 1}.mp3`);
+      // الملف الذي يُشغَّل فعلاً: audioSrc إن وُجد، وإلا المسار الافتراضي. فحص المسار الافتراضي وحده
+      // كان يقيس ملفات قديمة لا تُشغَّل (أدوار b2 صارت تشير إلى مقاطع ai/).
+      const file = typeof turn.audioSrc === "string"
+        ? path.join("public", turn.audioSrc.replace(/^\//, ""))
+        : path.join(dir, `${dialogue.id}-${index + 1}.mp3`);
       if (fs.existsSync(file)) samples.push({ file, text: turn.de, label: `${dialogue.id}#${index + 1}` });
     });
   }
@@ -149,8 +153,9 @@ describe("حارس مدة الصوت — تطابق النص المنطوق مع
   });
 
   it("كل دور معطّل MP3 مذكور سببه في audioNoteAr (لا تعطيل صامت)", () => {
+    // لا يُشترط وجود أدوار معطّلة: لم يبقَ أي audioSrc: null بعد استبدال الستة بمقاطع ai/ مُعلنة.
+    // الشرط هنا: أي دور معطّل مستقبلاً يجب أن يُشرح في audioNoteAr.
     const { disabledByDialogue } = dialogueSamples();
-    expect(disabledByDialogue.size, "لا أدوار معطّلة — هذا الاختبار يفترض وجودها").toBeGreaterThan(0);
     const undocumented: string[] = [];
     for (const id of disabledByDialogue.keys()) {
       const dialogue = DAILY_DIALOGUES.find((item) => item.id === id);

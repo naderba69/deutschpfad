@@ -11,7 +11,7 @@ describe("ترجمة Kaution في قوائم المفردات", () => {
     const topics = B2_TOPIC_ALL.find((entry) => entry.de === "die Kaution")?.ar;
 
     expect(a2).toBe("مبلغ الضمان (وديعة مالية)");
-    expect(top500).toBe("مبلغ ضمان مالي");
+    expect(top500).toBe("مبلغ الضمان (وديعة مالية)");
     expect(topics).toBe("مبلغ الضمان (وديعة مالية)");
     expect([a2, top500, topics].join(" ")).not.toContain("التأمين");
   });
