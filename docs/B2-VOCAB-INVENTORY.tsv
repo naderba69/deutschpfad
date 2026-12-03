@@ -22,27 +22,27 @@ b2-extra.ts	32	wesentlich	جوهري	PONS-reviewed (see batch doc)
 b2-extra.ts	33	erheblich	كبير/ملحوظ	PONS-reviewed (see batch doc)
 b2-extra.ts	34	gering	ضئيل	PONS-reviewed (see batch doc)
 b2-extra.ts	35	zunehmen / abnehmen	يزيد / ينقص	PONS-reviewed (see batch doc)
-b2-extra.ts	36	steigern	يرفع/يزيد	not PONS-reviewed
-b2-extra.ts	37	verringern	يقلل	not PONS-reviewed
-b2-extra.ts	38	erhöhen	يرفع	not PONS-reviewed
-b2-extra.ts	39	senken	يخفض	not PONS-reviewed
-b2-extra.ts	41	investieren	يستثمر	not PONS-reviewed
-b2-extra.ts	42	der Investor	المستثمر	not PONS-reviewed
-b2-extra.ts	43	den Gewinn steigern	يرفع الربح	not PONS-reviewed
-b2-extra.ts	44	die Börse	البورصة	not PONS-reviewed
-b2-extra.ts	45	der Rückgang	الانحدار	not PONS-reviewed
-b2-extra.ts	46	das Wachstum	النمو	not PONS-reviewed
-b2-extra.ts	47	wachsen	ينمو	not PONS-reviewed
-b2-extra.ts	48	der Export	التصدير	not PONS-reviewed
-b2-extra.ts	49	der Import	الاستيراد	not PONS-reviewed
-b2-extra.ts	50	die Bilanz	الميزانية العمومية	not PONS-reviewed
-b2-extra.ts	51	der Zins	الفائدة	not PONS-reviewed
-b2-extra.ts	52	die Währung	العملة	not PONS-reviewed
-b2-extra.ts	53	der Wechselkurs	سعر الصرف	not PONS-reviewed
-b2-extra.ts	54	der Handel	التجارة	not PONS-reviewed
-b2-extra.ts	55	handeln mit	يتاجر بـ	not PONS-reviewed
-b2-extra.ts	56	die Firma gründen	يؤسس شركة	not PONS-reviewed
-b2-extra.ts	57	das Unternehmen	الشركة/المؤسسة	not PONS-reviewed
+b2-extra.ts	36	steigern	يرفع/يزيد	PONS-reviewed (see batch doc)
+b2-extra.ts	37	verringern	يقلل	PONS-reviewed (see batch doc)
+b2-extra.ts	38	erhöhen	يرفع	PONS-reviewed (see batch doc)
+b2-extra.ts	39	senken	يخفض	PONS-reviewed (see batch doc)
+b2-extra.ts	41	investieren	يستثمر	PONS-reviewed (see batch doc)
+b2-extra.ts	42	der Investor	المستثمر	PONS-reviewed (see batch doc)
+b2-extra.ts	43	den Gewinn steigern	يرفع الربح	PONS-reviewed (see batch doc)
+b2-extra.ts	44	die Börse	البورصة	PONS-reviewed (see batch doc)
+b2-extra.ts	45	der Rückgang	الانحدار	PONS-reviewed (see batch doc)
+b2-extra.ts	46	das Wachstum	النمو	PONS-reviewed (see batch doc)
+b2-extra.ts	47	wachsen	ينمو	PONS-reviewed (see batch doc)
+b2-extra.ts	48	der Export	التصدير	PONS-reviewed (see batch doc)
+b2-extra.ts	49	der Import	الاستيراد	PONS-reviewed (see batch doc)
+b2-extra.ts	50	die Bilanz	الميزانية العمومية	PONS-reviewed (see batch doc)
+b2-extra.ts	51	der Zins	الفائدة	PONS-reviewed (see batch doc)
+b2-extra.ts	52	die Währung	العملة	PONS-reviewed (see batch doc)
+b2-extra.ts	53	der Wechselkurs	سعر الصرف	PONS-reviewed (see batch doc)
+b2-extra.ts	54	der Handel	التجارة	PONS-reviewed (see batch doc)
+b2-extra.ts	55	handeln mit	يتاجر بـ	PONS-reviewed (see batch doc)
+b2-extra.ts	56	die Firma gründen	يؤسس شركة	PONS-reviewed (see batch doc)
+b2-extra.ts	57	das Unternehmen	الشركة/المؤسسة	PONS-reviewed (see batch doc)
 b2-extra.ts	58	der Wettbewerb	المنافسة	PONS-reviewed (see batch doc)
 b2-extra.ts	59	wettbewerbsfähig	قادر على المنافسة	PONS-reviewed (see batch doc)
 b2-extra.ts	60	der Marktanteil	الحصة السوقية	PONS-reviewed (see batch doc)
@@ -2697,7 +2697,7 @@ b2-top500.ts	423	die Ruhe	الهدوء	not PONS-reviewed
 b2-top500.ts	424	kündigen (Wohnung)	ينهي عقد الإيجار	not PONS-reviewed
 b2-top500.ts	425	der Haushalt	المنزل/شؤون البيت	not PONS-reviewed
 b2-top500.ts	428	die Wirtschaft	الاقتصاد	not PONS-reviewed
-b2-top500.ts	429	das Unternehmen	الشركة/المؤسسة	not PONS-reviewed
+b2-top500.ts	429	das Unternehmen	الشركة/المؤسسة	PONS-reviewed (see batch doc)
 b2-top500.ts	430	die Firma	الشركة	not PONS-reviewed
 b2-top500.ts	431	die Branche	القطاع/المجال	not PONS-reviewed
 b2-top500.ts	432	die Konkurrenz	المنافسة	not PONS-reviewed
@@ -2705,9 +2705,9 @@ b2-top500.ts	433	der Umsatz	المبيعات/الإيرادات/حجم المب�
 b2-top500.ts	434	der Gewinn	الربح	not PONS-reviewed
 b2-top500.ts	435	der Verlust	الخسارة	not PONS-reviewed
 b2-top500.ts	436	die Investition	الاستثمار	not PONS-reviewed
-b2-top500.ts	437	investieren	يستثمر	not PONS-reviewed
+b2-top500.ts	437	investieren	يستثمر	PONS-reviewed (see batch doc)
 b2-top500.ts	438	die Aktie	السهم	not PONS-reviewed
-b2-top500.ts	439	die Börse	البورصة	not PONS-reviewed
+b2-top500.ts	439	die Börse	البورصة	PONS-reviewed (see batch doc)
 b2-top500.ts	440	die Inflation	التضخم	not PONS-reviewed
 b2-top500.ts	441	die Arbeitslosigkeit	البطالة	not PONS-reviewed
 b2-top500.ts	442	die Quote	النسبة	not PONS-reviewed
@@ -2717,8 +2717,8 @@ b2-top500.ts	445	das Konto	الحساب	not PONS-reviewed
 b2-top500.ts	446	der Kredit	القرض	not PONS-reviewed
 b2-top500.ts	447	die Schulden	الديون	not PONS-reviewed
 b2-top500.ts	448	die Zahlung	الدفع	not PONS-reviewed
-b2-top500.ts	449	der Export	التصدير	not PONS-reviewed
-b2-top500.ts	450	der Import	الاستيراد	not PONS-reviewed
+b2-top500.ts	449	der Export	التصدير	PONS-reviewed (see batch doc)
+b2-top500.ts	450	der Import	الاستيراد	PONS-reviewed (see batch doc)
 b2-top500.ts	451	der Wohlstand	الرفاه الاقتصادي	not PONS-reviewed
 b2-top500.ts	452	die Konjunktur	الدورة الاقتصادية	not PONS-reviewed
 b2-top500.ts	455	die Wissenschaft	العلم	not PONS-reviewed
