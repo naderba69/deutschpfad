@@ -77,7 +77,7 @@ export const flashcards: NonNullable<Lesson["flashcards"]> = [
     { id: "fc3", de: "das Vorstellungsgespräch", ar: "مقابلة العمل", example: "Ich habe morgen ein Vorstellungsgespräch.", exampleAr: "عندي غداً مقابلة عمل.", level: "B1" },
     { id: "fc4", de: "die Erfahrung", ar: "الخبرة", example: "Ich habe viel Erfahrung.", exampleAr: "لدي خبرة كبيرة.", level: "B1" },
     { id: "fc5", de: "das Präteritum", ar: "الماضي البسيط", example: "arbeitete, ging, kam", exampleAr: "عمل، ذهب، جاء", level: "B1" },
-    { id: "fc6", de: "das Plusquamperfekt", ar: "الماضي التام المركب", example: "hatte gearbeitet", exampleAr: "كان قد عمل", level: "B1" },
+    { id: "fc6", de: "das Plusquamperfekt", ar: "الماضي التام", example: "hatte gearbeitet", exampleAr: "كان قد عمل", level: "B1" },
     { id: "fc7", de: "bevor / nachdem / als", ar: "قبل أن / بعد أن / عندما", example: "Bevor ich kam, ...", exampleAr: "قبل أن آتي...", level: "B1" },
     { id: "fc8", de: "der Arbeitgeber / -nehmer", ar: "صاحب العمل / الموظف", example: "Der Arbeitgeber zahlt das Gehalt.", exampleAr: "صاحب العمل يدفع الراتب.", level: "B1" },
     { id: "fc9", de: "der Ablauf", ar: "مجرى العمل", example: "Sie lernte die Abläufe im Lager.", exampleAr: "تعلّمت مجرى العمل في المستودع.", level: "B1" },

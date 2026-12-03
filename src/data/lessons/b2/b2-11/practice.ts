@@ -186,7 +186,7 @@ export const practiceBank: NonNullable<Lesson["practiceBank"]> = [
     {
       id: "e14",
       type: "transformation",
-      instructionAr: "حوّل الجملة إلى الماضي التام بالمصدر المزدوج:",
+      instructionAr: "حوّل الجملة إلى الماضي المركّب بالمصدر المزدوج:",
       prompt: "Ich musste gestern lange warten.",
       acceptedAnswers: [
         "Ich habe gestern lange warten müssen",

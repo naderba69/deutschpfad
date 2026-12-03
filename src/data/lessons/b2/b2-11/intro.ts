@@ -24,7 +24,7 @@ export const lernziele: NonNullable<Lesson["lernziele"]> = [
     {
       id: "z2",
       de: "Ich kann den doppelten Infinitiv im Perfekt verwenden.",
-      ar: "أن أستعمل الصيغة المصدرية المزدوجة في الماضي التام.",
+      ar: "أن أستعمل الصيغة المصدرية المزدوجة في الماضي المركّب.",
       evidence: {
         completion: "all-correct",
         exerciseIds: ["e8", "e9", "e10", "e14", "m2"],

@@ -87,7 +87,7 @@ export const theory: NonNullable<Lesson["theory"]> = [
       ],
       relatedRuleComparison: {
         title: "قوس الجملة (Satzklammer) في الأفعال المنفصلة والناقصة",
-        content: "قوس الجملة (Satzklammer) يوضح موضع أجزاء الفعل في أمثلة مختلفة: في الجملة الرئيسية «Ich **stehe** um sieben **auf**»، ومع الفعل الناقص «Ich **muss** um sieben **aufstehen**»، وفي الماضي التام «Ich **bin** um sieben **aufgestanden**»، وفي التابعة «…, weil ich um sieben **aufstehe**». تتشابه الأمثلة في إحاطة الفعل المصرف بمواد تكمّل المعنى، لكن لكل تركيب قاعدته؛ لا تخلط بين فصل البادئة في المضارع وكتابة المصدر أو اسم المفعول كلمةً واحدة.",
+        content: "قوس الجملة (Satzklammer) يوضح موضع أجزاء الفعل في أمثلة مختلفة: في الجملة الرئيسية «Ich **stehe** um sieben **auf**»، ومع الفعل الناقص «Ich **muss** um sieben **aufstehen**»، وفي الماضي المركّب «Ich **bin** um sieben **aufgestanden**»، وفي التابعة «…, weil ich um sieben **aufstehe**». تتشابه الأمثلة في إحاطة الفعل المصرف بمواد تكمّل المعنى، لكن لكل تركيب قاعدته؛ لا تخلط بين فصل البادئة في المضارع وكتابة المصدر أو اسم المفعول كلمةً واحدة.",
       },
     },
     {

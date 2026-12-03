@@ -19,7 +19,7 @@ export const lernziele: NonNullable<Lesson["lernziele"]> = [
     {
       id: "z2",
       de: "Ich kann in vorgegebenen Sätzen das richtige Hilfsverb im Perfekt wählen und war/hatte richtig verwenden.",
-      ar: "أن أختار الفعل المساعد الصحيح (haben أو sein) في الماضي التام، وأستعمل war/hatte في جمل موجّهة.",
+      ar: "أن أختار الفعل المساعد الصحيح (haben أو sein) في الماضي المركّب، وأستعمل war/hatte في جمل موجّهة.",
       evidence: {
         exerciseIds: ["e1", "e5", "e6"],
         taskIds: ["practice:a2-13:e1", "practice:a2-13:e5", "practice:a2-13:e6"],
@@ -70,7 +70,7 @@ export const einfuehrung: Lesson["einfuehrung"] = {
       "درس ختامي لا يُدرّس قاعدة جديدة: يجمع مفاتيح A2 الاثني عشر في خريطة واحدة، ثم يدمجها في موقفين حقيقيين، ثم يفتح الباب على ما يتغيّر فعلاً في B1 حتى لا يكون الانتقال مفاجأة.",
     contextDe: "Zwölf Einheiten, eine Landkarte. Jetzt kombinieren wir alles.",
     connectionToPreviousAr:
-      "هذا ختام A2: من الماضي التام في درس السفر (a2-01) إلى أدوات الربط في درس العلاقات (a2-12) — كل ما تعلّمته في اثنتي عشرة وحدة يجتمع هنا قبل عبور الجسر إلى B1.",
+      "هذا ختام A2: من الماضي المركّب في درس السفر (a2-01) إلى أدوات الربط في درس العلاقات (a2-12) — كل ما تعلّمته في اثنتي عشرة وحدة يجتمع هنا قبل عبور الجسر إلى B1.",
     activateVocabulary: [
       { de: "die Brücke", ar: "الجسر" },
       { de: "zusammenfassen", ar: "يلخّص/يجمع" },
@@ -84,7 +84,7 @@ export const review: NonNullable<Lesson["review"]> = [
     {
       id: "r1",
       type: "multiple-choice",
-      instructionAr: "مراجعة شاملة من A2 (درس a2-01 — السفر والعطلات: الماضي التام مع haben أو sein): اختر الفعل المساعد الصحيح:",
+      instructionAr: "مراجعة شاملة من A2 (درس a2-01 — السفر والعطلات: الماضي المركّب مع haben أو sein): اختر الفعل المساعد الصحيح:",
       questionDe: "Letztes Jahr ___ ich nach Berlin geflogen.",
       questionAr: "العام الماضي سافرتُ جواً إلى برلين.",
       options: ["bin", "habe", "war", "hatte"],
@@ -94,7 +94,7 @@ export const review: NonNullable<Lesson["review"]> = [
       optionExplanations: [
         undefined,
         "«habe» لأفعال بلا انتقال مكاني؛ و«fliegen» حركة ⇒ «ich bin geflogen».",
-        "«war» ماضي sein البسيط، لا مساعد الماضي التام مع «geflogen».",
+        "«war» ماضي sein البسيط، لا مساعد الماضي المركّب مع «geflogen».",
         "«hatte» ماضي haben البسيط؛ والمطلوب مساعد «bin». ",
       ],
     },

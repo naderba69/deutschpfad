@@ -20,7 +20,7 @@ const TOPICS = [
   "الأفعال sein/haben/werden",
   "أدوات التعريف والنصب",
   "حروف الجر المكانية",
-  "الماضي التام Perfekt",
+  "الماضي المركّب Perfekt",
   "الجمل الثانوية weil/dass",
   "Konjunktiv II",
   "المبني للمجهول Passiv",

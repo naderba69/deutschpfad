@@ -99,7 +99,7 @@ export const theory: NonNullable<Lesson["theory"]> = [
       whyAr:
         "عندما يتبع هذه الأفعال مصدرٌ آخر، يعبّر lassen عن التكليف أو الإذن، ويعبّر sehen/hören عن إدراك حدث. في هذا البناء يأتي فعل الإطار مصدراً في Perfekt (reparieren lassen، kommen sehen). أمّا عند استعمال الفعل مستقلاً فتأتي صيغته العادية، مثل gelassen أو gesehen أو gehört؛ لذلك لا نعمّم القاعدة على كل استعمال لهذه الأفعال.",
       table: {
-        title: "أفعال الإطار في الماضي التام",
+        title: "أفعال الإطار في الماضي المركّب",
         columns: ["الفعل", "المعنى", "مثال"],
         rows: [
           { label: "lassen (تكليف)", cells: ["يجعل غيره يفعل", "Ich habe das Auto reparieren lassen."] },

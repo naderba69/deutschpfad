@@ -23,7 +23,7 @@ describe("A2-09 related resources", () => {
     const birthdayStory = INTERACTIVE_STORIES.find(({ id }) => id === "a2-geburtstag");
     expect(birthdayStory?.segments.map(({ de }) => de).join(" ")).toContain("werden");
     const fairStory = INTERACTIVE_STORIES.find(({ id }) => id === "a2-jahrmarkt");
-    expect(fairStory?.grammar).toContain("الماضي التام");
+    expect(fairStory?.grammar).toContain("الماضي المركّب");
     const giftDialogue = DAILY_DIALOGUES.find(({ id }) => id === "a2-15-geschenk");
     expect(giftDialogue?.turns.map(({ de }) => de).join(" ")).toContain("Ich suche ein Geschenk");
     expect(giftDialogue?.turns.map(({ de }) => de).join(" ")).toContain("Wie wäre es mit diesem?");

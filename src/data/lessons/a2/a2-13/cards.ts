@@ -19,7 +19,7 @@ export const miniTest: NonNullable<Lesson["miniTest"]> = [
         undefined,
         "«haben» لا تصلح مع فعل الحركة «fahren» ⇒ «sie sind gefahren».",
         "«waren» ماضي sein بلا اسم مفعول؛ والمطلوب مساعد «sind».",
-        "«hatten» ماضي haben البسيط؛ لا يبني الماضي التام هنا. ",
+        "«hatten» ماضي haben البسيط؛ لا يبني الماضي المركّب هنا. ",
       ],
     },
     {

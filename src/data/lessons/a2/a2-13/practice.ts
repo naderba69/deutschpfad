@@ -18,7 +18,7 @@ export const practiceBank: NonNullable<Lesson["practiceBank"]> = [
       optionExplanations: [
         undefined,
         "«haben» مع أفعال بلا انتقال؛ و«gehen» حركة ⇒ «wir sind gegangen».",
-        "«waren» ماضي sein بلا اسم مفعول؛ لا تبني الماضي التام مع «gegangen».",
+        "«waren» ماضي sein بلا اسم مفعول؛ لا تبني الماضي المركّب مع «gegangen».",
         "«hatten» ماضي haben البسيط؛ والمطلوب «sind». ",
       ],
     },
@@ -82,7 +82,7 @@ export const practiceBank: NonNullable<Lesson["practiceBank"]> = [
       wrongWord: "habe",
       correctWord: "bin",
       options: ["bin", "habe", "war", "wurde"],
-      explanation: "fahren فعل حركة وتغيّر مكان ⇒ الماضي التام بـ sein: Ich bin gefahren.",
+      explanation: "fahren فعل حركة وتغيّر مكان ⇒ الماضي المركّب بـ sein: Ich bin gefahren.",
       errorType: "conjugation",
     },
     {
@@ -124,7 +124,7 @@ export const practiceBank: NonNullable<Lesson["practiceBank"]> = [
       type: "matching",
       instructionAr: "صِل كل تركيب A2 بمثاله:",
       pairs: [
-        { left: "Ich bin nach Köln geflogen.", right: "الماضي التام مع sein" },
+        { left: "Ich bin nach Köln geflogen.", right: "الماضي المركّب مع sein" },
         { left: "Ich helfe meinem Nachbarn.", right: "حالة الجر Dativ" },
         { left: "Ich lerne, weil ich die Prüfung brauche.", right: "جملة ثانوية بـ weil" },
         { left: "Der Zug ist schneller als der Bus.", right: "المقارنة بـ als" },
@@ -187,7 +187,7 @@ export const fehlerUndTipps: Lesson["fehlerUndTipps"] = {
     ],
     eselsbruecken: [
       "جملة الختام الجامعة: «Gestern war ich krank, deshalb bin ich zu Hause geblieben, obwohl ich meinem Chef helfen wollte.» — خمسة مفاتيح: Präteritum، ربط، Perfekt، obwohl، Dativ.",
-      "أفعال sein في الماضي التام: كل ما يُرسم بسهم على الخريطة (gehen, fahren, fliegen, kommen) + الاستثناءان bleiben و werden.",
+      "أفعال sein في الماضي المركّب: كل ما يُرسم بسهم على الخريطة (gehen, fahren, fliegen, kommen) + الاستثناءان bleiben و werden.",
       "قبل امتحان A2: راجع الجدول الأول في هذا الدرس صفاً صفاً، وحوّل كل مثال إلى جملة عن حياتك أنت — التخصيص يثبّت أكثر من التكرار.",
     ],
     culturalNote: {

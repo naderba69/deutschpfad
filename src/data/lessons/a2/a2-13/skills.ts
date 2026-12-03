@@ -206,7 +206,7 @@ export const listening: Lesson["listening"] = {
         errorType: "vocabulary",
         optionExplanations: [
           undefined,
-          "الماضي التام «das Perfekt» لم تذكره الأصعب؛ قالت «Der Dativ».",
+          "الماضي المركّب «das Perfekt» لم تذكره الأصعب؛ قالت «Der Dativ».",
           "لم تذكر النطق «die Aussprache» أصعب ما واجهها.",
           "لا ذكر للأعداد «die Zahlen» في جوابها. ",
         ],
@@ -271,7 +271,7 @@ export const writing: NonNullable<Lesson["writing"]> = [
     {
       id: "w1",
       type: "transformation",
-      instructionAr: "حوّل الجملة إلى الماضي التام (Perfekt):",
+      instructionAr: "حوّل الجملة إلى الماضي المركّب (Perfekt):",
       prompt: "Ich arbeite bis 18 Uhr. → Gestern ...",
       acceptedAnswers: [
         "Gestern habe ich bis 18 Uhr gearbeitet.",
