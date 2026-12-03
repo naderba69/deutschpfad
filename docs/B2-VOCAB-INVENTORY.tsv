@@ -94,18 +94,18 @@ b2-extra.ts	107	die Menschenrechte	حقوق الإنسان	PONS-reviewed (see ba
 b2-extra.ts	108	die Pressefreiheit	حرية الصحافة	PONS-reviewed (see batch doc)
 b2-extra.ts	109	die Demonstration	المظاهرة	PONS-reviewed (see batch doc)
 b2-extra.ts	110	demonstrieren	يتظاهر	PONS-reviewed (see batch doc)
-b2-extra.ts	111	der Protest	الاحتجاج	not PONS-reviewed
-b2-extra.ts	112	protestieren	يحتج	not PONS-reviewed
-b2-extra.ts	113	der Bürger	المواطن	not PONS-reviewed
-b2-extra.ts	114	die Bürgerin	المواطنة	not PONS-reviewed
-b2-extra.ts	115	die Bürgerschaft	المواطنون	not PONS-reviewed
-b2-extra.ts	116	der Ausländer	الأجنبي	not PONS-reviewed
-b2-extra.ts	117	die Einwanderung	الهجرة (للداخل)	not PONS-reviewed
-b2-extra.ts	118	einwandern	يهاجر إلى	not PONS-reviewed
-b2-extra.ts	119	der Einwanderer	المهاجر	not PONS-reviewed
-b2-extra.ts	120	die Auswanderung	الهجرة (للخارج)	not PONS-reviewed
-b2-extra.ts	121	integrieren	يدمج	not PONS-reviewed
-b2-extra.ts	122	kulturell	ثقافي	not PONS-reviewed
+b2-extra.ts	111	der Protest	الاحتجاج	PONS-reviewed (see batch doc)
+b2-extra.ts	112	protestieren	يحتج	PONS-reviewed (see batch doc)
+b2-extra.ts	113	der Bürger	المواطن	PONS-reviewed (see batch doc)
+b2-extra.ts	114	die Bürgerin	المواطنة	PONS-reviewed (see batch doc)
+b2-extra.ts	115	die Bürgerschaft	المواطنون	PONS-reviewed (see batch doc)
+b2-extra.ts	116	der Ausländer	الأجنبي	PONS-reviewed (see batch doc)
+b2-extra.ts	117	die Einwanderung	الهجرة (للداخل)	PONS-reviewed (see batch doc)
+b2-extra.ts	118	einwandern	يهاجر إلى	PONS-reviewed (see batch doc)
+b2-extra.ts	119	der Einwanderer	المهاجر	PONS-reviewed (see batch doc)
+b2-extra.ts	120	die Auswanderung	الهجرة (للخارج)	PONS-reviewed (see batch doc)
+b2-extra.ts	121	integrieren	يدمج	PONS-reviewed (see batch doc)
+b2-extra.ts	122	kulturell	ثقافي	PONS-reviewed (see batch doc)
 b2-extra.ts	123	die Identität	الهوية	not PONS-reviewed
 b2-extra.ts	124	tolerant	متسامح	not PONS-reviewed
 b2-extra.ts	125	die Diskriminierung	التمييز	not PONS-reviewed
@@ -2569,7 +2569,7 @@ b2-top500.ts	287	der Staat	الدولة	not PONS-reviewed
 b2-top500.ts	288	die Regierung	الحكومة	not PONS-reviewed
 b2-top500.ts	289	die Partei	الحزب	not PONS-reviewed
 b2-top500.ts	290	der Politiker	السياسي	PONS-reviewed (see batch doc)
-b2-top500.ts	291	der Bürger	المواطن	not PONS-reviewed
+b2-top500.ts	291	der Bürger	المواطن	PONS-reviewed (see batch doc)
 b2-top500.ts	292	die Wahl	الانتخاب	not PONS-reviewed
 b2-top500.ts	293	wählen	ينتخب/يختار/يصوت	PONS-reviewed (see batch doc)
 b2-top500.ts	294	das Gesetz	القانون	not PONS-reviewed
