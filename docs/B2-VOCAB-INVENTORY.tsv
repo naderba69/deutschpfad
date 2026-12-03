@@ -63,12 +63,12 @@ b2-extra.ts	75	die Aussage	الشهادة/الإفادة	PONS-reviewed (see batc
 b2-extra.ts	76	die Beweise	الأدلة	PONS-reviewed (see batch doc)
 b2-extra.ts	77	unschuldig	بريء	PONS-reviewed (see batch doc)
 b2-extra.ts	78	schuldig	مذنب	PONS-reviewed (see batch doc)
-b2-extra.ts	79	den Vertrag abschließen	يبرم عقداً	not PONS-reviewed
+b2-extra.ts	79	den Vertrag abschließen	يبرم عقداً	PONS-reviewed (see batch doc)
 b2-extra.ts	80	verpflichten	يلتزم	PONS-reviewed (see batch doc)
 b2-extra.ts	81	die Verpflichtung	الالتزام	PONS-reviewed (see batch doc)
 b2-extra.ts	82	die Bedingung	الشرط	PONS-reviewed (see batch doc)
-b2-extra.ts	83	bedingt durch	بشرط/نتيجة	not PONS-reviewed
-b2-extra.ts	84	fristgerecht	في الموعد المحدد	not PONS-reviewed
+b2-extra.ts	83	bedingt durch	بسبب	PONS-reviewed (see batch doc)
+b2-extra.ts	84	fristgerecht	في الموعد المحدد	PONS-reviewed (see batch doc)
 b2-extra.ts	85	die Erlaubnis	الإذن	PONS-reviewed (see batch doc)
 b2-extra.ts	86	erlauben	يسمح	PONS-reviewed (see batch doc)
 b2-extra.ts	87	verbieten	يمنع	PONS-reviewed (see batch doc)
@@ -106,13 +106,13 @@ b2-extra.ts	119	der Einwanderer	المهاجر	PONS-reviewed (see batch doc)
 b2-extra.ts	120	die Auswanderung	الهجرة (للخارج)	PONS-reviewed (see batch doc)
 b2-extra.ts	121	integrieren	يدمج	PONS-reviewed (see batch doc)
 b2-extra.ts	122	kulturell	ثقافي	PONS-reviewed (see batch doc)
-b2-extra.ts	123	die Identität	الهوية	not PONS-reviewed
-b2-extra.ts	124	tolerant	متسامح	not PONS-reviewed
-b2-extra.ts	125	die Diskriminierung	التمييز	not PONS-reviewed
-b2-extra.ts	126	diskriminieren	يميز ضد	not PONS-reviewed
-b2-extra.ts	127	die Armut	الفقر	not PONS-reviewed
-b2-extra.ts	128	arm	فقير	not PONS-reviewed
-b2-extra.ts	129	der Reichtum	الثروة	not PONS-reviewed
+b2-extra.ts	123	die Identität	الهوية	PONS-reviewed (see batch doc)
+b2-extra.ts	124	tolerant	متسامح	PONS-reviewed (see batch doc)
+b2-extra.ts	125	die Diskriminierung	التمييز	PONS-reviewed (see batch doc)
+b2-extra.ts	126	diskriminieren	يميز ضد	PONS-reviewed (see batch doc)
+b2-extra.ts	127	die Armut	الفقر	PONS-reviewed (see batch doc)
+b2-extra.ts	128	arm	فقير	PONS-reviewed (see batch doc)
+b2-extra.ts	129	der Reichtum	الثروة	PONS-reviewed (see batch doc)
 b2-extra.ts	130	reich	غني	not PONS-reviewed
 b2-extra.ts	131	gerecht	عادل	not PONS-reviewed
 b2-extra.ts	132	ungerecht	ظالم	not PONS-reviewed
@@ -2577,7 +2577,7 @@ b2-top500.ts	295	das Recht	الحق/القانون	PONS-reviewed (see batch doc)
 b2-top500.ts	296	die Pflicht	الواجب	not PONS-reviewed
 b2-top500.ts	297	die Freiheit	الحرية	not PONS-reviewed
 b2-top500.ts	298	die Gleichberechtigung	المساواة في الحقوق	PONS-reviewed (see batch doc)
-b2-top500.ts	299	die Diskriminierung	التمييز	not PONS-reviewed
+b2-top500.ts	299	die Diskriminierung	التمييز	PONS-reviewed (see batch doc)
 b2-top500.ts	300	die Integration	الاندماج	not PONS-reviewed
 b2-top500.ts	301	die Zuwanderung	الهجرة (الوافدون)	not PONS-reviewed
 b2-top500.ts	302	der Flüchtling	اللاجئ	not PONS-reviewed
@@ -2752,7 +2752,7 @@ b2-top500.ts	484	die Oper	الأوبرا	not PONS-reviewed
 b2-top500.ts	485	die Literatur	الأدب	not PONS-reviewed
 b2-top500.ts	486	der Dichter	الشاعر	not PONS-reviewed
 b2-top500.ts	487	das Kulturerbe	التراث الثقافي	not PONS-reviewed
-b2-top500.ts	488	die Identität	الهوية	not PONS-reviewed
+b2-top500.ts	488	die Identität	الهوية	PONS-reviewed (see batch doc)
 b2-top500.ts	489	die Vielfalt	التنوع	not PONS-reviewed
 b2-top500.ts	490	die Kulturstätte	المعلمة الثقافية	not PONS-reviewed
 b2-top500.ts	491	der Film	الفيلم	not PONS-reviewed

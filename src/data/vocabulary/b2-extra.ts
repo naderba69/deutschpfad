@@ -80,7 +80,7 @@ export const B2_EXTRA_VOCAB: VocabEntry[] = [
   { de: "verpflichten", ar: "يلتزم", g: "v" },
   { de: "die Verpflichtung", ar: "الالتزام", g: "die" },
   { de: "die Bedingung", ar: "الشرط", g: "die" },
-  { de: "bedingt durch", ar: "بشرط/نتيجة", g: "other" },
+  { de: "bedingt durch", ar: "بسبب", g: "other" },
   { de: "fristgerecht", ar: "في الموعد المحدد", g: "adj" },
   { de: "die Erlaubnis", ar: "الإذن", g: "die" },
   { de: "erlauben", ar: "يسمح", g: "v" },
