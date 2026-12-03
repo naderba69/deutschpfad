@@ -81,19 +81,19 @@ b2-extra.ts	94	staatlich	حكومي/دولي	PONS-reviewed (see batch doc)
 b2-extra.ts	95	der Minister	الوزير	PONS-reviewed (see batch doc)
 b2-extra.ts	96	das Ministerium	الوزارة	PONS-reviewed (see batch doc)
 b2-extra.ts	97	das Parlament	البرلمان	PONS-reviewed (see batch doc)
-b2-extra.ts	98	der Abgeordnete	النائب	not PONS-reviewed
+b2-extra.ts	98	der Abgeordnete	النائب	PONS-reviewed (see batch doc)
 b2-extra.ts	99	wählen	ينتخب/يختار/يصوت	PONS-reviewed (see batch doc)
-b2-extra.ts	100	der Wähler	الناخب	not PONS-reviewed
-b2-extra.ts	101	die Stimme	الصوت	not PONS-reviewed
-b2-extra.ts	102	die Mehrheit	الأغلبية	not PONS-reviewed
-b2-extra.ts	103	die Minderheit	الأقلية	not PONS-reviewed
-b2-extra.ts	104	demokratisch	ديمقراطي	not PONS-reviewed
-b2-extra.ts	105	die Diktatur	الديكتاتورية	not PONS-reviewed
-b2-extra.ts	106	die Gleichberechtigung	المساواة في الحقوق	not PONS-reviewed
-b2-extra.ts	107	die Menschenrechte	حقوق الإنسان	not PONS-reviewed
-b2-extra.ts	108	die Pressefreiheit	حرية الصحافة	not PONS-reviewed
-b2-extra.ts	109	die Demonstration	المظاهرة	not PONS-reviewed
-b2-extra.ts	110	demonstrieren	يتظاهر	not PONS-reviewed
+b2-extra.ts	100	der Wähler	الناخب	PONS-reviewed (see batch doc)
+b2-extra.ts	101	die Stimme	الصوت	PONS-reviewed (see batch doc)
+b2-extra.ts	102	die Mehrheit	الأغلبية	PONS-reviewed (see batch doc)
+b2-extra.ts	103	die Minderheit	الأقلية	PONS-reviewed (see batch doc)
+b2-extra.ts	104	demokratisch	ديمقراطي	PONS-reviewed (see batch doc)
+b2-extra.ts	105	die Diktatur	الديكتاتورية	PONS-reviewed (see batch doc)
+b2-extra.ts	106	die Gleichberechtigung	المساواة في الحقوق	PONS-reviewed (see batch doc)
+b2-extra.ts	107	die Menschenrechte	حقوق الإنسان	PONS-reviewed (see batch doc)
+b2-extra.ts	108	die Pressefreiheit	حرية الصحافة	PONS-reviewed (see batch doc)
+b2-extra.ts	109	die Demonstration	المظاهرة	PONS-reviewed (see batch doc)
+b2-extra.ts	110	demonstrieren	يتظاهر	PONS-reviewed (see batch doc)
 b2-extra.ts	111	der Protest	الاحتجاج	not PONS-reviewed
 b2-extra.ts	112	protestieren	يحتج	not PONS-reviewed
 b2-extra.ts	113	der Bürger	المواطن	not PONS-reviewed
@@ -2576,13 +2576,13 @@ b2-top500.ts	294	das Gesetz	القانون	not PONS-reviewed
 b2-top500.ts	295	das Recht	الحق/القانون	PONS-reviewed (see batch doc)
 b2-top500.ts	296	die Pflicht	الواجب	not PONS-reviewed
 b2-top500.ts	297	die Freiheit	الحرية	not PONS-reviewed
-b2-top500.ts	298	die Gleichberechtigung	المساواة في الحقوق	not PONS-reviewed
+b2-top500.ts	298	die Gleichberechtigung	المساواة في الحقوق	PONS-reviewed (see batch doc)
 b2-top500.ts	299	die Diskriminierung	التمييز	not PONS-reviewed
 b2-top500.ts	300	die Integration	الاندماج	not PONS-reviewed
 b2-top500.ts	301	die Zuwanderung	الهجرة (الوافدون)	not PONS-reviewed
 b2-top500.ts	302	der Flüchtling	اللاجئ	not PONS-reviewed
 b2-top500.ts	303	die Demokratie	الديمقراطية	not PONS-reviewed
-b2-top500.ts	304	die Demonstration	المظاهرة	not PONS-reviewed
+b2-top500.ts	304	die Demonstration	المظاهرة	PONS-reviewed (see batch doc)
 b2-top500.ts	305	die Steuer	الضريبة	not PONS-reviewed
 b2-top500.ts	306	das Bürgergeld	إعانة المواطن	not PONS-reviewed
 b2-top500.ts	307	die Kriminalität	الجريمة	not PONS-reviewed
