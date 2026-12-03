@@ -113,56 +113,56 @@ b2-extra.ts	126	diskriminieren	يميز ضد	PONS-reviewed (see batch doc)
 b2-extra.ts	127	die Armut	الفقر	PONS-reviewed (see batch doc)
 b2-extra.ts	128	arm	فقير	PONS-reviewed (see batch doc)
 b2-extra.ts	129	der Reichtum	الثروة	PONS-reviewed (see batch doc)
-b2-extra.ts	130	reich	غني	not PONS-reviewed
-b2-extra.ts	131	gerecht	عادل	not PONS-reviewed
-b2-extra.ts	132	ungerecht	ظالم	not PONS-reviewed
-b2-extra.ts	133	die Sicherheit	الأمان	not PONS-reviewed
-b2-extra.ts	134	sicher	آمن/متأكد	not PONS-reviewed
-b2-extra.ts	135	gefährlich	خطير	not PONS-reviewed
-b2-extra.ts	136	die Gefahr	الخطر	not PONS-reviewed
-b2-extra.ts	137	bedrohen	يهدد	not PONS-reviewed
-b2-extra.ts	138	schützen vor	يحمي من	not PONS-reviewed
-b2-extra.ts	140	sinnvoll	ذو معنى/مفيد	not PONS-reviewed
-b2-extra.ts	141	sinnlos	بلا معنى	not PONS-reviewed
-b2-extra.ts	142	wahr	حقيقي	not PONS-reviewed
-b2-extra.ts	143	die Wirklichkeit	الواقع	not PONS-reviewed
-b2-extra.ts	144	wirklich	حقاً	not PONS-reviewed
-b2-extra.ts	145	die Realität	الواقعية	not PONS-reviewed
-b2-extra.ts	146	realistisch	واقعي	not PONS-reviewed
-b2-extra.ts	147	die Vernunft	العقل	not PONS-reviewed
-b2-extra.ts	148	vernünftig	عقلاني	not PONS-reviewed
-b2-extra.ts	149	das Bewusstsein	الوعي	not PONS-reviewed
-b2-extra.ts	150	bewusst	واعٍ	not PONS-reviewed
-b2-extra.ts	151	unbewusst	لاواعٍ	not PONS-reviewed
-b2-extra.ts	152	sich verhalten	يتصرف	not PONS-reviewed
-b2-extra.ts	153	die Einstellung	الموقف/القناعة	not PONS-reviewed
-b2-extra.ts	154	die Haltung	الموقف	not PONS-reviewed
-b2-extra.ts	155	die Perspektive	المنظور	not PONS-reviewed
-b2-extra.ts	156	der Aspekt	الجانب	not PONS-reviewed
-b2-extra.ts	157	der Gesichtspunkt	وجهة النظر	not PONS-reviewed
-b2-extra.ts	158	betrachten	ينظر إلى	not PONS-reviewed
-b2-extra.ts	159	die Betrachtung	النظر/التأمل	not PONS-reviewed
-b2-extra.ts	160	beurteilen	يحكم على	not PONS-reviewed
-b2-extra.ts	161	bewerten	يقيّم	not PONS-reviewed
-b2-extra.ts	162	die Bewertung	التقييم	not PONS-reviewed
-b2-extra.ts	163	einschätzen	يقدّر	not PONS-reviewed
-b2-extra.ts	164	die Einschätzung	التقدير	not PONS-reviewed
-b2-extra.ts	165	folgern	يستنتج	not PONS-reviewed
-b2-extra.ts	166	die Schlussfolgerung	الاستنتاج	not PONS-reviewed
-b2-extra.ts	167	verallgemeinern	يعمم	not PONS-reviewed
-b2-extra.ts	168	differenzieren	يفرق/يميز	not PONS-reviewed
-b2-extra.ts	169	die Differenzierung	التفريق	not PONS-reviewed
-b2-extra.ts	170	objektiv	موضوعي	not PONS-reviewed
-b2-extra.ts	171	subjektiv	ذاتي	not PONS-reviewed
-b2-extra.ts	172	neutral	محايد	not PONS-reviewed
-b2-extra.ts	173	kritisch	نقدي	not PONS-reviewed
-b2-extra.ts	174	die Kritik	النقد	not PONS-reviewed
-b2-extra.ts	175	kritisieren	ينتقد	not PONS-reviewed
-b2-extra.ts	176	argumentieren	يجادل	not PONS-reviewed
-b2-extra.ts	177	überzeugend	مقنع	not PONS-reviewed
-b2-extra.ts	178	stichhaltig	رصين/قوي (حجة)	not PONS-reviewed
-b2-extra.ts	179	widersprüchlich	متناقض	not PONS-reviewed
-b2-extra.ts	180	der Widerspruch	التناقض	not PONS-reviewed
+b2-extra.ts	130	reich	غني	PONS-reviewed (see batch doc)
+b2-extra.ts	131	gerecht	عادل	PONS-reviewed (see batch doc)
+b2-extra.ts	132	ungerecht	ظالم	PONS-reviewed (see batch doc)
+b2-extra.ts	133	die Sicherheit	الأمان	PONS-reviewed (see batch doc)
+b2-extra.ts	134	sicher	آمن/متأكد	PONS-reviewed (see batch doc)
+b2-extra.ts	135	gefährlich	خطير	PONS-reviewed (see batch doc)
+b2-extra.ts	136	die Gefahr	الخطر	PONS-reviewed (see batch doc)
+b2-extra.ts	137	bedrohen	يهدد	PONS-reviewed (see batch doc)
+b2-extra.ts	138	schützen vor	يحمي من	PONS-reviewed (see batch doc)
+b2-extra.ts	140	sinnvoll	ذو معنى/مفيد	PONS-reviewed (see batch doc)
+b2-extra.ts	141	sinnlos	بلا معنى	PONS-reviewed (see batch doc)
+b2-extra.ts	142	wahr	حقيقي	PONS-reviewed (see batch doc)
+b2-extra.ts	143	die Wirklichkeit	الواقع	PONS-reviewed (see batch doc)
+b2-extra.ts	144	wirklich	حقاً	PONS-reviewed (see batch doc)
+b2-extra.ts	145	die Realität	الواقع	PONS-reviewed (see batch doc)
+b2-extra.ts	146	realistisch	واقعي	PONS-reviewed (see batch doc)
+b2-extra.ts	147	die Vernunft	العقل	PONS-reviewed (see batch doc)
+b2-extra.ts	148	vernünftig	عقلاني	PONS-reviewed (see batch doc)
+b2-extra.ts	149	das Bewusstsein	الوعي	PONS-reviewed (see batch doc)
+b2-extra.ts	150	bewusst	واعٍ	PONS-reviewed (see batch doc)
+b2-extra.ts	151	unbewusst	لاواعٍ	PONS-reviewed (see batch doc)
+b2-extra.ts	152	sich verhalten	يتصرف	PONS-reviewed (see batch doc)
+b2-extra.ts	153	die Einstellung	الموقف/القناعة	PONS-reviewed (see batch doc)
+b2-extra.ts	154	die Haltung	الموقف	PONS-reviewed (see batch doc)
+b2-extra.ts	155	die Perspektive	المنظور	PONS-reviewed (see batch doc)
+b2-extra.ts	156	der Aspekt	الجانب	PONS-reviewed (see batch doc)
+b2-extra.ts	157	der Gesichtspunkt	وجهة النظر	PONS-reviewed (see batch doc)
+b2-extra.ts	158	betrachten	ينظر إلى	PONS-reviewed (see batch doc)
+b2-extra.ts	159	die Betrachtung	النظر/التأمل	PONS-reviewed (see batch doc)
+b2-extra.ts	160	beurteilen	يحكم على	PONS-reviewed (see batch doc)
+b2-extra.ts	161	bewerten	يقيّم	PONS-reviewed (see batch doc)
+b2-extra.ts	162	die Bewertung	التقييم	PONS-reviewed (see batch doc)
+b2-extra.ts	163	einschätzen	يقدّر	PONS-reviewed (see batch doc)
+b2-extra.ts	164	die Einschätzung	التقدير	PONS-reviewed (see batch doc)
+b2-extra.ts	165	folgern	يستنتج	PONS-reviewed (see batch doc)
+b2-extra.ts	166	die Schlussfolgerung	الاستنتاج	PONS-reviewed (see batch doc)
+b2-extra.ts	167	verallgemeinern	يعمم	PONS-reviewed (see batch doc)
+b2-extra.ts	168	differenzieren	يفرق/يميز	PONS-reviewed (see batch doc)
+b2-extra.ts	169	die Differenzierung	التفريق	PONS-reviewed (see batch doc)
+b2-extra.ts	170	objektiv	موضوعي	PONS-reviewed (see batch doc)
+b2-extra.ts	171	subjektiv	ذاتي	PONS-reviewed (see batch doc)
+b2-extra.ts	172	neutral	محايد	PONS-reviewed (see batch doc)
+b2-extra.ts	173	kritisch	نقدي	PONS-reviewed (see batch doc)
+b2-extra.ts	174	die Kritik	النقد	PONS-reviewed (see batch doc)
+b2-extra.ts	175	kritisieren	ينتقد	PONS-reviewed (see batch doc)
+b2-extra.ts	176	argumentieren	يجادل	PONS-reviewed (see batch doc)
+b2-extra.ts	177	überzeugend	مقنع	PONS-reviewed (see batch doc)
+b2-extra.ts	178	stichhaltig	رصين/قوي (حجة)	PONS-reviewed (see batch doc)
+b2-extra.ts	179	widersprüchlich	متناقض	PONS-reviewed (see batch doc)
+b2-extra.ts	180	der Widerspruch	التناقض	PONS-reviewed (see batch doc)
 b2-extra.ts	181	vermutlich	على الأرجح	not PONS-reviewed
 b2-extra.ts	182	die Vermutung	الظن	not PONS-reviewed
 b2-extra.ts	183	vermutten	يظن	not PONS-reviewed
@@ -2586,7 +2586,7 @@ b2-top500.ts	304	die Demonstration	المظاهرة	PONS-reviewed (see batch doc
 b2-top500.ts	305	die Steuer	الضريبة	not PONS-reviewed
 b2-top500.ts	306	das Bürgergeld	إعانة المواطن	not PONS-reviewed
 b2-top500.ts	307	die Kriminalität	الجريمة	not PONS-reviewed
-b2-top500.ts	308	die Sicherheit	الأمان	not PONS-reviewed
+b2-top500.ts	308	die Sicherheit	الأمان	PONS-reviewed (see batch doc)
 b2-top500.ts	309	teilnehmen	يشارك	not PONS-reviewed
 b2-top500.ts	310	die Beteiligung	المشاركة	not PONS-reviewed
 b2-top500.ts	311	die Zivilgesellschaft	المجتمع المدني	not PONS-reviewed
@@ -2756,7 +2756,7 @@ b2-top500.ts	488	die Identität	الهوية	PONS-reviewed (see batch doc)
 b2-top500.ts	489	die Vielfalt	التنوع	not PONS-reviewed
 b2-top500.ts	490	die Kulturstätte	المعلمة الثقافية	not PONS-reviewed
 b2-top500.ts	491	der Film	الفيلم	not PONS-reviewed
-b2-top500.ts	492	die Kritik	النقد	not PONS-reviewed
+b2-top500.ts	492	die Kritik	النقد	PONS-reviewed (see batch doc)
 b2-top500.ts	493	der Kritiker	الناقد	not PONS-reviewed
 b2-top500.ts	494	beeindrucken	يُعجب/يؤثر في	not PONS-reviewed
 b2-top500.ts	495	darstellen	يمثل/يصور	not PONS-reviewed

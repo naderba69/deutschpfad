@@ -142,7 +142,7 @@ export const B2_EXTRA_VOCAB: VocabEntry[] = [
   { de: "wahr", ar: "حقيقي", g: "adj" },
   { de: "die Wirklichkeit", ar: "الواقع", g: "die" },
   { de: "wirklich", ar: "حقاً", g: "adj" },
-  { de: "die Realität", ar: "الواقعية", g: "die" },
+  { de: "die Realität", ar: "الواقع", g: "die" },
   { de: "realistisch", ar: "واقعي", g: "adj" },
   { de: "die Vernunft", ar: "العقل", g: "die" },
   { de: "vernünftig", ar: "عقلاني", g: "adj" },
