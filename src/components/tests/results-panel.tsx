@@ -7,6 +7,7 @@ import {Button} from "@/components/ui/button";
 import {Progress} from "@/components/ui/progress";
 import {saveTestResult} from "@/lib/storage/test-results-store";
 import type { TestResult } from "@/types/test";
+import { isInternalEstimate } from "@/lib/tests/verdict";
 
 const SKILL_LABEL: Record<string, string> = {
   grammatik: "القواعد",
@@ -55,7 +56,9 @@ export function ResultsPanel({ result, onRetry, onNext, nextLabel, onComplete }:
           )}
         </span>
         <h3 className="mt-4 text-2xl font-extrabold">
-          {result.passed ? "أحسنت! بلغت عتبة هذا التدريب" : "واصل التدريب — نتيجتك دون عتبة هذا التدريب"}
+          {result.passed
+            ? result.kind === "level" && isInternalEstimate(result.level) ? "بلغت عتبة التقدير الداخلي (ليس نجاحاً رسمياً)" : "أحسنت! بلغت عتبة هذا التدريب"
+            : "واصل التدريب — نتيجتك دون عتبة هذا التدريب"}
         </h3>
         <p className="font-de mt-2 text-4xl font-extrabold text-primary">{result.overallPct}%</p>
         <p className="mt-2 text-sm text-muted-foreground">

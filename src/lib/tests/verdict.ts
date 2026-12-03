@@ -35,6 +35,14 @@ export function failingModules(exam: TestLevel, skills: readonly {skill: string;
   return skills.filter((s) => s.pct < MODULE_PASS_PCT).map((s) => s.skill);
 }
 
+/**
+ * A2 الداخلي لا يقيس الشفهي، فحكمه تقدير داخلي على متوسط الأجزاء (تقريب للحاجز المكتوب 45/75)
+ * وليس نجاحاً رسمياً. يُعرض للمتعلم بهذه الصفة، ولا يُخترع له درجة شفهية.
+ */
+export function isInternalEstimate(exam: TestLevel): boolean {
+  return exam === "A2";
+}
+
 /** النجاح: منفرداً لكل وحدة في B1/B2، وعلى المتوسط في A1/A2 */
 export function examPassed(exam: TestLevel, skills: readonly {pct: number}[]): boolean {
   if (skills.length === 0) return false;

@@ -4,7 +4,7 @@
  */
 import {describe, expect, it} from "vitest";
 
-import {capToExamLevel, examPassed, failingModules, isModularExam, MODULE_PASS_PCT} from "./verdict";
+import {capToExamLevel, examPassed, failingModules, isInternalEstimate, isModularExam, MODULE_PASS_PCT} from "./verdict";
 
 const s = (skill: string, pct: number) => ({skill, pct});
 
@@ -65,5 +65,14 @@ describe("امتحان غير وحداتي (A1/A2): النجاح على المت
   it("بلا وحدات لا نجاح", () => {
     expect(examPassed("A1", [])).toBe(false);
     expect(examPassed("B1", [])).toBe(false);
+  });
+});
+
+describe("A2 تقدير داخلي", () => {
+  it("A2 وحده يُعلَّم تقديراً داخلياً وليس نجاحاً رسمياً", () => {
+    expect(isInternalEstimate("A2")).toBe(true);
+    expect(isInternalEstimate("A1")).toBe(false);
+    expect(isInternalEstimate("B1")).toBe(false);
+    expect(isInternalEstimate("B2")).toBe(false);
   });
 });
