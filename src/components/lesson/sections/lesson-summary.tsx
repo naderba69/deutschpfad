@@ -1,10 +1,13 @@
 "use client";
 
+import * as React from "react";
 import {AlertTriangle, BookOpen, CheckCircle2, FileText, Lightbulb, ListChecks, Printer, Sparkles} from "lucide-react";
 
 import {LangDe} from "@/components/shared/lang-de";
 import {Button} from "@/components/ui/button";
 import type { Lesson } from "@/types/lesson";
+import {getNotebookResult, ERROR_TYPE_LABELS, type NotebookEntry} from "@/lib/storage/error-notebook";
+import {pickMistakeSlots} from "@/lib/lesson-summary-mistakes";
 
 /**
  * ═══════════════════════════════════════════════════════════
@@ -28,7 +31,19 @@ export function LessonSummary({ lesson }: { lesson: Lesson }) {
     ? goals.map((g) => ({ key: g.id, de: g.de, ar: g.ar }))
     : theoryTitles.slice(0, POINTS).map((t, i) => ({ key: `t${i}`, de: null, ar: t }));
 
-  const mistakes = (lesson.fehlerUndTipps?.mistakes ?? []).slice(0, MISTAKES);
+  // أخطاء المتعلم من هذا الدرس (محلية على الجهاز) تملأ الخانات أولاً، ثم الشائعة من الدرس
+  const [ownRows, setOwnRows] = React.useState<NotebookEntry[]>([]);
+  React.useEffect(() => {
+    let alive = true;
+    void getNotebookResult().then((r) => {
+      if (alive && r.ok) setOwnRows(r.rows);
+    });
+    return () => {
+      alive = false;
+    };
+  }, []);
+  const mistakeSlots = pickMistakeSlots(ownRows, lesson.id, lesson.fehlerUndTipps?.mistakes ?? [], MISTAKES);
+  const ownCount = mistakeSlots.filter((m) => m.kind === "own").length;
   const tricks = (lesson.fehlerUndTipps?.eselsbruecken ?? []).slice(0, TRICKS);
   // القائمة الكاملة تحت «تفاصيل الدرس» (لا تُقتطع)
   const tricksAll = lesson.fehlerUndTipps?.eselsbruecken ?? [];
@@ -76,22 +91,41 @@ export function LessonSummary({ lesson }: { lesson: Lesson }) {
       <section aria-labelledby={`sum-mistakes-${lesson.id}`} className="mb-4">
         <h4 id={`sum-mistakes-${lesson.id}`} className="mb-2 flex items-center gap-1.5 text-sm font-bold text-destructive">
           <AlertTriangle className="h-4 w-4" aria-hidden="true" />
-          نقائص تجنّبها ({mistakes.length} من {MISTAKES})
+          نقائص تجنّبها ({mistakeSlots.length} من {MISTAKES})
         </h4>
-        {mistakes.length === 0 ? (
+        {ownCount > 0 && (
+          <p className="mb-1.5 text-xs text-muted-foreground">
+            من سجل أخطائك في هذا الدرس على هذا الجهاز (غير مُقيَّم).
+          </p>
+        )}
+        {mistakeSlots.length === 0 ? (
           <p className="text-xs text-muted-foreground">لا توجد أخطاء شائعة مسجّلة لهذا الدرس.</p>
         ) : (
           <ul className="space-y-1.5">
-            {mistakes.map((m, i) => (
-              <li key={i} className="rounded-lg border border-destructive/20 bg-destructive/5 px-3 py-2 text-sm">
-                <LangDe className="line-through opacity-60">{m.wrong}</LangDe>
-                {" ← "}
-                <LangDe className="font-bold text-success">{m.right}</LangDe>
-                <span className="mt-0.5 block text-xs text-muted-foreground">
-                  <LangDe>{m.whyAr}</LangDe>
-                </span>
-              </li>
-            ))}
+            {mistakeSlots.map((m) =>
+              m.kind === "own" ? (
+                <li key={m.key} className="rounded-lg border border-destructive/20 bg-destructive/5 px-3 py-2 text-sm">
+                  <span className="text-xs font-bold text-destructive">
+                    {ERROR_TYPE_LABELS[m.errorType] ?? "خطأ مسجّل"} · تكرر {m.count} {m.count === 1 ? "مرة" : "مرات"}
+                  </span>
+                  <span className="mt-0.5 block">{m.explanation}</span>
+                  {m.correctAnswer && (
+                    <span className="mt-0.5 block text-xs text-muted-foreground">
+                      الصحيح: <LangDe className="font-bold text-success">{m.correctAnswer}</LangDe>
+                    </span>
+                  )}
+                </li>
+              ) : (
+                <li key={m.key} className="rounded-lg border border-destructive/20 bg-destructive/5 px-3 py-2 text-sm">
+                  <LangDe className="line-through opacity-60">{m.wrong}</LangDe>
+                  {" ← "}
+                  <LangDe className="font-bold text-success">{m.right}</LangDe>
+                  <span className="mt-0.5 block text-xs text-muted-foreground">
+                    <LangDe>{m.whyAr}</LangDe>
+                  </span>
+                </li>
+              ),
+            )}
           </ul>
         )}
       </section>
