@@ -553,3 +553,61 @@
 | hinweisen auf | يشير إلى | PONS hinweisen: أشار (إلى)؛ دل (على)؛ ألمح (إلى) | **يُبقى.** |
 | der Hinweis | الإشارة/التنبيه | PONS: إشارة (إلى)؛ دليل (على). «التنبيه» غير مذكورة بالحرف | **يُبقى.** |
 | belegen mit | يدعم بـ | PONS belegen (beweisen): أثبت؛ دل (على). العبارة «belegen mit» غير مذكورة بالحرف | **يُبقى.** |
+
+## الدفعة 16 (50 مفتاحاً من أسطر 287–337 في `b2-extra.ts`، السطر 304 غير موجود في المصدر)
+
+> **الحالة:** مكتملة: 50 من 50 مُسجَّلة (الصفحة الأولى لكل كلمة أساسية). لا تغيير في الترجمات. لم تُفحص سوى الصفحة الأولى، وهذه ليست مراجعة بشرية.
+> **الحدود:** 19 مفتاحاً لم تُفحص في PONS مباشرة، أو لم يظهر مدخلها (مثل «veranschaulichen» و«letztendlich»)، وعُدّت «معنى مقبول» لا مؤكدة. «nennen» و«abgesehen davon, dass» فُحصت جزئياً عبر كلمتها الأساسية. الكلمات «Hinblick» و«Meinung» و«Auffassung» و«Umstand» و«Zusammenhang» فُحصت عبر صفحاتها الأولى؛ «Erachten» لم يُفحص.
+
+| المفتاح | الترجمة الحالية | ما يذكره PONS (الصفحة الأولى) | القرار |
+|---|---|---|---|
+| veranschaulichen | يوضح | صفحة الفعل لم تظهر (تحويل إلى «anschaulich»/«veranschlagen»)؛ غير مؤكد | **يُبقى.** |
+| das Beispiel nennen | يذكر مثالاً | PONS Beispiel: مثال؛ مثلا؛ على سبيل المثال. الفعل «nennen» لم يُفحص | **يُبقى.** |
+| der Vergleich | المقارنة | PONS: مقارنة؛ مقابلة؛ موازنة | **يُبقى.** |
+| vergleichen mit | يقارن بـ | PONS vergleichen (mit dat): قارن (ب) | **يُبقى.** |
+| im Gegensatz zu | على النقيض من | PONS Gegensatz → im Gegensatz zu: خلافا ل؛ على عكس | **يُبقى.** |
+| im Vergleich zu | مقارنة بـ | PONS Vergleich → im Vergleich zu: بالمقارنة مع | **يُبقى.** |
+| hinsichtlich | بخصوص | PONS: من ناحية؛ بشأن؛ بخصوص | **يُبقى.** |
+| bezüglich | بشأن | PONS: بخصوص؛ فيما يتعلق ب. «بشأن» غير مذكورة في الصفحة؛ معنى قريب | **يُبقى.** |
+| angesichts | نظراً لـ | PONS: نظرا إلى | **يُبقى.** |
+| trotz | رغم | PONS: رغم؛ بالرغم من؛ ضد | **يُبقى.** |
+| wegen | بسبب | PONS: بسبب؛ بفعل؛ لأجل؛ من أجل | **يُبقى.** |
+| aufgrund | بسبب | PONS: بسبب | **يُبقى.** |
+| anhand | باستخدام/عبر | PONS: بواسطة؛ من خلال. «باستخدام» غير مذكورة؛ «عبر» قريبة | **يُبقى.** |
+| mithilfe | بمساعدة | PONS Mithilfe (Substantiv): مساعدة | **يُبقى.** |
+| in Bezug auf | فيما يتعلق بـ | PONS Bezug → in Bezug auf: بالنسبة إلى؛ بالإشارة إلى. «فيما يتعلق» قريبة المعنى | **يُبقى.** |
+| im Rahmen | في إطار | PONS Rahmen: إطار | **يُبقى.** |
+| im Hinblick auf | في ضوء | PONS Hinblick → im Hinblick auf: نظرا إلى. «في ضوء» غير مذكورة بالحرف؛ معنى مقبول | **يُبقى.** |
+| meines Erachtens | في تقديري | لم يُفحص في PONS؛ معنى مقبول | **يُبقى.** |
+| aus meiner Sicht | من وجهة نظري | PONS Sicht: وجهة نظر؛ Sicht (Betrachtungsweise) | **يُبقى.** |
+| ich bin der Meinung, dass | أنا برأي أن | PONS Meinung → meiner Meinung nach: في رأيي | **يُبقى.** |
+| ich vertrete die Auffassung | أتبنى الرأي | PONS Auffassung: رأي؛ nach meiner Auffassung: حسب رأيي. «أتبنى» غير مذكورة؛ معنى قريب | **يُبقى.** |
+| es lässt sich nicht leugnen | لا يمكن إنكار | PONS leugnen: أنكر؛ جحد | **يُبقى.** |
+| man sollte bedenken | يجب مراعاة | PONS bedenken: فكر في؛ وضع في الاعتبار. «يجب مراعاة» قريبة من «وضع في الاعتبار» | **يُبقى.** |
+| es kommt darauf an | يعتمد على | لم يُفحص في PONS؛ معنى مقبول | **يُبقى.** |
+| unter Umständen | في بعض الحالات | PONS Umstand → unter Umständen: ربما؛ لعل. «في بعض الحالات» غير مذكورة بالحرف؛ معنى مقبول | **يُبقى.** |
+| einerseits ... andererseits | من ناحية... من ناحية أخرى | لم يُفحص في PONS؛ معنى مقبول | **يُبقى.** |
+| zum einen ... zum anderen | أولاً... ثانياً | لم يُفحص في PONS؛ معنى مقبول | **يُبقى.** |
+| nicht nur ... sondern auch | ليس فقط... بل | لم يُفحص في PONS؛ معنى مقبول | **يُبقى.** |
+| in diesem Zusammenhang | في هذا السياق | PONS Zusammenhang → in diesem Zusammenhang: في هذا السياق/الصدد | **يُبقى.** |
+| in diesem Sinne | بهذا المعنى | لم يُفحص في PONS؛ معنى مقبول | **يُبقى.** |
+| kurz gesagt | باختصار | لم يُفحص في PONS؛ معنى مقبول | **يُبقى.** |
+| mit anderen Worten | بعبارة أخرى | لم يُفحص في PONS؛ معنى مقبول | **يُبقى.** |
+| abgesehen von | بغض النظر عن | PONS abgesehen von: بغض/صرف النظر عن | **يُبقى.** |
+| abgesehen davon, dass | علاوة على أن | PONS abgesehen: بغض النظر عن. العبارة الكاملة لم تُفحص؛ «علاوة على» مقاربة | **يُبقى.** |
+| vor allem | خصوصاً | PONS (Synonym insbesondere): خصوصا؛ خاصة؛ لا سيما | **يُبقى.** |
+| insbesondere | بشكل خاص | PONS insbesondere: خاصة؛ خصوصا؛ لا سيما. «بشكل خاص» غير مذكورة بالحرف | **يُبقى.** |
+| zumindest | على الأقل | لم يُفحص في PONS؛ معنى مقبول | **يُبقى.** |
+| höchstens | على الأكثر | لم يُفحص في PONS؛ معنى مقبول | **يُبقى.** |
+| mindestens | على الأقل | لم يُفحص في PONS؛ معنى مقبول | **يُبقى.** |
+| etwa | حوالي | PONS etwa: نحو؛ حوالي؛ تقريبا | **يُبقى.** |
+| rund | حوالي | PONS (Synonym von etwa): rund ضمن قائمة «تقريبا» | **يُبقى.** |
+| circa | تقريباً | PONS (Synonym von etwa): circa ضمن قائمة «تقريبا» | **يُبقى.** |
+| durchaus | بالتأكيد/إلى حد | PONS durchaus: تماما؛ على الإطلاق. «إلى حد» أضيق من المعنى المعتاد؛ لم يُغيّر | **يُبقى.** |
+| keineswegs | إطلاقاً/بأي حال | PONS keineswegs: لا … مطلقا؛ على الإطلاق | **يُبقى.** |
+| jedenfalls | على أي حال | لم يُفحص في PONS؛ معنى مقبول | **يُبقى.** |
+| sowieso | على كل حال | لم يُفحص في PONS؛ معنى مقبول | **يُبقى.** |
+| ohnehin | في كل الأحوال | لم يُفحص في PONS؛ معنى مقبول | **يُبقى.** |
+| immerhin | على الأقل/ومع ذلك | لم يُفحص في PONS؛ معنى مقبول | **يُبقى.** |
+| schließlich | في النهاية | PONS schließlich: أخيرا؛ في النهاية | **يُبقى.** |
+| letztendlich | في نهاية المطاف | لم يُحمَّل مدخل PONS (تحويل إلى بحث)؛ PONS يضعه مرادفاً لـ schließlich. غير مؤكد | **يُبقى.** |
