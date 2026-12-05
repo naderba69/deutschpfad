@@ -354,7 +354,7 @@ export const B2_EXTRA_VOCAB: VocabEntry[] = [
   { de: "somit", ar: "وهكذا", g: "other" },
   { de: "folglich", ar: "لذلك", g: "other" },
   { de: "infolgedessen", ar: "نتيجة لذلك", g: "other" },
-  { de: "dementsprechend", ar: "بالمقابل", g: "other" },
+  { de: "dementsprechend", ar: "وفقاً لذلك", g: "other" },
   { de: "gleichzeitig", ar: "في الوقت نفسه", g: "other" },
   { de: "inzwischen", ar: "في هذه الأثناء", g: "other" },
   { de: "mittlerweile", ar: "حالياً/في هذه الأثناء", g: "other" },
