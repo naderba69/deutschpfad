@@ -163,58 +163,58 @@ b2-extra.ts	177	überzeugend	مقنع	PONS-reviewed (see batch doc)
 b2-extra.ts	178	stichhaltig	رصين/قوي (حجة)	PONS-reviewed (see batch doc)
 b2-extra.ts	179	widersprüchlich	متناقض	PONS-reviewed (see batch doc)
 b2-extra.ts	180	der Widerspruch	التناقض	PONS-reviewed (see batch doc)
-b2-extra.ts	181	vermutlich	على الأرجح	not PONS-reviewed
-b2-extra.ts	182	die Vermutung	الظن	not PONS-reviewed
-b2-extra.ts	183	vermutten	يظن	not PONS-reviewed
-b2-extra.ts	184	annehmen	يفترض	not PONS-reviewed
-b2-extra.ts	185	die Annahme	الافتراض	not PONS-reviewed
-b2-extra.ts	186	voraussetzen	يفترض مسبقاً	not PONS-reviewed
-b2-extra.ts	187	die Voraussetzung	الشرط المسبق	not PONS-reviewed
-b2-extra.ts	188	abhängig von	معتمد على	not PONS-reviewed
-b2-extra.ts	189	die Abhängigkeit	التبعية	not PONS-reviewed
-b2-extra.ts	190	unabhängig	مستقل	not PONS-reviewed
-b2-extra.ts	192	kommunizieren	يتواصل	not PONS-reviewed
-b2-extra.ts	193	austauschen	يتبادل	not PONS-reviewed
+b2-extra.ts	181	vermutlich	على الأرجح	PONS-reviewed (see batch doc)
+b2-extra.ts	182	die Vermutung	الظن	PONS-reviewed (see batch doc)
+b2-extra.ts	183	vermutten	يظن	PONS-reviewed (see batch doc)
+b2-extra.ts	184	annehmen	يفترض	PONS-reviewed (see batch doc)
+b2-extra.ts	185	die Annahme	الافتراض	PONS-reviewed (see batch doc)
+b2-extra.ts	186	voraussetzen	يفترض مسبقاً	PONS-reviewed (see batch doc)
+b2-extra.ts	187	die Voraussetzung	الشرط المسبق	PONS-reviewed (see batch doc)
+b2-extra.ts	188	abhängig von	معتمد على	PONS-reviewed (see batch doc)
+b2-extra.ts	189	die Abhängigkeit	التبعية	PONS-reviewed (see batch doc)
+b2-extra.ts	190	unabhängig	مستقل	PONS-reviewed (see batch doc)
+b2-extra.ts	192	kommunizieren	يتواصل	PONS-reviewed (see batch doc)
+b2-extra.ts	193	austauschen	يتبادل	PONS-reviewed (see batch doc)
 b2-extra.ts	194	das Gespräch	الحوار/المحادثة	PONS-reviewed (see batch doc)
-b2-extra.ts	195	das Gespräch führen	يجري حواراً	not PONS-reviewed
+b2-extra.ts	195	das Gespräch führen	يجري حواراً	PONS-reviewed (see batch doc)
 b2-extra.ts	196	die Unterhaltung	الحديث/التسلية/الترفيه	PONS-reviewed (see batch doc)
-b2-extra.ts	197	sich unterhalten	يتحدث/يتسلى	not PONS-reviewed
-b2-extra.ts	198	die Diskussion führen	يدير نقاشاً	not PONS-reviewed
-b2-extra.ts	199	die Debatte	المناظرة	not PONS-reviewed
-b2-extra.ts	200	die Verhandlung	المفاوضات	not PONS-reviewed
-b2-extra.ts	201	die Anrede	صيغة الخطاب	not PONS-reviewed
-b2-extra.ts	202	das Thema ansprechen	يطرح موضوعاً	not PONS-reviewed
-b2-extra.ts	203	zum Ausdruck bringen	يعبّر عن	not PONS-reviewed
-b2-extra.ts	204	der Ausdruck	التعبير	not PONS-reviewed
-b2-extra.ts	205	ausdrücken	يعبّر	not PONS-reviewed
-b2-extra.ts	206	erwähnen	يذكر	not PONS-reviewed
-b2-extra.ts	207	betonen	يؤكد	not PONS-reviewed
-b2-extra.ts	208	die Betonung	التوكيد	not PONS-reviewed
-b2-extra.ts	209	hervorheben	يبرز	not PONS-reviewed
-b2-extra.ts	210	andeuten	يوحي/يشير ضمنياً	not PONS-reviewed
-b2-extra.ts	211	zusammenfassen	يلخص	not PONS-reviewed
-b2-extra.ts	212	die Zusammenfassung	الملخص	not PONS-reviewed
-b2-extra.ts	213	wiedergeben	يعيد سرد	not PONS-reviewed
-b2-extra.ts	214	berichten über	يخبر عن	not PONS-reviewed
-b2-extra.ts	215	der Bericht	التقرير	not PONS-reviewed
-b2-extra.ts	216	die Meinung vertreten	يتبنى رأياً	not PONS-reviewed
-b2-extra.ts	217	die Behauptung	الزعم	not PONS-reviewed
-b2-extra.ts	218	bestätigen	يؤكد	not PONS-reviewed
-b2-extra.ts	219	die Bestätigung	التأكيد	not PONS-reviewed
-b2-extra.ts	220	verneinen	ينفي	not PONS-reviewed
-b2-extra.ts	221	bejahen	يجيب بنعم	not PONS-reviewed
-b2-extra.ts	222	die Zustimmung	الموافقة	not PONS-reviewed
-b2-extra.ts	223	der Einwand	الاعتراض	not PONS-reviewed
-b2-extra.ts	224	einwenden	يعترض	not PONS-reviewed
-b2-extra.ts	225	die Ausrede	العذر/الذرائع	not PONS-reviewed
-b2-extra.ts	226	begründen	يعلل	not PONS-reviewed
-b2-extra.ts	227	die Begründung	التعليل	not PONS-reviewed
-b2-extra.ts	229	der Dichter	الشاعر	not PONS-reviewed
-b2-extra.ts	230	die Handlung	الحبكة	not PONS-reviewed
-b2-extra.ts	231	die Figur	الشخصية	not PONS-reviewed
-b2-extra.ts	232	die Hauptfigur	الشخصية الرئيسية	not PONS-reviewed
-b2-extra.ts	233	der Schauplatz	المكان/الموقع	not PONS-reviewed
-b2-extra.ts	234	das Kapitel	الفصل	not PONS-reviewed
+b2-extra.ts	197	sich unterhalten	يتحدث/يتسلى	PONS-reviewed (see batch doc)
+b2-extra.ts	198	die Diskussion führen	يدير نقاشاً	PONS-reviewed (see batch doc)
+b2-extra.ts	199	die Debatte	المناظرة	PONS-reviewed (see batch doc)
+b2-extra.ts	200	die Verhandlung	المفاوضات	PONS-reviewed (see batch doc)
+b2-extra.ts	201	die Anrede	صيغة الخطاب	PONS-reviewed (see batch doc)
+b2-extra.ts	202	das Thema ansprechen	يطرح موضوعاً	PONS-reviewed (see batch doc)
+b2-extra.ts	203	zum Ausdruck bringen	يعبّر عن	PONS-reviewed (see batch doc)
+b2-extra.ts	204	der Ausdruck	التعبير	PONS-reviewed (see batch doc)
+b2-extra.ts	205	ausdrücken	يعبّر	PONS-reviewed (see batch doc)
+b2-extra.ts	206	erwähnen	يذكر	PONS-reviewed (see batch doc)
+b2-extra.ts	207	betonen	يؤكد	PONS-reviewed (see batch doc)
+b2-extra.ts	208	die Betonung	التوكيد	PONS-reviewed (see batch doc)
+b2-extra.ts	209	hervorheben	يبرز	PONS-reviewed (see batch doc)
+b2-extra.ts	210	andeuten	يوحي/يشير ضمنياً	PONS-reviewed (see batch doc)
+b2-extra.ts	211	zusammenfassen	يلخص	PONS-reviewed (see batch doc)
+b2-extra.ts	212	die Zusammenfassung	الملخص	PONS-reviewed (see batch doc)
+b2-extra.ts	213	wiedergeben	يعيد سرد	PONS-reviewed (see batch doc)
+b2-extra.ts	214	berichten über	يخبر عن	PONS-reviewed (see batch doc)
+b2-extra.ts	215	der Bericht	التقرير	PONS-reviewed (see batch doc)
+b2-extra.ts	216	die Meinung vertreten	يتبنى رأياً	PONS-reviewed (see batch doc)
+b2-extra.ts	217	die Behauptung	الزعم	PONS-reviewed (see batch doc)
+b2-extra.ts	218	bestätigen	يؤكد	PONS-reviewed (see batch doc)
+b2-extra.ts	219	die Bestätigung	التأكيد	PONS-reviewed (see batch doc)
+b2-extra.ts	220	verneinen	ينفي	PONS-reviewed (see batch doc)
+b2-extra.ts	221	bejahen	يجيب بنعم	PONS-reviewed (see batch doc)
+b2-extra.ts	222	die Zustimmung	الموافقة	PONS-reviewed (see batch doc)
+b2-extra.ts	223	der Einwand	الاعتراض	PONS-reviewed (see batch doc)
+b2-extra.ts	224	einwenden	يعترض	PONS-reviewed (see batch doc)
+b2-extra.ts	225	die Ausrede	العذر/الذرائع	PONS-reviewed (see batch doc)
+b2-extra.ts	226	begründen	يعلل	PONS-reviewed (see batch doc)
+b2-extra.ts	227	die Begründung	التعليل	PONS-reviewed (see batch doc)
+b2-extra.ts	229	der Dichter	الشاعر	PONS-reviewed (see batch doc)
+b2-extra.ts	230	die Handlung	الحبكة	PONS-reviewed (see batch doc)
+b2-extra.ts	231	die Figur	الشخصية	PONS-reviewed (see batch doc)
+b2-extra.ts	232	die Hauptfigur	الشخصية الرئيسية	PONS-reviewed (see batch doc)
+b2-extra.ts	233	der Schauplatz	المكان/الموقع	PONS-reviewed (see batch doc)
+b2-extra.ts	234	das Kapitel	الفصل	PONS-reviewed (see batch doc)
 b2-extra.ts	235	der Abschnitt	المقطع	not PONS-reviewed
 b2-extra.ts	236	das Zitat	الاقتباس	not PONS-reviewed
 b2-extra.ts	237	zitieren	يقتبس	not PONS-reviewed
