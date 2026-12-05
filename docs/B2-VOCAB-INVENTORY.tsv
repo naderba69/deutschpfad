@@ -215,57 +215,57 @@ b2-extra.ts	231	die Figur	الشخصية	PONS-reviewed (see batch doc)
 b2-extra.ts	232	die Hauptfigur	الشخصية الرئيسية	PONS-reviewed (see batch doc)
 b2-extra.ts	233	der Schauplatz	المكان/الموقع	PONS-reviewed (see batch doc)
 b2-extra.ts	234	das Kapitel	الفصل	PONS-reviewed (see batch doc)
-b2-extra.ts	235	der Abschnitt	المقطع	not PONS-reviewed
-b2-extra.ts	236	das Zitat	الاقتباس	not PONS-reviewed
-b2-extra.ts	237	zitieren	يقتبس	not PONS-reviewed
-b2-extra.ts	238	die Übersetzung	الترجمة	not PONS-reviewed
-b2-extra.ts	239	übersetzen	يترجم	not PONS-reviewed
-b2-extra.ts	240	der Übersetzer	المترجم	not PONS-reviewed
-b2-extra.ts	241	die Skulptur	التمثال	not PONS-reviewed
-b2-extra.ts	242	die Galerie	المعرض الفني	not PONS-reviewed
-b2-extra.ts	243	die Bühne	الخشبة	not PONS-reviewed
-b2-extra.ts	244	der Zuschauer	المتفرج	not PONS-reviewed
-b2-extra.ts	245	der Darsteller	الممثل	not PONS-reviewed
-b2-extra.ts	246	die Rolle spielen	يلعب دوراً	not PONS-reviewed
+b2-extra.ts	235	der Abschnitt	المقطع	PONS-reviewed (see batch doc)
+b2-extra.ts	236	das Zitat	الاقتباس	PONS-reviewed (see batch doc)
+b2-extra.ts	237	zitieren	يقتبس	PONS-reviewed (see batch doc)
+b2-extra.ts	238	die Übersetzung	الترجمة	PONS-reviewed (see batch doc)
+b2-extra.ts	239	übersetzen	يترجم	PONS-reviewed (see batch doc)
+b2-extra.ts	240	der Übersetzer	المترجم	PONS-reviewed (see batch doc)
+b2-extra.ts	241	die Skulptur	التمثال	PONS-reviewed (see batch doc)
+b2-extra.ts	242	die Galerie	المعرض الفني	PONS-reviewed (see batch doc)
+b2-extra.ts	243	die Bühne	الخشبة	PONS-reviewed (see batch doc)
+b2-extra.ts	244	der Zuschauer	المتفرج	PONS-reviewed (see batch doc)
+b2-extra.ts	245	der Darsteller	الممثل	PONS-reviewed (see batch doc)
+b2-extra.ts	246	die Rolle spielen	يلعب دوراً	PONS-reviewed (see batch doc)
 b2-extra.ts	247	die Aufführung	العرض/العرض المسرحي	PONS-reviewed (see batch doc)
-b2-extra.ts	248	aufführen	يقدم عرضاً	not PONS-reviewed
-b2-extra.ts	249	erfolgreich	ناجح	not PONS-reviewed
-b2-extra.ts	250	der Misserfolg	الفشل	not PONS-reviewed
-b2-extra.ts	251	scheitern	يفشل	not PONS-reviewed
-b2-extra.ts	252	das Scheitern	الفشل	not PONS-reviewed
-b2-extra.ts	253	die Leistung	الإنجاز/الأداء	not PONS-reviewed
-b2-extra.ts	254	leisten	يؤدي/ينجز	not PONS-reviewed
-b2-extra.ts	255	begabt	موهوب	not PONS-reviewed
-b2-extra.ts	256	das Talent	الموهبة	not PONS-reviewed
-b2-extra.ts	258	die Akademie	الأكاديمية	not PONS-reviewed
-b2-extra.ts	259	akademisch	أكاديمي	not PONS-reviewed
-b2-extra.ts	260	der Text	النص	not PONS-reviewed
-b2-extra.ts	261	der Aufsatz	المقال	not PONS-reviewed
-b2-extra.ts	262	der Essay	المقالة	not PONS-reviewed
-b2-extra.ts	263	die These aufstellen	يطرح أطروحة	not PONS-reviewed
-b2-extra.ts	264	die Antithese	الأطروحة المضادة	not PONS-reviewed
-b2-extra.ts	265	die Synthese	التركيب	not PONS-reviewed
-b2-extra.ts	266	die Einleitung	المقدمة	not PONS-reviewed
-b2-extra.ts	267	der Hauptteil	الجسد/الجزء الرئيسي	not PONS-reviewed
-b2-extra.ts	268	der Schluss	الخاتمة	not PONS-reviewed
-b2-extra.ts	269	das Fazit	الخلاصة	not PONS-reviewed
-b2-extra.ts	270	die Quelle angeben	يذكر المصدر	not PONS-reviewed
-b2-extra.ts	271	das Literaturverzeichnis	قائمة المراجع	not PONS-reviewed
-b2-extra.ts	272	der Verweis	الإحالة	not PONS-reviewed
-b2-extra.ts	273	verweisen auf	يحيل إلى	not PONS-reviewed
-b2-extra.ts	274	der Nachweis	الإثبات	not PONS-reviewed
-b2-extra.ts	275	nachweisen	يثبت	not PONS-reviewed
-b2-extra.ts	276	die Folie	الشريحة	not PONS-reviewed
-b2-extra.ts	277	die Präsentation	العرض التقديمي	not PONS-reviewed
-b2-extra.ts	278	präsentieren	يقدم	not PONS-reviewed
-b2-extra.ts	279	der Vortrag	المحاضرة/العرض	not PONS-reviewed
-b2-extra.ts	280	vortragen	يلقي	not PONS-reviewed
-b2-extra.ts	281	das Thema behandeln	يتناول موضوعاً	not PONS-reviewed
-b2-extra.ts	282	eingehen auf	يتطرق إلى	not PONS-reviewed
-b2-extra.ts	283	ausgehen von	ينطلق من	not PONS-reviewed
-b2-extra.ts	284	hinweisen auf	يشير إلى	not PONS-reviewed
-b2-extra.ts	285	der Hinweis	الإشارة/التنبيه	not PONS-reviewed
-b2-extra.ts	286	belegen mit	يدعم بـ	not PONS-reviewed
+b2-extra.ts	248	aufführen	يقدم عرضاً	PONS-reviewed (see batch doc)
+b2-extra.ts	249	erfolgreich	ناجح	PONS-reviewed (see batch doc)
+b2-extra.ts	250	der Misserfolg	الفشل	PONS-reviewed (see batch doc)
+b2-extra.ts	251	scheitern	يفشل	PONS-reviewed (see batch doc)
+b2-extra.ts	252	das Scheitern	الفشل	PONS-reviewed (see batch doc)
+b2-extra.ts	253	die Leistung	الإنجاز/الأداء	PONS-reviewed (see batch doc)
+b2-extra.ts	254	leisten	يؤدي/ينجز	PONS-reviewed (see batch doc)
+b2-extra.ts	255	begabt	موهوب	PONS-reviewed (see batch doc)
+b2-extra.ts	256	das Talent	الموهبة	PONS-reviewed (see batch doc)
+b2-extra.ts	258	die Akademie	الأكاديمية	PONS-reviewed (see batch doc)
+b2-extra.ts	259	akademisch	أكاديمي	PONS-reviewed (see batch doc)
+b2-extra.ts	260	der Text	النص	PONS-reviewed (see batch doc)
+b2-extra.ts	261	der Aufsatz	المقال	PONS-reviewed (see batch doc)
+b2-extra.ts	262	der Essay	المقالة	PONS-reviewed (see batch doc)
+b2-extra.ts	263	die These aufstellen	يطرح أطروحة	PONS-reviewed (see batch doc)
+b2-extra.ts	264	die Antithese	الأطروحة المضادة	PONS-reviewed (see batch doc)
+b2-extra.ts	265	die Synthese	التركيب	PONS-reviewed (see batch doc)
+b2-extra.ts	266	die Einleitung	المقدمة	PONS-reviewed (see batch doc)
+b2-extra.ts	267	der Hauptteil	الجسد/الجزء الرئيسي	PONS-reviewed (see batch doc)
+b2-extra.ts	268	der Schluss	الخاتمة	PONS-reviewed (see batch doc)
+b2-extra.ts	269	das Fazit	الخلاصة	PONS-reviewed (see batch doc)
+b2-extra.ts	270	die Quelle angeben	يذكر المصدر	PONS-reviewed (see batch doc)
+b2-extra.ts	271	das Literaturverzeichnis	قائمة المراجع	PONS-reviewed (see batch doc)
+b2-extra.ts	272	der Verweis	الإحالة	PONS-reviewed (see batch doc)
+b2-extra.ts	273	verweisen auf	يحيل إلى	PONS-reviewed (see batch doc)
+b2-extra.ts	274	der Nachweis	الإثبات	PONS-reviewed (see batch doc)
+b2-extra.ts	275	nachweisen	يثبت	PONS-reviewed (see batch doc)
+b2-extra.ts	276	die Folie	الشريحة	PONS-reviewed (see batch doc)
+b2-extra.ts	277	die Präsentation	العرض التقديمي	PONS-reviewed (see batch doc)
+b2-extra.ts	278	präsentieren	يقدم	PONS-reviewed (see batch doc)
+b2-extra.ts	279	der Vortrag	المحاضرة/العرض	PONS-reviewed (see batch doc)
+b2-extra.ts	280	vortragen	يلقي	PONS-reviewed (see batch doc)
+b2-extra.ts	281	das Thema behandeln	يتناول موضوعاً	PONS-reviewed (see batch doc)
+b2-extra.ts	282	eingehen auf	يتطرق إلى	PONS-reviewed (see batch doc)
+b2-extra.ts	283	ausgehen von	ينطلق من	PONS-reviewed (see batch doc)
+b2-extra.ts	284	hinweisen auf	يشير إلى	PONS-reviewed (see batch doc)
+b2-extra.ts	285	der Hinweis	الإشارة/التنبيه	PONS-reviewed (see batch doc)
+b2-extra.ts	286	belegen mit	يدعم بـ	PONS-reviewed (see batch doc)
 b2-extra.ts	287	veranschaulichen	يوضح	not PONS-reviewed
 b2-extra.ts	288	das Beispiel nennen	يذكر مثالاً	not PONS-reviewed
 b2-extra.ts	289	der Vergleich	المقارنة	not PONS-reviewed
