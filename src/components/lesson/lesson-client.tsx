@@ -468,7 +468,7 @@ export function LessonClient({ lesson }: { lesson: Lesson }) {
           )}
         </div>
 
-        <h1 className="text-balance text-3xl font-extrabold tracking-tight sm:text-4xl">
+        <h1 className="text-balance text-3xl font-extrabold sm:text-4xl">
           <LangDe className="font-extrabold">{lesson.titleDe}</LangDe>
         </h1>
         <p className="text-base text-muted-foreground">{lesson.titleAr}</p>

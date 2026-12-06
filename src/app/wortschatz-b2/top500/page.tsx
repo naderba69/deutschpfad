@@ -12,7 +12,7 @@ export default function Top500Page() {
   return (
     <div className="mx-auto w-full max-w-5xl px-4 py-10 sm:px-6">
       <div className="mb-8">
-        <h1 className="text-balance text-3xl font-extrabold tracking-tight sm:text-4xl">
+        <h1 className="text-balance text-3xl font-extrabold sm:text-4xl">
           أكثر من 500 كلمة وتعبير للمراجعة
         </h1>
         <p className="mt-2 max-w-3xl text-balance text-muted-foreground">

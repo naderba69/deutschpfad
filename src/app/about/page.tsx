@@ -23,7 +23,7 @@ export default function AboutPage() {
   return (
     <div className="mx-auto w-full max-w-4xl px-4 py-12 sm:px-6">
       <div className="text-center">
-        <h1 className="text-balance text-3xl font-extrabold tracking-tight sm:text-4xl">
+        <h1 className="text-balance text-3xl font-extrabold sm:text-4xl">
           عن <span dir="ltr">DeutschPfad</span> — درب الألمانية
         </h1>
         <p className="mx-auto mt-3 max-w-2xl text-balance text-muted-foreground">

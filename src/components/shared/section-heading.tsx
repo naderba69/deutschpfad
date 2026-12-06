@@ -34,7 +34,7 @@ export function SectionHeading({
       {eyebrow ? (
         <span className="text-sm font-bold tracking-wide text-primary">{eyebrow}</span>
       ) : null}
-      <HeadingTag className="text-balance text-3xl font-bold tracking-tight sm:text-4xl">
+      <HeadingTag className="text-balance text-3xl font-bold sm:text-4xl">
         {title}
       </HeadingTag>
       {description ? (

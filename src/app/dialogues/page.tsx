@@ -15,7 +15,7 @@ export default function DialoguesPage() {
   return (
     <div className="mx-auto w-full max-w-5xl px-4 py-10 sm:px-6">
       <div className="mb-8">
-        <h1 className="text-balance text-3xl font-extrabold tracking-tight sm:text-4xl">
+        <h1 className="text-balance text-3xl font-extrabold sm:text-4xl">
           الحوارات والمحادثات
         </h1>
         <p className="mt-2 max-w-3xl text-balance text-muted-foreground">

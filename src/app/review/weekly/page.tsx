@@ -12,7 +12,7 @@ export default function WeeklyReviewPage() {
   return (
     <div className="mx-auto w-full max-w-2xl px-4 py-10 sm:px-6">
       <div className="mb-6">
-        <h1 className="text-balance text-2xl font-extrabold tracking-tight sm:text-3xl">
+        <h1 className="text-balance text-2xl font-extrabold sm:text-3xl">
 المراجعة الأسبوعية
         </h1>
         <p className="mt-2 max-w-xl text-sm text-muted-foreground">
