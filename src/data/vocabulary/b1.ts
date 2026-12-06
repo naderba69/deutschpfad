@@ -39,7 +39,7 @@ export const B1_VOCAB: Record<string, VocabEntry[]> = {
     { de: "der Arbeitnehmer", ar: "الموظف", g: "der", ex: "Der Arbeitnehmer hat Anspruch auf Urlaub.", exAr: "الموظف له حق في الإجازة." },
     { de: "die Erfahrung", ar: "الخبرة", g: "die", ex: "Ich habe fünf Jahre Erfahrung.", exAr: "عندي خمس سنوات خبرة." },
     { de: "das Präteritum", ar: "الماضي البسيط", g: "das", ex: "Das Präteritum von gehen ist ging.", exAr: "الماضي البسيط للفعل gehen هو ging." },
-    { de: "das Plusquamperfekt", ar: "الماضي التام المركب", g: "das", ex: "Ich hatte schon gegessen, als er kam.", exAr: "كنت قد أكلت عندما جاء." },
+    { de: "das Plusquamperfekt", ar: "الماضي التام", g: "das", ex: "Ich hatte schon gegessen, als er kam.", exAr: "كنت قد أكلت عندما جاء." },
     { de: "bevor / nachdem / als", ar: "قبل أن/بعد أن/عندما", g: "other", ex: "Bevor ich gehe, schreibe ich dir.", exAr: "قبل أن أذهب أكتب لك." },
     { de: "das Gehalt", ar: "الراتب", g: "das", ex: "Das Gehalt kommt am Monatsende.", exAr: "الراتب يأتي في نهاية الشهر." },
     { de: "die Stelle", ar: "الوظيفة/المنصب", g: "die", ex: "Ich suche eine Stelle als Verkäufer.", exAr: "أبحث عن وظيفة بائع." },

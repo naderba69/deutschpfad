@@ -130,7 +130,7 @@ export const GRAMMAR_A1A2: GrammarTopic[] = [
   /* ═══════════ A2 ═══════════ */
   {
     id: "a2-perfekt", level: "A2", category: "tenses",
-    titleAr: "الماضي التام (Perfekt)", titleDe: "Das Perfekt",
+    titleAr: "الماضي المركّب (Perfekt)", titleDe: "Das Perfekt",
     summary: "يتكوّن Perfekt من haben أو sein في المضارع و Partizip II في آخر الجملة. يُستعمل sein غالباً مع أفعال الانتقال أو تغيّر الحالة (مثل gehen و einschlafen)، وكذلك مع sein و bleiben و werden؛ ويُستعمل haben مع معظم الأفعال الأخرى. المنتظم غالباً ge- + الجذر + -t، والقوي له صيغ محفوظة وكثيراً ما ينتهي بـ -en. لا تأخذ الأفعال المنتهية بـ -ieren ge-، ولا تأخذها البادئات غير المنفصلة؛ وتأتي بين البادئة والفعل في عدد من البادئات المنفصلة.",
     why: "الزمن الأول في المحادثة — الإطار: المساعد يفتح والتصريف يغلق.",
     examples: [

@@ -88,6 +88,14 @@ describe("تعريفات الأقسام المعروضة", () => {
       hasLandeskunde: false,
       reviewAvailable: false,
       hasRelatedResources: true,
+      hasOralProduction: false, // الدرس بلا oralProduction
     }));
+  });
+
+  it("إنتاج شفهي يُخفى حين لا توجد مهامه (لا خطوة فارغة)", () => {
+    expect(visibleSectionIds({...BASE, level: "B2", hasOralProduction: false})).not.toContain("oral-production");
+    expect(visibleSectionIds({...BASE, level: "B2", hasOralProduction: true})).toContain("oral-production");
+    // غير محدَّد ⇒ يبقى (توافق)
+    expect(visibleSectionIds(BASE)).toContain("oral-production");
   });
 });

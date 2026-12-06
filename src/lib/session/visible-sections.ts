@@ -25,6 +25,12 @@ export interface VisibilityInput {
   hasLandeskunde: boolean;
   /** هل للدرس موارد رديفة مربوطة؟ */
   hasRelatedResources: boolean;
+  /**
+   * هل للدرس مهام إنتاج شفهي؟ (oralProduction.length > 0).
+   * بلا مهام يُخفى القسم: مكوّنه يُرجع null فتظهر خطوة فارغة (تقرير 6 ديسمبر §2.3).
+   * غير محدَّد ⇒ يُعرض القسم (توافق مع المستدعين القدامى).
+   */
+  hasOralProduction?: boolean;
 }
 
 export function visibleSectionIds(input: VisibilityInput): string[] {
@@ -36,7 +42,8 @@ export function visibleSectionIds(input: VisibilityInput): string[] {
       (def.id !== "interaction" || input.hasInteraction) &&
       (def.id !== "wortschatz" || input.hasWortschatz) &&
       (def.id !== "landeskunde" || input.hasLandeskunde) &&
-      (def.id !== "vertiefung" || input.hasRelatedResources),
+      (def.id !== "vertiefung" || input.hasRelatedResources) &&
+      (def.id !== "oral-production" || input.hasOralProduction !== false),
   ).map((def) => def.id);
 }
 
@@ -55,6 +62,7 @@ export function visibleSectionDefs(
     interaction?: readonly unknown[];
     wortschatz?: readonly VocabEntry[];
     landeskunde?: readonly CultureNote[];
+    oralProduction?: readonly unknown[];
   },
   reviewAvailable: boolean,
   hasRelatedResources: boolean,
@@ -68,6 +76,7 @@ export function visibleSectionDefs(
       hasLandeskunde: landeskundeFor(lesson.id ?? "", lesson.landeskunde).length > 0,
       reviewAvailable,
       hasRelatedResources,
+      hasOralProduction: !!lesson.oralProduction && lesson.oralProduction.length > 0,
     }),
   );
   return LESSON_SECTIONS.filter((def) => ids.has(def.id));

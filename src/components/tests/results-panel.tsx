@@ -7,6 +7,7 @@ import {Button} from "@/components/ui/button";
 import {Progress} from "@/components/ui/progress";
 import {saveTestResult} from "@/lib/storage/test-results-store";
 import type { TestResult } from "@/types/test";
+import { isInternalEstimate } from "@/lib/tests/verdict";
 
 const SKILL_LABEL: Record<string, string> = {
   grammatik: "القواعد",
@@ -55,7 +56,9 @@ export function ResultsPanel({ result, onRetry, onNext, nextLabel, onComplete }:
           )}
         </span>
         <h3 className="mt-4 text-2xl font-extrabold">
-          {result.passed ? "أحسنت! بلغت عتبة هذا التدريب" : "واصل التدريب — نتيجتك دون عتبة هذا التدريب"}
+          {result.passed
+            ? result.kind === "level" && isInternalEstimate(result.level) ? "بلغت عتبة التقدير الداخلي (ليس نجاحاً رسمياً)" : "أحسنت! بلغت عتبة هذا التدريب"
+            : "واصل التدريب — نتيجتك دون عتبة هذا التدريب"}
         </h3>
         <p className="font-de mt-2 text-4xl font-extrabold text-primary">{result.overallPct}%</p>
         <p className="mt-2 text-sm text-muted-foreground">
@@ -72,7 +75,7 @@ export function ResultsPanel({ result, onRetry, onNext, nextLabel, onComplete }:
         </p>
         {result.kind === "level" && result.level === "A2" && (
           <p className="mt-3 rounded-lg border border-warning/40 bg-warning/10 p-3 text-right text-sm" role="note">
-            <strong>تقدير داخلي وليس نجاحاً رسمياً.</strong> امتحان A2 الرسمي يشترط 60 من 100 إجمالاً، و45 من 75 في المكتوب، و15 من 25 في الشفهي. هذا الاختبار لا يقيس الجزء الشفهي، لذلك لا يطبّق الحاجز الشفهي ولا يعطي شهادة.
+            <strong>تقدير داخلي وليس نجاحاً رسمياً.</strong> امتحان A2 الرسمي يشترط 60 من 100 إجمالاً، و45 من 75 في المكتوب، و15 من 25 في الشفهي. هذا الاختبار لا يقيس الجزء الشفهي، لذلك لا يطبّق الحاجز الشفهي ولا يعطي شهادة. تُحتسب العتبة فقط إذا أُنجزت الأجزاء الأربعة كلها (أُجيب عن سؤال واحد على الأقل في كل جزء)، والمتوسط على المكتوب يقارب حاجز 45 من 75.
           </p>
         )}
         {result.secondsUsed > 0 && (

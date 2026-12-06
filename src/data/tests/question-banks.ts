@@ -166,7 +166,7 @@ export const RAW_TEST_BANK: TestQuestion[] = [
   },
 
   /* ═══════════ A2 — كتابة ═══════════ */
-  { id: "a2-w1", skill: "schreiben", level: "A2", kind: "writing", prompt: "Schreibe über deinen letzten Urlaub. (Perfekt)", promptAr: "اكتب عن إجازتك الأخيرة (بالماضي التام).", rubric: "3 جمل بـ Perfekt", sampleAnswer: "Ich bin nach Sousse gefahren. Ich habe geschwommen und viel gegessen. Das Hotel war sehr schön.", points: 10 },
+  { id: "a2-w1", skill: "schreiben", level: "A2", kind: "writing", prompt: "Schreibe über deinen letzten Urlaub. (Perfekt)", promptAr: "اكتب عن إجازتك الأخيرة (بالماضي المركّب).", rubric: "3 جمل بـ Perfekt", sampleAnswer: "Ich bin nach Sousse gefahren. Ich habe geschwommen und viel gegessen. Das Hotel war sehr schön.", points: 10 },
   { id: "a2-w2", skill: "schreiben", level: "A2", kind: "writing", prompt: "Schreibe eine E-Mail: Du lädst einen Freund zu deiner Party ein.", promptAr: "اكتب بريداً: تدعو صديقاً لحفلتك.", rubric: "بداية + دعوة + وقت + مكان", sampleAnswer: "Hallo Karim! Ich habe am Samstag Geburtstag. Kommst du zu meiner Party? Sie beginnt um sieben Uhr bei mir. Bis bald! Mona", points: 10 },
   { id: "a2-w3", skill: "schreiben", level: "A2", kind: "writing", prompt: "Beschreibe deine Wohnung.", promptAr: "صف شقتك.", rubric: "3 جمل (غرف + أثاث)", sampleAnswer: "Meine Wohnung hat drei Zimmer: ein Wohnzimmer, ein Schlafzimmer und ein Arbeitszimmer. Das Wohnzimmer ist groß und modern.", points: 10 },
 

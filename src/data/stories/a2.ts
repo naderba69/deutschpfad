@@ -3,7 +3,7 @@ import type { InteractiveStory } from "./types";
 /**
  * ═══════════════════════════════════════════════════════════
  *  قصص A2 — 8 قصص (أساسي)
- *  التركيز: الماضي التام (Perfekt) • الماضي البسيط (war, hatte)
+ *  التركيز: الماضي المركّب (Perfekt) • الماضي البسيط (war, hatte)
  *  · حروف الجر المتغيرة • الحياة اليومية والسفر
  * ═══════════════════════════════════════════════════════════
  */
@@ -194,8 +194,8 @@ const A2_4: InteractiveStory = {
   title: "Der verlorene Schlüssel",
   titleAr: "المفتاح الضائع",
   emoji: "🔑",
-  description: "آنا تفقد مفتاحها — البحث والاتجاهات والماضي التام.",
-  grammar: "الماضي التام (Perfekt) • أماكن المدينة • السؤال عن الطريق",
+  description: "آنا تفقد مفتاحها — البحث والاتجاهات والماضي المركّب.",
+  grammar: "الماضي المركّب (Perfekt) • أماكن المدينة • السؤال عن الطريق",
   segments: [
     {
       id: 1,
@@ -254,7 +254,7 @@ const A2_5: InteractiveStory = {
   title: "Der Urlaub in den Bergen",
   titleAr: "العطلة في الجبال",
   emoji: "🏔️",
-  description: "عائلة في عطلة جبلية — الماضي التام مع sein والطقس.",
+  description: "عائلة في عطلة جبلية — الماضي المركّب مع sein والطقس.",
   grammar: "Perfekt مع sein (sind gewandert) • الطقس • الهوايات",
   segments: [
     {
@@ -375,7 +375,7 @@ const A2_7: InteractiveStory = {
   titleAr: "رحلة الفصل",
   emoji: "🚌",
   description: "الفصل في رحلة إلى هامبورغ — الماضي والمقارنات.",
-  grammar: "الماضي التام • المقارنة (besser als) • معالم المدينة",
+  grammar: "الماضي المركّب • المقارنة (besser als) • معالم المدينة",
   segments: [
     {
       id: 1,

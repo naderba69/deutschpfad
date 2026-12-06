@@ -42,6 +42,7 @@ export async function scoreSkill(
 ): Promise<SkillResult> {
   let total = 0;
   let correct = 0;
+  let answered = 0;
   for (const q of questions) {
     if (q.skill !== skill) continue;
 
@@ -54,6 +55,7 @@ export async function scoreSkill(
       for (let i = 0; i < subs.length; i++) {
         total++;
         const ans = answers.get(`${q.id}:${i}`);
+        if (typeof ans === "number") answered++;
         if (typeof ans === "number" && ans === subs[i].correct) correct++;
       }
       continue;
@@ -61,6 +63,7 @@ export async function scoreSkill(
 
     total++;
     const ans = answers.get(q.id);
+    if (typeof ans === "number" || (typeof ans === "string" && ans.trim() !== "")) answered++;
     if (q.kind === "mcq") {
       if (isMcqCorrect(q, typeof ans === "number" ? ans : null)) correct++;
     } else if (q.kind === "writing") {
@@ -70,7 +73,7 @@ export async function scoreSkill(
     }
   }
   const pct = total === 0 ? 0 : Math.round((correct / total) * 100);
-  return { skill, total, correct: Math.round(correct), pct, level: levelFromPct(pct) };
+  return { skill, total, correct: Math.round(correct), pct, level: levelFromPct(pct), answered };
 }
 
 /** مستوى CEFR من نسبة مئوية (تدرج تكيفي) */

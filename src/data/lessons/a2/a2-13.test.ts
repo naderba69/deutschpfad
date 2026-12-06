@@ -122,7 +122,7 @@ const expectedTransformations: Record<string, { acceptedAnswers: string[]; sampl
 
 const expectedMatching: Record<string, { left: string; right: string }[]> = {
   e10: [
-    { left: "Ich bin nach Köln geflogen.", right: "الماضي التام مع sein" },
+    { left: "Ich bin nach Köln geflogen.", right: "الماضي المركّب مع sein" },
     { left: "Ich helfe meinem Nachbarn.", right: "حالة الجر Dativ" },
     { left: "Ich lerne, weil ich die Prüfung brauche.", right: "جملة ثانوية بـ weil" },
     { left: "Der Zug ist schneller als der Bus.", right: "المقارنة بـ als" },

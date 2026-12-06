@@ -57,10 +57,10 @@ export const theory: NonNullable<Lesson["theory"]> = [
     },
     {
       id: "t2",
-      titleAr: "الماضي التام المركب (Plusquamperfekt) — ما قبل الماضي",
+      titleAr: "الماضي التام (Plusquamperfekt) — ما قبل الماضي",
       titleDe: "Das Plusquamperfekt: hatte/war + Partizip II",
       explanationAr:
-        `الماضي التام المركب Plusquamperfekt يعبّر عن حدثٍ وقع قبل حدثٍ ماضٍ آخر، أي «الماضي في الماضي». وتركيبه طبقتان: فعلٌ مساعد في صورة Präteritum (hatte أو war) + Partizip II في نهاية الجملة: Bevor ich studierte, hatte ich gearbeitet. ويُختار المساعد كما في Perfekt: يأتي haben مع كثير من الأفعال، و sein مع أفعال معيّنة تدل على انتقال أو تغيّر حالة، وكذلك أفعال مثل bleiben. هذه قاعدة تمهيدية وليست قائمةً حاصرة؛ فاختيار المساعد يتبع الفعل واستعماله.
+        `الماضي التام Plusquamperfekt يعبّر عن حدثٍ وقع قبل حدثٍ ماضٍ آخر، أي «الماضي في الماضي». وتركيبه طبقتان: فعلٌ مساعد في صورة Präteritum (hatte أو war) + Partizip II في نهاية الجملة: Bevor ich studierte, hatte ich gearbeitet. ويُختار المساعد كما في Perfekt: يأتي haben مع كثير من الأفعال، و sein مع أفعال معيّنة تدل على انتقال أو تغيّر حالة، وكذلك أفعال مثل bleiben. هذه قاعدة تمهيدية وليست قائمةً حاصرة؛ فاختيار المساعد يتبع الفعل واستعماله.
 
 يُستعمل Plusquamperfekt لبيان حدث سابق لمرجعٍ ماضٍ، ولا يعني أن الحدث «قديم جداً». يمكن أن يوضّح الأسبقية: hatte gearbeitet (الأسبق) مقابل studierte (اللاحق). لكن أدوات مثل bevor و nachdem و als تساعد بنفسها على ترتيب الأحداث، لذلك لا تفرض وحدها Plusquamperfekt في كل جملة.
 

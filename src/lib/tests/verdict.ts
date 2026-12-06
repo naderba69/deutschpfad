@@ -35,10 +35,50 @@ export function failingModules(exam: TestLevel, skills: readonly {skill: string;
   return skills.filter((s) => s.pct < MODULE_PASS_PCT).map((s) => s.skill);
 }
 
-/** النجاح: منفرداً لكل وحدة في B1/B2، وعلى المتوسط في A1/A2 */
-export function examPassed(exam: TestLevel, skills: readonly {pct: number}[]): boolean {
+/**
+ * A2 الداخلي لا يقيس الشفهي، فحكمه تقدير داخلي على متوسط الأجزاء (تقريب للحاجز المكتوب 45/75)
+ * وليس نجاحاً رسمياً. يُعرض للمتعلم بهذه الصفة، ولا يُخترع له درجة شفهية.
+ */
+export function isInternalEstimate(exam: TestLevel): boolean {
+  return exam === "A2";
+}
+
+/**
+ * أجزاء A2 الداخلي. «القواعد والمفردات» جزء واحد في الإعدادات، ويضم مهارتي grammatik وwortschatz.
+ */
+export const A2_PARTS: Readonly<Record<string, readonly string[]>> = {
+  lesen: ["lesen"],
+  hören: ["hören"],
+  grammatik: ["grammatik", "wortschatz"],
+  schreiben: ["schreiben"],
+};
+
+export interface VerdictSkill {
+  skill?: string;
+  pct: number;
+  answered?: number;
+}
+
+/**
+ * هل أُنجز كل جزء من أجزاء A2 (أُجيب عن سؤال واحد على الأقل فيه)؟
+ * الجزء الذي لا يُعرف عدد إجاباته يُعدّ غير منجز: لا نفترض الإنجاز.
+ */
+export function a2PartsCompleted(skills: readonly VerdictSkill[]): boolean {
+  return Object.values(A2_PARTS).every((names) =>
+    skills.some((s) => s.skill !== undefined && names.includes(s.skill) && (s.answered ?? 0) > 0),
+  );
+}
+
+/**
+ * النجاح: منفرداً لكل وحدة في B1/B2، وعلى المتوسط في A1.
+ * A2: المتوسط نفسه، مع شرط إنجاز كل الأجزاء. المتوسط على المكتوب يقارب الحاجز المكتوب
+ * (45 من 75 = 60%)، أما الحاجز الشفهي (15 من 25) والمجموع (60 من 100) فلا يُقاسان هنا.
+ * لذلك يبقى الحكم «تقدير داخلي» وليس نجاحاً رسمياً.
+ */
+export function examPassed(exam: TestLevel, skills: readonly VerdictSkill[]): boolean {
   if (skills.length === 0) return false;
   if (isModularExam(exam)) return skills.every((s) => s.pct >= MODULE_PASS_PCT);
+  if (isInternalEstimate(exam) && !a2PartsCompleted(skills)) return false;
   const avg = skills.reduce((sum, s) => sum + s.pct, 0) / skills.length;
   return Math.round(avg) >= MODULE_PASS_PCT;
 }

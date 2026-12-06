@@ -19,7 +19,7 @@ export const lernziele: NonNullable<Lesson["lernziele"]> = [
     {
       id: "z2",
       de: "Ich kann das Plusquamperfekt bilden: hatte/war + Partizip II.",
-      ar: "أن أصوغ الماضي التام المركب (Plusquamperfekt) للحدث الذي وقع قبل حدث ماضٍ آخر.",
+      ar: "أن أصوغ الماضي التام (Plusquamperfekt) للحدث الذي وقع قبل حدث ماضٍ آخر.",
       evidence: {
         exerciseIds: ["e4", "e6", "m2"],
         taskIds: ["practice:b1-02:e4", "practice:b1-02:e6", "mini-test:b1-02:m2"],

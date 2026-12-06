@@ -201,7 +201,7 @@ export const UNITS: Unit[] = [
     titleDe: "Reisen und Urlaub",
     titleAr: "السفر والعطلات",
     descDe: "Urlaubserlebnisse im Perfekt erzählen.",
-    descAr: "حكاية تجارب السفر بصيغة الماضي التام (Perfekt) مع haben/sein.",
+    descAr: "حكاية تجارب السفر بصيغة الماضي المركّب (Perfekt) مع haben/sein.",
   },
   {
     id: "a2-02",

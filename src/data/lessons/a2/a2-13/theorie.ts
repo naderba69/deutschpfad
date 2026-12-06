@@ -10,7 +10,7 @@ export const theory: NonNullable<Lesson["theory"]> = [
       titleAr: "خريطة قواعد A2 — الاثنا عشر مفتاحاً في جدول واحد",
       titleDe: "Die A2-Grammatik auf einen Blick",
       explanationAr:
-        `كل ما دُرِّس في A2 يعود إلى اثني عشر مفتاحاً، ولكلّ مفتاح وحدةٌ علّمته: 1) الماضي التام Perfekt بـ haben/sein، 2) الأفعال الناقصة (sollen · möchten · können)، 3) حروف الجر المتغيّرة التسعة مع تمييز الموقع والوجهة، 4) الماضي البسيط المنتقى war/hatte، 5) الجملة الثانوية بـ dass، 6) es gibt + النصب وضمائر مختارة، 7) المقارنة والتفضيل، 8) أمثلة منتقاة على Dativ، 9) weil / wenn / ob، 10) الضمائر الملكية في Nominativ و Akkusativ و Dativ بحسب أمثلة الدرس، 11) الأفعال الانعكاسية (mich / mir)، 12) أدوات الربط (و obwohl توسعةً).
+        `كل ما دُرِّس في A2 يعود إلى اثني عشر مفتاحاً، ولكلّ مفتاح وحدةٌ علّمته: 1) الماضي المركّب Perfekt بـ haben/sein، 2) الأفعال الناقصة (sollen · möchten · können)، 3) حروف الجر المتغيّرة التسعة مع تمييز الموقع والوجهة، 4) الماضي البسيط المنتقى war/hatte، 5) الجملة الثانوية بـ dass، 6) es gibt + النصب وضمائر مختارة، 7) المقارنة والتفضيل، 8) أمثلة منتقاة على Dativ، 9) weil / wenn / ob، 10) الضمائر الملكية في Nominativ و Akkusativ و Dativ بحسب أمثلة الدرس، 11) الأفعال الانعكاسية (mich / mir)، 12) أدوات الربط (و obwohl توسعةً).
 
 والمفتاح لا يُعرف بأن تسمّيه، بل بأن تتعرّف إلى وظيفته وموضعه في المثال. في الجملة الخبرية الرئيسية يأتي الفعل المساعد في Perfekt في المرتبة الثانية والـPartizip في النهاية؛ وفي الجمل الثانوية التي نراجعها يأتي الفعل المصرف في آخرها. ومع حروف الجر المتغيّرة نميّز بين الموقع (wo؟، غالباً Dativ) والوجهة (wohin؟، غالباً Akkusativ)؛ فمجرد وجود حركة لا يكفي وحده للحكم. ومن أمثلتنا أن helfen يطلب Dativ للشخص: Ich helfe meinem Bruder؛ ولا نعمّم من هذا المثال على كل تركيب يتضمن Dativ.
 
@@ -23,7 +23,7 @@ export const theory: NonNullable<Lesson["theory"]> = [
         title: "المفاتيح الاثنا عشر لمستوى A2",
         columns: ["القاعدة", "المثال", "الوحدة"],
         rows: [
-          { label: "الماضي التام Perfekt", cells: ["Ich habe gearbeitet. Ich bin gefahren.", "a2-01"] },
+          { label: "الماضي المركّب Perfekt", cells: ["Ich habe gearbeitet. Ich bin gefahren.", "a2-01"] },
           { label: "الأفعال الناقصة", cells: ["Du sollst viel trinken. Ich möchte bestellen.", "a2-02 / a2-03"] },
           { label: "حروف الجر المتغيّرة", cells: ["Das Buch liegt auf dem Tisch.", "a2-04"] },
           { label: "الماضي البسيط war / hatte", cells: ["Gestern war ich krank. Ich hatte Fieber.", "a2-05"] },
@@ -50,7 +50,7 @@ export const theory: NonNullable<Lesson["theory"]> = [
       eselsbruecke:
         "للتدرّب على دمج التراكيب، لاحظ: «Gestern war ich krank, deshalb bin ich zu Hause geblieben, obwohl ich meinem Freund helfen wollte.» يجمع المثال Präteritum و Perfekt وروابط و Dativ؛ وهو نموذج لغوي لا حكم على ما ينبغي فعله عند المرض.",
       commonMistakes: [
-        { wrong: "Ich habe nach Berlin gefahren.", right: "Ich bin nach Berlin gefahren.", whyAr: "أفعال الحركة وتغيّر المكان تأخذ sein لا haben في الماضي التام." },
+        { wrong: "Ich habe nach Berlin gefahren.", right: "Ich bin nach Berlin gefahren.", whyAr: "أفعال الحركة وتغيّر المكان تأخذ sein لا haben في الماضي المركّب." },
         { wrong: "Ich helfe meinen Bruder.", right: "Ich helfe meinem Bruder.", whyAr: "في هذا التركيب يأخذ helfen الشخصَ في Dativ: meinem Bruder لا meinen Bruder." },
         { wrong: "Ich bleibe zu Hause, weil ich bin krank.", right: "Ich bleibe zu Hause, weil ich krank bin.", whyAr: "بعد weil تُدفع الصيغة المصرَّفة إلى آخر الجملة الثانوية، فيتقدّم الفاعل ich ويتأخّر الفعل krank bin إلى النهاية: weil ich krank bin لا weil ich bin krank." },
       ],

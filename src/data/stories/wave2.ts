@@ -144,8 +144,8 @@ const A2_15: InteractiveStory = {
   title: "Wochenende in Berlin",
   titleAr: "نهاية أسبوع في برلين",
   emoji: "🌆",
-  description: "زوجان يقضيان نهاية الأسبوع في برلين — الماضي التام والمعالم.",
-  grammar: "الماضي التام (Perfekt) • معالم المدينة",
+  description: "زوجان يقضيان نهاية الأسبوع في برلين — الماضي المركّب والمعالم.",
+  grammar: "الماضي المركّب (Perfekt) • معالم المدينة",
   segments: [
     { id: 1, de: "Am Wochenende sind Max und Eva nach Berlin gefahren.", ar: "في نهاية الأسبوع ذهب ماكس وإيفا إلى برلين." },
     {

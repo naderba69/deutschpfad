@@ -1,574 +1,574 @@
 file	line	de	ar	pons_status
-b2-extra.ts	13	forschen	يبحث	not PONS-reviewed
-b2-extra.ts	14	der Forscher	الباحث	not PONS-reviewed
-b2-extra.ts	15	die Studie durchführen	يجري دراسة	not PONS-reviewed
-b2-extra.ts	16	analysieren	يحلل	not PONS-reviewed
-b2-extra.ts	17	experimentieren	يجرب	not PONS-reviewed
-b2-extra.ts	18	die Probe	العينة	not PONS-reviewed
-b2-extra.ts	19	die Daten auswerten	يحلل البيانات	not PONS-reviewed
+b2-extra.ts	13	forschen	يبحث	PONS-reviewed (see batch doc)
+b2-extra.ts	14	der Forscher	الباحث	PONS-reviewed (see batch doc)
+b2-extra.ts	15	die Studie durchführen	يجري دراسة	PONS-reviewed (see batch doc)
+b2-extra.ts	16	analysieren	يحلل	PONS-reviewed (see batch doc)
+b2-extra.ts	17	experimentieren	يجرب	PONS-reviewed (see batch doc)
+b2-extra.ts	18	die Probe	العينة	PONS-reviewed (see batch doc)
+b2-extra.ts	19	die Daten auswerten	يحلل البيانات	PONS-reviewed (see batch doc)
 b2-extra.ts	20	die Statistik	الإحصاء/الإحصائية	PONS-reviewed (see batch doc)
-b2-extra.ts	21	der Durchschnitt	المتوسط	not PONS-reviewed
-b2-extra.ts	22	die Tendenz	الاتجاه	not PONS-reviewed
-b2-extra.ts	23	der Zusammenhang	الترابط	not PONS-reviewed
-b2-extra.ts	24	zusammenhängen mit	يرتبط بـ	not PONS-reviewed
-b2-extra.ts	25	die Ursache	السبب	not PONS-reviewed
-b2-extra.ts	26	die Wirkung	الأثر	not PONS-reviewed
-b2-extra.ts	27	wirken auf	يؤثر على	not PONS-reviewed
-b2-extra.ts	28	beeinflussen	يؤثر في/على	not PONS-reviewed
-b2-extra.ts	29	bedeutend	ذو أهمية	not PONS-reviewed
-b2-extra.ts	30	die Bedeutung	الأهمية/المعنى	not PONS-reviewed
-b2-extra.ts	31	entscheidend	حاسم	not PONS-reviewed
-b2-extra.ts	32	wesentlich	جوهري	not PONS-reviewed
-b2-extra.ts	33	erheblich	كبير/ملحوظ	not PONS-reviewed
-b2-extra.ts	34	gering	ضئيل	not PONS-reviewed
-b2-extra.ts	35	zunehmen / abnehmen	يزيد / ينقص	not PONS-reviewed
-b2-extra.ts	36	steigern	يرفع/يزيد	not PONS-reviewed
-b2-extra.ts	37	verringern	يقلل	not PONS-reviewed
-b2-extra.ts	38	erhöhen	يرفع	not PONS-reviewed
-b2-extra.ts	39	senken	يخفض	not PONS-reviewed
-b2-extra.ts	41	investieren	يستثمر	not PONS-reviewed
-b2-extra.ts	42	der Investor	المستثمر	not PONS-reviewed
-b2-extra.ts	43	den Gewinn steigern	يرفع الربح	not PONS-reviewed
-b2-extra.ts	44	die Börse	البورصة	not PONS-reviewed
-b2-extra.ts	45	der Rückgang	الانحدار	not PONS-reviewed
-b2-extra.ts	46	das Wachstum	النمو	not PONS-reviewed
-b2-extra.ts	47	wachsen	ينمو	not PONS-reviewed
-b2-extra.ts	48	der Export	التصدير	not PONS-reviewed
-b2-extra.ts	49	der Import	الاستيراد	not PONS-reviewed
-b2-extra.ts	50	die Bilanz	الميزانية العمومية	not PONS-reviewed
-b2-extra.ts	51	der Zins	الفائدة	not PONS-reviewed
-b2-extra.ts	52	die Währung	العملة	not PONS-reviewed
-b2-extra.ts	53	der Wechselkurs	سعر الصرف	not PONS-reviewed
-b2-extra.ts	54	der Handel	التجارة	not PONS-reviewed
-b2-extra.ts	55	handeln mit	يتاجر بـ	not PONS-reviewed
-b2-extra.ts	56	die Firma gründen	يؤسس شركة	not PONS-reviewed
-b2-extra.ts	57	das Unternehmen	الشركة/المؤسسة	not PONS-reviewed
-b2-extra.ts	58	der Wettbewerb	المنافسة	not PONS-reviewed
-b2-extra.ts	59	wettbewerbsfähig	قادر على المنافسة	not PONS-reviewed
-b2-extra.ts	60	der Marktanteil	الحصة السوقية	not PONS-reviewed
-b2-extra.ts	61	die Krise	الأزمة	not PONS-reviewed
-b2-extra.ts	62	die Rezession	الركود	not PONS-reviewed
-b2-extra.ts	63	der Aufschwung	الانتعاش	not PONS-reviewed
-b2-extra.ts	64	die Globalisierung	العولمة	not PONS-reviewed
-b2-extra.ts	65	die Fachkraft	الكفاءة المتخصصة	not PONS-reviewed
-b2-extra.ts	66	der Fachkräftemangel	نقص الكفاءات	not PONS-reviewed
-b2-extra.ts	68	gesetzlich	قانوني	not PONS-reviewed
-b2-extra.ts	69	rechtlich	من الناحية القانونية	not PONS-reviewed
-b2-extra.ts	70	verurteilen	يدين/يحكم على	not PONS-reviewed
-b2-extra.ts	71	das Verbrechen	الجريمة	not PONS-reviewed
-b2-extra.ts	72	der Täter	الجاني	not PONS-reviewed
-b2-extra.ts	73	das Opfer	الضحية	not PONS-reviewed
-b2-extra.ts	74	aussagen	يدلي بشهادة	not PONS-reviewed
-b2-extra.ts	75	die Aussage	الشهادة/الإفادة	not PONS-reviewed
-b2-extra.ts	76	die Beweise	الأدلة	not PONS-reviewed
-b2-extra.ts	77	unschuldig	بريء	not PONS-reviewed
-b2-extra.ts	78	schuldig	مذنب	not PONS-reviewed
-b2-extra.ts	79	den Vertrag abschließen	يبرم عقداً	not PONS-reviewed
-b2-extra.ts	80	verpflichten	يلتزم	not PONS-reviewed
-b2-extra.ts	81	die Verpflichtung	الالتزام	not PONS-reviewed
-b2-extra.ts	82	die Bedingung	الشرط	not PONS-reviewed
-b2-extra.ts	83	bedingt durch	بشرط/نتيجة	not PONS-reviewed
-b2-extra.ts	84	fristgerecht	في الموعد المحدد	not PONS-reviewed
-b2-extra.ts	85	die Erlaubnis	الإذن	not PONS-reviewed
-b2-extra.ts	86	erlauben	يسمح	not PONS-reviewed
-b2-extra.ts	87	verbieten	يمنع	not PONS-reviewed
-b2-extra.ts	88	das Verbot	المنع	not PONS-reviewed
-b2-extra.ts	89	die Vorschrift	اللائحة	not PONS-reviewed
-b2-extra.ts	90	vorschreiben	يفرض	not PONS-reviewed
-b2-extra.ts	92	die Politik	السياسة	not PONS-reviewed
-b2-extra.ts	93	der Politiker	السياسي	not PONS-reviewed
-b2-extra.ts	94	staatlich	حكومي/دولي	not PONS-reviewed
-b2-extra.ts	95	der Minister	الوزير	not PONS-reviewed
-b2-extra.ts	96	das Ministerium	الوزارة	not PONS-reviewed
-b2-extra.ts	97	das Parlament	البرلمان	not PONS-reviewed
-b2-extra.ts	98	der Abgeordnete	النائب	not PONS-reviewed
+b2-extra.ts	21	der Durchschnitt	المتوسط	PONS-reviewed (see batch doc)
+b2-extra.ts	22	die Tendenz	الاتجاه	PONS-reviewed (see batch doc)
+b2-extra.ts	23	der Zusammenhang	الترابط	PONS-reviewed (see batch doc)
+b2-extra.ts	24	zusammenhängen mit	يرتبط بـ	PONS-reviewed (see batch doc)
+b2-extra.ts	25	die Ursache	السبب	PONS-reviewed (see batch doc)
+b2-extra.ts	26	die Wirkung	الأثر	PONS-reviewed (see batch doc)
+b2-extra.ts	27	wirken auf	يؤثر على	PONS-reviewed (see batch doc)
+b2-extra.ts	28	beeinflussen	يؤثر في/على	PONS-reviewed (see batch doc)
+b2-extra.ts	29	bedeutend	ذو أهمية	PONS-reviewed (see batch doc)
+b2-extra.ts	30	die Bedeutung	الأهمية/المعنى	PONS-reviewed (see batch doc)
+b2-extra.ts	31	entscheidend	حاسم	PONS-reviewed (see batch doc)
+b2-extra.ts	32	wesentlich	جوهري	PONS-reviewed (see batch doc)
+b2-extra.ts	33	erheblich	كبير/ملحوظ	PONS-reviewed (see batch doc)
+b2-extra.ts	34	gering	ضئيل	PONS-reviewed (see batch doc)
+b2-extra.ts	35	zunehmen / abnehmen	يزيد / ينقص	PONS-reviewed (see batch doc)
+b2-extra.ts	36	steigern	يرفع/يزيد	PONS-reviewed (see batch doc)
+b2-extra.ts	37	verringern	يقلل	PONS-reviewed (see batch doc)
+b2-extra.ts	38	erhöhen	يرفع	PONS-reviewed (see batch doc)
+b2-extra.ts	39	senken	يخفض	PONS-reviewed (see batch doc)
+b2-extra.ts	41	investieren	يستثمر	PONS-reviewed (see batch doc)
+b2-extra.ts	42	der Investor	المستثمر	PONS-reviewed (see batch doc)
+b2-extra.ts	43	den Gewinn steigern	يرفع الربح	PONS-reviewed (see batch doc)
+b2-extra.ts	44	die Börse	البورصة	PONS-reviewed (see batch doc)
+b2-extra.ts	45	der Rückgang	الانحدار	PONS-reviewed (see batch doc)
+b2-extra.ts	46	das Wachstum	النمو	PONS-reviewed (see batch doc)
+b2-extra.ts	47	wachsen	ينمو	PONS-reviewed (see batch doc)
+b2-extra.ts	48	der Export	التصدير	PONS-reviewed (see batch doc)
+b2-extra.ts	49	der Import	الاستيراد	PONS-reviewed (see batch doc)
+b2-extra.ts	50	die Bilanz	الميزانية العمومية	PONS-reviewed (see batch doc)
+b2-extra.ts	51	der Zins	الفائدة	PONS-reviewed (see batch doc)
+b2-extra.ts	52	die Währung	العملة	PONS-reviewed (see batch doc)
+b2-extra.ts	53	der Wechselkurs	سعر الصرف	PONS-reviewed (see batch doc)
+b2-extra.ts	54	der Handel	التجارة	PONS-reviewed (see batch doc)
+b2-extra.ts	55	handeln mit	يتاجر بـ	PONS-reviewed (see batch doc)
+b2-extra.ts	56	die Firma gründen	يؤسس شركة	PONS-reviewed (see batch doc)
+b2-extra.ts	57	das Unternehmen	الشركة/المؤسسة	PONS-reviewed (see batch doc)
+b2-extra.ts	58	der Wettbewerb	المنافسة	PONS-reviewed (see batch doc)
+b2-extra.ts	59	wettbewerbsfähig	قادر على المنافسة	PONS-reviewed (see batch doc)
+b2-extra.ts	60	der Marktanteil	الحصة السوقية	PONS-reviewed (see batch doc)
+b2-extra.ts	61	die Krise	الأزمة	PONS-reviewed (see batch doc)
+b2-extra.ts	62	die Rezession	الركود	PONS-reviewed (see batch doc)
+b2-extra.ts	63	der Aufschwung	الانتعاش	PONS-reviewed (see batch doc)
+b2-extra.ts	64	die Globalisierung	العولمة	PONS-reviewed (see batch doc)
+b2-extra.ts	65	die Fachkraft	يد عاملة مختصة	PONS-reviewed (see batch doc)
+b2-extra.ts	66	der Fachkräftemangel	نقص الكفاءات	PONS-reviewed (see batch doc)
+b2-extra.ts	68	gesetzlich	قانوني	PONS-reviewed (see batch doc)
+b2-extra.ts	69	rechtlich	من الناحية القانونية	PONS-reviewed (see batch doc)
+b2-extra.ts	70	verurteilen	يدين/يحكم على	PONS-reviewed (see batch doc)
+b2-extra.ts	71	das Verbrechen	الجريمة	PONS-reviewed (see batch doc)
+b2-extra.ts	72	der Täter	الجاني	PONS-reviewed (see batch doc)
+b2-extra.ts	73	das Opfer	الضحية	PONS-reviewed (see batch doc)
+b2-extra.ts	74	aussagen	يدلي بشهادة	PONS-reviewed (see batch doc)
+b2-extra.ts	75	die Aussage	الشهادة/الإفادة	PONS-reviewed (see batch doc)
+b2-extra.ts	76	die Beweise	الأدلة	PONS-reviewed (see batch doc)
+b2-extra.ts	77	unschuldig	بريء	PONS-reviewed (see batch doc)
+b2-extra.ts	78	schuldig	مذنب	PONS-reviewed (see batch doc)
+b2-extra.ts	79	den Vertrag abschließen	يبرم عقداً	PONS-reviewed (see batch doc)
+b2-extra.ts	80	verpflichten	يلتزم	PONS-reviewed (see batch doc)
+b2-extra.ts	81	die Verpflichtung	الالتزام	PONS-reviewed (see batch doc)
+b2-extra.ts	82	die Bedingung	الشرط	PONS-reviewed (see batch doc)
+b2-extra.ts	83	bedingt durch	بسبب	PONS-reviewed (see batch doc)
+b2-extra.ts	84	fristgerecht	في الموعد المحدد	PONS-reviewed (see batch doc)
+b2-extra.ts	85	die Erlaubnis	الإذن	PONS-reviewed (see batch doc)
+b2-extra.ts	86	erlauben	يسمح	PONS-reviewed (see batch doc)
+b2-extra.ts	87	verbieten	يمنع	PONS-reviewed (see batch doc)
+b2-extra.ts	88	das Verbot	المنع	PONS-reviewed (see batch doc)
+b2-extra.ts	89	die Vorschrift	اللائحة	PONS-reviewed (see batch doc)
+b2-extra.ts	90	vorschreiben	يفرض	PONS-reviewed (see batch doc)
+b2-extra.ts	92	die Politik	السياسة	PONS-reviewed (see batch doc)
+b2-extra.ts	93	der Politiker	السياسي	PONS-reviewed (see batch doc)
+b2-extra.ts	94	staatlich	حكومي/دولي	PONS-reviewed (see batch doc)
+b2-extra.ts	95	der Minister	الوزير	PONS-reviewed (see batch doc)
+b2-extra.ts	96	das Ministerium	الوزارة	PONS-reviewed (see batch doc)
+b2-extra.ts	97	das Parlament	البرلمان	PONS-reviewed (see batch doc)
+b2-extra.ts	98	der Abgeordnete	النائب	PONS-reviewed (see batch doc)
 b2-extra.ts	99	wählen	ينتخب/يختار/يصوت	PONS-reviewed (see batch doc)
-b2-extra.ts	100	der Wähler	الناخب	not PONS-reviewed
-b2-extra.ts	101	die Stimme	الصوت	not PONS-reviewed
-b2-extra.ts	102	die Mehrheit	الأغلبية	not PONS-reviewed
-b2-extra.ts	103	die Minderheit	الأقلية	not PONS-reviewed
-b2-extra.ts	104	demokratisch	ديمقراطي	not PONS-reviewed
-b2-extra.ts	105	die Diktatur	الديكتاتورية	not PONS-reviewed
-b2-extra.ts	106	die Gleichberechtigung	المساواة في الحقوق	not PONS-reviewed
-b2-extra.ts	107	die Menschenrechte	حقوق الإنسان	not PONS-reviewed
-b2-extra.ts	108	die Pressefreiheit	حرية الصحافة	not PONS-reviewed
-b2-extra.ts	109	die Demonstration	المظاهرة	not PONS-reviewed
-b2-extra.ts	110	demonstrieren	يتظاهر	not PONS-reviewed
-b2-extra.ts	111	der Protest	الاحتجاج	not PONS-reviewed
-b2-extra.ts	112	protestieren	يحتج	not PONS-reviewed
-b2-extra.ts	113	der Bürger	المواطن	not PONS-reviewed
-b2-extra.ts	114	die Bürgerin	المواطنة	not PONS-reviewed
-b2-extra.ts	115	die Bürgerschaft	المواطنون	not PONS-reviewed
-b2-extra.ts	116	der Ausländer	الأجنبي	not PONS-reviewed
-b2-extra.ts	117	die Einwanderung	الهجرة (للداخل)	not PONS-reviewed
-b2-extra.ts	118	einwandern	يهاجر إلى	not PONS-reviewed
-b2-extra.ts	119	der Einwanderer	المهاجر	not PONS-reviewed
-b2-extra.ts	120	die Auswanderung	الهجرة (للخارج)	not PONS-reviewed
-b2-extra.ts	121	integrieren	يدمج	not PONS-reviewed
-b2-extra.ts	122	kulturell	ثقافي	not PONS-reviewed
-b2-extra.ts	123	die Identität	الهوية	not PONS-reviewed
-b2-extra.ts	124	tolerant	متسامح	not PONS-reviewed
-b2-extra.ts	125	die Diskriminierung	التمييز	not PONS-reviewed
-b2-extra.ts	126	diskriminieren	يميز ضد	not PONS-reviewed
-b2-extra.ts	127	die Armut	الفقر	not PONS-reviewed
-b2-extra.ts	128	arm	فقير	not PONS-reviewed
-b2-extra.ts	129	der Reichtum	الثروة	not PONS-reviewed
-b2-extra.ts	130	reich	غني	not PONS-reviewed
-b2-extra.ts	131	gerecht	عادل	not PONS-reviewed
-b2-extra.ts	132	ungerecht	ظالم	not PONS-reviewed
-b2-extra.ts	133	die Sicherheit	الأمان	not PONS-reviewed
-b2-extra.ts	134	sicher	آمن/متأكد	not PONS-reviewed
-b2-extra.ts	135	gefährlich	خطير	not PONS-reviewed
-b2-extra.ts	136	die Gefahr	الخطر	not PONS-reviewed
-b2-extra.ts	137	bedrohen	يهدد	not PONS-reviewed
-b2-extra.ts	138	schützen vor	يحمي من	not PONS-reviewed
-b2-extra.ts	140	sinnvoll	ذو معنى/مفيد	not PONS-reviewed
-b2-extra.ts	141	sinnlos	بلا معنى	not PONS-reviewed
-b2-extra.ts	142	wahr	حقيقي	not PONS-reviewed
-b2-extra.ts	143	die Wirklichkeit	الواقع	not PONS-reviewed
-b2-extra.ts	144	wirklich	حقاً	not PONS-reviewed
-b2-extra.ts	145	die Realität	الواقعية	not PONS-reviewed
-b2-extra.ts	146	realistisch	واقعي	not PONS-reviewed
-b2-extra.ts	147	die Vernunft	العقل	not PONS-reviewed
-b2-extra.ts	148	vernünftig	عقلاني	not PONS-reviewed
-b2-extra.ts	149	das Bewusstsein	الوعي	not PONS-reviewed
-b2-extra.ts	150	bewusst	واعٍ	not PONS-reviewed
-b2-extra.ts	151	unbewusst	لاواعٍ	not PONS-reviewed
-b2-extra.ts	152	sich verhalten	يتصرف	not PONS-reviewed
-b2-extra.ts	153	die Einstellung	الموقف/القناعة	not PONS-reviewed
-b2-extra.ts	154	die Haltung	الموقف	not PONS-reviewed
-b2-extra.ts	155	die Perspektive	المنظور	not PONS-reviewed
-b2-extra.ts	156	der Aspekt	الجانب	not PONS-reviewed
-b2-extra.ts	157	der Gesichtspunkt	وجهة النظر	not PONS-reviewed
-b2-extra.ts	158	betrachten	ينظر إلى	not PONS-reviewed
-b2-extra.ts	159	die Betrachtung	النظر/التأمل	not PONS-reviewed
-b2-extra.ts	160	beurteilen	يحكم على	not PONS-reviewed
-b2-extra.ts	161	bewerten	يقيّم	not PONS-reviewed
-b2-extra.ts	162	die Bewertung	التقييم	not PONS-reviewed
-b2-extra.ts	163	einschätzen	يقدّر	not PONS-reviewed
-b2-extra.ts	164	die Einschätzung	التقدير	not PONS-reviewed
-b2-extra.ts	165	folgern	يستنتج	not PONS-reviewed
-b2-extra.ts	166	die Schlussfolgerung	الاستنتاج	not PONS-reviewed
-b2-extra.ts	167	verallgemeinern	يعمم	not PONS-reviewed
-b2-extra.ts	168	differenzieren	يفرق/يميز	not PONS-reviewed
-b2-extra.ts	169	die Differenzierung	التفريق	not PONS-reviewed
-b2-extra.ts	170	objektiv	موضوعي	not PONS-reviewed
-b2-extra.ts	171	subjektiv	ذاتي	not PONS-reviewed
-b2-extra.ts	172	neutral	محايد	not PONS-reviewed
-b2-extra.ts	173	kritisch	نقدي	not PONS-reviewed
-b2-extra.ts	174	die Kritik	النقد	not PONS-reviewed
-b2-extra.ts	175	kritisieren	ينتقد	not PONS-reviewed
-b2-extra.ts	176	argumentieren	يجادل	not PONS-reviewed
-b2-extra.ts	177	überzeugend	مقنع	not PONS-reviewed
-b2-extra.ts	178	stichhaltig	رصين/قوي (حجة)	not PONS-reviewed
-b2-extra.ts	179	widersprüchlich	متناقض	not PONS-reviewed
-b2-extra.ts	180	der Widerspruch	التناقض	not PONS-reviewed
-b2-extra.ts	181	vermutlich	على الأرجح	not PONS-reviewed
-b2-extra.ts	182	die Vermutung	الظن	not PONS-reviewed
-b2-extra.ts	183	vermutten	يظن	not PONS-reviewed
-b2-extra.ts	184	annehmen	يفترض	not PONS-reviewed
-b2-extra.ts	185	die Annahme	الافتراض	not PONS-reviewed
-b2-extra.ts	186	voraussetzen	يفترض مسبقاً	not PONS-reviewed
-b2-extra.ts	187	die Voraussetzung	الشرط المسبق	not PONS-reviewed
-b2-extra.ts	188	abhängig von	معتمد على	not PONS-reviewed
-b2-extra.ts	189	die Abhängigkeit	التبعية	not PONS-reviewed
-b2-extra.ts	190	unabhängig	مستقل	not PONS-reviewed
-b2-extra.ts	192	kommunizieren	يتواصل	not PONS-reviewed
-b2-extra.ts	193	austauschen	يتبادل	not PONS-reviewed
+b2-extra.ts	100	der Wähler	الناخب	PONS-reviewed (see batch doc)
+b2-extra.ts	101	die Stimme	الصوت	PONS-reviewed (see batch doc)
+b2-extra.ts	102	die Mehrheit	الأغلبية	PONS-reviewed (see batch doc)
+b2-extra.ts	103	die Minderheit	الأقلية	PONS-reviewed (see batch doc)
+b2-extra.ts	104	demokratisch	ديمقراطي	PONS-reviewed (see batch doc)
+b2-extra.ts	105	die Diktatur	الديكتاتورية	PONS-reviewed (see batch doc)
+b2-extra.ts	106	die Gleichberechtigung	المساواة في الحقوق	PONS-reviewed (see batch doc)
+b2-extra.ts	107	die Menschenrechte	حقوق الإنسان	PONS-reviewed (see batch doc)
+b2-extra.ts	108	die Pressefreiheit	حرية الصحافة	PONS-reviewed (see batch doc)
+b2-extra.ts	109	die Demonstration	المظاهرة	PONS-reviewed (see batch doc)
+b2-extra.ts	110	demonstrieren	يتظاهر	PONS-reviewed (see batch doc)
+b2-extra.ts	111	der Protest	الاحتجاج	PONS-reviewed (see batch doc)
+b2-extra.ts	112	protestieren	يحتج	PONS-reviewed (see batch doc)
+b2-extra.ts	113	der Bürger	المواطن	PONS-reviewed (see batch doc)
+b2-extra.ts	114	die Bürgerin	المواطنة	PONS-reviewed (see batch doc)
+b2-extra.ts	115	die Bürgerschaft	المواطنون	PONS-reviewed (see batch doc)
+b2-extra.ts	116	der Ausländer	الأجنبي	PONS-reviewed (see batch doc)
+b2-extra.ts	117	die Einwanderung	الهجرة (للداخل)	PONS-reviewed (see batch doc)
+b2-extra.ts	118	einwandern	يهاجر إلى	PONS-reviewed (see batch doc)
+b2-extra.ts	119	der Einwanderer	المهاجر	PONS-reviewed (see batch doc)
+b2-extra.ts	120	die Auswanderung	الهجرة (للخارج)	PONS-reviewed (see batch doc)
+b2-extra.ts	121	integrieren	يدمج	PONS-reviewed (see batch doc)
+b2-extra.ts	122	kulturell	ثقافي	PONS-reviewed (see batch doc)
+b2-extra.ts	123	die Identität	الهوية	PONS-reviewed (see batch doc)
+b2-extra.ts	124	tolerant	متسامح	PONS-reviewed (see batch doc)
+b2-extra.ts	125	die Diskriminierung	التمييز	PONS-reviewed (see batch doc)
+b2-extra.ts	126	diskriminieren	يميز ضد	PONS-reviewed (see batch doc)
+b2-extra.ts	127	die Armut	الفقر	PONS-reviewed (see batch doc)
+b2-extra.ts	128	arm	فقير	PONS-reviewed (see batch doc)
+b2-extra.ts	129	der Reichtum	الثروة	PONS-reviewed (see batch doc)
+b2-extra.ts	130	reich	غني	PONS-reviewed (see batch doc)
+b2-extra.ts	131	gerecht	عادل	PONS-reviewed (see batch doc)
+b2-extra.ts	132	ungerecht	ظالم	PONS-reviewed (see batch doc)
+b2-extra.ts	133	die Sicherheit	الأمان	PONS-reviewed (see batch doc)
+b2-extra.ts	134	sicher	آمن/متأكد	PONS-reviewed (see batch doc)
+b2-extra.ts	135	gefährlich	خطير	PONS-reviewed (see batch doc)
+b2-extra.ts	136	die Gefahr	الخطر	PONS-reviewed (see batch doc)
+b2-extra.ts	137	bedrohen	يهدد	PONS-reviewed (see batch doc)
+b2-extra.ts	138	schützen vor	يحمي من	PONS-reviewed (see batch doc)
+b2-extra.ts	140	sinnvoll	ذو معنى/مفيد	PONS-reviewed (see batch doc)
+b2-extra.ts	141	sinnlos	بلا معنى	PONS-reviewed (see batch doc)
+b2-extra.ts	142	wahr	حقيقي	PONS-reviewed (see batch doc)
+b2-extra.ts	143	die Wirklichkeit	الواقع	PONS-reviewed (see batch doc)
+b2-extra.ts	144	wirklich	حقاً	PONS-reviewed (see batch doc)
+b2-extra.ts	145	die Realität	الواقع	PONS-reviewed (see batch doc)
+b2-extra.ts	146	realistisch	واقعي	PONS-reviewed (see batch doc)
+b2-extra.ts	147	die Vernunft	العقل	PONS-reviewed (see batch doc)
+b2-extra.ts	148	vernünftig	عقلاني	PONS-reviewed (see batch doc)
+b2-extra.ts	149	das Bewusstsein	الوعي	PONS-reviewed (see batch doc)
+b2-extra.ts	150	bewusst	واعٍ	PONS-reviewed (see batch doc)
+b2-extra.ts	151	unbewusst	لاواعٍ	PONS-reviewed (see batch doc)
+b2-extra.ts	152	sich verhalten	يتصرف	PONS-reviewed (see batch doc)
+b2-extra.ts	153	die Einstellung	الموقف/القناعة	PONS-reviewed (see batch doc)
+b2-extra.ts	154	die Haltung	الموقف	PONS-reviewed (see batch doc)
+b2-extra.ts	155	die Perspektive	المنظور	PONS-reviewed (see batch doc)
+b2-extra.ts	156	der Aspekt	الجانب	PONS-reviewed (see batch doc)
+b2-extra.ts	157	der Gesichtspunkt	وجهة النظر	PONS-reviewed (see batch doc)
+b2-extra.ts	158	betrachten	ينظر إلى	PONS-reviewed (see batch doc)
+b2-extra.ts	159	die Betrachtung	النظر/التأمل	PONS-reviewed (see batch doc)
+b2-extra.ts	160	beurteilen	يحكم على	PONS-reviewed (see batch doc)
+b2-extra.ts	161	bewerten	يقيّم	PONS-reviewed (see batch doc)
+b2-extra.ts	162	die Bewertung	التقييم	PONS-reviewed (see batch doc)
+b2-extra.ts	163	einschätzen	يقدّر	PONS-reviewed (see batch doc)
+b2-extra.ts	164	die Einschätzung	التقدير	PONS-reviewed (see batch doc)
+b2-extra.ts	165	folgern	يستنتج	PONS-reviewed (see batch doc)
+b2-extra.ts	166	die Schlussfolgerung	الاستنتاج	PONS-reviewed (see batch doc)
+b2-extra.ts	167	verallgemeinern	يعمم	PONS-reviewed (see batch doc)
+b2-extra.ts	168	differenzieren	يفرق/يميز	PONS-reviewed (see batch doc)
+b2-extra.ts	169	die Differenzierung	التفريق	PONS-reviewed (see batch doc)
+b2-extra.ts	170	objektiv	موضوعي	PONS-reviewed (see batch doc)
+b2-extra.ts	171	subjektiv	ذاتي	PONS-reviewed (see batch doc)
+b2-extra.ts	172	neutral	محايد	PONS-reviewed (see batch doc)
+b2-extra.ts	173	kritisch	نقدي	PONS-reviewed (see batch doc)
+b2-extra.ts	174	die Kritik	النقد	PONS-reviewed (see batch doc)
+b2-extra.ts	175	kritisieren	ينتقد	PONS-reviewed (see batch doc)
+b2-extra.ts	176	argumentieren	يجادل	PONS-reviewed (see batch doc)
+b2-extra.ts	177	überzeugend	مقنع	PONS-reviewed (see batch doc)
+b2-extra.ts	178	stichhaltig	رصين/قوي (حجة)	PONS-reviewed (see batch doc)
+b2-extra.ts	179	widersprüchlich	متناقض	PONS-reviewed (see batch doc)
+b2-extra.ts	180	der Widerspruch	التناقض	PONS-reviewed (see batch doc)
+b2-extra.ts	181	vermutlich	على الأرجح	PONS-reviewed (see batch doc)
+b2-extra.ts	182	die Vermutung	الظن	PONS-reviewed (see batch doc)
+b2-extra.ts	183	vermutten	يظن	PONS-reviewed (see batch doc)
+b2-extra.ts	184	annehmen	يفترض	PONS-reviewed (see batch doc)
+b2-extra.ts	185	die Annahme	الافتراض	PONS-reviewed (see batch doc)
+b2-extra.ts	186	voraussetzen	يفترض مسبقاً	PONS-reviewed (see batch doc)
+b2-extra.ts	187	die Voraussetzung	الشرط المسبق	PONS-reviewed (see batch doc)
+b2-extra.ts	188	abhängig von	معتمد على	PONS-reviewed (see batch doc)
+b2-extra.ts	189	die Abhängigkeit	التبعية	PONS-reviewed (see batch doc)
+b2-extra.ts	190	unabhängig	مستقل	PONS-reviewed (see batch doc)
+b2-extra.ts	192	kommunizieren	يتواصل	PONS-reviewed (see batch doc)
+b2-extra.ts	193	austauschen	يتبادل	PONS-reviewed (see batch doc)
 b2-extra.ts	194	das Gespräch	الحوار/المحادثة	PONS-reviewed (see batch doc)
-b2-extra.ts	195	das Gespräch führen	يجري حواراً	not PONS-reviewed
+b2-extra.ts	195	das Gespräch führen	يجري حواراً	PONS-reviewed (see batch doc)
 b2-extra.ts	196	die Unterhaltung	الحديث/التسلية/الترفيه	PONS-reviewed (see batch doc)
-b2-extra.ts	197	sich unterhalten	يتحدث/يتسلى	not PONS-reviewed
-b2-extra.ts	198	die Diskussion führen	يدير نقاشاً	not PONS-reviewed
-b2-extra.ts	199	die Debatte	المناظرة	not PONS-reviewed
-b2-extra.ts	200	die Verhandlung	المفاوضات	not PONS-reviewed
-b2-extra.ts	201	die Anrede	صيغة الخطاب	not PONS-reviewed
-b2-extra.ts	202	das Thema ansprechen	يطرح موضوعاً	not PONS-reviewed
-b2-extra.ts	203	zum Ausdruck bringen	يعبّر عن	not PONS-reviewed
-b2-extra.ts	204	der Ausdruck	التعبير	not PONS-reviewed
-b2-extra.ts	205	ausdrücken	يعبّر	not PONS-reviewed
-b2-extra.ts	206	erwähnen	يذكر	not PONS-reviewed
-b2-extra.ts	207	betonen	يؤكد	not PONS-reviewed
-b2-extra.ts	208	die Betonung	التوكيد	not PONS-reviewed
-b2-extra.ts	209	hervorheben	يبرز	not PONS-reviewed
-b2-extra.ts	210	andeuten	يوحي/يشير ضمنياً	not PONS-reviewed
-b2-extra.ts	211	zusammenfassen	يلخص	not PONS-reviewed
-b2-extra.ts	212	die Zusammenfassung	الملخص	not PONS-reviewed
-b2-extra.ts	213	wiedergeben	يعيد سرد	not PONS-reviewed
-b2-extra.ts	214	berichten über	يخبر عن	not PONS-reviewed
-b2-extra.ts	215	der Bericht	التقرير	not PONS-reviewed
-b2-extra.ts	216	die Meinung vertreten	يتبنى رأياً	not PONS-reviewed
-b2-extra.ts	217	die Behauptung	الزعم	not PONS-reviewed
-b2-extra.ts	218	bestätigen	يؤكد	not PONS-reviewed
-b2-extra.ts	219	die Bestätigung	التأكيد	not PONS-reviewed
-b2-extra.ts	220	verneinen	ينفي	not PONS-reviewed
-b2-extra.ts	221	bejahen	يجيب بنعم	not PONS-reviewed
-b2-extra.ts	222	die Zustimmung	الموافقة	not PONS-reviewed
-b2-extra.ts	223	der Einwand	الاعتراض	not PONS-reviewed
-b2-extra.ts	224	einwenden	يعترض	not PONS-reviewed
-b2-extra.ts	225	die Ausrede	العذر/الذرائع	not PONS-reviewed
-b2-extra.ts	226	begründen	يعلل	not PONS-reviewed
-b2-extra.ts	227	die Begründung	التعليل	not PONS-reviewed
-b2-extra.ts	229	der Dichter	الشاعر	not PONS-reviewed
-b2-extra.ts	230	die Handlung	الحبكة	not PONS-reviewed
-b2-extra.ts	231	die Figur	الشخصية	not PONS-reviewed
-b2-extra.ts	232	die Hauptfigur	الشخصية الرئيسية	not PONS-reviewed
-b2-extra.ts	233	der Schauplatz	المكان/الموقع	not PONS-reviewed
-b2-extra.ts	234	das Kapitel	الفصل	not PONS-reviewed
-b2-extra.ts	235	der Abschnitt	المقطع	not PONS-reviewed
-b2-extra.ts	236	das Zitat	الاقتباس	not PONS-reviewed
-b2-extra.ts	237	zitieren	يقتبس	not PONS-reviewed
-b2-extra.ts	238	die Übersetzung	الترجمة	not PONS-reviewed
-b2-extra.ts	239	übersetzen	يترجم	not PONS-reviewed
-b2-extra.ts	240	der Übersetzer	المترجم	not PONS-reviewed
-b2-extra.ts	241	die Skulptur	التمثال	not PONS-reviewed
-b2-extra.ts	242	die Galerie	المعرض الفني	not PONS-reviewed
-b2-extra.ts	243	die Bühne	الخشبة	not PONS-reviewed
-b2-extra.ts	244	der Zuschauer	المتفرج	not PONS-reviewed
-b2-extra.ts	245	der Darsteller	الممثل	not PONS-reviewed
-b2-extra.ts	246	die Rolle spielen	يلعب دوراً	not PONS-reviewed
+b2-extra.ts	197	sich unterhalten	يتحدث/يتسلى	PONS-reviewed (see batch doc)
+b2-extra.ts	198	die Diskussion führen	يدير نقاشاً	PONS-reviewed (see batch doc)
+b2-extra.ts	199	die Debatte	المناظرة	PONS-reviewed (see batch doc)
+b2-extra.ts	200	die Verhandlung	المفاوضات	PONS-reviewed (see batch doc)
+b2-extra.ts	201	die Anrede	صيغة الخطاب	PONS-reviewed (see batch doc)
+b2-extra.ts	202	das Thema ansprechen	يطرح موضوعاً	PONS-reviewed (see batch doc)
+b2-extra.ts	203	zum Ausdruck bringen	يعبّر عن	PONS-reviewed (see batch doc)
+b2-extra.ts	204	der Ausdruck	التعبير	PONS-reviewed (see batch doc)
+b2-extra.ts	205	ausdrücken	يعبّر	PONS-reviewed (see batch doc)
+b2-extra.ts	206	erwähnen	يذكر	PONS-reviewed (see batch doc)
+b2-extra.ts	207	betonen	يؤكد	PONS-reviewed (see batch doc)
+b2-extra.ts	208	die Betonung	التوكيد	PONS-reviewed (see batch doc)
+b2-extra.ts	209	hervorheben	يبرز	PONS-reviewed (see batch doc)
+b2-extra.ts	210	andeuten	يوحي/يشير ضمنياً	PONS-reviewed (see batch doc)
+b2-extra.ts	211	zusammenfassen	يلخص	PONS-reviewed (see batch doc)
+b2-extra.ts	212	die Zusammenfassung	الملخص	PONS-reviewed (see batch doc)
+b2-extra.ts	213	wiedergeben	يعيد سرد	PONS-reviewed (see batch doc)
+b2-extra.ts	214	berichten über	يخبر عن	PONS-reviewed (see batch doc)
+b2-extra.ts	215	der Bericht	التقرير	PONS-reviewed (see batch doc)
+b2-extra.ts	216	die Meinung vertreten	يتبنى رأياً	PONS-reviewed (see batch doc)
+b2-extra.ts	217	die Behauptung	الزعم	PONS-reviewed (see batch doc)
+b2-extra.ts	218	bestätigen	يؤكد	PONS-reviewed (see batch doc)
+b2-extra.ts	219	die Bestätigung	التأكيد	PONS-reviewed (see batch doc)
+b2-extra.ts	220	verneinen	ينفي	PONS-reviewed (see batch doc)
+b2-extra.ts	221	bejahen	يجيب بنعم	PONS-reviewed (see batch doc)
+b2-extra.ts	222	die Zustimmung	الموافقة	PONS-reviewed (see batch doc)
+b2-extra.ts	223	der Einwand	الاعتراض	PONS-reviewed (see batch doc)
+b2-extra.ts	224	einwenden	يعترض	PONS-reviewed (see batch doc)
+b2-extra.ts	225	die Ausrede	العذر/الذرائع	PONS-reviewed (see batch doc)
+b2-extra.ts	226	begründen	يعلل	PONS-reviewed (see batch doc)
+b2-extra.ts	227	die Begründung	التعليل	PONS-reviewed (see batch doc)
+b2-extra.ts	229	der Dichter	الشاعر	PONS-reviewed (see batch doc)
+b2-extra.ts	230	die Handlung	الحبكة	PONS-reviewed (see batch doc)
+b2-extra.ts	231	die Figur	الشخصية	PONS-reviewed (see batch doc)
+b2-extra.ts	232	die Hauptfigur	الشخصية الرئيسية	PONS-reviewed (see batch doc)
+b2-extra.ts	233	der Schauplatz	المكان/الموقع	PONS-reviewed (see batch doc)
+b2-extra.ts	234	das Kapitel	الفصل	PONS-reviewed (see batch doc)
+b2-extra.ts	235	der Abschnitt	المقطع	PONS-reviewed (see batch doc)
+b2-extra.ts	236	das Zitat	الاقتباس	PONS-reviewed (see batch doc)
+b2-extra.ts	237	zitieren	يقتبس	PONS-reviewed (see batch doc)
+b2-extra.ts	238	die Übersetzung	الترجمة	PONS-reviewed (see batch doc)
+b2-extra.ts	239	übersetzen	يترجم	PONS-reviewed (see batch doc)
+b2-extra.ts	240	der Übersetzer	المترجم	PONS-reviewed (see batch doc)
+b2-extra.ts	241	die Skulptur	التمثال	PONS-reviewed (see batch doc)
+b2-extra.ts	242	die Galerie	المعرض الفني	PONS-reviewed (see batch doc)
+b2-extra.ts	243	die Bühne	الخشبة	PONS-reviewed (see batch doc)
+b2-extra.ts	244	der Zuschauer	المتفرج	PONS-reviewed (see batch doc)
+b2-extra.ts	245	der Darsteller	الممثل	PONS-reviewed (see batch doc)
+b2-extra.ts	246	die Rolle spielen	يلعب دوراً	PONS-reviewed (see batch doc)
 b2-extra.ts	247	die Aufführung	العرض/العرض المسرحي	PONS-reviewed (see batch doc)
-b2-extra.ts	248	aufführen	يقدم عرضاً	not PONS-reviewed
-b2-extra.ts	249	erfolgreich	ناجح	not PONS-reviewed
-b2-extra.ts	250	der Misserfolg	الفشل	not PONS-reviewed
-b2-extra.ts	251	scheitern	يفشل	not PONS-reviewed
-b2-extra.ts	252	das Scheitern	الفشل	not PONS-reviewed
-b2-extra.ts	253	die Leistung	الإنجاز/الأداء	not PONS-reviewed
-b2-extra.ts	254	leisten	يؤدي/ينجز	not PONS-reviewed
-b2-extra.ts	255	begabt	موهوب	not PONS-reviewed
-b2-extra.ts	256	das Talent	الموهبة	not PONS-reviewed
-b2-extra.ts	258	die Akademie	الأكاديمية	not PONS-reviewed
-b2-extra.ts	259	akademisch	أكاديمي	not PONS-reviewed
-b2-extra.ts	260	der Text	النص	not PONS-reviewed
-b2-extra.ts	261	der Aufsatz	المقال	not PONS-reviewed
-b2-extra.ts	262	der Essay	المقالة	not PONS-reviewed
-b2-extra.ts	263	die These aufstellen	يطرح أطروحة	not PONS-reviewed
-b2-extra.ts	264	die Antithese	الأطروحة المضادة	not PONS-reviewed
-b2-extra.ts	265	die Synthese	التركيب	not PONS-reviewed
-b2-extra.ts	266	die Einleitung	المقدمة	not PONS-reviewed
-b2-extra.ts	267	der Hauptteil	الجسد/الجزء الرئيسي	not PONS-reviewed
-b2-extra.ts	268	der Schluss	الخاتمة	not PONS-reviewed
-b2-extra.ts	269	das Fazit	الخلاصة	not PONS-reviewed
-b2-extra.ts	270	die Quelle angeben	يذكر المصدر	not PONS-reviewed
-b2-extra.ts	271	das Literaturverzeichnis	قائمة المراجع	not PONS-reviewed
-b2-extra.ts	272	der Verweis	الإحالة	not PONS-reviewed
-b2-extra.ts	273	verweisen auf	يحيل إلى	not PONS-reviewed
-b2-extra.ts	274	der Nachweis	الإثبات	not PONS-reviewed
-b2-extra.ts	275	nachweisen	يثبت	not PONS-reviewed
-b2-extra.ts	276	die Folie	الشريحة	not PONS-reviewed
-b2-extra.ts	277	die Präsentation	العرض التقديمي	not PONS-reviewed
-b2-extra.ts	278	präsentieren	يقدم	not PONS-reviewed
-b2-extra.ts	279	der Vortrag	المحاضرة/العرض	not PONS-reviewed
-b2-extra.ts	280	vortragen	يلقي	not PONS-reviewed
-b2-extra.ts	281	das Thema behandeln	يتناول موضوعاً	not PONS-reviewed
-b2-extra.ts	282	eingehen auf	يتطرق إلى	not PONS-reviewed
-b2-extra.ts	283	ausgehen von	ينطلق من	not PONS-reviewed
-b2-extra.ts	284	hinweisen auf	يشير إلى	not PONS-reviewed
-b2-extra.ts	285	der Hinweis	الإشارة/التنبيه	not PONS-reviewed
-b2-extra.ts	286	belegen mit	يدعم بـ	not PONS-reviewed
-b2-extra.ts	287	veranschaulichen	يوضح	not PONS-reviewed
-b2-extra.ts	288	das Beispiel nennen	يذكر مثالاً	not PONS-reviewed
-b2-extra.ts	289	der Vergleich	المقارنة	not PONS-reviewed
-b2-extra.ts	290	vergleichen mit	يقارن بـ	not PONS-reviewed
-b2-extra.ts	291	im Gegensatz zu	على النقيض من	not PONS-reviewed
-b2-extra.ts	292	im Vergleich zu	مقارنة بـ	not PONS-reviewed
-b2-extra.ts	293	hinsichtlich	بخصوص	not PONS-reviewed
-b2-extra.ts	294	bezüglich	بشأن	not PONS-reviewed
-b2-extra.ts	295	angesichts	نظراً لـ	not PONS-reviewed
-b2-extra.ts	296	trotz	رغم	not PONS-reviewed
-b2-extra.ts	297	wegen	بسبب	not PONS-reviewed
-b2-extra.ts	298	aufgrund	بسبب	not PONS-reviewed
-b2-extra.ts	299	anhand	باستخدام/عبر	not PONS-reviewed
-b2-extra.ts	300	mithilfe	بمساعدة	not PONS-reviewed
-b2-extra.ts	301	in Bezug auf	فيما يتعلق بـ	not PONS-reviewed
-b2-extra.ts	302	im Rahmen	في إطار	not PONS-reviewed
-b2-extra.ts	303	im Hinblick auf	في ضوء	not PONS-reviewed
-b2-extra.ts	305	meines Erachtens	في تقديري	not PONS-reviewed
-b2-extra.ts	306	aus meiner Sicht	من وجهة نظري	not PONS-reviewed
-b2-extra.ts	307	ich bin der Meinung, dass	أنا برأي أن	not PONS-reviewed
-b2-extra.ts	308	ich vertrete die Auffassung	أتبنى الرأي	not PONS-reviewed
-b2-extra.ts	309	es lässt sich nicht leugnen	لا يمكن إنكار	not PONS-reviewed
-b2-extra.ts	310	man sollte bedenken	يجب مراعاة	not PONS-reviewed
-b2-extra.ts	311	es kommt darauf an	يعتمد على	not PONS-reviewed
-b2-extra.ts	312	unter Umständen	في بعض الحالات	not PONS-reviewed
-b2-extra.ts	313	einerseits ... andererseits	من ناحية... من ناحية أخرى	not PONS-reviewed
-b2-extra.ts	314	zum einen ... zum anderen	أولاً... ثانياً	not PONS-reviewed
-b2-extra.ts	315	nicht nur ... sondern auch	ليس فقط... بل	not PONS-reviewed
-b2-extra.ts	316	in diesem Zusammenhang	في هذا السياق	not PONS-reviewed
-b2-extra.ts	317	in diesem Sinne	بهذا المعنى	not PONS-reviewed
-b2-extra.ts	318	kurz gesagt	باختصار	not PONS-reviewed
-b2-extra.ts	319	mit anderen Worten	بعبارة أخرى	not PONS-reviewed
-b2-extra.ts	320	abgesehen von	بغض النظر عن	not PONS-reviewed
-b2-extra.ts	321	abgesehen davon, dass	علاوة على أن	not PONS-reviewed
-b2-extra.ts	322	vor allem	خصوصاً	not PONS-reviewed
-b2-extra.ts	323	insbesondere	بشكل خاص	not PONS-reviewed
-b2-extra.ts	324	zumindest	على الأقل	not PONS-reviewed
-b2-extra.ts	325	höchstens	على الأكثر	not PONS-reviewed
-b2-extra.ts	326	mindestens	على الأقل	not PONS-reviewed
-b2-extra.ts	327	etwa	حوالي	not PONS-reviewed
-b2-extra.ts	328	rund	حوالي	not PONS-reviewed
-b2-extra.ts	329	circa	تقريباً	not PONS-reviewed
-b2-extra.ts	330	durchaus	بالتأكيد/إلى حد	not PONS-reviewed
-b2-extra.ts	331	keineswegs	إطلاقاً/بأي حال	not PONS-reviewed
-b2-extra.ts	332	jedenfalls	على أي حال	not PONS-reviewed
-b2-extra.ts	333	sowieso	على كل حال	not PONS-reviewed
-b2-extra.ts	334	ohnehin	في كل الأحوال	not PONS-reviewed
-b2-extra.ts	335	immerhin	على الأقل/ومع ذلك	not PONS-reviewed
-b2-extra.ts	336	schließlich	في النهاية	not PONS-reviewed
-b2-extra.ts	337	letztendlich	في نهاية المطاف	not PONS-reviewed
-b2-extra.ts	338	eventuell	ربما/احتمالاً	not PONS-reviewed
-b2-extra.ts	339	gegebenenfalls	حسب الحاجة	not PONS-reviewed
-b2-extra.ts	340	notfalls	عند الضرورة	not PONS-reviewed
-b2-extra.ts	341	grundsätzlich	من حيث المبدأ	not PONS-reviewed
-b2-extra.ts	342	prinzipiell	من حيث المبدأ	not PONS-reviewed
-b2-extra.ts	343	völlig	تماماً	not PONS-reviewed
-b2-extra.ts	344	vollständig	بشكل كامل	not PONS-reviewed
-b2-extra.ts	345	teilweise	جزئياً	not PONS-reviewed
-b2-extra.ts	346	überwiegend	في الغالب	not PONS-reviewed
-b2-extra.ts	347	hauptsächlich	أساساً	not PONS-reviewed
-b2-extra.ts	348	ausschließlich	حصرياً	not PONS-reviewed
-b2-extra.ts	349	zunächst einmal	أولاً وقبل كل شيء	not PONS-reviewed
-b2-extra.ts	350	im Folgenden	فيما يلي	not PONS-reviewed
-b2-extra.ts	351	wie bereits erwähnt	كما ذكرنا سابقاً	not PONS-reviewed
-b2-extra.ts	352	wie oben genannt	كما ورد أعلاه	not PONS-reviewed
-b2-extra.ts	353	demnach	وبالتالي	not PONS-reviewed
-b2-extra.ts	354	somit	وهكذا	not PONS-reviewed
-b2-extra.ts	355	folglich	لذلك	not PONS-reviewed
-b2-extra.ts	356	infolgedessen	نتيجة لذلك	not PONS-reviewed
-b2-extra.ts	357	dementsprechend	بالمقابل	not PONS-reviewed
-b2-extra.ts	358	gleichzeitig	في الوقت نفسه	not PONS-reviewed
-b2-extra.ts	359	inzwischen	في هذه الأثناء	not PONS-reviewed
-b2-extra.ts	360	mittlerweile	حالياً/في هذه الأثناء	not PONS-reviewed
-b2-extra.ts	361	seitdem	منذ ذلك الحين	not PONS-reviewed
-b2-extra.ts	362	bisher	حتى الآن	not PONS-reviewed
-b2-extra.ts	363	bislang	حتى الآن	not PONS-reviewed
-b2-extra.ts	364	künftig	في المستقبل	not PONS-reviewed
-b2-extra.ts	365	zukünftig	مستقبلاً	not PONS-reviewed
-b2-extra.ts	366	voraussichtlich	من المتوقع	not PONS-reviewed
-b2-extra.ts	367	bevorstehen	يوشك أن يحدث	not PONS-reviewed
-b2-extra.ts	368	ausführlich	بالتفصيل	not PONS-reviewed
-b2-extra.ts	369	umfassend	شامل	not PONS-reviewed
-b2-extra.ts	370	tiefgreifend	عميق الأثر	not PONS-reviewed
-b2-extra.ts	371	oberflächlich	سطحي	not PONS-reviewed
-b2-extra.ts	372	vielseitig	متعدد الجوانب	not PONS-reviewed
-b2-extra.ts	373	einseitig	أحادي الجانب	not PONS-reviewed
-b2-extra.ts	374	gründlich	دقيق/عميق	not PONS-reviewed
-b2-extra.ts	375	genau	دقيق	not PONS-reviewed
-b2-extra.ts	376	ungefähr	تقريبي	not PONS-reviewed
-b2-extra.ts	377	deutlich	واضح	not PONS-reviewed
-b2-extra.ts	378	offensichtlich	واضح/ظاهر	not PONS-reviewed
-b2-extra.ts	379	erkennbar	مميز/قابل للإدراك	not PONS-reviewed
-b2-extra.ts	380	bemerkenswert	جدير بالملاحظة	not PONS-reviewed
-b2-extra.ts	381	auffällig	ملفت	not PONS-reviewed
-b2-extra.ts	382	beeindruckend	مبهر	not PONS-reviewed
-b2-extra.ts	383	hervorragend	ممتاز	not PONS-reviewed
-b2-extra.ts	384	außergewöhnlich	استثنائي	not PONS-reviewed
-b2-extra.ts	385	gewöhnlich	عادي	not PONS-reviewed
-b2-extra.ts	386	üblich	معتاد	not PONS-reviewed
-b2-extra.ts	387	typisch	نموذجي	not PONS-reviewed
-b2-extra.ts	388	charakteristisch	مميز	not PONS-reviewed
-b2-extra.ts	389	angemessen	مناسب	not PONS-reviewed
-b2-extra.ts	390	unangemessen	غير لائق	not PONS-reviewed
-b2-extra.ts	391	zumutbar	مقبول/معقول	not PONS-reviewed
-b2-extra.ts	392	unzumutbar	غير مقبول	not PONS-reviewed
-b2-extra.ts	393	vertretbar	مبرر	not PONS-reviewed
-b2-extra.ts	394	unvermeidlich	لا مفر منه	not PONS-reviewed
-b2-extra.ts	395	unverzichtbar	لا غنى عنه	not PONS-reviewed
-b2-extra.ts	396	erforderlich	مطلوب	not PONS-reviewed
-b2-extra.ts	397	notwendig	ضروري	not PONS-reviewed
-b2-extra.ts	398	unbedingt	بالتأكيد/ضرورياً	not PONS-reviewed
-b2-extra.ts	399	dringend	عاجل	not PONS-reviewed
-b2-extra.ts	400	vordringlich	أولوية قصوى	not PONS-reviewed
-b2-extra.ts	401	verzögern	يؤخر	not PONS-reviewed
-b2-extra.ts	402	verschieben	يؤجل	not PONS-reviewed
-b2-extra.ts	403	aufschieben	يؤجل	not PONS-reviewed
-b2-extra.ts	404	verschieben auf	يؤجل إلى	not PONS-reviewed
-b2-extra.ts	405	stattfinden	يقام/يحدث	not PONS-reviewed
-b2-extra.ts	406	der Veranstaltungsort	مكان الفعالية	not PONS-reviewed
-b2-extra.ts	407	teilnehmen an	يشارك في	not PONS-reviewed
-b2-extra.ts	408	die Teilnahme	المشاركة	not PONS-reviewed
-b2-extra.ts	409	der Teilnehmer	المشارك	not PONS-reviewed
-b2-extra.ts	410	anmelden	يسجل	not PONS-reviewed
-b2-extra.ts	411	die Anmeldung	التسجيل	not PONS-reviewed
-b2-extra.ts	412	abmelden	يلغي التسجيل	not PONS-reviewed
-b2-extra.ts	413	die Absage	الاعتذار/الإلغاء	not PONS-reviewed
-b2-extra.ts	414	absagen	يعتذر/يلغي	not PONS-reviewed
-b2-extra.ts	415	die Zusage	الموافقة/القبول	not PONS-reviewed
-b2-extra.ts	416	zusagen	يوافق	not PONS-reviewed
-b2-extra.ts	417	die Reservierung	الحجز	not PONS-reviewed
-b2-extra.ts	418	reservieren	يحجز	not PONS-reviewed
-b2-extra.ts	419	den Termin vereinbaren	يحدد موعداً	not PONS-reviewed
-b2-extra.ts	420	den Termin absagen	يلغي موعداً	not PONS-reviewed
-b2-extra.ts	421	erreichbar	يمكن الوصول إليه	not PONS-reviewed
-b2-extra.ts	422	erreichen	يصل إلى/يتصل بـ	not PONS-reviewed
-b2-extra.ts	423	erledigen	ينجز	not PONS-reviewed
-b2-extra.ts	424	die Erledigung	الإنجاز	not PONS-reviewed
-b2-extra.ts	425	organisieren	ينظم	not PONS-reviewed
-b2-extra.ts	426	die Organisation	التنظيم	not PONS-reviewed
-b2-extra.ts	427	planen	يخطط	not PONS-reviewed
-b2-extra.ts	428	der Plan	الخطة	not PONS-reviewed
-b2-extra.ts	429	vorhaben	ينوي	not PONS-reviewed
-b2-extra.ts	430	das Vorhaben	النية/المشروع	not PONS-reviewed
-b2-extra.ts	431	beabsichtigen	ينوي	not PONS-reviewed
-b2-extra.ts	432	die Absicht	النية	not PONS-reviewed
-b2-extra.ts	433	der Zweck	الغرض	not PONS-reviewed
-b2-extra.ts	434	verfolgen	يتابع/يسعى	not PONS-reviewed
-b2-extra.ts	435	verwirklichen	يحقق/ينفذ	not PONS-reviewed
-b2-extra.ts	436	die Verwirklichung	التحقيق	not PONS-reviewed
-b2-extra.ts	437	umsetzen	ينفذ	not PONS-reviewed
-b2-extra.ts	438	die Umsetzung	التنفيذ	not PONS-reviewed
-b2-extra.ts	439	durchführen	ينفذ	not PONS-reviewed
-b2-extra.ts	440	die Durchführung	التنفيذ	not PONS-reviewed
-b2-extra.ts	441	durchsetzen	يفرض/ينجح	not PONS-reviewed
-b2-extra.ts	442	sich durchsetzen	يفرض نفسه	not PONS-reviewed
-b2-extra.ts	443	überwinden	يتغلب على	not PONS-reviewed
-b2-extra.ts	444	bewältigen	يتغلب/يدير	not PONS-reviewed
-b2-extra.ts	445	die Herausforderung	التحدي	not PONS-reviewed
-b2-extra.ts	446	herausfordern	يتحدى	not PONS-reviewed
-b2-extra.ts	447	die Schwierigkeit	الصعوبة	not PONS-reviewed
-b2-extra.ts	448	das Hindernis	العقبة	not PONS-reviewed
-b2-extra.ts	449	lösen	يحل	not PONS-reviewed
-b2-extra.ts	450	die Lösung	الحل	not PONS-reviewed
-b2-extra.ts	451	das Problem lösen	يحل المشكلة	not PONS-reviewed
-b2-extra.ts	452	entscheiden	يقرر	not PONS-reviewed
-b2-extra.ts	453	die Entscheidung	القرار	not PONS-reviewed
-b2-extra.ts	454	sich entscheiden für	يختار	not PONS-reviewed
-b2-extra.ts	455	sich entschließen zu	يعزم على	not PONS-reviewed
-b2-extra.ts	456	der Entschluss	العزم	not PONS-reviewed
-b2-extra.ts	457	zögern	يتردد	not PONS-reviewed
-b2-extra.ts	458	das Zögern	التردد	not PONS-reviewed
-b2-extra.ts	459	sicher sein	متأكد	not PONS-reviewed
-b2-extra.ts	460	zweifeln an	يشك في	not PONS-reviewed
-b2-extra.ts	461	der Zweifel	الشك	not PONS-reviewed
-b2-extra.ts	462	zweifellos	بلا شك	not PONS-reviewed
-b2-extra.ts	463	angeblich	يُزعم	not PONS-reviewed
-b2-extra.ts	464	tatsächlich	في الواقع	not PONS-reviewed
-b2-extra.ts	465	eigentlich	في الواقع	not PONS-reviewed
-b2-extra.ts	466	praktisch	عملياً	not PONS-reviewed
-b2-extra.ts	467	theoretisch	نظرياً	not PONS-reviewed
-b2-extra.ts	468	logischerweise	منطقياً	not PONS-reviewed
-b2-extra.ts	469	natürlicherweise	بطبيعة الحال	not PONS-reviewed
-b2-extra.ts	470	selbstverständlich	من البديهي	not PONS-reviewed
-b2-extra.ts	471	außerordentlich	بشكل استثنائي	not PONS-reviewed
-b2-extra.ts	472	äußerst	بالغ/شديد	not PONS-reviewed
-b2-extra.ts	473	besonders	بشكل خاص	not PONS-reviewed
-b2-extra.ts	474	speziell	تحديداً	not PONS-reviewed
-b2-extra.ts	475	allgemein	بشكل عام	not PONS-reviewed
-b2-extra.ts	476	überall	في كل مكان	not PONS-reviewed
-b2-extra.ts	477	nirgendwo	لا مكان	not PONS-reviewed
-b2-extra.ts	478	irgendwo	في مكان ما	not PONS-reviewed
-b2-extra.ts	479	irgendwann	في وقت ما	not PONS-reviewed
-b2-extra.ts	480	irgendjemand	شخص ما	not PONS-reviewed
-b2-extra.ts	481	niemand	لا أحد	not PONS-reviewed
-b2-extra.ts	482	jemand	شخص	not PONS-reviewed
-b2-extra.ts	483	man	المرء/الناس	not PONS-reviewed
-b2-extra.ts	484	jeder	كل	not PONS-reviewed
-b2-extra.ts	485	keiner	لا أحد	not PONS-reviewed
-b2-extra.ts	486	etwas	شيء ما	not PONS-reviewed
-b2-extra.ts	487	nichts	لا شيء	not PONS-reviewed
-b2-extra.ts	488	alles	كل شيء	not PONS-reviewed
-b2-extra.ts	489	einer / eine / eines	واحد/واحدة (بدل)	not PONS-reviewed
-b2-extra.ts	490	derjenige / diejenige	ذلك الذي	not PONS-reviewed
-b2-extra.ts	491	derselbe / dieselbe	نفسه	not PONS-reviewed
-b2-extra2/part1.ts	10	die Naturwissenschaft	العلوم الطبيعية	not PONS-reviewed
-b2-extra2/part1.ts	11	die Sozialwissenschaft	العلوم الاجتماعية	not PONS-reviewed
-b2-extra2/part1.ts	12	die Geisteswissenschaft	العلوم الإنسانية	not PONS-reviewed
-b2-extra2/part1.ts	13	die angewandte Forschung	البحث التطبيقي	not PONS-reviewed
-b2-extra2/part1.ts	14	die Grundlagenforschung	البحث الأساسي	not PONS-reviewed
-b2-extra2/part1.ts	15	die interdisziplinäre Forschung	البحث متعدد التخصصات	not PONS-reviewed
-b2-extra2/part1.ts	16	das Forschungsprojekt	المشروع البحثي	not PONS-reviewed
-b2-extra2/part1.ts	17	die Forschungsgruppe	مجموعة البحث	not PONS-reviewed
-b2-extra2/part1.ts	18	das Institut	المعهد	not PONS-reviewed
-b2-extra2/part1.ts	19	das Zentrum	المركز	not PONS-reviewed
-b2-extra2/part1.ts	20	das akademische Jahr	السنة الأكاديمية	not PONS-reviewed
-b2-extra2/part1.ts	21	der Lehrstuhl	كرسي الأستاذية	not PONS-reviewed
-b2-extra2/part1.ts	22	der Doktorvater	المشرف على الدكتوراه	not PONS-reviewed
-b2-extra2/part1.ts	23	die Dissertation	رسالة الدكتوراه	not PONS-reviewed
-b2-extra2/part1.ts	24	die Masterarbeit	رسالة الماجستير	not PONS-reviewed
-b2-extra2/part1.ts	25	die Bachelorarbeit	بحث البكالوريوس	not PONS-reviewed
-b2-extra2/part1.ts	26	die Semesterarbeit	عمل الفصل	not PONS-reviewed
-b2-extra2/part1.ts	27	das Thema der Forschung	موضوع البحث	not PONS-reviewed
-b2-extra2/part1.ts	28	die Fragestellung	الإشكالية	not PONS-reviewed
-b2-extra2/part1.ts	29	die Forschungsfrage	سؤال البحث	not PONS-reviewed
-b2-extra2/part1.ts	30	die Hypothese aufstellen	يضع فرضية	not PONS-reviewed
-b2-extra2/part1.ts	31	die Hypothese testen	يختبر الفرضية	not PONS-reviewed
-b2-extra2/part1.ts	32	die Hypothese bestätigen	يؤكد الفرضية	not PONS-reviewed
-b2-extra2/part1.ts	33	die Hypothese widerlegen	يدحض الفرضية	not PONS-reviewed
-b2-extra2/part1.ts	34	die Variable	المتغير	not PONS-reviewed
-b2-extra2/part1.ts	35	die unabhängige Variable	المتغير المستقل	not PONS-reviewed
-b2-extra2/part1.ts	36	die abhängige Variable	المتغير التابع	not PONS-reviewed
-b2-extra2/part1.ts	37	die Kontrollgruppe	المجموعة الضابطة	not PONS-reviewed
-b2-extra2/part1.ts	38	die Testgruppe	المجموعة التجريبية	not PONS-reviewed
-b2-extra2/part1.ts	39	die Stichprobe	العينة	not PONS-reviewed
-b2-extra2/part1.ts	40	repräsentativ	تمثيلي	not PONS-reviewed
-b2-extra2/part1.ts	41	die Stichprobengröße	حجم العينة	not PONS-reviewed
-b2-extra2/part1.ts	42	die Datenerhebung	جمع البيانات	not PONS-reviewed
-b2-extra2/part1.ts	43	Daten erheben	يجمع البيانات	not PONS-reviewed
-b2-extra2/part1.ts	44	Daten auswerten	يحلل البيانات	not PONS-reviewed
-b2-extra2/part1.ts	45	Daten interpretieren	يفسر البيانات	not PONS-reviewed
-b2-extra2/part1.ts	46	die quantitative Methode	المنهج الكمي	not PONS-reviewed
-b2-extra2/part1.ts	47	die qualitative Methode	المنهج النوعي	not PONS-reviewed
-b2-extra2/part1.ts	48	die empirische Studie	الدراسة التجريبية	not PONS-reviewed
-b2-extra2/part1.ts	49	empirisch	تجريبي	not PONS-reviewed
-b2-extra2/part1.ts	50	das Experiment durchführen	يجري تجربة	not PONS-reviewed
-b2-extra2/part1.ts	51	die Beobachtung	الملاحظة	not PONS-reviewed
-b2-extra2/part1.ts	52	beobachten	يلاحظ	not PONS-reviewed
-b2-extra2/part1.ts	53	das Verhalten beobachten	يلاحظ السلوك	not PONS-reviewed
-b2-extra2/part1.ts	54	die Umfrage durchführen	يجري استطلاعاً	not PONS-reviewed
-b2-extra2/part1.ts	55	der Fragebogen	الاستبيان	not PONS-reviewed
-b2-extra2/part1.ts	56	das Interview führen	يجري مقابلة	not PONS-reviewed
-b2-extra2/part1.ts	57	die Befragung	الاستبيان/الاستطلاع	not PONS-reviewed
-b2-extra2/part1.ts	58	die Antwortrate	نسبة الاستجابة	not PONS-reviewed
+b2-extra.ts	248	aufführen	يقدم عرضاً	PONS-reviewed (see batch doc)
+b2-extra.ts	249	erfolgreich	ناجح	PONS-reviewed (see batch doc)
+b2-extra.ts	250	der Misserfolg	الفشل	PONS-reviewed (see batch doc)
+b2-extra.ts	251	scheitern	يفشل	PONS-reviewed (see batch doc)
+b2-extra.ts	252	das Scheitern	الفشل	PONS-reviewed (see batch doc)
+b2-extra.ts	253	die Leistung	الإنجاز/الأداء	PONS-reviewed (see batch doc)
+b2-extra.ts	254	leisten	يؤدي/ينجز	PONS-reviewed (see batch doc)
+b2-extra.ts	255	begabt	موهوب	PONS-reviewed (see batch doc)
+b2-extra.ts	256	das Talent	الموهبة	PONS-reviewed (see batch doc)
+b2-extra.ts	258	die Akademie	الأكاديمية	PONS-reviewed (see batch doc)
+b2-extra.ts	259	akademisch	أكاديمي	PONS-reviewed (see batch doc)
+b2-extra.ts	260	der Text	النص	PONS-reviewed (see batch doc)
+b2-extra.ts	261	der Aufsatz	المقال	PONS-reviewed (see batch doc)
+b2-extra.ts	262	der Essay	المقالة	PONS-reviewed (see batch doc)
+b2-extra.ts	263	die These aufstellen	يطرح أطروحة	PONS-reviewed (see batch doc)
+b2-extra.ts	264	die Antithese	الأطروحة المضادة	PONS-reviewed (see batch doc)
+b2-extra.ts	265	die Synthese	التركيب	PONS-reviewed (see batch doc)
+b2-extra.ts	266	die Einleitung	المقدمة	PONS-reviewed (see batch doc)
+b2-extra.ts	267	der Hauptteil	الجسد/الجزء الرئيسي	PONS-reviewed (see batch doc)
+b2-extra.ts	268	der Schluss	الخاتمة	PONS-reviewed (see batch doc)
+b2-extra.ts	269	das Fazit	الخلاصة	PONS-reviewed (see batch doc)
+b2-extra.ts	270	die Quelle angeben	يذكر المصدر	PONS-reviewed (see batch doc)
+b2-extra.ts	271	das Literaturverzeichnis	قائمة المراجع	PONS-reviewed (see batch doc)
+b2-extra.ts	272	der Verweis	الإحالة	PONS-reviewed (see batch doc)
+b2-extra.ts	273	verweisen auf	يحيل إلى	PONS-reviewed (see batch doc)
+b2-extra.ts	274	der Nachweis	الإثبات	PONS-reviewed (see batch doc)
+b2-extra.ts	275	nachweisen	يثبت	PONS-reviewed (see batch doc)
+b2-extra.ts	276	die Folie	الشريحة	PONS-reviewed (see batch doc)
+b2-extra.ts	277	die Präsentation	العرض التقديمي	PONS-reviewed (see batch doc)
+b2-extra.ts	278	präsentieren	يقدم	PONS-reviewed (see batch doc)
+b2-extra.ts	279	der Vortrag	المحاضرة/العرض	PONS-reviewed (see batch doc)
+b2-extra.ts	280	vortragen	يلقي	PONS-reviewed (see batch doc)
+b2-extra.ts	281	das Thema behandeln	يتناول موضوعاً	PONS-reviewed (see batch doc)
+b2-extra.ts	282	eingehen auf	يتطرق إلى	PONS-reviewed (see batch doc)
+b2-extra.ts	283	ausgehen von	ينطلق من	PONS-reviewed (see batch doc)
+b2-extra.ts	284	hinweisen auf	يشير إلى	PONS-reviewed (see batch doc)
+b2-extra.ts	285	der Hinweis	الإشارة/التنبيه	PONS-reviewed (see batch doc)
+b2-extra.ts	286	belegen mit	يدعم بـ	PONS-reviewed (see batch doc)
+b2-extra.ts	287	veranschaulichen	يوضح	PONS-reviewed (see batch doc)
+b2-extra.ts	288	das Beispiel nennen	يذكر مثالاً	PONS-reviewed (see batch doc)
+b2-extra.ts	289	der Vergleich	المقارنة	PONS-reviewed (see batch doc)
+b2-extra.ts	290	vergleichen mit	يقارن بـ	PONS-reviewed (see batch doc)
+b2-extra.ts	291	im Gegensatz zu	على النقيض من	PONS-reviewed (see batch doc)
+b2-extra.ts	292	im Vergleich zu	مقارنة بـ	PONS-reviewed (see batch doc)
+b2-extra.ts	293	hinsichtlich	بخصوص	PONS-reviewed (see batch doc)
+b2-extra.ts	294	bezüglich	بشأن	PONS-reviewed (see batch doc)
+b2-extra.ts	295	angesichts	نظراً لـ	PONS-reviewed (see batch doc)
+b2-extra.ts	296	trotz	رغم	PONS-reviewed (see batch doc)
+b2-extra.ts	297	wegen	بسبب	PONS-reviewed (see batch doc)
+b2-extra.ts	298	aufgrund	بسبب	PONS-reviewed (see batch doc)
+b2-extra.ts	299	anhand	باستخدام/عبر	PONS-reviewed (see batch doc)
+b2-extra.ts	300	mithilfe	بمساعدة	PONS-reviewed (see batch doc)
+b2-extra.ts	301	in Bezug auf	فيما يتعلق بـ	PONS-reviewed (see batch doc)
+b2-extra.ts	302	im Rahmen	في إطار	PONS-reviewed (see batch doc)
+b2-extra.ts	303	im Hinblick auf	في ضوء	PONS-reviewed (see batch doc)
+b2-extra.ts	305	meines Erachtens	في تقديري	PONS-reviewed (see batch doc)
+b2-extra.ts	306	aus meiner Sicht	من وجهة نظري	PONS-reviewed (see batch doc)
+b2-extra.ts	307	ich bin der Meinung, dass	أنا برأي أن	PONS-reviewed (see batch doc)
+b2-extra.ts	308	ich vertrete die Auffassung	أتبنى الرأي	PONS-reviewed (see batch doc)
+b2-extra.ts	309	es lässt sich nicht leugnen	لا يمكن إنكار	PONS-reviewed (see batch doc)
+b2-extra.ts	310	man sollte bedenken	يجب مراعاة	PONS-reviewed (see batch doc)
+b2-extra.ts	311	es kommt darauf an	يعتمد على	PONS-reviewed (see batch doc)
+b2-extra.ts	312	unter Umständen	في بعض الحالات	PONS-reviewed (see batch doc)
+b2-extra.ts	313	einerseits ... andererseits	من ناحية... من ناحية أخرى	PONS-reviewed (see batch doc)
+b2-extra.ts	314	zum einen ... zum anderen	أولاً... ثانياً	PONS-reviewed (see batch doc)
+b2-extra.ts	315	nicht nur ... sondern auch	ليس فقط... بل	PONS-reviewed (see batch doc)
+b2-extra.ts	316	in diesem Zusammenhang	في هذا السياق	PONS-reviewed (see batch doc)
+b2-extra.ts	317	in diesem Sinne	بهذا المعنى	PONS-reviewed (see batch doc)
+b2-extra.ts	318	kurz gesagt	باختصار	PONS-reviewed (see batch doc)
+b2-extra.ts	319	mit anderen Worten	بعبارة أخرى	PONS-reviewed (see batch doc)
+b2-extra.ts	320	abgesehen von	بغض النظر عن	PONS-reviewed (see batch doc)
+b2-extra.ts	321	abgesehen davon, dass	علاوة على أن	PONS-reviewed (see batch doc)
+b2-extra.ts	322	vor allem	خصوصاً	PONS-reviewed (see batch doc)
+b2-extra.ts	323	insbesondere	بشكل خاص	PONS-reviewed (see batch doc)
+b2-extra.ts	324	zumindest	على الأقل	PONS-reviewed (see batch doc)
+b2-extra.ts	325	höchstens	على الأكثر	PONS-reviewed (see batch doc)
+b2-extra.ts	326	mindestens	على الأقل	PONS-reviewed (see batch doc)
+b2-extra.ts	327	etwa	حوالي	PONS-reviewed (see batch doc)
+b2-extra.ts	328	rund	حوالي	PONS-reviewed (see batch doc)
+b2-extra.ts	329	circa	تقريباً	PONS-reviewed (see batch doc)
+b2-extra.ts	330	durchaus	بالتأكيد/إلى حد	PONS-reviewed (see batch doc)
+b2-extra.ts	331	keineswegs	إطلاقاً/بأي حال	PONS-reviewed (see batch doc)
+b2-extra.ts	332	jedenfalls	على أي حال	PONS-reviewed (see batch doc)
+b2-extra.ts	333	sowieso	على كل حال	PONS-reviewed (see batch doc)
+b2-extra.ts	334	ohnehin	في كل الأحوال	PONS-reviewed (see batch doc)
+b2-extra.ts	335	immerhin	على الأقل/ومع ذلك	PONS-reviewed (see batch doc)
+b2-extra.ts	336	schließlich	في النهاية	PONS-reviewed (see batch doc)
+b2-extra.ts	337	letztendlich	في نهاية المطاف	PONS-reviewed (see batch doc)
+b2-extra.ts	338	eventuell	ربما/احتمالاً	PONS-reviewed (see batch doc)
+b2-extra.ts	339	gegebenenfalls	حسب الحاجة	PONS-reviewed (see batch doc)
+b2-extra.ts	340	notfalls	عند الضرورة	PONS-reviewed (see batch doc)
+b2-extra.ts	341	grundsätzlich	من حيث المبدأ	PONS-reviewed (see batch doc)
+b2-extra.ts	342	prinzipiell	من حيث المبدأ	PONS-reviewed (see batch doc)
+b2-extra.ts	343	völlig	تماماً	PONS-reviewed (see batch doc)
+b2-extra.ts	344	vollständig	بشكل كامل	PONS-reviewed (see batch doc)
+b2-extra.ts	345	teilweise	جزئياً	PONS-reviewed (see batch doc)
+b2-extra.ts	346	überwiegend	في الغالب	PONS-reviewed (see batch doc)
+b2-extra.ts	347	hauptsächlich	أساساً	PONS-reviewed (see batch doc)
+b2-extra.ts	348	ausschließlich	حصرياً	PONS-reviewed (see batch doc)
+b2-extra.ts	349	zunächst einmal	أولاً وقبل كل شيء	PONS-reviewed (see batch doc)
+b2-extra.ts	350	im Folgenden	فيما يلي	PONS-reviewed (see batch doc)
+b2-extra.ts	351	wie bereits erwähnt	كما ذكرنا سابقاً	PONS-reviewed (see batch doc)
+b2-extra.ts	352	wie oben genannt	كما ورد أعلاه	PONS-reviewed (see batch doc)
+b2-extra.ts	353	demnach	وبالتالي	PONS-reviewed (see batch doc)
+b2-extra.ts	354	somit	وهكذا	PONS-reviewed (see batch doc)
+b2-extra.ts	355	folglich	لذلك	PONS-reviewed (see batch doc)
+b2-extra.ts	356	infolgedessen	نتيجة لذلك	PONS-reviewed (see batch doc)
+b2-extra.ts	357	dementsprechend	بالمقابل	PONS-reviewed (see batch doc)
+b2-extra.ts	358	gleichzeitig	في الوقت نفسه	PONS-reviewed (see batch doc)
+b2-extra.ts	359	inzwischen	في هذه الأثناء	PONS-reviewed (see batch doc)
+b2-extra.ts	360	mittlerweile	حالياً/في هذه الأثناء	PONS-reviewed (see batch doc)
+b2-extra.ts	361	seitdem	منذ ذلك الحين	PONS-reviewed (see batch doc)
+b2-extra.ts	362	bisher	حتى الآن	PONS-reviewed (see batch doc)
+b2-extra.ts	363	bislang	حتى الآن	PONS-reviewed (see batch doc)
+b2-extra.ts	364	künftig	في المستقبل	PONS-reviewed (see batch doc)
+b2-extra.ts	365	zukünftig	مستقبلاً	PONS-reviewed (see batch doc)
+b2-extra.ts	366	voraussichtlich	من المتوقع	PONS-reviewed (see batch doc)
+b2-extra.ts	367	bevorstehen	يوشك أن يحدث	PONS-reviewed (see batch doc)
+b2-extra.ts	368	ausführlich	بالتفصيل	PONS-reviewed (see batch doc)
+b2-extra.ts	369	umfassend	شامل	PONS-reviewed (see batch doc)
+b2-extra.ts	370	tiefgreifend	عميق الأثر	PONS-reviewed (see batch doc)
+b2-extra.ts	371	oberflächlich	سطحي	PONS-reviewed (see batch doc)
+b2-extra.ts	372	vielseitig	متعدد الجوانب	PONS-reviewed (see batch doc)
+b2-extra.ts	373	einseitig	أحادي الجانب	PONS-reviewed (see batch doc)
+b2-extra.ts	374	gründlich	دقيق/عميق	PONS-reviewed (see batch doc)
+b2-extra.ts	375	genau	دقيق	PONS-reviewed (see batch doc)
+b2-extra.ts	376	ungefähr	تقريبي	PONS-reviewed (see batch doc)
+b2-extra.ts	377	deutlich	واضح	PONS-reviewed (see batch doc)
+b2-extra.ts	378	offensichtlich	واضح/ظاهر	PONS-reviewed (see batch doc)
+b2-extra.ts	379	erkennbar	مميز/قابل للإدراك	PONS-reviewed (see batch doc)
+b2-extra.ts	380	bemerkenswert	جدير بالملاحظة	PONS-reviewed (see batch doc)
+b2-extra.ts	381	auffällig	ملفت	PONS-reviewed (see batch doc)
+b2-extra.ts	382	beeindruckend	مبهر	PONS-reviewed (see batch doc)
+b2-extra.ts	383	hervorragend	ممتاز	PONS-reviewed (see batch doc)
+b2-extra.ts	384	außergewöhnlich	استثنائي	PONS-reviewed (see batch doc)
+b2-extra.ts	385	gewöhnlich	عادي	PONS-reviewed (see batch doc)
+b2-extra.ts	386	üblich	معتاد	PONS-reviewed (see batch doc)
+b2-extra.ts	387	typisch	نموذجي	PONS-reviewed (see batch doc)
+b2-extra.ts	388	charakteristisch	مميز	PONS-reviewed (see batch doc)
+b2-extra.ts	389	angemessen	مناسب	PONS-reviewed (see batch doc)
+b2-extra.ts	390	unangemessen	غير لائق	PONS-reviewed (see batch doc)
+b2-extra.ts	391	zumutbar	مقبول/معقول	PONS-reviewed (see batch doc)
+b2-extra.ts	392	unzumutbar	غير مقبول	PONS-reviewed (see batch doc)
+b2-extra.ts	393	vertretbar	مبرر	PONS-reviewed (see batch doc)
+b2-extra.ts	394	unvermeidlich	لا مفر منه	PONS-reviewed (see batch doc)
+b2-extra.ts	395	unverzichtbar	لا غنى عنه	PONS-reviewed (see batch doc)
+b2-extra.ts	396	erforderlich	مطلوب	PONS-reviewed (see batch doc)
+b2-extra.ts	397	notwendig	ضروري	PONS-reviewed (see batch doc)
+b2-extra.ts	398	unbedingt	بالتأكيد/ضرورياً	PONS-reviewed (see batch doc)
+b2-extra.ts	399	dringend	عاجل	PONS-reviewed (see batch doc)
+b2-extra.ts	400	vordringlich	أولوية قصوى	PONS-reviewed (see batch doc)
+b2-extra.ts	401	verzögern	يؤخر	PONS-reviewed (see batch doc)
+b2-extra.ts	402	verschieben	يؤجل	PONS-reviewed (see batch doc)
+b2-extra.ts	403	aufschieben	يؤجل	PONS-reviewed (see batch doc)
+b2-extra.ts	404	verschieben auf	يؤجل إلى	PONS-reviewed (see batch doc)
+b2-extra.ts	405	stattfinden	يقام/يحدث	PONS-reviewed (see batch doc)
+b2-extra.ts	406	der Veranstaltungsort	مكان الفعالية	PONS-reviewed (see batch doc)
+b2-extra.ts	407	teilnehmen an	يشارك في	PONS-reviewed (see batch doc)
+b2-extra.ts	408	die Teilnahme	المشاركة	PONS-reviewed (see batch doc)
+b2-extra.ts	409	der Teilnehmer	المشارك	PONS-reviewed (see batch doc)
+b2-extra.ts	410	anmelden	يسجل	PONS-reviewed (see batch doc)
+b2-extra.ts	411	die Anmeldung	التسجيل	PONS-reviewed (see batch doc)
+b2-extra.ts	412	abmelden	يلغي التسجيل	PONS-reviewed (see batch doc)
+b2-extra.ts	413	die Absage	الاعتذار/الإلغاء	PONS-reviewed (see batch doc)
+b2-extra.ts	414	absagen	يعتذر/يلغي	PONS-reviewed (see batch doc)
+b2-extra.ts	415	die Zusage	الموافقة/القبول	PONS-reviewed (see batch doc)
+b2-extra.ts	416	zusagen	يوافق	PONS-reviewed (see batch doc)
+b2-extra.ts	417	die Reservierung	الحجز	PONS-reviewed (see batch doc)
+b2-extra.ts	418	reservieren	يحجز	PONS-reviewed (see batch doc)
+b2-extra.ts	419	den Termin vereinbaren	يحدد موعداً	PONS-reviewed (see batch doc)
+b2-extra.ts	420	den Termin absagen	يلغي موعداً	PONS-reviewed (see batch doc)
+b2-extra.ts	421	erreichbar	يمكن الوصول إليه	PONS-reviewed (see batch doc)
+b2-extra.ts	422	erreichen	يصل إلى/يتصل بـ	PONS-reviewed (see batch doc)
+b2-extra.ts	423	erledigen	ينجز	PONS-reviewed (see batch doc)
+b2-extra.ts	424	die Erledigung	الإنجاز	PONS-reviewed (see batch doc)
+b2-extra.ts	425	organisieren	ينظم	PONS-reviewed (see batch doc)
+b2-extra.ts	426	die Organisation	التنظيم	PONS-reviewed (see batch doc)
+b2-extra.ts	427	planen	يخطط	PONS-reviewed (see batch doc)
+b2-extra.ts	428	der Plan	الخطة	PONS-reviewed (see batch doc)
+b2-extra.ts	429	vorhaben	ينوي	PONS-reviewed (see batch doc)
+b2-extra.ts	430	das Vorhaben	النية/المشروع	PONS-reviewed (see batch doc)
+b2-extra.ts	431	beabsichtigen	ينوي	PONS-reviewed (see batch doc)
+b2-extra.ts	432	die Absicht	النية	PONS-reviewed (see batch doc)
+b2-extra.ts	433	der Zweck	الغرض	PONS-reviewed (see batch doc)
+b2-extra.ts	434	verfolgen	يتابع/يسعى	PONS-reviewed (see batch doc)
+b2-extra.ts	435	verwirklichen	يحقق/ينفذ	PONS-reviewed (see batch doc)
+b2-extra.ts	436	die Verwirklichung	التحقيق	PONS-reviewed (see batch doc)
+b2-extra.ts	437	umsetzen	ينفذ	PONS-reviewed (see batch doc)
+b2-extra.ts	438	die Umsetzung	التنفيذ	PONS-reviewed (see batch doc)
+b2-extra.ts	439	durchführen	ينفذ	PONS-reviewed (see batch doc)
+b2-extra.ts	440	die Durchführung	التنفيذ	PONS-reviewed (see batch doc)
+b2-extra.ts	441	durchsetzen	يفرض/ينجح	PONS-reviewed (see batch doc)
+b2-extra.ts	442	sich durchsetzen	يفرض نفسه	PONS-reviewed (see batch doc)
+b2-extra.ts	443	überwinden	يتغلب على	PONS-reviewed (see batch doc)
+b2-extra.ts	444	bewältigen	يتغلب/يدير	PONS-reviewed (see batch doc)
+b2-extra.ts	445	die Herausforderung	التحدي	PONS-reviewed (see batch doc)
+b2-extra.ts	446	herausfordern	يتحدى	PONS-reviewed (see batch doc)
+b2-extra.ts	447	die Schwierigkeit	الصعوبة	PONS-reviewed (see batch doc)
+b2-extra.ts	448	das Hindernis	العقبة	PONS-reviewed (see batch doc)
+b2-extra.ts	449	lösen	يحل	PONS-reviewed (see batch doc)
+b2-extra.ts	450	die Lösung	الحل	PONS-reviewed (see batch doc)
+b2-extra.ts	451	das Problem lösen	يحل المشكلة	PONS-reviewed (see batch doc)
+b2-extra.ts	452	entscheiden	يقرر	PONS-reviewed (see batch doc)
+b2-extra.ts	453	die Entscheidung	القرار	PONS-reviewed (see batch doc)
+b2-extra.ts	454	sich entscheiden für	يختار	PONS-reviewed (see batch doc)
+b2-extra.ts	455	sich entschließen zu	يعزم على	PONS-reviewed (see batch doc)
+b2-extra.ts	456	der Entschluss	العزم	PONS-reviewed (see batch doc)
+b2-extra.ts	457	zögern	يتردد	PONS-reviewed (see batch doc)
+b2-extra.ts	458	das Zögern	التردد	PONS-reviewed (see batch doc)
+b2-extra.ts	459	sicher sein	متأكد	PONS-reviewed (see batch doc)
+b2-extra.ts	460	zweifeln an	يشك في	PONS-reviewed (see batch doc)
+b2-extra.ts	461	der Zweifel	الشك	PONS-reviewed (see batch doc)
+b2-extra.ts	462	zweifellos	بلا شك	PONS-reviewed (see batch doc)
+b2-extra.ts	463	angeblich	يُزعم	PONS-reviewed (see batch doc)
+b2-extra.ts	464	tatsächlich	في الواقع	PONS-reviewed (see batch doc)
+b2-extra.ts	465	eigentlich	في الواقع	PONS-reviewed (see batch doc)
+b2-extra.ts	466	praktisch	عملياً	PONS-reviewed (see batch doc)
+b2-extra.ts	467	theoretisch	نظرياً	PONS-reviewed (see batch doc)
+b2-extra.ts	468	logischerweise	منطقياً	PONS-reviewed (see batch doc)
+b2-extra.ts	469	natürlicherweise	بطبيعة الحال	PONS-reviewed (see batch doc)
+b2-extra.ts	470	selbstverständlich	من البديهي	PONS-reviewed (see batch doc)
+b2-extra.ts	471	außerordentlich	بشكل استثنائي	PONS-reviewed (see batch doc)
+b2-extra.ts	472	äußerst	بالغ/شديد	PONS-reviewed (see batch doc)
+b2-extra.ts	473	besonders	بشكل خاص	PONS-reviewed (see batch doc)
+b2-extra.ts	474	speziell	تحديداً	PONS-reviewed (see batch doc)
+b2-extra.ts	475	allgemein	بشكل عام	PONS-reviewed (see batch doc)
+b2-extra.ts	476	überall	في كل مكان	PONS-reviewed (see batch doc)
+b2-extra.ts	477	nirgendwo	لا مكان	PONS-reviewed (see batch doc)
+b2-extra.ts	478	irgendwo	في مكان ما	PONS-reviewed (see batch doc)
+b2-extra.ts	479	irgendwann	في وقت ما	PONS-reviewed (see batch doc)
+b2-extra.ts	480	irgendjemand	شخص ما	PONS-reviewed (see batch doc)
+b2-extra.ts	481	niemand	لا أحد	PONS-reviewed (see batch doc)
+b2-extra.ts	482	jemand	شخص	PONS-reviewed (see batch doc)
+b2-extra.ts	483	man	المرء/الناس	PONS-reviewed (see batch doc)
+b2-extra.ts	484	jeder	كل	PONS-reviewed (see batch doc)
+b2-extra.ts	485	keiner	لا أحد	PONS-reviewed (see batch doc)
+b2-extra.ts	486	etwas	شيء ما	PONS-reviewed (see batch doc)
+b2-extra.ts	487	nichts	لا شيء	PONS-reviewed (see batch doc)
+b2-extra.ts	488	alles	كل شيء	PONS-reviewed (see batch doc)
+b2-extra.ts	489	einer / eine / eines	واحد/واحدة (بدل)	PONS-reviewed (see batch doc)
+b2-extra.ts	490	derjenige / diejenige	ذلك الذي	PONS-reviewed (see batch doc)
+b2-extra.ts	491	derselbe / dieselbe	نفسه	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	10	die Naturwissenschaft	العلوم الطبيعية	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	11	die Sozialwissenschaft	العلوم الاجتماعية	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	12	die Geisteswissenschaft	العلوم الإنسانية	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	13	die angewandte Forschung	البحث التطبيقي	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	14	die Grundlagenforschung	البحث الأساسي	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	15	die interdisziplinäre Forschung	البحث متعدد التخصصات	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	16	das Forschungsprojekt	المشروع البحثي	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	17	die Forschungsgruppe	مجموعة البحث	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	18	das Institut	المعهد	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	19	das Zentrum	المركز	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	20	das akademische Jahr	السنة الأكاديمية	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	21	der Lehrstuhl	كرسي الأستاذية	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	22	der Doktorvater	المشرف على الدكتوراه	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	23	die Dissertation	رسالة الدكتوراه	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	24	die Masterarbeit	رسالة الماجستير	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	25	die Bachelorarbeit	بحث البكالوريوس	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	26	die Semesterarbeit	عمل الفصل	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	27	das Thema der Forschung	موضوع البحث	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	28	die Fragestellung	الإشكالية	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	29	die Forschungsfrage	سؤال البحث	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	30	die Hypothese aufstellen	يضع فرضية	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	31	die Hypothese testen	يختبر الفرضية	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	32	die Hypothese bestätigen	يؤكد الفرضية	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	33	die Hypothese widerlegen	يدحض الفرضية	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	34	die Variable	المتغير	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	35	die unabhängige Variable	المتغير المستقل	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	36	die abhängige Variable	المتغير التابع	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	37	die Kontrollgruppe	المجموعة الضابطة	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	38	die Testgruppe	المجموعة التجريبية	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	39	die Stichprobe	العينة	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	40	repräsentativ	تمثيلي	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	41	die Stichprobengröße	حجم العينة	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	42	die Datenerhebung	جمع البيانات	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	43	Daten erheben	يجمع البيانات	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	44	Daten auswerten	يحلل البيانات	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	45	Daten interpretieren	يفسر البيانات	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	46	die quantitative Methode	المنهج الكمي	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	47	die qualitative Methode	المنهج النوعي	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	48	die empirische Studie	الدراسة التجريبية	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	49	empirisch	تجريبي	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	50	das Experiment durchführen	يجري تجربة	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	51	die Beobachtung	الملاحظة	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	52	beobachten	يلاحظ	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	53	das Verhalten beobachten	يلاحظ السلوك	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	54	die Umfrage durchführen	يجري استطلاعاً	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	55	der Fragebogen	الاستبيان	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	56	das Interview führen	يجري مقابلة	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	57	die Befragung	الاستبيان/الاستطلاع	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	58	die Antwortrate	نسبة الاستجابة	PONS-reviewed (see batch doc)
 b2-extra2/part1.ts	59	die Auswertung	التقييم/التحليل/التقويم	PONS-reviewed (see batch doc)
-b2-extra2/part1.ts	60	die statistische Analyse	التحليل الإحصائي	not PONS-reviewed
-b2-extra2/part1.ts	61	die Korrelation	الارتباط	not PONS-reviewed
-b2-extra2/part1.ts	62	die Kausalität	السببية	not PONS-reviewed
-b2-extra2/part1.ts	63	die Ursache-Wirkung-Beziehung	علاقة السبب والنتيجة	not PONS-reviewed
-b2-extra2/part1.ts	64	der Durchschnittswert	القيمة المتوسطة	not PONS-reviewed
-b2-extra2/part1.ts	65	die Abweichung	الانحراف	not PONS-reviewed
-b2-extra2/part1.ts	66	die Standardabweichung	الانحراف المعياري	not PONS-reviewed
-b2-extra2/part1.ts	67	die Signifikanz	الدلالة الإحصائية	not PONS-reviewed
-b2-extra2/part1.ts	68	signifikant	ذو دلالة	not PONS-reviewed
-b2-extra2/part1.ts	69	das Ergebnis veröffentlichen	ينشر النتيجة	not PONS-reviewed
-b2-extra2/part1.ts	70	der Fachartikel	المقال المتخصص	not PONS-reviewed
+b2-extra2/part1.ts	60	die statistische Analyse	التحليل الإحصائي	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	61	die Korrelation	الارتباط	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	62	die Kausalität	السببية	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	63	die Ursache-Wirkung-Beziehung	علاقة السبب والنتيجة	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	64	der Durchschnittswert	القيمة المتوسطة	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	65	die Abweichung	الانحراف	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	66	die Standardabweichung	الانحراف المعياري	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	67	die Signifikanz	الدلالة الإحصائية	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	68	signifikant	ذو دلالة	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	69	das Ergebnis veröffentlichen	ينشر النتيجة	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	70	der Fachartikel	المقال المتخصص	PONS-reviewed (see batch doc)
 b2-extra2/part1.ts	71	die Zeitschrift	المجلة/الدورية العلمية	PONS-reviewed (see batch doc)
-b2-extra2/part1.ts	72	die Fachzeitschrift	الدورية المتخصصة	not PONS-reviewed
-b2-extra2/part1.ts	73	der Peer-Review	مراجعة الأقران	not PONS-reviewed
-b2-extra2/part1.ts	74	die Konferenz	المؤتمر	not PONS-reviewed
-b2-extra2/part1.ts	75	der Kongress	المؤتمر	not PONS-reviewed
-b2-extra2/part1.ts	76	das Symposium	الندوة	not PONS-reviewed
-b2-extra2/part1.ts	77	die Tagung	الملتقى	not PONS-reviewed
-b2-extra2/part1.ts	78	einen Vortrag halten	يلقي محاضرة	not PONS-reviewed
-b2-extra2/part1.ts	79	das Poster	الملصق العلمي	not PONS-reviewed
-b2-extra2/part1.ts	80	die These vertreten	يدافع عن أطروحة	not PONS-reviewed
-b2-extra2/part1.ts	81	die Argumentation	الجدل/الحجة	not PONS-reviewed
-b2-extra2/part1.ts	82	das Argument stützen	يدعم الحجة	not PONS-reviewed
-b2-extra2/part1.ts	83	das Gegenargument	الحجة المضادة	not PONS-reviewed
-b2-extra2/part1.ts	84	entkräften	يضعف (حجة)	not PONS-reviewed
-b2-extra2/part1.ts	85	untermauern	يدعم/يثبت	not PONS-reviewed
-b2-extra2/part1.ts	86	belegen	يستشهد	not PONS-reviewed
+b2-extra2/part1.ts	72	die Fachzeitschrift	الدورية المتخصصة	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	73	der Peer-Review	مراجعة الأقران	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	74	die Konferenz	المؤتمر	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	75	der Kongress	المؤتمر	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	76	das Symposium	الندوة	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	77	die Tagung	الملتقى	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	78	einen Vortrag halten	يلقي محاضرة	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	79	das Poster	الملصق العلمي	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	80	die These vertreten	يدافع عن أطروحة	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	81	die Argumentation	الجدل/الحجة	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	82	das Argument stützen	يدعم الحجة	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	83	das Gegenargument	الحجة المضادة	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	84	entkräften	يضعف (حجة)	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	85	untermauern	يدعم/يثبت	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	86	belegen	يستشهد	PONS-reviewed (see batch doc)
 b2-extra2/part1.ts	87	der Beleg	الدليل/المستند	PONS-reviewed (see batch doc)
-b2-extra2/part1.ts	88	der Literaturhinweis	الإحالة الأدبية	not PONS-reviewed
-b2-extra2/part1.ts	89	paraphrasieren	يعيد الصياغة	not PONS-reviewed
-b2-extra2/part1.ts	90	die Fußnote	الحاشية	not PONS-reviewed
-b2-extra2/part1.ts	91	die Quellenangabe	توثيق المصدر	not PONS-reviewed
-b2-extra2/part1.ts	92	der Urheber	صاحب الحق	not PONS-reviewed
-b2-extra2/part1.ts	93	das Urheberrecht	حق المؤلف	not PONS-reviewed
-b2-extra2/part1.ts	94	das Plagiat	الانتحال الفكري	not PONS-reviewed
-b2-extra2/part1.ts	95	wissenschaftlich korrekt	صحيح علمياً	not PONS-reviewed
-b2-extra2/part1.ts	96	die Objektivität	الموضوعية	not PONS-reviewed
-b2-extra2/part1.ts	97	die Subjektivität	الذاتية	not PONS-reviewed
-b2-extra2/part1.ts	98	die Reliabilität	الموثوقية	not PONS-reviewed
-b2-extra2/part1.ts	99	die Validität	الصدق (الصلاحية)	not PONS-reviewed
-b2-extra2/part1.ts	100	zuverlässig	موثوق	not PONS-reviewed
-b2-extra2/part1.ts	101	die Innovation	الابتكار	not PONS-reviewed
-b2-extra2/part1.ts	102	innovativ	مبتكر	not PONS-reviewed
-b2-extra2/part1.ts	103	die Erfindung	الاختراع	not PONS-reviewed
-b2-extra2/part1.ts	104	erfinden	يخترع	not PONS-reviewed
-b2-extra2/part1.ts	105	der Fortschritt	التقدم	not PONS-reviewed
-b2-extra2/part1.ts	106	fortschrittlich	متقدم	not PONS-reviewed
-b2-extra2/part1.ts	107	der Durchbruch	الاختراق العلمي	not PONS-reviewed
-b2-extra2/part1.ts	108	die Entdeckung machen	يحقق اكتشافاً	not PONS-reviewed
+b2-extra2/part1.ts	88	der Literaturhinweis	الإحالة الأدبية	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	89	paraphrasieren	يعيد الصياغة	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	90	die Fußnote	الحاشية	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	91	die Quellenangabe	توثيق المصدر	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	92	der Urheber	صاحب الحق	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	93	das Urheberrecht	حق المؤلف	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	94	das Plagiat	الانتحال الفكري	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	95	wissenschaftlich korrekt	صحيح علمياً	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	96	die Objektivität	الموضوعية	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	97	die Subjektivität	الذاتية	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	98	die Reliabilität	الموثوقية	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	99	die Validität	الصدق (الصلاحية)	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	100	zuverlässig	موثوق	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	101	die Innovation	الابتكار	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	102	innovativ	مبتكر	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	103	die Erfindung	الاختراع	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	104	erfinden	يخترع	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	105	der Fortschritt	التقدم	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	106	fortschrittlich	متقدم	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	107	der Durchbruch	الاختراق العلمي	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	108	die Entdeckung machen	يحقق اكتشافاً	PONS-reviewed (see batch doc)
 b2-extra2/part1.ts	109	entdecken	يكتشف	not PONS-reviewed
 b2-extra2/part1.ts	111	die Ökonomie	الاقتصاد	not PONS-reviewed
 b2-extra2/part1.ts	112	der Ökonom	الاقتصادي	not PONS-reviewed
@@ -2504,7 +2504,7 @@ b2-top500.ts	217	der Journalist	الصحفي	not PONS-reviewed
 b2-top500.ts	218	das Interview	المقابلة	not PONS-reviewed
 b2-top500.ts	219	die Umfrage	الاستطلاع	not PONS-reviewed
 b2-top500.ts	220	die Statistik	الإحصاء/الإحصائية	PONS-reviewed (see batch doc)
-b2-top500.ts	221	beeinflussen	يؤثر في/على	not PONS-reviewed
+b2-top500.ts	221	beeinflussen	يؤثر في/على	PONS-reviewed (see batch doc)
 b2-top500.ts	222	überzeugen	يقنع	not PONS-reviewed
 b2-top500.ts	223	kritisch hinterfragen	يسائل نقدياً	not PONS-reviewed
 b2-top500.ts	224	die Medienkompetenz	الكفاءة/الثقافة الإعلامية	PONS-reviewed (see batch doc)
@@ -2563,30 +2563,30 @@ b2-top500.ts	280	die Luftqualität	جودة الهواء	not PONS-reviewed
 b2-top500.ts	281	das Ökosystem	النظام البيئي	not PONS-reviewed
 b2-top500.ts	282	die Art	النوع/الفصيلة	not PONS-reviewed
 b2-top500.ts	283	sparsam	اقتصادي/مقتصد	PONS-reviewed (see batch doc)
-b2-top500.ts	285	die Politik	السياسة	not PONS-reviewed
+b2-top500.ts	285	die Politik	السياسة	PONS-reviewed (see batch doc)
 b2-top500.ts	286	die Gesellschaft	المجتمع	not PONS-reviewed
 b2-top500.ts	287	der Staat	الدولة	not PONS-reviewed
 b2-top500.ts	288	die Regierung	الحكومة	not PONS-reviewed
 b2-top500.ts	289	die Partei	الحزب	not PONS-reviewed
-b2-top500.ts	290	der Politiker	السياسي	not PONS-reviewed
-b2-top500.ts	291	der Bürger	المواطن	not PONS-reviewed
+b2-top500.ts	290	der Politiker	السياسي	PONS-reviewed (see batch doc)
+b2-top500.ts	291	der Bürger	المواطن	PONS-reviewed (see batch doc)
 b2-top500.ts	292	die Wahl	الانتخاب	not PONS-reviewed
 b2-top500.ts	293	wählen	ينتخب/يختار/يصوت	PONS-reviewed (see batch doc)
 b2-top500.ts	294	das Gesetz	القانون	not PONS-reviewed
 b2-top500.ts	295	das Recht	الحق/القانون	PONS-reviewed (see batch doc)
 b2-top500.ts	296	die Pflicht	الواجب	not PONS-reviewed
 b2-top500.ts	297	die Freiheit	الحرية	not PONS-reviewed
-b2-top500.ts	298	die Gleichberechtigung	المساواة في الحقوق	not PONS-reviewed
-b2-top500.ts	299	die Diskriminierung	التمييز	not PONS-reviewed
+b2-top500.ts	298	die Gleichberechtigung	المساواة في الحقوق	PONS-reviewed (see batch doc)
+b2-top500.ts	299	die Diskriminierung	التمييز	PONS-reviewed (see batch doc)
 b2-top500.ts	300	die Integration	الاندماج	not PONS-reviewed
 b2-top500.ts	301	die Zuwanderung	الهجرة (الوافدون)	not PONS-reviewed
 b2-top500.ts	302	der Flüchtling	اللاجئ	not PONS-reviewed
 b2-top500.ts	303	die Demokratie	الديمقراطية	not PONS-reviewed
-b2-top500.ts	304	die Demonstration	المظاهرة	not PONS-reviewed
+b2-top500.ts	304	die Demonstration	المظاهرة	PONS-reviewed (see batch doc)
 b2-top500.ts	305	die Steuer	الضريبة	not PONS-reviewed
 b2-top500.ts	306	das Bürgergeld	إعانة المواطن	not PONS-reviewed
 b2-top500.ts	307	die Kriminalität	الجريمة	not PONS-reviewed
-b2-top500.ts	308	die Sicherheit	الأمان	not PONS-reviewed
+b2-top500.ts	308	die Sicherheit	الأمان	PONS-reviewed (see batch doc)
 b2-top500.ts	309	teilnehmen	يشارك	not PONS-reviewed
 b2-top500.ts	310	die Beteiligung	المشاركة	not PONS-reviewed
 b2-top500.ts	311	die Zivilgesellschaft	المجتمع المدني	not PONS-reviewed
@@ -2697,7 +2697,7 @@ b2-top500.ts	423	die Ruhe	الهدوء	not PONS-reviewed
 b2-top500.ts	424	kündigen (Wohnung)	ينهي عقد الإيجار	not PONS-reviewed
 b2-top500.ts	425	der Haushalt	المنزل/شؤون البيت	not PONS-reviewed
 b2-top500.ts	428	die Wirtschaft	الاقتصاد	not PONS-reviewed
-b2-top500.ts	429	das Unternehmen	الشركة/المؤسسة	not PONS-reviewed
+b2-top500.ts	429	das Unternehmen	الشركة/المؤسسة	PONS-reviewed (see batch doc)
 b2-top500.ts	430	die Firma	الشركة	not PONS-reviewed
 b2-top500.ts	431	die Branche	القطاع/المجال	not PONS-reviewed
 b2-top500.ts	432	die Konkurrenz	المنافسة	not PONS-reviewed
@@ -2705,9 +2705,9 @@ b2-top500.ts	433	der Umsatz	المبيعات/الإيرادات/حجم المب�
 b2-top500.ts	434	der Gewinn	الربح	not PONS-reviewed
 b2-top500.ts	435	der Verlust	الخسارة	not PONS-reviewed
 b2-top500.ts	436	die Investition	الاستثمار	not PONS-reviewed
-b2-top500.ts	437	investieren	يستثمر	not PONS-reviewed
+b2-top500.ts	437	investieren	يستثمر	PONS-reviewed (see batch doc)
 b2-top500.ts	438	die Aktie	السهم	not PONS-reviewed
-b2-top500.ts	439	die Börse	البورصة	not PONS-reviewed
+b2-top500.ts	439	die Börse	البورصة	PONS-reviewed (see batch doc)
 b2-top500.ts	440	die Inflation	التضخم	not PONS-reviewed
 b2-top500.ts	441	die Arbeitslosigkeit	البطالة	not PONS-reviewed
 b2-top500.ts	442	die Quote	النسبة	not PONS-reviewed
@@ -2717,8 +2717,8 @@ b2-top500.ts	445	das Konto	الحساب	not PONS-reviewed
 b2-top500.ts	446	der Kredit	القرض	not PONS-reviewed
 b2-top500.ts	447	die Schulden	الديون	not PONS-reviewed
 b2-top500.ts	448	die Zahlung	الدفع	not PONS-reviewed
-b2-top500.ts	449	der Export	التصدير	not PONS-reviewed
-b2-top500.ts	450	der Import	الاستيراد	not PONS-reviewed
+b2-top500.ts	449	der Export	التصدير	PONS-reviewed (see batch doc)
+b2-top500.ts	450	der Import	الاستيراد	PONS-reviewed (see batch doc)
 b2-top500.ts	451	der Wohlstand	الرفاه الاقتصادي	not PONS-reviewed
 b2-top500.ts	452	die Konjunktur	الدورة الاقتصادية	not PONS-reviewed
 b2-top500.ts	455	die Wissenschaft	العلم	not PONS-reviewed
@@ -2734,7 +2734,7 @@ b2-top500.ts	464	die Hypothese	الفرضية	not PONS-reviewed
 b2-top500.ts	465	die Theorie	النظرية	not PONS-reviewed
 b2-top500.ts	466	die Methode	المنهج/الأسلوب/المنهجية/الطريقة	PONS-reviewed (see batch doc)
 b2-top500.ts	467	die Analyse	التحليل	not PONS-reviewed
-b2-top500.ts	468	analysieren	يحلل	not PONS-reviewed
+b2-top500.ts	468	analysieren	يحلل	PONS-reviewed (see batch doc)
 b2-top500.ts	469	die Untersuchung	الفحص/التحقيق	not PONS-reviewed
 b2-top500.ts	470	die Publikation	المنشور	not PONS-reviewed
 b2-top500.ts	471	das Labor	المختبر	not PONS-reviewed
@@ -2752,15 +2752,15 @@ b2-top500.ts	484	die Oper	الأوبرا	not PONS-reviewed
 b2-top500.ts	485	die Literatur	الأدب	not PONS-reviewed
 b2-top500.ts	486	der Dichter	الشاعر	not PONS-reviewed
 b2-top500.ts	487	das Kulturerbe	التراث الثقافي	not PONS-reviewed
-b2-top500.ts	488	die Identität	الهوية	not PONS-reviewed
+b2-top500.ts	488	die Identität	الهوية	PONS-reviewed (see batch doc)
 b2-top500.ts	489	die Vielfalt	التنوع	not PONS-reviewed
 b2-top500.ts	490	die Kulturstätte	المعلمة الثقافية	not PONS-reviewed
 b2-top500.ts	491	der Film	الفيلم	not PONS-reviewed
-b2-top500.ts	492	die Kritik	النقد	not PONS-reviewed
+b2-top500.ts	492	die Kritik	النقد	PONS-reviewed (see batch doc)
 b2-top500.ts	493	der Kritiker	الناقد	not PONS-reviewed
 b2-top500.ts	494	beeindrucken	يُعجب/يؤثر في	not PONS-reviewed
 b2-top500.ts	495	darstellen	يمثل/يصور	not PONS-reviewed
-b2-top500.ts	496	die Bedeutung	الأهمية/المعنى	not PONS-reviewed
+b2-top500.ts	496	die Bedeutung	الأهمية/المعنى	PONS-reviewed (see batch doc)
 b2-top500.ts	497	der Einfluss	التأثير	not PONS-reviewed
 b2-top500.ts	498	kultureller Austausch	التبادل الثقافي	not PONS-reviewed
 b2-top500.ts	501	die Sprache	اللغة	not PONS-reviewed

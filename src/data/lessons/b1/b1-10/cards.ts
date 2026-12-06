@@ -34,7 +34,7 @@ export const miniTest: NonNullable<Lesson["miniTest"]> = [
         undefined,
         "«studiere» مع ich، ولا تناسب الفعل بعد Ich werde ... in Deutschland.",
         "«studiert» تستعمل Partizip II، والفعل بعد werde يكون مصدراً.",
-        "«studiert haben» زمن الماضي التام، ولا يناسب المستقبل هنا.",
+        "«studiert haben» زمن الماضي المركّب، ولا يناسب المستقبل هنا.",
       ],
     },
     {

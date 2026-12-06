@@ -59,7 +59,7 @@ export const GRAMMAR_B1B2: GrammarTopic[] = [
   },
   {
     id: "b1-plusquamperfekt", level: "B1", category: "tenses",
-    titleAr: "الماضي التام المركب (Plusquamperfekt)", titleDe: "hatte/war + Partizip II",
+    titleAr: "الماضي التام (Plusquamperfekt)", titleDe: "hatte/war + Partizip II",
     summary: "يعبّر Plusquamperfekt غالباً عن حدث أسبق من نقطة ماضية أخرى: hatte/war (بحسب فعل المساعد في Perfekt) + Partizip II. في الجملة الرئيسية يأتي Partizip II في النهاية؛ وفي الجملة التابعة تأتي صيغة hatte/war في نهايتها: Bevor ich kam, hatte er gegessen / Nachdem er gegessen hatte, ging er.",
     why: "يساعد على توضيح أن الحدث وقع قبل نقطة مرجعية في الماضي؛ ويُختار haben أو sein كما في Perfekt للفعل نفسه.",
     examples: [

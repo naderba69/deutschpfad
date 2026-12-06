@@ -4,7 +4,7 @@
  */
 import {describe, expect, it} from "vitest";
 
-import {capToExamLevel, examPassed, failingModules, isModularExam, MODULE_PASS_PCT} from "./verdict";
+import {capToExamLevel, examPassed, failingModules, isInternalEstimate, isModularExam, MODULE_PASS_PCT} from "./verdict";
 
 const s = (skill: string, pct: number) => ({skill, pct});
 
@@ -65,5 +65,47 @@ describe("امتحان غير وحداتي (A1/A2): النجاح على المت
   it("بلا وحدات لا نجاح", () => {
     expect(examPassed("A1", [])).toBe(false);
     expect(examPassed("B1", [])).toBe(false);
+  });
+});
+
+describe("A2 تقدير داخلي", () => {
+  it("A2 وحده يُعلَّم تقديراً داخلياً وليس نجاحاً رسمياً", () => {
+    expect(isInternalEstimate("A2")).toBe(true);
+    expect(isInternalEstimate("A1")).toBe(false);
+    expect(isInternalEstimate("B1")).toBe(false);
+    expect(isInternalEstimate("B2")).toBe(false);
+  });
+});
+
+describe("A2 تقدير داخلي: شرط إنجاز كل الأجزاء", () => {
+  const done = (skill: string, pct: number) => ({skill, pct, answered: 1});
+
+  it("كل الأجزاء منجزة والمتوسط ≥ 60 → تقدير داخلي بالعتبة", () => {
+    const skills = [done("lesen", 60), done("hören", 60), done("grammatik", 60), done("schreiben", 60)];
+    expect(examPassed("A2", skills)).toBe(true);
+  });
+
+  it("جزء مُتخطّى (لا إجابة فيه) يُسقط التقدير مهما ارتفع المتوسط", () => {
+    const skills = [
+      done("lesen", 100),
+      done("hören", 100),
+      done("grammatik", 100),
+      {skill: "schreiben", pct: 0, answered: 0},
+    ];
+    expect(examPassed("A2", skills)).toBe(false);
+  });
+
+  it("«القواعد والمفردات» تُنجَز بإجابة في wortschatz وحدها", () => {
+    const skills = [done("lesen", 60), done("hören", 60), {skill: "wortschatz", pct: 60, answered: 2}, done("schreiben", 60)];
+    expect(examPassed("A2", skills)).toBe(true);
+  });
+
+  it("نتيجة بلا عدد إجابات (محفوظة قديماً) لا تُعدّ منجزة", () => {
+    const skills = [s("lesen", 60), s("hören", 60), s("grammatik", 60), s("schreiben", 60)];
+    expect(examPassed("A2", skills)).toBe(false);
+  });
+
+  it("A1 لا يتأثر بعدد الإجابات", () => {
+    expect(examPassed("A1", [{skill: "lesen", pct: 60, answered: 0}])).toBe(true);
   });
 });

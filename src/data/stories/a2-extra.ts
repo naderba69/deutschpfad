@@ -181,7 +181,7 @@ const A2_13: InteractiveStory = {
   titleAr: "في المهرجان الشعبي",
   emoji: "🎡",
   description: "أصدقاء في المهرجان — الألعاب والطعام والمشاعر.",
-  grammar: "الماضي التام (haben gekauft, sind gefahren) • المشاعر",
+  grammar: "الماضي المركّب (haben gekauft, sind gefahren) • المشاعر",
   segments: [
     { id: 1, de: "Am Samstag sind die Freunde auf den Jahrmarkt gegangen.", ar: "يوم السبت ذهب الأصدقاء إلى المهرجان الشعبي." },
     { id: 2, de: "Sie sind mit dem Riesenrad gefahren. Die Aussicht war fantastisch!", ar: "ركبوا العجلة الدوارة. كان المنظر رائعاً!" },
@@ -310,7 +310,7 @@ const A2_16: InteractiveStory = {
   titleAr: "في ورشة الدراجات",
   emoji: "🚲",
   description: "حكاية تدريبية خيالية عن إصلاح دراجة؛ أسماء وأحداث مخترعة.",
-  grammar: "الماضي التام (Perfekt) • وسائل النقل",
+  grammar: "الماضي المركّب (Perfekt) • وسائل النقل",
   segments: [
     { id: 1, de: "Gestern ist Herr Kaya in die Fahrradwerkstatt gegangen.", ar: "أمس ذهب السيد كايا إلى ورشة الدراجات." },
     { id: 2, de: "Sein Fahrrad hat einen platten Reifen gehabt.", ar: "كانت إطارات دراجته مثقوبة." },

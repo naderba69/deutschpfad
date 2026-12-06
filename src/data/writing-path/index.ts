@@ -61,7 +61,7 @@ export const WRITING_TASKS: WritingTask[] = [
     level: "A2",
     stage: "paragraph",
     title: "حدث عن عطلة نهاية أسبوعك (فقرة)",
-    promptAr: "اكتب فقرة (5-6 جمل) عن عطلة نهاية الأسبوع الماضية باستخدام الماضي التام (Perfekt): ماذا فعلت؟ أين كنت؟ مع من؟",
+    promptAr: "اكتب فقرة (5-6 جمل) عن عطلة نهاية الأسبوع الماضية باستخدام الماضي المركّب (Perfekt): ماذا فعلت؟ أين كنت؟ مع من؟",
     exampleDe: "Am Wochenende bin ich mit Freunden ins Kino gegangen. Wir haben einen lustigen Film gesehen und danach zusammen Pizza gegessen. Am Sonntag habe ich zu Hause gelernt und Musik gehört. Am Nachmittag habe ich meine Großeltern angerufen und mit ihnen gesprochen. Am Abend habe ich mit meiner Familie gegessen und mich auf die neue Woche vorbereitet.",
     taskType: "Meinung",
     minWords: 40,

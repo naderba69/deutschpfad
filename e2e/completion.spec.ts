@@ -62,8 +62,12 @@ test("التدفق الكامل: المرور بكل المراحل ثم «إن�
   // ✅ التحقق 1: الدرس سُجّل كمكتمل فعلياً (بطاقة الإكمال تغيّرت حالتها)
   await expect(page.getByText("أتممت هذا الدرس — أحسنت!").first()).toBeVisible({ timeout: 6000 });
 
-  // ✅ التحقق 2: ظهرت إمكانية الانتقال للدرس التالي
-  await expect(page.getByRole("button", { name: /الدرس التالي تلقائياً/ }).first()).toBeVisible({ timeout: 6000 });
+  // ✅ التحقق 2: ظهرت إمكانية الانتقال للدرس التالي (رابط بضغطة صريحة، لا عدّ تنازلي)
+  await expect(page.getByRole("link", { name: "الدرس التالي", exact: true }).first()).toBeVisible({ timeout: 6000 });
+
+  // ✅ التحقق 3 (إلزامي): لا انتقال تلقائي بعد الإتمام — الصفحة تبقى على الدرس الحالي
+  await page.waitForTimeout(4000);
+  expect(page.url()).toContain("/lesson/a1-01");
 });
 
 test("الدرس التالي: بعد الإكمال، رابط التنقل يظهر ويعمل", async ({ page }) => {
