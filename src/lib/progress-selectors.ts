@@ -16,6 +16,15 @@ export function getLessonLevelCompletion(
   };
 }
 
+/**
+ * الدرس الذي يُقترح التالي: أول درس غير مكتمل في المسار، وإن اكتملت الدروس
+ * كلها فآخر درس. مصدر واحد لكل الواجهات (كان منطقه مكرراً في الصفحة الرئيسية).
+ */
+export function nextLessonToStudy(completedLessons: Iterable<string>): (typeof LESSON_META)[number] {
+  const done = new Set(completedLessons);
+  return LESSON_META.find((l) => !done.has(l.id)) ?? LESSON_META[LESSON_META.length - 1];
+}
+
 /** أول درس غير مكتمل في المسار الكامل (نقطة الاستئناف الحقيقية) */
 export function firstIncompleteLesson(
   completedLessons: string[],
