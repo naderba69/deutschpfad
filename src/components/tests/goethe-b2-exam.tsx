@@ -164,7 +164,7 @@ export function GoetheB2Exam({ onFinish }: { onFinish?: () => void } = {}) {
           <div className="h-1.5 w-full bg-gradient-to-l from-primary via-gold to-success" aria-hidden="true" />
           <CardContent className="space-y-4 p-6">
             <div>
-              <h2 className="text-2xl font-extrabold">هيكل امتحان Goethe-Zertifikat B2 الرسمي</h2>
+              <h2 className="text-2xl font-extrabold">بنية امتحان Goethe-Zertifikat B2 (محاكاة تدريبية)</h2>
               <p className="mt-1 text-sm text-muted-foreground">
                 أربعة مكوّنات مستقلة · كل مكوّن 100 نقطة · النجاح من 60 في كل مكوّن على حدة
                 (لا يُعوَّض مكوّن ضعيف بآخر قوي — هكذا يعمل الامتحان الحقيقي).
@@ -191,7 +191,7 @@ export function GoetheB2Exam({ onFinish }: { onFinish?: () => void } = {}) {
               ))}
             </ol>
             <p className="rounded-xl border border-gold/40 bg-gold/10 p-3 text-xs leading-relaxed text-muted-foreground">
-              <span className="font-bold text-gold-strong">نصائح الوقت الرسمية (Lesen):</span> Teil 1: 10د · Teil 2: 18د · Teil 3: 12د ·
+              <span className="font-bold text-gold-strong">نصائح الوقت (على بنية الامتحان، Lesen):</span> Teil 1: 10د · Teil 2: 18د · Teil 3: 12د ·
               Teil 4: 10د · Teil 5: 15د. ابدأ بالأسهل واترك الأصعب للنهاية. المؤقت يبدأ عند الضغط على «ابدأ الامتحان».
             </p>
             <p className="rounded-xl border bg-muted/20 p-3 text-xs leading-relaxed text-muted-foreground">
