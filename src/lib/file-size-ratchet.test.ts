@@ -19,20 +19,8 @@ const CAP = 600;
 const ROOT = path.join(process.cwd(), "src");
 
 /** [مسار, عدد الأسطر المسجَّل] — الفرق بين الجرد القديم والسقف */
-const KNOWN_OVERSIZE: readonly [string, number][] = [
-  /**
-   * اختبارا التدقيق الشامل للدرس (a2-10/a2-11): حجمهما يتبع المحتوى الذي
-   * يدقّقانه حرفياً (جدول المفاتيح، البدائل، الجمل، الأمثلة، والفقرات).
-   * رُقّي الدرسان إلى المعيار الأكاديمي في المرحلة 5 (نصّ قراءة + تدريبات
-   * + نظرية أعمق) فشمل التدقيق الجديد — وهذا النمو مقصود ومُعلَن.
-   */
-  /**
-   * عميل الدرس: يضم ربط محركات الإتقان (awardLessonStars)، والجواهر،
-   * وتحليلات الأحداث، وشخصية المعلّم، ومحددات التقدم — منطق تفاعلي
-   * مترابط يصعب تقسيمه دون كسر تدفق الدرس. الحجم مقصود ومُعلَن.
-   */
-  ["src/components/lesson/lesson-client.tsx", 725],
-];
+const KNOWN_OVERSIZE: readonly [string, number][] = [];
+// lesson-client.tsx: أُزيل من القائمة بعد تقسيمه (724 → 484 سطراً، والسقف 600)
 
 function walk(dir: string, acc: string[] = []): string[] {
   for (const e of fs.readdirSync(dir, { withFileTypes: true })) {

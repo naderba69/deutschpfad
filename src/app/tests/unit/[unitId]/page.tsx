@@ -37,7 +37,7 @@ export default async function UnitTestPage({ params }: Props) {
   return (
     <div className="mx-auto w-full max-w-2xl px-4 py-10 sm:px-6">
       <div className="mb-8">
-        <h1 className="text-balance text-3xl font-extrabold tracking-tight sm:text-4xl">
+        <h1 className="text-balance text-3xl font-extrabold sm:text-4xl">
           اختبار الوحدة {unitId}
         </h1>
         <p className="mt-2 max-w-xl text-balance text-muted-foreground">

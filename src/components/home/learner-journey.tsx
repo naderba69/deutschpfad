@@ -48,9 +48,9 @@ import {Card, CardContent} from "@/components/ui/card";
 import {Input} from "@/components/ui/input";
 import {LESSON_META} from "@/data/lessons/meta";
 import {
-  firstIncompleteLesson,
   getLessonLevelCompletion,
   getOverallProgress,
+  nextLessonToStudy,
 } from "@/lib/progress-selectors";
 import {getLearnerProfile, getLearnerProfileSync, saveLearnerProfile, type LearnerProfile} from "@/lib/storage/learner";
 import {LEVELS} from "@/lib/constants/curriculum";
@@ -137,15 +137,10 @@ export function LearnerJourney() {
   const overallPct = isHydrated ? getOverallProgress(completedUnits) : 0;
 
   /** أول درس لم يُكتمل في المسار الكامل (الاستئناف الحقيقي) */
-  const nextLesson = React.useMemo(() => {
-    if (!profile) return undefined;
-    const incomplete = firstIncompleteLesson([...completedLessonsSet]);
-    if (incomplete) {
-      return LESSON_META.find((l) => l.id === incomplete.id) ?? undefined;
-    }
-    // كل الدروس مكتملة → آخر درس
-    return LESSON_META[LESSON_META.length - 1];
-  }, [profile, completedLessonsSet]);
+  const nextLesson = React.useMemo(
+    () => (profile ? nextLessonToStudy(completedLessonsSet) : undefined),
+    [profile, completedLessonsSet],
+  );
 
   /** رسالة تشجيعية حسب السلسلة اليومية */
   const encouragement = React.useMemo(() => {

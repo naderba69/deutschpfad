@@ -66,3 +66,30 @@ describe("POST /api/llm — تعليمات النظام", () => {
     expect(res.status).toBe(413);
   });
 });
+
+/** W1-8: حدود الحجم والمعدل — الدليل على أن الحماية القائمة تعمل فعلاً */
+describe("POST /api/llm — حدود الحجم والمعدل (W1-8)", () => {
+  it("يرفض جسماً أكبر من 64 KB بـ413", async () => {
+    const res = await post({ messages: [{ role: "user", content: "x".repeat(70_000) }] });
+    expect(res.status).toBe(413);
+  });
+
+  it("يقيّد المعدل: الطلب ما بعد 45 في الدقيقة يُرفض بـ429 مع Retry-After", async () => {
+    vi.resetModules();
+    const fresh = await import("./route");
+    const flood = () =>
+      new Request("http://localhost/api/llm", {
+        method: "POST",
+        headers: {"Content-Type": "application/json", "x-forwarded-for": "10.8.8.8"},
+        body: JSON.stringify(["غير صالح"]),
+      });
+    // الطلبات الـ45 الأولى تُحسب (تُرفض لاحقاً بـ400 لأن الجسم غير صالح، لا بـ429)
+    for (let i = 0; i < 45; i++) {
+      const res = await fresh.POST(flood());
+      expect(res.status).not.toBe(429);
+    }
+    const blocked = await fresh.POST(flood());
+    expect(blocked.status).toBe(429);
+    expect(Number(blocked.headers.get("Retry-After"))).toBeGreaterThan(0);
+  });
+});

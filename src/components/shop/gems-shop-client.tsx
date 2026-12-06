@@ -162,7 +162,7 @@ export function GemsShopClient() {
   return (
     <div className="mx-auto w-full max-w-3xl px-4 py-8 sm:px-6">
       <div className="mb-6 space-y-3">
-        <h1 className="text-balance text-3xl font-extrabold tracking-tight sm:text-4xl">
+        <h1 className="text-balance text-3xl font-extrabold sm:text-4xl">
           سوق الجواهر
         </h1>
         <p className="max-w-2xl text-sm leading-relaxed text-muted-foreground">

@@ -12,6 +12,14 @@ import {Progress} from "@/components/ui/progress";
 import {speakSequence} from "@/lib/speech/voices";
 import {buildTestResult, formatTime} from "@/lib/tests/test-engine";
 import {useCountdown} from "@/lib/tests/use-countdown";
+import {
+  clearTestRun,
+  readTestRun,
+  shouldPersistTestRun,
+  testRunStorageKey,
+  writeTestRun,
+  type SavedTestRun,
+} from "@/lib/tests/test-run-persistence";
 import {cn} from "@/lib/utils";
 import {seededShuffleTestQuestions} from "@/lib/tests/shuffle-questions";
 import {dailySeed} from "@/lib/lesson/shuffle";
@@ -46,16 +54,52 @@ const SECTION_LABEL: Record<string, string> = {
 };
 
 /**
- * جلسة الاختبار — أقسام زمنية + أسئلة متنوعة + تسليم تلقائي
+ * جلسة الاختبار — أقسام زمنية + أسئلة متنوعة + تسليم تلقائي.
+ *
+ * الغلاف `TestRunner` يقرأ التقدّم المحفوظ (الاختبارات الطويلة فقط، W1-4) بعد
+ * التحميل في المتصفح، ثم يُمرّره إلى الجلسة. بهذا لا تُقرأ localStorage أثناء
+ * التصيير الأول، فلا يحدث عدم تطابق بين الخادم والمتصفح.
  */
-export function TestRunner({ kind, level, sections, questions, title, resetKey , onComplete }: TestRunnerProps) {
-  const [sectionIdx, setSectionIdx] = React.useState(0);
-  const [questionIdx, setQuestionIdx] = React.useState(0);
-  const [answers, setAnswers] = React.useState<Map<string, string | number | null>>(new Map());
+export function TestRunner(props: TestRunnerProps) {
+  const { kind, level, sections, title, resetKey } = props;
+  const persistKey = shouldPersistTestRun(sections.map((s) => s.minutes))
+    ? testRunStorageKey({ kind, level, title, resetKey: resetKey ?? 0 })
+    : null;
+  const [loaded, setLoaded] = React.useState<{ key: string; run: SavedTestRun | null } | null>(null);
+
+  React.useEffect(() => {
+    if (!persistKey) return;
+    setLoaded({ key: persistKey, run: readTestRun(persistKey, sections.length) });
+  }, [persistKey, sections.length]);
+
+  // لا نُصيّر حتى نقرأ مفتاح هذا الاختبار بالذات (تجنّب بيانات اختبار سابق)
+  if (persistKey && loaded?.key !== persistKey) return null;
+
+  return (
+    <TestRunnerSession
+      key={persistKey ?? "no-persist"}
+      {...props}
+      persistKey={persistKey}
+      initial={persistKey ? loaded?.run ?? null : null}
+    />
+  );
+}
+
+interface TestRunnerSessionProps extends TestRunnerProps {
+  persistKey: string | null;
+  initial: SavedTestRun | null;
+}
+
+function TestRunnerSession({ kind, level, sections, questions, title, resetKey , onComplete, persistKey, initial }: TestRunnerSessionProps) {
+  const [sectionIdx, setSectionIdx] = React.useState(() => initial?.sectionIdx ?? 0);
+  const [questionIdx, setQuestionIdx] = React.useState(() => initial?.questionIdx ?? 0);
+  const [answers, setAnswers] = React.useState<Map<string, string | number | null>>(
+    () => new Map(initial?.answers ?? []),
+  );
   const [finished, setFinished] = React.useState(false);
   const [result, setResult] = React.useState<TestResult | null>(null);
-  const [startedAt] = React.useState(() => Date.now());
-  const [runKey, setRunKey] = React.useState(0);
+  const [startedAt] = React.useState(() => initial?.startedAt ?? Date.now());
+  const [runKey, setRunKey] = React.useState(() => initial?.runKey ?? 0);
   const nav = useRadioGroupNav();
 
   /* خلط الخيارات مرة واحدة لكل محاولة — بنوك الأسئلة تضع الإجابة الصحيحة في
@@ -100,7 +144,8 @@ export function TestRunner({ kind, level, sections, questions, title, resetKey ,
         submitTest();
       }
     },
-    {paused: !timerStarted},
+    // الوقت المستعاد يعود متوقفاً: يبدأ العدّ من جديد بضغط «ابدأ المؤقت»
+    {paused: !timerStarted, initialLeft: initial?.left},
   );
 
   const current = sectionQuestions[questionIdx];
@@ -114,9 +159,24 @@ export function TestRunner({ kind, level, sections, questions, title, resetKey ,
       questions: shuffledQuestions,
       answers,
     });
+    // بعد التسليم لا يبقى تقدّم محفوظ (W1-4)
+    if (persistKey) clearTestRun(persistKey);
     setResult(res);
     setFinished(true);
   };
+
+  // حفظ التقدّم كلما تغيّر الموضع أو الإجابات أو الوقت المتبقي (للاختبارات الطويلة)
+  React.useEffect(() => {
+    if (!persistKey || finished) return;
+    writeTestRun(persistKey, {
+      runKey,
+      sectionIdx,
+      questionIdx,
+      left: remaining,
+      startedAt,
+      answers: Array.from(answers.entries()),
+    });
+  }, [persistKey, finished, runKey, sectionIdx, questionIdx, remaining, startedAt, answers]);
 
   const setAnswer = (key: string, value: string | number | null) => {
     setAnswers((prev) => {
@@ -142,6 +202,7 @@ export function TestRunner({ kind, level, sections, questions, title, resetKey ,
   };
 
   const restart = React.useCallback(() => {
+    if (persistKey) clearTestRun(persistKey);
     setRunKey((k) => k + 1);
     setSectionIdx(0);
     setQuestionIdx(0);
@@ -151,10 +212,13 @@ export function TestRunner({ kind, level, sections, questions, title, resetKey ,
     setTimerStarted(false);
     setTimedOut(false);
     setTimerNotice("");
-  }, []);
+  }, [persistKey]);
 
-  // إعادة التشغيل عند تغيير resetKey
+  // إعادة التشغيل عند تغيير resetKey فقط — لا عند التصيير الأول، وإلا مُسح التقدّم المستعاد
+  const lastResetKey = React.useRef(resetKey);
   React.useEffect(() => {
+    if (lastResetKey.current === resetKey) return;
+    lastResetKey.current = resetKey;
     restart();
   }, [resetKey, restart]);
 

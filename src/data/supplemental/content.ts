@@ -199,7 +199,7 @@ export const DAILY_MISTAKES: DailyMistake[] = [
   { wrong: "Ich bin kalt.", right: "Es ist kalt. / Mir ist kalt.", why: "«أنا بارد» تعني شخصاً بارد المشاعر! للطقس: Es ist kalt. وللشعور: Mir ist kalt.", level: "A1" },
   { wrong: "Ich habe 25 Jahre.", right: "Ich bin 25 Jahre alt.", why: "العمر مع sein وليس haben: Ich bin 25 (Jahre alt).", level: "A1" },
   { wrong: "Ich lerne Deutsch für zwei Jahre.", right: "Ich lerne seit zwei Jahren Deutsch.", why: "الاستمرار من الماضي للحاضر: seit + Dativ.", level: "A2" },
-  { wrong: "Ich weiß die Antwort nicht? — لا، السؤال الصحيح", right: "Ich weiß die Antwort nicht.", why: "wissen (يعرف معلومة) مقابل kennen (يعرف شخصاً/مكاناً).", level: "B1" },
+  { wrong: "Ich kenne die Antwort nicht.", right: "Ich weiß die Antwort nicht.", why: "wissen (يعرف معلومة) مقابل kennen (يعرف شخصاً/مكاناً): مع «die Antwort» (معلومة) يُستعمل wissen.", level: "B1" },
   { wrong: "Ich bin gut in Deutsch sprechen.", right: "Ich spreche gut Deutsch.", why: "الصيغة الصحيحة: فعل + ظرف + لغة.", level: "B1" },
   { wrong: "Die Leute ist nett.", right: "Die Leute sind nett.", why: "Leute جمع دائماً → sind.", level: "A2" },
   { wrong: "Ich habe nach Deutschland geflogen.", right: "Ich bin nach Deutschland geflogen.", why: "fliegen حركة → sein في Perfekt.", level: "A2" },

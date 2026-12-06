@@ -22,7 +22,7 @@ export default function LearningPathPage() {
           <span className="inline-block h-2 w-2 rounded-full bg-current" />
           خارطة الطريق التفاعلية
         </Badge>
-        <h1 className="text-balance text-3xl font-extrabold tracking-tight sm:text-4xl">
+        <h1 className="text-balance text-3xl font-extrabold sm:text-4xl">
           رحلتك كاملة: من <LangDe className="font-extrabold">A1</LangDe> حتى{" "}
           <LangDe className="font-extrabold">B2</LangDe>
         </h1>

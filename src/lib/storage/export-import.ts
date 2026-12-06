@@ -188,7 +188,7 @@ function isValidCard(value: unknown): value is Sm2CardData {
   if (!isPlainRecord(value)) return false;
   return typeof value.id === "string" && typeof value.de === "string" && typeof value.ar === "string" &&
     ["A1", "A2", "B1", "B2"].includes(String(value.level)) &&
-    ["lesson", "manual", "sentence"].includes(String(value.source)) &&
+    ["lesson", "manual", "sentence", "error"].includes(String(value.source)) &&
     isFiniteNumber(value.createdAt) && isFiniteNumber(value.repetitions) &&
     isFiniteNumber(value.interval) && isFiniteNumber(value.ease) && isFiniteNumber(value.due) &&
     (value.lastReview === null || value.lastReview === undefined || isFiniteNumber(value.lastReview)) &&
@@ -338,6 +338,15 @@ export async function maybeAutoSnapshot(): Promise<AutoSnapshotResult> {
   }
 }
 
+/**
+ * اللقطات المطلوب حذفها لإبقاء `keep` أحدثها.
+ * الإدخال مرتب من الأحدث إلى الأقدم (كما يعيده getSnapshotsResult)،
+ * فالزائد هو ما بعد الفهرس `keep` — لا الأحدث.
+ */
+export function snapshotsToPrune<T>(newestFirst: readonly T[], keep: number): T[] {
+  return newestFirst.length > keep ? newestFirst.slice(keep) : [];
+}
+
 /** إنشاء لقطة يدوية أو تلقائية */
 export async function createManualSnapshot(kind: "manual" | "auto" = "manual"): Promise<string> {
   const data = await buildBackupData();
@@ -345,11 +354,9 @@ export async function createManualSnapshot(kind: "manual" | "auto" = "manual"): 
   const id = `snap-${Date.now()}`;
   await db.add("snapshots", { id, createdAt: Date.now(), kind, data } satisfies Snapshot);
 
-  // تقليم اللقطات الزائدة
-  const all = await getSnapshots();
-  const over = all.length - MAX_AUTO_SNAPSHOTS;
-  if (over > 0) {
-    const toDelete = all.slice(0, over);
+  // تقليم اللقطات الزائدة: تُحذف الأقدم وتُبقى الأحدث
+  const toDelete = snapshotsToPrune(await getSnapshots(), MAX_AUTO_SNAPSHOTS);
+  if (toDelete.length > 0) {
     const tx = db.transaction("snapshots", "readwrite");
     for (const s of toDelete) await tx.store.delete(s.id);
     await tx.done;

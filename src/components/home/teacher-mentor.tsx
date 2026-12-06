@@ -8,6 +8,7 @@ import {useProgress} from "@/components/providers/progress-provider";
 import {Button} from "@/components/ui/button";
 import {Card, CardContent} from "@/components/ui/card";
 import {LESSON_META} from "@/data/lessons/meta";
+import {nextLessonToStudy} from "@/lib/progress-selectors";
 import {getPersonality, PERSONALITY_META} from "@/lib/storage/teacher-personality";
 import {getMistakeStats} from "@/lib/storage/mistake-dictionary";
 import type { LearnerProfile } from "@/lib/storage/learner";
@@ -37,7 +38,7 @@ export function TeacherMentor({ profile }: { profile: LearnerProfile }) {
   const doneCount = completedLessonsSet.size;
 
   // الدرس التالي (أول درس غير مكتمل في المسار)
-  const next = LESSON_META.find((l) => !completedLessonsSet.has(l.id)) ?? LESSON_META[LESSON_META.length - 1];
+  const next = nextLessonToStudy(completedLessonsSet);
   const nextIndex = LESSON_META.findIndex((l) => l.id === next.id);
   const level = (profile.placementLevel ?? "A1") as "A1" | "A2" | "B1" | "B2";
 

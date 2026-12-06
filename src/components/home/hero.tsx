@@ -28,7 +28,7 @@ export function Hero() {
             استلهام من CEFR وGoethe، لا اعتماد رسمي
           </Badge>
 
-          <h1 className="text-balance text-4xl font-extrabold leading-[1.15] tracking-tight sm:text-5xl lg:text-6xl">
+          <h1 className="text-balance text-4xl font-extrabold leading-[1.15] sm:text-5xl lg:text-6xl">
             رحلتك الكاملة لتعلم الألمانية
             <span className="mt-2 block text-gradient">
               من الصفر حتى B2 بثقة

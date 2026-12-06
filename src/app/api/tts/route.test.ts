@@ -32,3 +32,30 @@ describe("/api/tts — الإغلاق الافتراضي", () => {
     expect(fetchSpy).not.toHaveBeenCalled();
   });
 });
+
+/** W1-8: حدود الحجم والمعدل — الدليل على أن الحماية القائمة تعمل فعلاً */
+describe("/api/tts — حدود الحجم والمعدل (W1-8)", () => {
+  it("يرفض جسماً أكبر من 4 KB بـ413 قبل قراءته كاملاً", async () => {
+    const res = await POST(req({ text: "a".repeat(5000) }));
+    expect(res.status).toBe(413);
+  });
+
+  it("يقيّد المعدل: الطلب ما بعد 45 في الدقيقة يُرفض بـ429 مع Retry-After", async () => {
+    // وحدة نظيفة كي لا يتأثر العدّاد بالاختبارات السابقة في الملف
+    vi.resetModules();
+    const fresh = await import("@/app/api/tts/route");
+    const flood = () =>
+      new Request("http://localhost/api/tts", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", "x-forwarded-for": "10.9.9.9" },
+        body: JSON.stringify({ text: "Guten Tag" }),
+      });
+    for (let i = 0; i < 45; i++) {
+      const ok = await fresh.POST(flood());
+      expect(ok.status).not.toBe(429);
+    }
+    const blocked = await fresh.POST(flood());
+    expect(blocked.status).toBe(429);
+    expect(Number(blocked.headers.get("Retry-After"))).toBeGreaterThan(0);
+  });
+});

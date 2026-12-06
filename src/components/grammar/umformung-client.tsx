@@ -173,7 +173,7 @@ export function UmformungClient() {
   return (
     <div className="mx-auto w-full max-w-2xl px-4 py-8 sm:px-6">
       <div className="mb-6 space-y-3">
-        <h1 className="text-balance text-3xl font-extrabold tracking-tight sm:text-4xl">
+        <h1 className="text-balance text-3xl font-extrabold sm:text-4xl">
 تحويل الأزمنة (Umformung)
         </h1>
         <p className="max-w-2xl text-sm leading-relaxed text-muted-foreground">
