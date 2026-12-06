@@ -34,3 +34,9 @@ describe("منطق العدّ التنازلي", () => {
     expect(shouldFireExpiry(0, -5, null)).toBe(false);
   });
 });
+
+describe("استعادة الوقت المتبقي (W1-4)", () => {
+  it("الحالة المبدئية بوقت مستعاد تُعيد الوقت المستعاد لا المدة الكاملة", () => {
+    expect(countdownRemaining({total: 600, left: 412}, 600)).toBe(412);
+  });
+});

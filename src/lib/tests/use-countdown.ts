@@ -41,10 +41,12 @@ export function shouldFireExpiry(remaining: number, total: number, firedFor: num
 export function useCountdown(
   totalSeconds: number,
   onExpire?: () => void,
-  options?: {paused?: boolean},
+  options?: {paused?: boolean; initialLeft?: number},
 ) {
   const paused = options?.paused ?? false;
-  const [state, setState] = React.useState<CountdownState>({total: totalSeconds, left: totalSeconds});
+  // initialLeft: استعادة وقت متبقٍ بعد إعادة تحميل الصفحة (W1-4)، مقيَّد بالمدة
+  const startLeft = Math.min(totalSeconds, Math.max(0, options?.initialLeft ?? totalSeconds));
+  const [state, setState] = React.useState<CountdownState>({total: totalSeconds, left: startLeft});
   const remaining = countdownRemaining(state, totalSeconds);
   const onExpireRef = React.useRef(onExpire);
   const firedForRef = React.useRef<number | null>(null);
