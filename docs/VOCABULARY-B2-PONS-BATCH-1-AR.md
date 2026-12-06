@@ -785,3 +785,61 @@
 | keiner | لا أحد | PONS: لا أحد | **يُبقى.** |
 | etwas | شيء ما | PONS: شيء ما؛ شيئا؛ بعض الشيء | **يُبقى.** |
 | nichts | لا شيء | PONS: لا شيء؛ لا غير؛ بلا قيمة | **يُبقى.** |
+
+## الدفعة 20 (50 مفتاحاً: 4 من `b2-extra.ts` أسطر 488–491 + 46 من `b2-extra2/part1.ts` أسطر 10–55، مكتملة)
+
+> **الحالة:** مكتملة: 50 من 50 مُسجَّلة (الصفحة الأولى لكل كلمة). 30 تُبقى، 20 تُبقى (غير مؤكد). لا تغيير في الترجمات؛ جميع الترجمات الحالية أُبقيت.
+> **الحدود:** 20 مفتاحاً لم يؤكدها PONS في الصفحة الأولى: `Sozialwissenschaft` (11)، و`angewandte Forschung` (13)، و`interdisziplinäre Forschung` (15: الصفحة المباشرة لا تحوي مدخلة)، و`Forschungsprojekt` (16)، و`Forschungsgruppe` (17)، و`akademische Jahr` (20)، و`Doktorvater` (22)، و`Semesterarbeit` (26)، و`Fragestellung` (28)، و`Forschungsfrage` (29)، و`Variable` (34)، و`unabhängige Variable` (35)، و`abhängige Variable` (36)، و`Kontrollgruppe` (37)، و`Testgruppe` (38)، و`Stichprobengröße` (41)، و`Datenerhebung` (42)، و`Daten erheben` (43)، و`Daten auswerten` (44)، و`beobachten` (52). في معظمها لا توجد مدخلة مركبة أو اسم، والبحث يعيد «هل تقصد؟». لم تُفحص سوى الصفحة الأولى، وهذه ليست مراجعة بشرية.
+
+| كلمة PONS | الترجمة الحالية | ما يذكره PONS (الصفحة الأولى) | القرار |
+|---|---|---|---|
+| alles | كل شيء | PONS: كل شيء; alles klar: طيب | **يُبقى.** |
+| einer / eine / eines | واحد/واحدة (بدل) | PONS (eine): أحد; واحد; إحدى | **يُبقى.** |
+| derjenige / diejenige | ذلك الذي | PONS: الذي; التي | **يُبقى.** |
+| derselbe / dieselbe | نفسه | PONS: نفسه; ذاته; نفس الـ… | **يُبقى.** |
+| die Naturwissenschaft | العلوم الطبيعية | PONS: العلوم (الطبيعية) | **يُبقى.** |
+| die Sozialwissenschaft | العلوم الاجتماعية | لا توجد مدخلة؛ البحث يعيد «Meintest du?» (Rechtswissenschaft، Sprachwissenschaft…) | **يُبقى (غير مؤكد).** |
+| die Geisteswissenschaft | العلوم الإنسانية | PONS: علوم إنسانية | **يُبقى.** |
+| die angewandte Forschung | البحث التطبيقي | العبارة غير موجودة؛ Forschung → بحث | **يُبقى (غير مؤكد).** |
+| die Grundlagenforschung | البحث الأساسي | PONS: بحث أساسي | **يُبقى.** |
+| die interdisziplinäre Forschung | البحث متعدد التخصصات | direkte Seite ohne Eintrag (nur Forschung → بحث، Wissenschaft) | **يُبقى (غير مؤكد).** |
+| das Forschungsprojekt | المشروع البحثي | لا توجد مدخلة؛ البحث يعيد «Meintest du?» (Forschungsreise) | **يُبقى (غير مؤكد).** |
+| die Forschungsgruppe | مجموعة البحث | لا توجد مدخلة؛ البحث يعيد «Meintest du?»؛ Forschung → بحث | **يُبقى (غير مؤكد).** |
+| das Institut | المعهد | PONS: مؤسسة; معهد | **يُبقى.** |
+| das Zentrum | المركز | PONS: مركز; مراكز | **يُبقى.** |
+| das akademische Jahr | السنة الأكاديمية | العبارة غير موجودة؛ akademisch → جامعي | **يُبقى (غير مؤكد).** |
+| der Lehrstuhl | كرسي الأستاذية | PONS: كرسي (جامعي) | **يُبقى.** |
+| der Doktorvater | المشرف على الدكتوراه | لا توجد مدخلة؛ البحث يعيد «Meintest du?» (Doktorarbeit، Großvater) | **يُبقى (غير مؤكد).** |
+| die Dissertation | رسالة الدكتوراه | PONS: أطروحة; رسالة | **يُبقى.** |
+| die Masterarbeit | رسالة الماجستير | PONS: أطروحة/رسالة الماجستير | **يُبقى.** |
+| die Bachelorarbeit | بحث البكالوريوس | PONS: بحث لنيل درجة البكالوريوس | **يُبقى.** |
+| die Semesterarbeit | عمل الفصل | لا توجد مدخلة؛ البحث يعيد «Meintest du?» (Masterarbeit) | **يُبقى (غير مؤكد).** |
+| das Thema der Forschung | موضوع البحث | PONS (Thema): موضوع; مواضيع | **يُبقى.** |
+| die Fragestellung | الإشكالية | لا توجد مدخلة؛ البحث يعيد «Meintest du?» | **يُبقى (غير مؤكد).** |
+| die Forschungsfrage | سؤال البحث | لا توجد مدخلة؛ البحث يعيد «Meintest du?» | **يُبقى (غير مؤكد).** |
+| die Hypothese aufstellen | يضع فرضية | PONS (Hypothese): فرض; فرضية; eine Hypothese aufstellen → افترض فرضا | **يُبقى.** |
+| die Hypothese testen | يختبر الفرضية | PONS (testen): اختبر; جرب | **يُبقى.** |
+| die Hypothese bestätigen | يؤكد الفرضية | PONS (bestätigen): أثبت; أقر; أيد; شهد | **يُبقى.** |
+| die Hypothese widerlegen | يدحض الفرضية | PONS (widerlegen): دحض; فند; نقض | **يُبقى.** |
+| die Variable | المتغير | الاسم غير موجود؛ variabel (ADJ) → متغير | **يُبقى (غير مؤكد).** |
+| die unabhängige Variable | المتغير المستقل | unabhängig (ADJ) → مستقل؛ الاسم Variable غير مؤكد | **يُبقى (غير مؤكد).** |
+| die abhängige Variable | المتغير التابع | abhängig (ADJ) → تابع; الاسم Variable nicht bestätigt | **يُبقى (غير مؤكد).** |
+| die Kontrollgruppe | المجموعة الضابطة | لا توجد مدخلة؛ البحث يعيد «Meintest du?» | **يُبقى (غير مؤكد).** |
+| die Testgruppe | المجموعة التجريبية | لا توجد مدخلة؛ البحث يعيد «Meintest du?» | **يُبقى (غير مؤكد).** |
+| die Stichprobe | العينة | PONS: عينة (عشوائية) | **يُبقى.** |
+| repräsentativ | تمثيلي | PONS: ممثل (Agens-Sinn); التمثيلي أدق في السياق البحثي | **يُبقى.** |
+| die Stichprobengröße | حجم العينة | لا توجد مدخلة؛ البحث يعيد «Meintest du?»؛ Stichprobe → عينة | **يُبقى (غير مؤكد).** |
+| die Datenerhebung | جمع البيانات | لا توجد مدخلة؛ البحث يعيد «Meintest du?» | **يُبقى (غير مؤكد).** |
+| Daten erheben | يجمع البيانات | erheben → رفع/فرض/حصل؛ جمع من Synonym sammeln/erfassen؛ Datenerhebung ohne Eintrag | **يُبقى (غير مؤكد).** |
+| Daten auswerten | يحلل البيانات | auswerten → قيّم/قوّم؛ يحلل من Synonym analysieren | **يُبقى (غير مؤكد).** |
+| Daten interpretieren | يفسر البيانات | PONS: interpretieren → فسر | **يُبقى.** |
+| die quantitative Methode | المنهج الكمي | PONS: quantitativ → كمي; Methode → منهج | **يُبقى.** |
+| die qualitative Methode | المنهج النوعي | PONS: qualitativ → نوعي; Methode → منهج | **يُبقى.** |
+| die empirische Studie | الدراسة التجريبية | PONS: Studie → دراسة; empirisch → تجريبي | **يُبقى.** |
+| empirisch | تجريبي | PONS: تجريبي | **يُبقى.** |
+| das Experiment durchführen | يجري تجربة | PONS: Experiment → تجربة | **يُبقى.** |
+| die Beobachtung | الملاحظة | PONS: ملاحظة; مراقبة | **يُبقى.** |
+| beobachten | يلاحظ | PONS beobachten → راقب/رصد؛ يلاحظ من Beobachtung → ملاحظة | **يُبقى (غير مؤكد).** |
+| das Verhalten beobachten | يلاحظ السلوك | PONS: Verhalten → سلوك | **يُبقى.** |
+| die Umfrage durchführen | يجري استطلاعاً | PONS: Umfrage → استطلاع رأي | **يُبقى.** |
+| der Fragebogen | الاستبيان | PONS: استبيان | **يُبقى.** |

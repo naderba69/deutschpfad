@@ -466,56 +466,56 @@ b2-extra.ts	484	jeder	كل	PONS-reviewed (see batch doc)
 b2-extra.ts	485	keiner	لا أحد	PONS-reviewed (see batch doc)
 b2-extra.ts	486	etwas	شيء ما	PONS-reviewed (see batch doc)
 b2-extra.ts	487	nichts	لا شيء	PONS-reviewed (see batch doc)
-b2-extra.ts	488	alles	كل شيء	not PONS-reviewed
-b2-extra.ts	489	einer / eine / eines	واحد/واحدة (بدل)	not PONS-reviewed
-b2-extra.ts	490	derjenige / diejenige	ذلك الذي	not PONS-reviewed
-b2-extra.ts	491	derselbe / dieselbe	نفسه	not PONS-reviewed
-b2-extra2/part1.ts	10	die Naturwissenschaft	العلوم الطبيعية	not PONS-reviewed
-b2-extra2/part1.ts	11	die Sozialwissenschaft	العلوم الاجتماعية	not PONS-reviewed
-b2-extra2/part1.ts	12	die Geisteswissenschaft	العلوم الإنسانية	not PONS-reviewed
-b2-extra2/part1.ts	13	die angewandte Forschung	البحث التطبيقي	not PONS-reviewed
-b2-extra2/part1.ts	14	die Grundlagenforschung	البحث الأساسي	not PONS-reviewed
-b2-extra2/part1.ts	15	die interdisziplinäre Forschung	البحث متعدد التخصصات	not PONS-reviewed
-b2-extra2/part1.ts	16	das Forschungsprojekt	المشروع البحثي	not PONS-reviewed
-b2-extra2/part1.ts	17	die Forschungsgruppe	مجموعة البحث	not PONS-reviewed
-b2-extra2/part1.ts	18	das Institut	المعهد	not PONS-reviewed
-b2-extra2/part1.ts	19	das Zentrum	المركز	not PONS-reviewed
-b2-extra2/part1.ts	20	das akademische Jahr	السنة الأكاديمية	not PONS-reviewed
-b2-extra2/part1.ts	21	der Lehrstuhl	كرسي الأستاذية	not PONS-reviewed
-b2-extra2/part1.ts	22	der Doktorvater	المشرف على الدكتوراه	not PONS-reviewed
-b2-extra2/part1.ts	23	die Dissertation	رسالة الدكتوراه	not PONS-reviewed
-b2-extra2/part1.ts	24	die Masterarbeit	رسالة الماجستير	not PONS-reviewed
-b2-extra2/part1.ts	25	die Bachelorarbeit	بحث البكالوريوس	not PONS-reviewed
-b2-extra2/part1.ts	26	die Semesterarbeit	عمل الفصل	not PONS-reviewed
-b2-extra2/part1.ts	27	das Thema der Forschung	موضوع البحث	not PONS-reviewed
-b2-extra2/part1.ts	28	die Fragestellung	الإشكالية	not PONS-reviewed
-b2-extra2/part1.ts	29	die Forschungsfrage	سؤال البحث	not PONS-reviewed
-b2-extra2/part1.ts	30	die Hypothese aufstellen	يضع فرضية	not PONS-reviewed
-b2-extra2/part1.ts	31	die Hypothese testen	يختبر الفرضية	not PONS-reviewed
-b2-extra2/part1.ts	32	die Hypothese bestätigen	يؤكد الفرضية	not PONS-reviewed
-b2-extra2/part1.ts	33	die Hypothese widerlegen	يدحض الفرضية	not PONS-reviewed
-b2-extra2/part1.ts	34	die Variable	المتغير	not PONS-reviewed
-b2-extra2/part1.ts	35	die unabhängige Variable	المتغير المستقل	not PONS-reviewed
-b2-extra2/part1.ts	36	die abhängige Variable	المتغير التابع	not PONS-reviewed
-b2-extra2/part1.ts	37	die Kontrollgruppe	المجموعة الضابطة	not PONS-reviewed
-b2-extra2/part1.ts	38	die Testgruppe	المجموعة التجريبية	not PONS-reviewed
-b2-extra2/part1.ts	39	die Stichprobe	العينة	not PONS-reviewed
-b2-extra2/part1.ts	40	repräsentativ	تمثيلي	not PONS-reviewed
-b2-extra2/part1.ts	41	die Stichprobengröße	حجم العينة	not PONS-reviewed
-b2-extra2/part1.ts	42	die Datenerhebung	جمع البيانات	not PONS-reviewed
-b2-extra2/part1.ts	43	Daten erheben	يجمع البيانات	not PONS-reviewed
-b2-extra2/part1.ts	44	Daten auswerten	يحلل البيانات	not PONS-reviewed
-b2-extra2/part1.ts	45	Daten interpretieren	يفسر البيانات	not PONS-reviewed
-b2-extra2/part1.ts	46	die quantitative Methode	المنهج الكمي	not PONS-reviewed
-b2-extra2/part1.ts	47	die qualitative Methode	المنهج النوعي	not PONS-reviewed
-b2-extra2/part1.ts	48	die empirische Studie	الدراسة التجريبية	not PONS-reviewed
-b2-extra2/part1.ts	49	empirisch	تجريبي	not PONS-reviewed
-b2-extra2/part1.ts	50	das Experiment durchführen	يجري تجربة	not PONS-reviewed
-b2-extra2/part1.ts	51	die Beobachtung	الملاحظة	not PONS-reviewed
-b2-extra2/part1.ts	52	beobachten	يلاحظ	not PONS-reviewed
-b2-extra2/part1.ts	53	das Verhalten beobachten	يلاحظ السلوك	not PONS-reviewed
-b2-extra2/part1.ts	54	die Umfrage durchführen	يجري استطلاعاً	not PONS-reviewed
-b2-extra2/part1.ts	55	der Fragebogen	الاستبيان	not PONS-reviewed
+b2-extra.ts	488	alles	كل شيء	PONS-reviewed (see batch doc)
+b2-extra.ts	489	einer / eine / eines	واحد/واحدة (بدل)	PONS-reviewed (see batch doc)
+b2-extra.ts	490	derjenige / diejenige	ذلك الذي	PONS-reviewed (see batch doc)
+b2-extra.ts	491	derselbe / dieselbe	نفسه	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	10	die Naturwissenschaft	العلوم الطبيعية	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	11	die Sozialwissenschaft	العلوم الاجتماعية	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	12	die Geisteswissenschaft	العلوم الإنسانية	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	13	die angewandte Forschung	البحث التطبيقي	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	14	die Grundlagenforschung	البحث الأساسي	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	15	die interdisziplinäre Forschung	البحث متعدد التخصصات	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	16	das Forschungsprojekt	المشروع البحثي	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	17	die Forschungsgruppe	مجموعة البحث	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	18	das Institut	المعهد	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	19	das Zentrum	المركز	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	20	das akademische Jahr	السنة الأكاديمية	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	21	der Lehrstuhl	كرسي الأستاذية	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	22	der Doktorvater	المشرف على الدكتوراه	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	23	die Dissertation	رسالة الدكتوراه	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	24	die Masterarbeit	رسالة الماجستير	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	25	die Bachelorarbeit	بحث البكالوريوس	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	26	die Semesterarbeit	عمل الفصل	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	27	das Thema der Forschung	موضوع البحث	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	28	die Fragestellung	الإشكالية	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	29	die Forschungsfrage	سؤال البحث	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	30	die Hypothese aufstellen	يضع فرضية	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	31	die Hypothese testen	يختبر الفرضية	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	32	die Hypothese bestätigen	يؤكد الفرضية	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	33	die Hypothese widerlegen	يدحض الفرضية	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	34	die Variable	المتغير	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	35	die unabhängige Variable	المتغير المستقل	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	36	die abhängige Variable	المتغير التابع	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	37	die Kontrollgruppe	المجموعة الضابطة	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	38	die Testgruppe	المجموعة التجريبية	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	39	die Stichprobe	العينة	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	40	repräsentativ	تمثيلي	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	41	die Stichprobengröße	حجم العينة	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	42	die Datenerhebung	جمع البيانات	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	43	Daten erheben	يجمع البيانات	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	44	Daten auswerten	يحلل البيانات	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	45	Daten interpretieren	يفسر البيانات	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	46	die quantitative Methode	المنهج الكمي	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	47	die qualitative Methode	المنهج النوعي	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	48	die empirische Studie	الدراسة التجريبية	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	49	empirisch	تجريبي	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	50	das Experiment durchführen	يجري تجربة	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	51	die Beobachtung	الملاحظة	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	52	beobachten	يلاحظ	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	53	das Verhalten beobachten	يلاحظ السلوك	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	54	die Umfrage durchführen	يجري استطلاعاً	PONS-reviewed (see batch doc)
+b2-extra2/part1.ts	55	der Fragebogen	الاستبيان	PONS-reviewed (see batch doc)
 b2-extra2/part1.ts	56	das Interview führen	يجري مقابلة	not PONS-reviewed
 b2-extra2/part1.ts	57	die Befragung	الاستبيان/الاستطلاع	not PONS-reviewed
 b2-extra2/part1.ts	58	die Antwortrate	نسبة الاستجابة	not PONS-reviewed
