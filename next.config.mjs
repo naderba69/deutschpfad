@@ -16,6 +16,9 @@ const withPWA = withPWAInit({
   dest: "public",
   register: true,
   skipWaiting: true,
+  // الصوت (~38 MB، 966 ملف) لا يُخزَّن مسبقاً: يُحمَّل عند أول استماع ويُحفظ
+  // (انظر قاعدة audio-files في runtimeCaching). الإبقاء على الافتراضي + الصوت.
+  publicExcludes: ["!noprecache/**/*", "!audio/**/*"],
   disable: process.env.NODE_ENV === "development",
   workboxOptions: {
     disableDevLogs: true,
@@ -48,6 +51,20 @@ const withPWA = withPWAInit({
           expiration: {
             maxEntries: 64,
             maxAgeSeconds: 30 * 24 * 60 * 60, // 30 يوماً
+          },
+          cacheableResponse: { statuses: [0, 200] },
+        },
+      },
+      {
+        // ملفات الصوت: تُخزَّن عند أول استماع ثم تعمل دون اتصال (CacheFirst).
+        // سقف 1200 ملف ≈ حجم المجموعة كاملة مع هامش، وتنتهي صلاحيتها بعد 60 يوماً.
+        urlPattern: ({ url }) => /^\/audio\/.+\.mp3$/i.test(url.pathname),
+        handler: "CacheFirst",
+        options: {
+          cacheName: "audio-files",
+          expiration: {
+            maxEntries: 1200,
+            maxAgeSeconds: 60 * 24 * 60 * 60,
           },
           cacheableResponse: { statuses: [0, 200] },
         },
