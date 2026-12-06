@@ -327,15 +327,6 @@ export function LessonClient({ lesson }: { lesson: Lesson }) {
            (الأهداف ← المراجعة ← التمهيد ← المفردات ← الشرح ← الأفعال ← القراءة ← الاستماع ←
             التدريبات ← النطق ← الكتابة ← الوساطة ← الكلام ← الثقافة ← التقييم ← الأخطاء ← البطاقات) */
         <div className="space-y-4">
-          {/* شريط التقدم اللاصق — يبقى مرئياً دائماً حتى في السكرول الطويل */}
-          <div data-lesson-sticky-strip className="sticky top-16 z-30 flex items-center gap-3 rounded-xl border bg-background/95 px-4 py-2.5 shadow-sm backdrop-blur-md">
-            <Progress value={progressPct} className="h-2.5 flex-1" aria-label={`الخطوة ${currentSection + 1} من ${total}`} />
-            <span className="font-de shrink-0 text-sm font-extrabold text-primary">{currentSection + 1}/{total}</span>
-            <span className="max-w-24 shrink-0 truncate rounded-full bg-primary/10 px-2 py-0.5 text-[11px] font-bold text-primary">
-              {sectionDefs[currentSection].short}
-            </span>
-          </div>
-
           {/* القسم الحالي — كل مكوّن كامل لا مختصر */}
           <div key={currentSection} id="lesson-step-content" className="lesson-step-enter fade-up scroll-mt-32 rounded-2xl border bg-card p-5 shadow-soft sm:p-6">
             <div className="mb-4 flex items-center gap-3 border-b pb-3">
@@ -377,6 +368,14 @@ export function LessonClient({ lesson }: { lesson: Lesson }) {
           {/* أزرار التنقل السفلية اللاصقة — على الجوال ترتفع فوق شريط التنقل
               السفلي (MobileBottomNav) فلا يغطيها، وعلى الشاشات الكبيرة تلتصق بأسفل الشاشة */}
           <div className="sticky bottom-[calc(4.5rem+env(safe-area-inset-bottom))] z-30 -mx-4 border-t bg-background/95 px-4 py-2 backdrop-blur-md sm:mx-0 sm:rounded-t-2xl sm:border sm:py-3 md:bottom-0">
+            {/* مؤشر التقدم: انتقل هنا من الشريط العلوي، فيبقى شريط لاصق واحد للدرس */}
+            <div className="mb-2 flex items-center gap-2">
+              <Progress value={progressPct} className="h-2 flex-1" aria-label={`الخطوة ${currentSection + 1} من ${total}`} />
+              <span className="font-de shrink-0 text-xs font-extrabold text-primary">{currentSection + 1}/{total}</span>
+              <span className="hidden max-w-32 shrink-0 truncate rounded-full bg-primary/10 px-2 py-0.5 text-[11px] font-bold text-primary sm:inline">
+                {sectionDefs[currentSection].short}
+              </span>
+            </div>
             {stepMode && lockMessageNext ? (
               <div className="mb-2">
                 {/* الجوال: سطر قصير + زر «لماذا؟» */}
@@ -402,8 +401,19 @@ export function LessonClient({ lesson }: { lesson: Lesson }) {
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
                 السابق
               </Button>
+              {/* الجوال: رجوع بأيقونة صغيرة (الرجوع النصّي على الشاشات الكبيرة فوق) */}
+              <Button
+                variant="outline"
+                size="icon"
+                onClick={() => goTo(currentSection - 1)}
+                disabled={currentSection === 0}
+                aria-label="الخطوة السابقة"
+                className="shrink-0 md:hidden"
+              >
+                <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              </Button>
               {currentSection < total - 1 ? (
-                <Button className="btn-glow h-11 w-full gap-2 px-6 whitespace-normal text-center leading-snug md:h-12 md:w-auto md:text-base" onClick={() => advanceFrom(currentSection)}>
+                <Button className="btn-glow h-11 min-w-0 flex-1 gap-2 px-6 whitespace-normal text-center leading-snug md:h-12 md:w-auto md:flex-none md:text-base" onClick={() => advanceFrom(currentSection)}>
                   التالي: {sectionDefs[currentSection + 1].short}
                   <ArrowLeft className="h-5 w-5" aria-hidden="true" />
                 </Button>
