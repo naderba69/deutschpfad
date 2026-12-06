@@ -2,6 +2,7 @@ import {afterEach, describe, expect, it, vi} from "vitest";
 
 import {validateBackupData, isOwnedLsKey, isRestorableLsKey, deduplicateAnalyticsEvents, withoutAnalyticsEventId, BACKUP_VERSION, clearRestorableLocalStorage, restoreLocalStorage, collectOwnedLsKeys} from "@/lib/storage/export-import";
 import type { BackupData } from "@/types/storage";
+import {snapshotsToPrune} from "@/lib/storage/export-import";
 
 /**
  * اختبارات عقد النسخ الاحتياطي (P0-01 من تدقيق 2026-08-15):
@@ -24,6 +25,12 @@ function validV2(): BackupData {
 describe("عقد النسخ الاحتياطي v2 (P0-01)", () => {
   it("نسخة v2 صالحة تُقبل", () => {
     expect(validateBackupData(validV2())).toBe(true);
+  });
+
+  it("بطاقة بمصدر error (تُنشأ من «الأخطاء») تُقبل — كانت تُرفض معها النسخة كاملةً", () => {
+    const b = validV2();
+    b.cards = [{ ...b.cards[0], id: "c-err", source: "error" }] as BackupData["cards"];
+    expect(validateBackupData(b)).toBe(true);
   });
 
   it("نسخة بلا settings تُرفض (كانت تسبب استعادة جزئية بعد المسح)", () => {
@@ -119,5 +126,21 @@ describe("قائمة أمان LocalStorage (P0-01)", () => {
     expect(isOwnedLsKey("dp:llm:user-key")).toBe(true);
     expect(isRestorableLsKey("dp:llm:user-key")).toBe(false);
     expect(isRestorableLsKey("dp:gems")).toBe(true);
+  });
+});
+
+describe("تقليم اللقطات التلقائية (إصلاح W1-5)", () => {
+  // الإدخال مرتب من الأحدث إلى الأقدم كما يعيده getSnapshotsResult
+  const newestFirst = Array.from({length: 15}, (_, i) => ({id: `s${i}`, createdAt: 1000 - i}));
+
+  it("عند 15 لقطة مع سقف 14 تُحذف الأقدم فقط (s14) وتبقى الأحدث (s0)", () => {
+    const del = snapshotsToPrune(newestFirst, 14).map((s) => s.id);
+    expect(del).toEqual(["s14"]);
+    expect(del).not.toContain("s0");
+  });
+
+  it("لا حذف عند بلوغ السقف بالضبط أو دونه", () => {
+    expect(snapshotsToPrune(newestFirst.slice(0, 14), 14)).toEqual([]);
+    expect(snapshotsToPrune([], 14)).toEqual([]);
   });
 });
