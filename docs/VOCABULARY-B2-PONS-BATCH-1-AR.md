@@ -843,3 +843,61 @@
 | das Verhalten beobachten | يلاحظ السلوك | PONS: Verhalten → سلوك | **يُبقى.** |
 | die Umfrage durchführen | يجري استطلاعاً | PONS: Umfrage → استطلاع رأي | **يُبقى.** |
 | der Fragebogen | الاستبيان | PONS: استبيان | **يُبقى.** |
+
+## الدفعة 21 (50 مفتاحاً من `b2-extra2/part1.ts` أسطر 56–108، مكتملة)
+
+> **الحالة:** مكتملة: 50 من 50 مُسجَّلة (الصفحة الأولى لكل كلمة، ومدخل الفعل الأساسي عند الحاجة). 15 تُبقى، 35 تُبقى (غير مؤكد). لا تغيير في الترجمات؛ جميع الترجمات الحالية أُبقيت.
+> **الحدود:** `das Interview führen` (56)، `die Befragung` (57)، `die Antwortrate` (58)، `die Korrelation` (61)، `die Ursache-Wirkung-Beziehung` (63)، `der Durchschnittswert` (64)، `die Standardabweichung` (66)، `die Signifikanz` (67)، `signifikant` (68)، `der Fachartikel` (70)، `die Fachzeitschrift` (72)، `der Peer-Review` (73)، `die Tagung` (77)، `einen Vortrag halten` (78)، `das Poster` (79)، `die These vertreten` (80)، `die Argumentation` (81)، `das Argument stützen` (82)، `das Gegenargument` (83)، `entkräften` (84)، `untermauern` (85)، `belegen` (86)، `der Literaturhinweis` (88)، `paraphrasieren` (89)، `die Quellenangabe` (91)، `der Urheber` (92)، `das Urheberrecht` (93)، `wissenschaftlich korrekt` (95)، `die Subjektivität` (97)، `die Reliabilität` (98)، `die Validität` (99)، `die Innovation` (101)، `innovativ` (102)، `fortschrittlich` (106)، `die Entdeckung machen` (108). معظمها عبارات أو أسماء مركبة لا توجد لها مدخلة، والبحث يعيد «هل تقصد؟». بعض الترجمات الواردة هنا (مثل الملتقى، والحجة، ويستشهد) ليست في PONS نصّاً؛ حُكم عليها بـ«غير مؤكد» لا بـ«تُبقى». لم تُفحص سوى الصفحة الأولى، وهذه ليست مراجعة بشرية.
+
+| كلمة PONS | الترجمة الحالية | ما يذكره PONS (الصفحة الأولى) | القرار |
+|---|---|---|---|
+| das Interview führen | يجري مقابلة | PONS: interviewen → أجرى مقابلة (مع); Phrase kein Headword | **يُبقى (غير مؤكد).** |
+| die Befragung | الاستبيان/الاستطلاع | PONS: استجواب; الاستبيان/الاستطلاع nicht im Eintrag; Synonym Umfrage | **يُبقى (غير مؤكد).** |
+| die Antwortrate | نسبة الاستجابة | kein Headword; Antwort → جواب/إجابة/رد | **يُبقى (غير مؤكد).** |
+| die statistische Analyse | التحليل الإحصائي | Analyse → تحليل; statistisch → إحصائي | **يُبقى.** |
+| die Korrelation | الارتباط | kein Headword (Meintest du: Korruption) | **يُبقى (غير مؤكد).** |
+| die Kausalität | السببية | PONS: سببية / علية | **يُبقى.** |
+| die Ursache-Wirkung-Beziehung | علاقة السبب والنتيجة | kein Headword; Synonym Ursache-Wirkung-Prinzip | **يُبقى (غير مؤكد).** |
+| der Durchschnittswert | القيمة المتوسطة | kein Headword; Durchschnitt → متوسط/معدل | **يُبقى (غير مؤكد).** |
+| die Abweichung | الانحراف | PONS: انحراف / حيد | **يُبقى.** |
+| die Standardabweichung | الانحراف المعياري | kein Headword; Abweichung → انحراف | **يُبقى (غير مؤكد).** |
+| die Signifikanz | الدلالة الإحصائية | kein Headword (Meintest du: signieren) | **يُبقى (غير مؤكد).** |
+| signifikant | ذو دلالة | kein Headword | **يُبقى (غير مؤكد).** |
+| das Ergebnis veröffentlichen | ينشر النتيجة | PONS: veröffentlichen → نشر (verb geprüft); Phrase kein Headword | **يُبقى.** |
+| der Fachartikel | المقال المتخصص | kein Headword (Meintest du: Leitartikel, Luxusartikel) | **يُبقى (غير مؤكد).** |
+| die Fachzeitschrift | الدورية المتخصصة | kein Headword; Zeitschrift → مجلة | **يُبقى (غير مؤكد).** |
+| der Peer-Review | مراجعة الأقران | kein Headword | **يُبقى (غير مؤكد).** |
+| die Konferenz | المؤتمر | PONS: مؤتمر / ندوة / اجتماع | **يُبقى.** |
+| der Kongress | المؤتمر | PONS: مؤتمر / ندوة; الكونجرس (USA) | **يُبقى.** |
+| das Symposium | الندوة | PONS: ندوة | **يُبقى.** |
+| die Tagung | الملتقى | PONS: ندوة / اجتماع / مؤتمر; الملتقى nicht im Eintrag | **يُبقى (غير مؤكد).** |
+| einen Vortrag halten | يلقي محاضرة | Phrase kein Headword; Vortrag → محاضرة/إلقاء; halten → ألقى | **يُبقى (غير مؤكد).** |
+| das Poster | الملصق العلمي | kein Headword (Meintest du: Polster, Kloster, Monster) | **يُبقى (غير مؤكد).** |
+| die These vertreten | يدافع عن أطروحة | Phrase kein Headword; These → موضوعة (PONS); Hypothese → فرضية | **يُبقى (غير مؤكد).** |
+| die Argumentation | الجدل/الحجة | PONS: محاجة; الجدل/الحجة nicht im Eintrag; Argument → حجة | **يُبقى (غير مؤكد).** |
+| das Argument stützen | يدعم الحجة | Argument → حجة (PONS); stützen-Eintrag nicht geprüft | **يُبقى (غير مؤكد).** |
+| das Gegenargument | الحجة المضادة | kein Headword; Argument → حجة | **يُبقى (غير مؤكد).** |
+| entkräften | يضعف (حجة) | PONS: أبطل / أنهك / أضنى; يضعف nicht im Eintrag | **يُبقى (غير مؤكد).** |
+| untermauern | يدعم/يثبت | kein Headword (Meintest du: unterwandern) | **يُبقى (غير مؤكد).** |
+| belegen | يستشهد | PONS: أثبت / دل على; يستشهد nicht im Eintrag | **يُبقى (غير مؤكد).** |
+| der Literaturhinweis | الإحالة الأدبية | kein Headword; Literatur → أدب | **يُبقى (غير مؤكد).** |
+| paraphrasieren | يعيد الصياغة | kein Headword (Meintest du: parfümieren, parieren, rasieren) | **يُبقى (غير مؤكد).** |
+| die Fußnote | حاشية | PONS: حاشية | **يُبقى.** |
+| die Quellenangabe | توثيق المصدر | PONS: ذكر المراجع; توثيق nicht im Eintrag | **يُبقى (غير مؤكد).** |
+| der Urheber | صاحب الحق | PONS: مؤلف / صاحب الفكرة; صاحب الحق nicht im Eintrag | **يُبقى (غير مؤكد).** |
+| das Urheberrecht | حق المؤلف | kein Headword; Urheberrechte: حقوق التأليف / حقوق الملكية الفكرية | **يُبقى (غير مؤكد).** |
+| das Plagiat | الانتحال الفكري | PONS: انتحال; سرقة أدبية | **يُبقى.** |
+| wissenschaftlich korrekt | صحيح علمياً | Phrase kein Headword; wissenschaftlich → علمي; korrekt → صحيح/دقيق | **يُبقى (غير مؤكد).** |
+| die Objektivität | الموضوعية | PONS: موضوعية | **يُبقى.** |
+| die Subjektivität | الذاتية | kein Headword; subjektiv → ذاتي / شخصي (PONS) | **يُبقى (غير مؤكد).** |
+| die Reliabilität | الموثوقية | kein Headword (Meintest du: Relativität, Flexibilität) | **يُبقى (غير مؤكد).** |
+| die Validität | الصدق (الصلاحية) | kein Headword (Meintest du: Invalidität, Liquidität) | **يُبقى (غير مؤكد).** |
+| zuverlässig | موثوق | PONS: موثوق به; أمين | **يُبقى.** |
+| die Innovation | الابتكار | PONS: تجديد; الابتكار nicht im Eintrag | **يُبقى (غير مؤكد).** |
+| innovativ | مبتكر | PONS: تجديدي; مبتكر nicht im Eintrag | **يُبقى (غير مؤكد).** |
+| die Erfindung | الاختراع | PONS: اختراع | **يُبقى.** |
+| erfinden | يخترع | PONS: اخترع; ابتكر | **يُبقى.** |
+| der Fortschritt | التقدم | PONS: تقدم | **يُبقى.** |
+| fortschrittlich | متقدم | PONS: تقدمي; متقدم nicht im Eintrag | **يُبقى (غير مؤكد).** |
+| der Durchbruch | الاختراق العلمي | PONS: اختراق (a.fig); ثغرة/فتحة im Eintrag | **يُبقى.** |
+| die Entdeckung machen | يحقق اكتشافاً | Entdeckung → اكتشاف (PONS); Phrase kein Headword | **يُبقى (غير مؤكد).** |
