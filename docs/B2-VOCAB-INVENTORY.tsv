@@ -366,56 +366,56 @@ b2-extra.ts	384	außergewöhnlich	استثنائي	PONS-reviewed (see batch doc)
 b2-extra.ts	385	gewöhnlich	عادي	PONS-reviewed (see batch doc)
 b2-extra.ts	386	üblich	معتاد	PONS-reviewed (see batch doc)
 b2-extra.ts	387	typisch	نموذجي	PONS-reviewed (see batch doc)
-b2-extra.ts	388	charakteristisch	مميز	not PONS-reviewed
-b2-extra.ts	389	angemessen	مناسب	not PONS-reviewed
-b2-extra.ts	390	unangemessen	غير لائق	not PONS-reviewed
-b2-extra.ts	391	zumutbar	مقبول/معقول	not PONS-reviewed
-b2-extra.ts	392	unzumutbar	غير مقبول	not PONS-reviewed
-b2-extra.ts	393	vertretbar	مبرر	not PONS-reviewed
-b2-extra.ts	394	unvermeidlich	لا مفر منه	not PONS-reviewed
-b2-extra.ts	395	unverzichtbar	لا غنى عنه	not PONS-reviewed
-b2-extra.ts	396	erforderlich	مطلوب	not PONS-reviewed
-b2-extra.ts	397	notwendig	ضروري	not PONS-reviewed
-b2-extra.ts	398	unbedingt	بالتأكيد/ضرورياً	not PONS-reviewed
-b2-extra.ts	399	dringend	عاجل	not PONS-reviewed
-b2-extra.ts	400	vordringlich	أولوية قصوى	not PONS-reviewed
-b2-extra.ts	401	verzögern	يؤخر	not PONS-reviewed
-b2-extra.ts	402	verschieben	يؤجل	not PONS-reviewed
-b2-extra.ts	403	aufschieben	يؤجل	not PONS-reviewed
-b2-extra.ts	404	verschieben auf	يؤجل إلى	not PONS-reviewed
-b2-extra.ts	405	stattfinden	يقام/يحدث	not PONS-reviewed
-b2-extra.ts	406	der Veranstaltungsort	مكان الفعالية	not PONS-reviewed
-b2-extra.ts	407	teilnehmen an	يشارك في	not PONS-reviewed
-b2-extra.ts	408	die Teilnahme	المشاركة	not PONS-reviewed
-b2-extra.ts	409	der Teilnehmer	المشارك	not PONS-reviewed
-b2-extra.ts	410	anmelden	يسجل	not PONS-reviewed
-b2-extra.ts	411	die Anmeldung	التسجيل	not PONS-reviewed
-b2-extra.ts	412	abmelden	يلغي التسجيل	not PONS-reviewed
-b2-extra.ts	413	die Absage	الاعتذار/الإلغاء	not PONS-reviewed
-b2-extra.ts	414	absagen	يعتذر/يلغي	not PONS-reviewed
-b2-extra.ts	415	die Zusage	الموافقة/القبول	not PONS-reviewed
-b2-extra.ts	416	zusagen	يوافق	not PONS-reviewed
-b2-extra.ts	417	die Reservierung	الحجز	not PONS-reviewed
-b2-extra.ts	418	reservieren	يحجز	not PONS-reviewed
-b2-extra.ts	419	den Termin vereinbaren	يحدد موعداً	not PONS-reviewed
-b2-extra.ts	420	den Termin absagen	يلغي موعداً	not PONS-reviewed
-b2-extra.ts	421	erreichbar	يمكن الوصول إليه	not PONS-reviewed
-b2-extra.ts	422	erreichen	يصل إلى/يتصل بـ	not PONS-reviewed
-b2-extra.ts	423	erledigen	ينجز	not PONS-reviewed
-b2-extra.ts	424	die Erledigung	الإنجاز	not PONS-reviewed
-b2-extra.ts	425	organisieren	ينظم	not PONS-reviewed
-b2-extra.ts	426	die Organisation	التنظيم	not PONS-reviewed
-b2-extra.ts	427	planen	يخطط	not PONS-reviewed
-b2-extra.ts	428	der Plan	الخطة	not PONS-reviewed
-b2-extra.ts	429	vorhaben	ينوي	not PONS-reviewed
-b2-extra.ts	430	das Vorhaben	النية/المشروع	not PONS-reviewed
-b2-extra.ts	431	beabsichtigen	ينوي	not PONS-reviewed
-b2-extra.ts	432	die Absicht	النية	not PONS-reviewed
-b2-extra.ts	433	der Zweck	الغرض	not PONS-reviewed
-b2-extra.ts	434	verfolgen	يتابع/يسعى	not PONS-reviewed
-b2-extra.ts	435	verwirklichen	يحقق/ينفذ	not PONS-reviewed
-b2-extra.ts	436	die Verwirklichung	التحقيق	not PONS-reviewed
-b2-extra.ts	437	umsetzen	ينفذ	not PONS-reviewed
+b2-extra.ts	388	charakteristisch	مميز	PONS-reviewed (see batch doc)
+b2-extra.ts	389	angemessen	مناسب	PONS-reviewed (see batch doc)
+b2-extra.ts	390	unangemessen	غير لائق	PONS-reviewed (see batch doc)
+b2-extra.ts	391	zumutbar	مقبول/معقول	PONS-reviewed (see batch doc)
+b2-extra.ts	392	unzumutbar	غير مقبول	PONS-reviewed (see batch doc)
+b2-extra.ts	393	vertretbar	مبرر	PONS-reviewed (see batch doc)
+b2-extra.ts	394	unvermeidlich	لا مفر منه	PONS-reviewed (see batch doc)
+b2-extra.ts	395	unverzichtbar	لا غنى عنه	PONS-reviewed (see batch doc)
+b2-extra.ts	396	erforderlich	مطلوب	PONS-reviewed (see batch doc)
+b2-extra.ts	397	notwendig	ضروري	PONS-reviewed (see batch doc)
+b2-extra.ts	398	unbedingt	بالتأكيد/ضرورياً	PONS-reviewed (see batch doc)
+b2-extra.ts	399	dringend	عاجل	PONS-reviewed (see batch doc)
+b2-extra.ts	400	vordringlich	أولوية قصوى	PONS-reviewed (see batch doc)
+b2-extra.ts	401	verzögern	يؤخر	PONS-reviewed (see batch doc)
+b2-extra.ts	402	verschieben	يؤجل	PONS-reviewed (see batch doc)
+b2-extra.ts	403	aufschieben	يؤجل	PONS-reviewed (see batch doc)
+b2-extra.ts	404	verschieben auf	يؤجل إلى	PONS-reviewed (see batch doc)
+b2-extra.ts	405	stattfinden	يقام/يحدث	PONS-reviewed (see batch doc)
+b2-extra.ts	406	der Veranstaltungsort	مكان الفعالية	PONS-reviewed (see batch doc)
+b2-extra.ts	407	teilnehmen an	يشارك في	PONS-reviewed (see batch doc)
+b2-extra.ts	408	die Teilnahme	المشاركة	PONS-reviewed (see batch doc)
+b2-extra.ts	409	der Teilnehmer	المشارك	PONS-reviewed (see batch doc)
+b2-extra.ts	410	anmelden	يسجل	PONS-reviewed (see batch doc)
+b2-extra.ts	411	die Anmeldung	التسجيل	PONS-reviewed (see batch doc)
+b2-extra.ts	412	abmelden	يلغي التسجيل	PONS-reviewed (see batch doc)
+b2-extra.ts	413	die Absage	الاعتذار/الإلغاء	PONS-reviewed (see batch doc)
+b2-extra.ts	414	absagen	يعتذر/يلغي	PONS-reviewed (see batch doc)
+b2-extra.ts	415	die Zusage	الموافقة/القبول	PONS-reviewed (see batch doc)
+b2-extra.ts	416	zusagen	يوافق	PONS-reviewed (see batch doc)
+b2-extra.ts	417	die Reservierung	الحجز	PONS-reviewed (see batch doc)
+b2-extra.ts	418	reservieren	يحجز	PONS-reviewed (see batch doc)
+b2-extra.ts	419	den Termin vereinbaren	يحدد موعداً	PONS-reviewed (see batch doc)
+b2-extra.ts	420	den Termin absagen	يلغي موعداً	PONS-reviewed (see batch doc)
+b2-extra.ts	421	erreichbar	يمكن الوصول إليه	PONS-reviewed (see batch doc)
+b2-extra.ts	422	erreichen	يصل إلى/يتصل بـ	PONS-reviewed (see batch doc)
+b2-extra.ts	423	erledigen	ينجز	PONS-reviewed (see batch doc)
+b2-extra.ts	424	die Erledigung	الإنجاز	PONS-reviewed (see batch doc)
+b2-extra.ts	425	organisieren	ينظم	PONS-reviewed (see batch doc)
+b2-extra.ts	426	die Organisation	التنظيم	PONS-reviewed (see batch doc)
+b2-extra.ts	427	planen	يخطط	PONS-reviewed (see batch doc)
+b2-extra.ts	428	der Plan	الخطة	PONS-reviewed (see batch doc)
+b2-extra.ts	429	vorhaben	ينوي	PONS-reviewed (see batch doc)
+b2-extra.ts	430	das Vorhaben	النية/المشروع	PONS-reviewed (see batch doc)
+b2-extra.ts	431	beabsichtigen	ينوي	PONS-reviewed (see batch doc)
+b2-extra.ts	432	die Absicht	النية	PONS-reviewed (see batch doc)
+b2-extra.ts	433	der Zweck	الغرض	PONS-reviewed (see batch doc)
+b2-extra.ts	434	verfolgen	يتابع/يسعى	PONS-reviewed (see batch doc)
+b2-extra.ts	435	verwirklichen	يحقق/ينفذ	PONS-reviewed (see batch doc)
+b2-extra.ts	436	die Verwirklichung	التحقيق	PONS-reviewed (see batch doc)
+b2-extra.ts	437	umsetzen	ينفذ	PONS-reviewed (see batch doc)
 b2-extra.ts	438	die Umsetzung	التنفيذ	not PONS-reviewed
 b2-extra.ts	439	durchführen	ينفذ	not PONS-reviewed
 b2-extra.ts	440	die Durchführung	التنفيذ	not PONS-reviewed
