@@ -4,7 +4,6 @@ import {LessonSectionBody} from "@/components/lesson/lesson-section-body";
 import {lastOpenIndex} from "@/lib/session/gate-nav";
 import * as React from "react";
 import Link from "next/link";
-import {useRouter} from "next/navigation";
 import {ArrowLeft, ArrowRight, CheckCircle2, Clock, ListChecks, Printer, Sparkles, Trophy} from "lucide-react";
 
 import {FavoriteButton} from "@/components/shared/favorite-button";
@@ -15,6 +14,7 @@ import {isLevelLessonsDone} from "@/lib/progress-selectors";
 import {buildInterleavedReview, likelyHasInterleavedReview} from "@/lib/lesson/review-generator";
 import {sectionIndexFromUrl, visibleSectionDefs} from "@/lib/session/visible-sections";
 import {acknowledgeOnAdvance} from "@/lib/session/section-completion";
+import {claimLessonCompletionReward} from "@/lib/gamification/lesson-completion-reward";
 import {useSessionGate} from "@/components/session/use-session-gate";
 import {LessonSummary} from "@/components/lesson/sections/lesson-summary";
 import {LangDe} from "@/components/shared/lang-de";
@@ -38,9 +38,7 @@ const LEVEL_LABEL: Record<string, string> = {
  * + اقتراح امتحان الختم عند إتمام آخر درس في المستوى.
  */
 function LessonCompletion({ lesson }: { lesson: Lesson }) {
-  const router = useRouter();
   const { completedLessonsSet, completeLesson, uncompleteLesson } = useProgress();
-  const [autoCount, setAutoCount] = React.useState<number | null>(null);
   const [teacherWord, setTeacherWord] = React.useState<string | null>(null);
   const done = completedLessonsSet.has(lesson.id);
   const level = lesson.level as "A1" | "A2" | "B1" | "B2";
@@ -63,18 +61,6 @@ function LessonCompletion({ lesson }: { lesson: Lesson }) {
     })();
   }, [done, next]);
 
-  // عدّ تنازلي 3 ثوانٍ ثم انتقل للدرس التالي
-  React.useEffect(() => {
-    if (autoCount === null) return;
-    if (autoCount <= 0) {
-      setAutoCount(null);
-      if (next) router.push(`/lesson/${next.id}`);
-      return;
-    }
-    const t = window.setTimeout(() => setAutoCount((c) => (c === null ? null : c - 1)), 1000);
-    return () => window.clearTimeout(t);
-  }, [autoCount, next, router]);
-
   return (
     <div className="mt-10 rounded-2xl border bg-muted/10 p-5">
       <div className="flex flex-col items-center gap-3 text-center sm:flex-row sm:justify-between sm:text-start">
@@ -92,7 +78,7 @@ function LessonCompletion({ lesson }: { lesson: Lesson }) {
             </p>
             <p className="text-xs text-muted-foreground">
               {done
-                ? "يُحفظ إنجازك في مسارك، ويمضي «الدرس التالي» من حيث انتهيت."
+                ? "يُحفظ إنجازك في مسارك، ويمكنك الانتقال إلى «الدرس التالي» متى شئت."
                 : "اضغط للإشارة إلى إتمامه — سيُحفظ في مسارك وتتقدّم السلسلة."}
             </p>
           </div>
@@ -104,14 +90,12 @@ function LessonCompletion({ lesson }: { lesson: Lesson }) {
               <Button variant="outline" size="sm" onClick={() => uncompleteLesson(lesson.id)}>
                 تراجع عن الإكمال
               </Button>
-              {autoCount !== null ? (
-                <Button size="sm" variant="secondary" onClick={() => setAutoCount(null)}>
-                  إلغاء ({autoCount}…)
-                </Button>
-              ) : next ? (
-                <Button size="sm" className="gap-1.5" onClick={() => setAutoCount(3)}>
-                  <ArrowLeft className="h-4 w-4" aria-hidden="true" />
-                  الدرس التالي تلقائياً (3)
+              {next ? (
+                <Button asChild size="sm" className="gap-1.5">
+                  <Link href={`/lesson/${next.id}`}>
+                    <ArrowLeft className="h-4 w-4" aria-hidden="true" />
+                    الدرس التالي
+                  </Link>
                 </Button>
               ) : null}
             </div>
@@ -121,19 +105,19 @@ function LessonCompletion({ lesson }: { lesson: Lesson }) {
               className="gap-1.5"
               onClick={() => {
                 completeLesson(lesson.id);
-                void import("@/lib/analytics/events").then(({recordEvent}) =>
-                  recordEvent({ type: "lesson-completed", lessonId: lesson.id, unitId: lesson.unitId, ts: Date.now() }),
-                );
-                // مكافأة إتمام الدرس: جواهر
-                void import("@/lib/gamification/gems").then(({addGems, GEM_REWARDS}) =>
-                  addGems(GEM_REWARDS.LESSON_COMPLETED),
-                );
-                // نجوم الإتقان: نجمة للإتمام + نجمة إن بلا أخطاء في هذا الدرس
-                void import("@/lib/gamification/mastery").then(({awardLessonStars}) =>
-                  awardLessonStars(lesson.id),
-                );
-                // اقتراح الانتقال التلقائي
-                if (next) setAutoCount(3);
+                // المكافأة (جواهر، نجوم، حدث) مرة واحدة لكل درس؛ التراجع ثم الإعادة لا تمنحها مجدداً
+                if (claimLessonCompletionReward(lesson.id)) {
+                  void import("@/lib/analytics/events").then(({recordEvent}) =>
+                    recordEvent({ type: "lesson-completed", lessonId: lesson.id, unitId: lesson.unitId, ts: Date.now() }),
+                  );
+                  void import("@/lib/gamification/gems").then(({addGems, GEM_REWARDS}) =>
+                    addGems(GEM_REWARDS.LESSON_COMPLETED),
+                  );
+                  // نجوم الإتقان: نجمة للإتمام + نجمة إن بلا أخطاء في هذا الدرس
+                  void import("@/lib/gamification/mastery").then(({awardLessonStars}) =>
+                    awardLessonStars(lesson.id),
+                  );
+                }
               }}
             >
               <CheckCircle2 className="h-4 w-4" aria-hidden="true" />
@@ -287,7 +271,6 @@ function LessonPrevNext({ lessonId }: { lessonId: string }) {
  * مع متصفح أقسام علوي وشريط تقدم
  */
 export function LessonClient({ lesson }: { lesson: Lesson }) {
-  const router = useRouter();
   // سياق التقدم: لتصحيح الإكمال عند «أكمل الدرس» في وضع التدفق
   const { completedLessonsSet, completeLesson } = useProgress();
   const [visited, setVisited] = React.useState<Set<string>>(new Set(["lernziele"]));
@@ -417,11 +400,23 @@ export function LessonClient({ lesson }: { lesson: Lesson }) {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [currentSection, stepMode]);
 
-  /** ═══ إتمام الدرس: يسجّل الإنجاز + انتقال تلقائي للدرس التالي ═══
+  // WCAG 2.4.3: بعد تغيير الخطوة ينتقل التركيز إلى عنوانها (لا يعود المستخدم إلى أعلى الصفحة).
+  // preventScroll لأن تمرير الخطوة يتولاه التأثير أعلاه.
+  const stepHeadingRef = React.useRef<HTMLHeadingElement>(null);
+  const stepFocusArmed = React.useRef(false);
+  React.useEffect(() => {
+    if (!stepFocusArmed.current) {
+      stepFocusArmed.current = true;
+      return;
+    }
+    stepHeadingRef.current?.focus({ preventScroll: true });
+  }, [currentSection]);
+
+  /** ═══ إتمام الدرس: يسجّل الإنجاز ويعرض رابط الدرس التالي (بلا انتقال تلقائي) ═══
       (بعد إتمام كل المكونات الـ12 في وضع الخطوات) */
   const handleCompleteLesson = () => {
-    if (!completedLessonsSet.has(lesson.id)) {
-      completeLesson(lesson.id);
+    completeLesson(lesson.id);
+    if (claimLessonCompletionReward(lesson.id)) {
       void import("@/lib/analytics/events").then(({recordEvent}) =>
         recordEvent({ type: "lesson-completed", lessonId: lesson.id, unitId: lesson.unitId, ts: Date.now() }),
       );
@@ -432,18 +427,15 @@ export function LessonClient({ lesson }: { lesson: Lesson }) {
         awardLessonStars(lesson.id),
       );
     }
-    // انتقال تسلسلي: الدرس التالي تلقائياً
+    // الدرس التالي يُعرض رابطاً في الشريط؛ المتعلّم يقرر متى ينتقل
     const idx = LESSON_META.findIndex((l) => l.id === lesson.id);
     const nextL = idx >= 0 && idx < LESSON_META.length - 1 ? LESSON_META[idx + 1] : undefined;
     if (nextL) {
       setCompletionNotice({
         title: "أتممت هذا الدرس!",
-        sub: `جارٍ الانتقال إلى الدرس التالي: «${nextL.titleAr}»…`,
+        sub: `الدرس التالي: «${nextL.titleAr}»`,
         href: `/lesson/${nextL.id}`,
       });
-      window.setTimeout(() => {
-        router.push(`/lesson/${nextL.id}`);
-      }, 2500);
     } else {
       setCompletionNotice({
         title: "أتممت وحدات المسار!",
@@ -526,9 +518,13 @@ export function LessonClient({ lesson }: { lesson: Lesson }) {
         <div className="sticky top-16 z-40 -mx-4 mb-4 border-y-2 border-success/40 bg-success/95 px-4 py-3 text-center shadow-lg backdrop-blur-md sm:mx-0 sm:rounded-2xl sm:border-2">
           <p className="text-base font-extrabold text-white">{completionNotice.title}</p>
           <p className="mt-0.5 text-sm font-semibold text-white/90">{completionNotice.sub}</p>
-          <div className="mx-auto mt-2 h-1.5 w-full max-w-xs overflow-hidden rounded-full bg-white/25">
-            <div className="h-full animate-[progressbar_2.5s_linear_forwards] rounded-full bg-white" />
-          </div>
+          <Link
+            href={completionNotice.href}
+            className="mt-2 inline-flex items-center gap-1 rounded-full bg-white/20 px-4 py-1.5 text-sm font-bold text-white hover:bg-white/30"
+          >
+            متابعة
+            <ArrowLeft className="h-4 w-4" aria-hidden="true" />
+          </Link>
         </div>
       )}
 
@@ -587,7 +583,7 @@ export function LessonClient({ lesson }: { lesson: Lesson }) {
                 {currentSection + 1}
               </span>
               <div className="min-w-0">
-                <h2 className="text-lg font-extrabold">{sectionDefs[currentSection].label}</h2>
+                <h2 ref={stepHeadingRef} tabIndex={-1} className="text-lg font-extrabold">{sectionDefs[currentSection].label}</h2>
                 <p className="text-[11px] text-muted-foreground">
                   الخطوة {currentSection + 1} من {total} — أتمّها لتنتقل للتالية
                 </p>

@@ -5,8 +5,9 @@
 import { readFileSync, readdirSync, existsSync } from "node:fs";
 import { readLessonSource } from "./lib/lesson-source.mjs";
 import { join } from "node:path";
+import { fileURLToPath } from "node:url";
 
-const ROOT = new URL("../src/data/lessons", import.meta.url).pathname;
+const ROOT = fileURLToPath(new URL("../src/data/lessons", import.meta.url));
 let issues = 0;
 const warn = (msg) => { issues++; console.log("⚠️", msg); };
 

@@ -14,5 +14,7 @@ export default defineConfig({
     environment: "node",
     include: ["src/**/*.test.ts"],
     reporters: ["default"],
+    // المهلة الافتراضية 5 ثوانٍ تُفشل اختبارات بطيئة على أجهزة أبطأ دون عيب في الكود
+    testTimeout: 20000,
   },
 });

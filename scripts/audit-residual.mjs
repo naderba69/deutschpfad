@@ -27,6 +27,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import zlib from "node:zlib";
+import { fileURLToPath } from "node:url";
 import {createRequire} from "node:module";
 
 const require = createRequire(import.meta.url);
@@ -39,7 +40,7 @@ const VERBOSE = Boolean(process.env.AUDIT_VERBOSE);
 const FAULT = process.env.AUDIT_FAULT || "";
 const THEME = process.env.AUDIT_THEME || "light";
 const [VW, VH] = (process.env.AUDIT_VIEWPORT || "1280x900").split("x").map(Number);
-const ROOT = path.resolve(new URL("..", import.meta.url).pathname);
+const ROOT = path.resolve(fileURLToPath(new URL("..", import.meta.url)));
 
 const EXTRA_ROUTES = [
   "/",
