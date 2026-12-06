@@ -56,11 +56,14 @@
 
 - `npm ci`: نجح.
 - `tsc --noEmit`: نجح بلا أخطاء.
-- ESLint على الملفات المعدّلة: نجح.
+- ESLint على الملفات المعدّلة: نجح. ESLint على المستودع كاملاً (`npm run lint`): نجح.
 - `vitest run` كاملاً: **354 ملف، 2505 اختباراً، كلها تنجح**.
 - اختبارات جديدة: `lesson-completion-reward.test.ts` (6)، `oral-visibility-from-lesson.test.ts` (3)، وحالة في `visible-sections.test.ts`.
-- `e2e/completion.spec.ts`: حُدّث (الزر أصبح رابطاً، وأُضيف فحص «لا انتقال تلقائي»). **لم يُشغَّل**: يحتاج متصفحاً ومعاينة حية.
-- `next build` و**المعاينة البصرية**: **لم تُنفَّذ**. الواجهة لم تُفحص في متصفح.
+- `next build`: نجح.
+- `scripts/audit-conformance.mjs`: خروج 0، بلا مخالفات.
+- `scripts/audit-residual.mjs` على خادم الإنتاج: 189 صفحة، **0** مشكلة، خروج 0.
+- Playwright على Chromium فعلي: `e2e/completion.spec.ts` (2/2 تنجح، ومنه فحص «لا انتقال تلقائي»)، و`lesson-oral-production`، و`navfix`، و`dashboard`، و`mastery`، و`accessibility-basics` (22/22 تنجح).
+- **لم يُختبر بصرياً**: لم تُفحص الواجهة بالعين (لقطات أو مراجعة تصميم)، والاختبارات الآلية لا تغطي ذلك. ولم تُشغَّل بقية مجموعة e2e (حوالي 70 ملفاً) في هذه الجولة.
 
 ## 7) بنود مفتوحة تحتاج قراراً
 
