@@ -35,6 +35,22 @@ export const LLM_DAILY_LIMIT = parseDailyLimit(process.env.NEXT_PUBLIC_LLM_DAILY
 export const LLM_SERVER_MODE = process.env.LLM_SERVER_MODE === "1";
 /** خلف وكيل عكسي موثوق (nginx/Caddy/Vercel): نقرأ IP العميل من x-forwarded-for */
 export const TRUST_PROXY = process.env.TRUST_PROXY === "1";
+
+/**
+ * تحذير السجل عند الإعداد الناقص: وضع الخادم مفعّل بلا وكيل موثوق.
+ * بلا TRUST_PROXY تُحسب كل الطلبات في مفتاح "unknown" واحد (سقف مشترك لكل
+ * المستخدمين). لا نرفض البدء: الخادم يعمل، والتحذير يظهر في السجل.
+ */
+export function trustProxyWarning(serverMode: boolean, trustProxy: boolean): string | null {
+  if (serverMode && !trustProxy) {
+    return 'LLM_SERVER_MODE=1 بلا TRUST_PROXY=1: كل الطلبات تُحسب في مفتاح "unknown" واحد (سقف مشترك لكل المستخدمين). إن كان الخادم خلف وكيل موثوق فعيّن TRUST_PROXY=1.';
+  }
+  return null;
+}
+if (typeof window === "undefined") {
+  const warning = trustProxyWarning(LLM_SERVER_MODE, TRUST_PROXY);
+  if (warning) console.warn(warning);
+}
 const counterRestUrl = process.env.LLM_COUNTER_REST_URL?.trim() ?? "";
 export const LLM_COUNTER_REST_URL = counterRestUrl.endsWith("/")
   ? counterRestUrl.slice(0, -1)

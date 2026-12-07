@@ -901,3 +901,70 @@
 | fortschrittlich | متقدم | PONS: تقدمي; متقدم nicht im Eintrag | **يُبقى (غير مؤكد).** |
 | der Durchbruch | الاختراق العلمي | PONS: اختراق (a.fig); ثغرة/فتحة im Eintrag | **يُبقى.** |
 | die Entdeckung machen | يحقق اكتشافاً | Entdeckung → اكتشاف (PONS); Phrase kein Headword | **يُبقى (غير مؤكد).** |
+
+## الدفعة 22 (50 مفتاحاً من `b2-extra2/part1.ts` أسطر 109–159، مكتملة)
+
+> **الحالة:** مكتملة: 50 من 50 مُسجَّلة (الصفحة الأولى لكل كلمة). 27 تُبقى (منها 7 قريبة من PONS أو بصياغة مختلفة)، 23 تُبقى (غير مؤكد). لا تغيير في الترجمات؛ جميع الترجمات الحالية أُبقيت.
+> **تصحيح النطاق:** الدفعة تشمل السطر 109 والأسطر 111–159 (50 مفتاحاً). الكتابة السابقة «109–158» كانت خاطئة بمقدار سطر.
+> **ملاحظات:**
+> - `der Ökonom` (112): PONS يعطي «اقتصادي» صفةً فقط، والمعنى الشخصي («خبير اقتصادي») غير موجود في المدخل.
+> - `der Abschwung` (119): «الانكماش» مكررة مع `die Deflation` (121) ومن غير تأكيد في PONS؛ الأدق ربما «التراجع الاقتصادي». لم تُغيَّر (كما في الدفعات السابقة).
+> - `die Stagnation` (118): «الجمود» غير مذكورة في المدخل؛ الركود والكساد مؤكدان.
+> - `die Fördermittel` (139): مدخل PONS الأول «وسيلة نقل» لا يناسب المعنى؛ المرادفات (Beihilfe، Förderung، Subvention، Zuschuss) تؤيد «أموال الدعم». لم يُعتمد مدخل PONS الأول دليلاً.
+> - `der Haushaltsüberschuss` (130): تعذّر جلب صفحة PONS في ثلاث محاولات؛ الترجمة غير مُتحقَّق منها.
+> - `der Vorstand` (152): PONS يعطي «مجلس الإدارة». في العربية قد يُفهم المصطلح أحياناً كمجلس الإشراف؛ الترجمة متسقة مع «مجلس الإشراف» لـ`der Aufsichtsrat` (151). يحتاج المراجع إلى تأكيد الاختيار في سياق القانون الألماني (Vorstand = الإدارة التنفيذية).
+> - `die Deflation` (121): «الانكماش» مكررة مع `der Abschwung` (119). يُنظر فيها عند مراجعة المراجع.
+> - `die Gewinn-und-Verlust-Rechnung` (154): المركب غير موجود في PONS؛ مكوناته (Gewinn → أرباح، Verlust → خسائر) مؤكدة.
+
+| المفتاح | الترجمة الحالية | ما يذكره PONS (الصفحة الأولى) | القرار |
+|---|---|---|---|
+| entdecken | يكتشف | PONS: اكتشف | **يُبقى.** |
+| die Ökonomie | الاقتصاد | PONS: اقتصاد | **يُبقى.** |
+| der Ökonom | الاقتصادي | kein Headword؛ ökonomisch → اقتصادي (صفة فقط) | **يُبقى (غير مؤكد).** انظر الملاحظة. |
+| die Volkswirtschaft | الاقتصاد الوطني | PONS: الاقتصاد القومي | **يُبقى** (قريب من PONS). |
+| die Betriebswirtschaft | إدارة الأعمال | PONS: إدارة الأعمال | **يُبقى.** |
+| das Bruttoinlandsprodukt | الناتج المحلي الإجمالي | kein Headword؛ Bruttosozialprodukt → الناتج القومي الإجمالي | **يُبقى (غير مؤكد).** |
+| das Wirtschaftswachstum | النمو الاقتصادي | kein Headword؛ wirtschaftlich → اقتصادي | **يُبقى (غير مؤكد).** |
+| die Depression (Wirtschaft) | الكساد | PONS: كساد (تسمية اقتصادية) | **يُبقى.** |
+| die Stagnation | الركود/الجمود | PONS: ركود؛ كساد. «الجمود» غير مذكور في المدخل | **يُبقى.** |
+| der Abschwung | الانكماش | kein Headword؛ Aufschwung (WIRTSCH) → ازدهار / انتعاش | **يُبقى (غير مؤكد).** انظر الملاحظة. |
+| die Inflation bekämpfen | يحارب التضخم | bekämpfen → حارب / كافح؛ Inflation → تضخم؛ العبارة ليست مدخلاً | **يُبقى (غير مؤكد).** |
+| die Deflation | الانكماش | kein Headword (Meintest du: Inflation) | **يُبقى (غير مؤكد).** انظر الملاحظة. |
+| der Zinssatz | سعر الفائدة | PONS: سعر الفائدة | **يُبقى.** |
+| die Zentralbank | البنك المركزي | kein Headword؛ Zentrale → مركز / إدارة عامة | **يُبقى (غير مؤكد).** |
+| die Europäische Zentralbank | البنك المركزي الأوروبي | kein Headword؛ europäisch → أوروبي | **يُبقى (غير مؤكد).** |
+| die Geldpolitik | السياسة النقدية | kein Headword؛ Politik → سياسة | **يُبقى (غير مؤكد).** |
+| die Finanzpolitik | السياسة المالية | kein Headword؛ finanziell → مالي؛ Politik → سياسة | **يُبقى (غير مؤكد).** |
+| die Steuerpolitik | السياسة الضريبية | kein Headword؛ Steuer-Komposita → ضريبة (Einkommensteuer، Mehrwertsteuer) | **يُبقى (غير مؤكد).** |
+| die Wirtschaftspolitik | السياسة الاقتصادية | PONS: سياسة اقتصادية | **يُبقى.** |
+| das Haushaltsdefizit | عجز الميزانية | kein Headword؛ Haushaltsplan → ميزانية / موازنة | **يُبقى (غير مؤكد).** |
+| der Haushaltsüberschuss | فائض الميزانية | تعذّر جلب الصفحة (3 محاولات) | **يُبقى (غير مؤكد).** انظر الملاحظة. |
+| die Staatsverschuldung | الدين العام | kein Headword؛ Verschuldung → مديونية | **يُبقى (غير مؤكد).** |
+| die Steuererhöhung | زيادة الضرائب | PONS: زيادة الضرائب | **يُبقى.** |
+| die Steuersenkung | تخفيض الضرائب | PONS: خفض الضرائب | **يُبقى** (قريب من PONS). |
+| die Einkommensteuer | ضريبة الدخل | PONS: ضريبة الدخل | **يُبقى.** |
+| die Mehrwertsteuer | ضريبة القيمة المضافة | PONS: ضريبة على القيمة المضافة | **يُبقى** (قريب من PONS). |
+| die Subvention | الدعم الحكومي | PONS: إعانة (مالية)؛ دعم | **يُبقى** (قريب من PONS). |
+| subventionieren | يدعم | PONS: دعم | **يُبقى.** |
+| der Zuschuss | الإعانة | PONS: إعانة (مالية) | **يُبقى.** |
+| die Fördermittel | أموال الدعم | PONS: وسيلة نقل (مدخل غير مناسب)؛ المرادفات: Beihilfe، Förderung، Subvention، Zuschuss | **يُبقى (غير مؤكد).** انظر الملاحظة. |
+| der Staatshaushalt | ميزانية الدولة | PONS: ميزانية / موازنة الدولة | **يُبقى.** |
+| die Finanzierung | التمويل | PONS: تمويل | **يُبقى.** |
+| finanzieren | يمول | PONS: مول | **يُبقى.** |
+| die Eigenfinanzierung | التمويل الذاتي | kein Headword | **يُبقى (غير مؤكد).** |
+| die Fremdfinanzierung | التمويل الخارجي | kein Headword | **يُبقى (غير مؤكد).** |
+| die Kapitalbeschaffung | توفير رأس المال | kein Headword؛ beschaffen → دبر / أمن / جمع (Geld) | **يُبقى (غير مؤكد).** |
+| das Eigenkapital | رأس المال الخاص | PONS: رأس مال خاص | **يُبقى.** |
+| das Fremdkapital | رأس المال المقترض | kein Headword؛ Betriebskapital → رأس مال متداول | **يُبقى (غير مؤكد).** |
+| die Aktiengesellschaft | الشركة المساهمة | PONS: شركة مساهمة | **يُبقى.** |
+| die GmbH | شركة ذات مسؤولية محدودة | PONS: شركة ذات مسؤولية محدودة | **يُبقى.** |
+| der Geschäftsführer | المدير التنفيذي | PONS: مدير / سكرتير (لجمعية) | **يُبقى** (قريب من PONS). |
+| der Aufsichtsrat | مجلس الإشراف | PONS: لجنة المراقبة | **يُبقى** (صياغة مختلفة في PONS). |
+| der Vorstand | مجلس الإدارة | PONS: مجلس الإدارة؛ رئيس؛ مدير | **يُبقى.** انظر الملاحظة. |
+| die Hauptversammlung | الجمعية العمومية | PONS: الجمعية العامة (اجتماع) | **يُبقى** (قريب من PONS). |
+| die Gewinn-und-Verlust-Rechnung | قائمة الأرباح والخسائر | kein Headword؛ Gewinn → أرباح؛ Verlust → خسائر | **يُبقى (غير مؤكد).** |
+| der Jahresabschluss | القوائم المالية السنوية | kein Headword | **يُبقى (غير مؤكد).** |
+| die Buchhaltung | المحاسبة | PONS: محاسبة؛ مسك الدفاتر | **يُبقى.** |
+| der Buchhalter | المحاسب | PONS: محاسب(ة) | **يُبقى.** |
+| die Wirtschaftsprüfung | مراجعة الحسابات | kein Headword | **يُبقى (غير مؤكد).** |
+| der Wirtschaftsprüfer | مراجع الحسابات | kein Headword | **يُبقى (غير مؤكد).** |
