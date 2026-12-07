@@ -29,9 +29,10 @@
  *     ولا يعوّض مكوّنٌ مكوّناً (B2: استماع 30 سؤالاً وقراءة 30 سؤالاً —
  *     وهو عدد أسئلتنا نفسها ⇒ تحويل دقيق).
  *
- *  **B1**: المصادر الرسمية تصف 4 أجزاء استماع و5 أجزاء قراءة، وعدد الأسئلة
- *  نحو 30 (٢٩–٣٠ في الاستماع) — ولا نجزم بعدد «رسمي» حيث لا يجزم المصدر،
- *  فيُعرض تحويل B1 **تناسبيّاً دائماً** بلا ادّعاء دقة.
+ *  **B1** (Durchführungsbestimmungen B1، Stand 1 Sep 2025، من مقتطف المصدر لا من الملف كاملاً): 30 سؤالاً
+ *  لكل من الاستماع والقراءة، والتحويل إلى 100 بجدول رسمي (30 ⇒ 100، 29 ⇒ 97،
+ *  …، 18 ⇒ 60). وهذا الجدول هو نفسه ما يُحسب بـ round(k × 100 / 30) — مُختبر
+ *  لكل القيم الواحدة والثلاثين في `official-points.test.ts`.
  * ═══════════════════════════════════════════════════════════
  */
 
@@ -99,8 +100,8 @@ export const OFFICIAL_MODELS: Record<OfficialLevel, OfficialExamModel> = {
     passRuleAr: "النجاح الرسمي: امتحان وحداتي — 60 من 100 في كل مكوّن على حدة.",
     hurdlesAr: ["لا يعوّض مكوّنٌ مكوّناً: لكل مكوّن شهادة منفصلة."],
     modules: {
-      hoeren: { max: 100, itemsBased: true },
-      lesen: { max: 100, itemsBased: true },
+      hoeren: { max: 100, itemsBased: true, officialItems: 30 },
+      lesen: { max: 100, itemsBased: true, officialItems: 30 },
       schreiben: { max: 100, itemsBased: false },
       sprechen: { max: 100, itemsBased: false },
     },
@@ -147,8 +148,14 @@ export function officialModulePoints(
   const spec = OFFICIAL_MODELS[level].modules[key];
   if (!spec.itemsBased || score.total <= 0) return null;
 
-  const points = Math.round(((spec.max * score.correct) / score.total) * 10) / 10;
   const exact = spec.officialItems !== undefined && score.total === spec.officialItems;
+  // B1/B2 (وحداتي من 100): التحويل الرسمي بجدول مقرّب إلى عدد صحيح، وهو round(k×100/30).
+  // بقية المستويات تُحسب كما هي (A2: ×1.25 دقيقة عند 20 سؤالاً).
+  const isHundredScale = spec.max === 100;
+  const points =
+    exact && isHundredScale
+      ? Math.round((spec.max * score.correct) / (spec.officialItems as number))
+      : Math.round(((spec.max * score.correct) / score.total) * 10) / 10;
   const perItem = exact
     ? Math.round((spec.max / (spec.officialItems as number)) * 100) / 100
     : undefined;

@@ -57,9 +57,9 @@ describe("النقاط الرسمية — الأرقام المصرّح بها",
     }
     expect(OFFICIAL_MODELS.B2.modules.hoeren.officialItems).toBe(30);
     expect(OFFICIAL_MODELS.B2.modules.lesen.officialItems).toBe(30);
-    // B1: لا نجزم بعدد رسمي (المصادر تتفاوت 29–30) ⇒ لا ادّعاء دقة
-    expect(OFFICIAL_MODELS.B1.modules.hoeren.officialItems).toBeUndefined();
-    expect(OFFICIAL_MODELS.B1.modules.lesen.officialItems).toBeUndefined();
+    // B1: 30 سؤالاً لكل وحدة (Durchführungsbestimmungen B1، 1.9.2025)
+    expect(OFFICIAL_MODELS.B1.modules.hoeren.officialItems).toBe(30);
+    expect(OFFICIAL_MODELS.B1.modules.lesen.officialItems).toBe(30);
   });
 });
 
@@ -91,12 +91,31 @@ describe("النقاط الرسمية — التحويل", () => {
     expect(ours?.noteAr).toContain("20");
   });
 
-  it("B1: تناسبي دائماً (لا عدد رسمي مجزوم) وبسقف 100 للمكوّن", () => {
-    const c = officialModulePoints("B1", "hoeren", { correct: 15, total: 15 });
-    expect(c).toMatchObject({ points: 100, max: 100, exact: false });
-    expect(c?.noteAr).toBeTruthy();
+  it("B1: تحويل دقيق عند 30 سؤالاً، وتناسبي معلَن عند غيره", () => {
+    const c = officialModulePoints("B1", "hoeren", { correct: 30, total: 30 });
+    expect(c).toMatchObject({ points: 100, max: 100, exact: true });
+    expect(c?.perItem).toBe(3.33);
+    const other = officialModulePoints("B1", "hoeren", { correct: 15, total: 15 });
+    expect(other).toMatchObject({ points: 100, max: 100, exact: false });
+    expect(other?.noteAr).toBeTruthy();
     const half = officialModulePoints("B1", "lesen", { correct: 7, total: 14 });
     expect(half?.points).toBe(50);
+  });
+
+  it("B1/B2: جدول التحويل الرسمي (30 ⇒ 100 … 0 ⇒ 0) بالنص حرفياً", () => {
+    // من جدول التحويل في Durchführungsbestimmungen B1 (Stand 1 Sep 2025)؛ B2 بالمنطق نفسه
+    const table: Record<number, number> = {
+      30: 100, 29: 97, 28: 93, 27: 90, 26: 87, 25: 83, 24: 80, 23: 77, 22: 73, 21: 70,
+      20: 67, 19: 63, 18: 60, 17: 57, 16: 53, 15: 50, 14: 47, 13: 43, 12: 40, 11: 37,
+      10: 33, 9: 30, 8: 27, 7: 23, 6: 20, 5: 17, 4: 13, 3: 10, 2: 7, 1: 3, 0: 0,
+    };
+    for (const level of ["B1", "B2"] as const) {
+      for (const [k, expected] of Object.entries(table)) {
+        const c = officialModulePoints(level, "lesen", { correct: Number(k), total: 30 });
+        expect(c?.points, `${level} ${k}/30`).toBe(expected);
+        expect(c?.exact, `${level} ${k}/30`).toBe(true);
+      }
+    }
   });
 
   it("B2: تحويل دقيق بـ30 سؤالاً وقيمة 3.33", () => {
