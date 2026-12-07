@@ -129,8 +129,9 @@ const nextConfig = {
         key: "Content-Security-Policy",
         value: [
           "default-src 'self'",
-          // 'unsafe-inline' في script-src مطلوب لسكربت JSON-LD المضمّن في layout
-          // (Next.js لا يوفّر nonce له تلقائياً) — أُزيل GTM غير المستخدم.
+          // 'unsafe-inline' في script-src مطلوب لثلاثة سكربتات مضمّنة في HTML الصفحات الثابتة:
+          // سكربت الثيم (next-themes) وسكربتا تهيئة Next.js (self.__next_f). JSON-LD من نوع
+          // application/ld+json لا يُنفَّذ كسكربت، فلا يحتاج إلى 'unsafe-inline'. أُزيل GTM غير المستخدم.
           // التطوير فقط: بيئة React/Next الحية تحتاج 'unsafe-eval'، وإلا تبقى الصفحات
           // على هياكل التحميل ولا تُهيَّأ. الإنتاج لا يتغير.
           `script-src 'self' 'unsafe-inline'${isDev ? " 'unsafe-eval'" : ""}`,

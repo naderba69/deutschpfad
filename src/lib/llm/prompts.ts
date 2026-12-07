@@ -3,11 +3,9 @@
  * (نظام تعليمي موحد + تعليمات إخراج صارمة)
  */
 import {OPEN_PRODUCTION_RUBRIC, RUBRIC_DISCLAIMER, criterionLabel, expectationFor} from "@/lib/rubric/open-production";
+import {buildBasePrompt, dataBoundaryBlock, wrapLearnerText} from "@/lib/llm/prompt-core";
 
-const BASE =
-  "أنت معلّم لغة ألمانية محترف للمتعلمين العرب (مستوى A1–B2 وفق CEFR). " +
-  "ردّك الأساسي بالعربية، مع الجمل الألمانية دقيقة إملائياً. " +
-  "اشرح «لماذا» في كل تصحيح واذكر نوع الخطأ. كن مشجعاً ومختصراً.";
+const BASE = buildBasePrompt();
 
 /**
  * مصحح الكتابة الحرة (G-03) — تصحيح آلي تعليمي، ليس تصحيح Goethe الرسمي.
@@ -30,8 +28,9 @@ export function writingCorrectorPrompt(text: string, level: string): { system: s
       "«التقييم»: مؤشر تعليمي لكل جانب من الجوانب الأربعة (من 1 إلى 5) مع جملة عربية قصيرة لكل جانب، ثم ملاحظة تحفيزية واحدة.\n" +
       goetheAspectsBlock(level) +
       `المؤشرات للمراجعة الداخلية فقط؛ ليست درجة CEFR ولا نتيجة امتحان. ${RUBRIC_DISCLAIMER}\n` +
+      dataBoundaryBlock() +
       "لا تتجاوز 400 كلمة.",
-    user: `مستوى المتعلم: ${level}\n\nالفقرة:\n${text}`,
+    user: `مستوى المتعلم: ${level}\n\nالفقرة:\n${wrapLearnerText(text)}`,
   };
 }
 
@@ -101,8 +100,9 @@ export function contextTranslatorPrompt(text: string): { system: string; user: s
       "1) «الترجمة الأدق» (ليست حرفية).\n" +
       "2) «لماذا»: شرح الاختلاف بين الترجمة الحرفية والدقيقة (مثال: كلمة لها معنيان، تعبير اصطلاحي، بنية مختلفة).\n" +
       "3) «بدائل»: ترجمة حرفية + ملاحظة متى تُستخدم كل ترجمة.\n" +
+      dataBoundaryBlock() +
       "لا تتجاوز 200 كلمة.",
-    user: `النص الألماني:\n${text}`,
+    user: `النص الألماني:\n${wrapLearnerText(text)}`,
   };
 }
 
@@ -135,6 +135,7 @@ export function assistantSystemPrompt(lesson?: LessonBrief): string {
     "- عند طلب توليد جمل: أعطِ 3–5 جمل متدرجة الصعوبة مع الترجمة العربية.\n" +
     "- إن لم تكن متأكداً من معلومة (مثل تاريخ أو اسم أو قاعدة نادرة)، قل ذلك ولا تخترعها.\n" +
     "- إن كان السؤال خارج تعلّم الألمانية، أجب باختصار ثم وجّه المتعلّم بلطف إلى الألمانية." +
+    dataBoundaryBlock() +
     lessonBlock(lesson)
   );
 }
@@ -152,8 +153,9 @@ export function askTeacherPrompt(question: string, level: string, lessonContext?
       "3) تريك حفظ (Eselsbrücke) في جملة واحدة إن أمكن.\n" +
       "إن كان السؤال غامضاً، اطرح سؤال توضيح واحداً واقترح احتمالين. " +
       "إن لم تكن متأكداً من معلومة، قل ذلك ولا تخترعها. " +
+      dataBoundaryBlock() +
       "لا تتجاوز 200 كلمة.",
-    user: `المستوى: ${level}\nالسؤال: ${question}`,
+    user: `المستوى: ${level}\nالسؤال:\n${wrapLearnerText(question)}`,
   };
 }
 
@@ -182,8 +184,9 @@ export function cefrAssessmentPrompt(text: string): { system: string; user: stri
       "2) «المعايير»: قواعد، مفردات، تراكيب — بتقييم لكل منها.\n" +
       "3) «نقاط القوة» و«ما يلزم للانتقال للمستوى الأعلى».\n" +
       "4) اقتراح درسين للمراجعة من المنصة.\n" +
+      dataBoundaryBlock() +
       "لا تتجاوز 250 كلمة.",
-    user: `النص المكتوب:\n${text}`,
+    user: `النص المكتوب:\n${wrapLearnerText(text)}`,
   };
 }
 
@@ -221,12 +224,13 @@ export function goetheWritingPrompt(input: {
       "لا تضف نسبة مئوية أو تصنيف نجاح/رسوب أو ادعاء مطابقة مع معايير Goethe الرسمية.\n" +
       "###أخطاء: قائمة بملاحظات محددة (الجملة ← المقترح — سبب مختصر بالعربية)، وإن لم توجد اكتب «لا توجد أخطاء ملحوظة».\n" +
       "###توصية: جملة واحدة: ما أهم شيء يحسّن الدرجة؟\n" +
+      dataBoundaryBlock() +
       "لا تكتب أي شيء خارج هذه الوسوم.",
     user:
       `مستوى المتعلم: ${input.level}\n` +
       `نوع المهمة: ${input.taskType}\n` +
       `وصف المهمة: ${input.taskDescription}\n\n` +
-      `نص المتعلم:\n${input.text}`,
+      `نص المتعلم:\n${wrapLearnerText(input.text)}`,
   };
 }
 
