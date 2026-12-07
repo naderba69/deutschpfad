@@ -15,6 +15,8 @@ interface FeedbackPanelProps {
   frustrated?: boolean;
   /** هل عرض الحل؟ */
   revealed?: boolean;
+  /** إخفاء سطر «الإجابة الصحيحة» بعد الخطأ (يُستعمل في الاختيار من متعدد حتى الخطأ الثاني) */
+  hideCorrectAnswer?: boolean;
   solution?: string;
   /** تلميح إضافي */
   hint?: string;
@@ -34,6 +36,7 @@ export function FeedbackPanel({
   result,
   frustrated,
   revealed,
+  hideCorrectAnswer,
   solution,
   hint,
   onRetry,
@@ -149,7 +152,7 @@ export function FeedbackPanel({
       </p>
 
       {/* الإجابة الصحيحة عند الخطأ */}
-      {!isCorrect && result.correctAnswer && (
+      {!isCorrect && !hideCorrectAnswer && result.correctAnswer && (
         <p className="mt-2">
           الإجابة الصحيحة:{" "}
           <span className="font-de font-semibold" dir="ltr" lang="de">

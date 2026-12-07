@@ -369,8 +369,9 @@ export function LessonClient({ lesson }: { lesson: Lesson }) {
               السفلي (MobileBottomNav) فلا يغطيها، وعلى الشاشات الكبيرة تلتصق بأسفل الشاشة */}
           <div className="sticky bottom-[calc(4.5rem+env(safe-area-inset-bottom))] z-30 -mx-4 border-t bg-background/95 px-4 py-2 backdrop-blur-md sm:mx-0 sm:rounded-t-2xl sm:border sm:py-3 md:bottom-0">
             {/* مؤشر التقدم: انتقل هنا من الشريط العلوي، فيبقى شريط لاصق واحد للدرس */}
-            <div className="mb-2 flex items-center gap-2">
-              <Progress value={progressPct} className="h-2 flex-1" aria-label={`الخطوة ${currentSection + 1} من ${total}`} />
+            <div className="mb-1 flex items-center gap-2 sm:mb-2">
+              {/* الجوال: عدّاد نصي فقط (قرار المالك)؛ شريط التقدم من sm فصاعداً */}
+              <Progress value={progressPct} className="hidden h-2 flex-1 sm:block" aria-label={`الخطوة ${currentSection + 1} من ${total}`} />
               <span className="font-de shrink-0 text-xs font-extrabold text-primary">{currentSection + 1}/{total}</span>
               <span className="hidden max-w-32 shrink-0 truncate rounded-full bg-primary/10 px-2 py-0.5 text-[11px] font-bold text-primary sm:inline">
                 {sectionDefs[currentSection].short}

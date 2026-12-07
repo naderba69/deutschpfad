@@ -1,4 +1,5 @@
 import type { LevelCode } from "@/types/curriculum";
+import { localDayKey } from "@/lib/time/local-day";
 
 /**
  * ═══════════════════════════════════════════════════════════
@@ -35,9 +36,9 @@ const LEVEL_ORDER: Record<string, number> = { A1: 0, A2: 1, B1: 2, B2: 3 };
 /** أيام الأسبوع (لرسالة مخصصة) */
 const WEEKDAYS_AR = ["الأحد", "الإثنين", "الثلاثاء", "الأربعاء", "الخميس", "الجمعة", "السبت"];
 
-/** مفتاح اليوم (لتخزين إنجاز الخطة) */
+/** مفتاح اليوم المحلي (لتخزين إنجاز الخطة) */
 export function todayKey(): string {
-  return new Date().toISOString().slice(0, 10);
+  return localDayKey();
 }
 
 /** رسالة افتتاحية من المعلّم حسب اليوم والنمط */

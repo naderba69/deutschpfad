@@ -124,6 +124,8 @@
   body {
     @apply bg-background text-foreground antialiased;
     font-family: var(--font-tajawal), var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+    /* النص الأساسي 15px (قرار المالك). الأحجام الصريحة (text-sm وغيرها) لا تتأثر. */
+    font-size: 0.9375rem;
     text-rendering: optimizeLegibility;
   }
 

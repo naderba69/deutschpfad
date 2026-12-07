@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import { parseDailyLimit } from "./config";
+import { parseDailyLimit, trustProxyWarning } from "./config";
 
 describe("parseDailyLimit", () => {
   it("accepts positive safe integer quotas", () => {
@@ -18,5 +18,19 @@ describe("parseDailyLimit", () => {
   it("rejects an invalid default rather than silently disabling the quota", () => {
     expect(() => parseDailyLimit("10", 0)).toThrow(RangeError);
     expect(() => parseDailyLimit("10", Number.POSITIVE_INFINITY)).toThrow(RangeError);
+  });
+});
+
+describe("trustProxyWarning", () => {
+  it("warns when server mode is on without a trusted proxy", () => {
+    expect(trustProxyWarning(true, false)).toContain("TRUST_PROXY=1");
+  });
+
+  it.each([
+    [true, true],
+    [false, false],
+    [false, true],
+  ])("is silent for serverMode=%s trustProxy=%s", (serverMode, trustProxy) => {
+    expect(trustProxyWarning(serverMode, trustProxy)).toBeNull();
   });
 });

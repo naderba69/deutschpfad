@@ -43,6 +43,10 @@ export function MultipleChoiceExercise({
     state.retry();
   };
 
+  // الإجابة الصحيحة تظهر بعد الخطأ الثاني، أو عند طلب الحل. بعد الخطأ الأول
+  // لا تُعرض (ولا تُلوَّن بالأخضر)، فلا تتحوّل المحاولة الثانية إلى نسخ.
+  const correctRevealed = state.revealedSolution || state.attempts >= 2;
+
   // التلميح المتدرج: يظهر تلقائياً بعد خطأ أول (إن وُجد تلميح)
   const showHintAfterError = state.attempts > 0 && !state.result?.isCorrect && exercise.hint != null;
 
@@ -72,7 +76,7 @@ export function MultipleChoiceExercise({
           const isSelected = option === selected;
           const isLocked = state.result?.isCorrect === true;
           const showState =
-            selected !== null && (isSelected || (state.revealedSolution && isCorrectOption) || (state.result && !state.result.isCorrect && isCorrectOption));
+            selected !== null && (isSelected || (state.revealedSolution && isCorrectOption) || (state.result && !state.result.isCorrect && isCorrectOption && correctRevealed));
 
           return (
             <button
@@ -117,6 +121,7 @@ export function MultipleChoiceExercise({
         result={state.result}
         frustrated={state.frustrated}
         revealed={state.revealedSolution}
+        hideCorrectAnswer={!correctRevealed}
         solution={correctOption}
         hint={exercise.hint}
         onRetry={handleRetry}
