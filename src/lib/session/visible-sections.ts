@@ -10,6 +10,7 @@
 import {LESSON_SECTIONS, type LessonSectionDef} from "@/components/lesson/lesson-sections";
 import {landeskundeFor, lessonHasWortschatz} from "./lesson-content";
 import type {CultureNote, VocabEntry} from "@/types/lesson";
+import {ORAL_PROMPTS_BY_LESSON} from "@/lib/lesson/oral-production";
 
 export interface VisibilityInput {
   level: string;
@@ -76,7 +77,8 @@ export function visibleSectionDefs(
       hasLandeskunde: landeskundeFor(lesson.id ?? "", lesson.landeskunde).length > 0,
       reviewAvailable,
       hasRelatedResources,
-      hasOralProduction: !!lesson.oralProduction && lesson.oralProduction.length > 0,
+      hasOralProduction:
+        (!!lesson.oralProduction && lesson.oralProduction.length > 0) || !!ORAL_PROMPTS_BY_LESSON[lesson.id ?? ""],
     }),
   );
   return LESSON_SECTIONS.filter((def) => ids.has(def.id));

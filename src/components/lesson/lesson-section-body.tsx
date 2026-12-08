@@ -21,6 +21,7 @@ import {TheorieSection} from "@/components/lesson/sections/theorie";
 import {VertiefungSection} from "@/components/lesson/sections/vertiefung";
 import {LesetextSection} from "@/components/lesson/sections/lesetext";
 import {OralProductionSection} from "@/components/lesson/sections/oral-production";
+import {buildDefaultOralProductionTask} from "@/lib/lesson/oral-production";
 import {Card, CardContent, CardHeader, CardTitle} from "@/components/ui/card";
 import {StarkeVerbenTable} from "@/components/verbs/starke-verben-table";
 import {useProgress} from "@/components/providers/progress-provider";
@@ -118,7 +119,12 @@ export function LessonSectionBody({
           </div>
         );
       case "oral-production":
-        return <OralProductionSection tasks={lesson.oralProduction ?? []} level={lesson.level} />;
+        return (
+          <OralProductionSection
+            tasks={lesson.oralProduction?.length ? lesson.oralProduction : [buildDefaultOralProductionTask(lesson)]}
+            level={lesson.level}
+          />
+        );
       case "vertiefung":
         return <VertiefungSection lessonId={lesson.id} />;
       default:
