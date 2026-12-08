@@ -2,7 +2,7 @@
  * ═══════════════════════════════════════════════════════════
  *  نموذج تدريبي — كتابة B1 (بنية شبيهة بـ Goethe-Zertifikat B1)
  *  ⚠️ نموذج تدريبي من إعداد المنصة، وليس نصاً رسمياً من Goethe-Institut.
- *  Schreiben: مهمتان · ~30 دقيقة
+ *  Schreiben: مهمتان · ~60 دقيقة (الرسمي 60؛ موزعة بالتساوي بين المهمتين، والتوزيع الرسمي بين الأجزاء غير متحقق)
  *   Teil 1: رسالة رسمية/شبه رسمية تطلب فيها توضيحاً وتقترح حلاً (≥ 80 كلمة)
  *   Teil 2: رأي على منتدى حول موضوع اجتماعي مع سبب ومثال (≥ 80 كلمة)
  * ═══════════════════════════════════════════════════════════
@@ -14,7 +14,7 @@ export const B1_SCHREIBEN: ExamSchreibaufgabe[] = [
     teil: 1,
     title: "Teil 1 — Beschwerde an die Hausverwaltung",
     titleAr: "الجزء 1 — شكوى إلى إدارة العمارة",
-    minutes: 15,
+    minutes: 30,
     points: 50,
     aufgabeDe:
       "In Ihrer Wohnung funktioniert die Heizung seit einer Woche nicht richtig. Schreiben Sie an die Hausverwaltung: Beschreiben Sie das Problem, nennen Sie die Folgen für Sie und bitten Sie um einen Termin für eine Reparatur.",
@@ -33,7 +33,7 @@ export const B1_SCHREIBEN: ExamSchreibaufgabe[] = [
     teil: 2,
     title: "Teil 2 — Meinung im Forum",
     titleAr: "الجزء 2 — رأي في منتدى",
-    minutes: 15,
+    minutes: 30,
     points: 50,
     aufgabeDe:
       "Im Forum wird diskutiert: Sollten Städte kostenlosen öffentlichen Nahverkehr anbieten? Schreiben Sie Ihre Meinung. Nennen Sie mindestens einen Grund und ein Beispiel.",

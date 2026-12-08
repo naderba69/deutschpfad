@@ -2,7 +2,7 @@
  * ═══════════════════════════════════════════════════════════
  *  نموذج تدريبي (2) — كتابة B1
  *  ⚠️ نموذج تدريبي من إعداد المنصة، وليس نصاً رسمياً من Goethe-Institut.
- *  Schreiben: مهمتان · ~30 دقيقة · الحد الأدنى 80 كلمة لكل مهمة (مستوى B1).
+ *  Schreiben: مهمتان · ~60 دقيقة (الرسمي 60؛ موزعة بالتساوي بين المهمتين، والتوزيع الرسمي بين الأجزاء غير متحقق) · الحد الأدنى 80 كلمة لكل مهمة (مستوى B1).
  * ═══════════════════════════════════════════════════════════
  */
 import type { ExamSchreibaufgabe } from "@/types/exam";
@@ -12,7 +12,7 @@ export const B1_MODEL2_SCHREIBEN: ExamSchreibaufgabe[] = [
     teil: 1,
     title: "Teil 1 — E-Mail an den Kursanbieter",
     titleAr: "الجزء 1 — بريد إلكتروني إلى مزوّد الدورة",
-    minutes: 15,
+    minutes: 30,
     points: 50,
     aufgabeDe:
       "Sie haben einen Online-Deutschkurs gebucht, aber die Tonqualität ist bei den Live-Stunden schlecht, und die Aufnahmen werden nicht hochgeladen. " +
@@ -47,7 +47,7 @@ export const B1_MODEL2_SCHREIBEN: ExamSchreibaufgabe[] = [
     teil: 2,
     title: "Teil 2 — Meinung im Forum",
     titleAr: "الجزء 2 — رأي في منتدى",
-    minutes: 15,
+    minutes: 30,
     points: 50,
     aufgabeDe:
       "In einem Forum diskutiert man: „Sollen Arbeitgeber das Homeoffice vorschreiben?“ Schreiben Sie einen Beitrag: Nennen Sie Ihre Meinung mit zwei Gründen, " +

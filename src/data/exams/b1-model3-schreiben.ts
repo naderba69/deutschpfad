@@ -2,7 +2,7 @@
  * ═══════════════════════════════════════════════════════════
  *  نموذج تدريبي (3) — كتابة B1
  *  ⚠️ نموذج تدريبي من إعداد المنصة، وليس نصاً رسمياً من Goethe-Institut.
- *  Schreiben: مهمتان · ~30 دقيقة · الحد الأدنى 80 كلمة لكل مهمة.
+ *  Schreiben: مهمتان · ~60 دقيقة (الرسمي 60؛ موزعة بالتساوي بين المهمتين، والتوزيع الرسمي بين الأجزاء غير متحقق) · الحد الأدنى 80 كلمة لكل مهمة.
  * ═══════════════════════════════════════════════════════════
  */
 import type { ExamSchreibaufgabe } from "@/types/exam";
@@ -12,7 +12,7 @@ export const B1_MODEL3_SCHREIBEN: ExamSchreibaufgabe[] = [
     teil: 1,
     title: "Teil 1 — E-Mail an die Kursleitung",
     titleAr: "الجزء 1 — بريد إلكتروني إلى إدارة الدورة",
-    minutes: 15,
+    minutes: 30,
     points: 50,
     aufgabeDe:
       "Sie besuchen einen Deutschkurs B1. Die Kursleitung hat die Uhrzeit geändert, aber Sie können abends nicht mehr kommen. Schreiben Sie eine E-Mail an die Kursleitung: Erklären Sie Ihre Situation, schlagen Sie eine Lösung vor und fragen Sie, ob ein Wechsel möglich ist.",
@@ -38,7 +38,7 @@ export const B1_MODEL3_SCHREIBEN: ExamSchreibaufgabe[] = [
     teil: 2,
     title: "Teil 2 — Meinung im Forum",
     titleAr: "الجزء 2 — رأي في منتدى",
-    minutes: 15,
+    minutes: 30,
     points: 50,
     aufgabeDe:
       "In einem Forum diskutiert man über das Thema: „Soll man Kleidung online kaufen oder lieber im Geschäft?“ Schreiben Sie einen Beitrag: Nennen Sie Ihre Meinung, geben Sie ein Beispiel aus Ihrem Alltag und gehen Sie auf einen Vorteil der anderen Seite ein.",
