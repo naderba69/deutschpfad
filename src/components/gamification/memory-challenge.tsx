@@ -42,8 +42,7 @@ export function MemoryChallenge() {
       const distractors = sample(all.filter((v) => v.ar !== current.ar), 3).map((v) => v.ar);
       setOptions(shuffle([current.ar, ...distractors]));
     }
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [index, phase]);
+  }, [index, phase, current, all]);
 
   const answer = (ar: string) => {
     if (ar === current?.ar) setScore((s) => s + 1);

@@ -75,6 +75,7 @@ export function MinimalPairsGame({ groups, compact }: MinimalPairsGameProps) {
       setLastCorrect(null);
       setFinished(false);
     }
+    // استثناء مقصود: الجولة تُعاد بناؤها عند تغيّر المجموعة أو البدء فقط؛ إضافة group/groups تعيد البناء عند كل تحديث للحالة.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [groupIndex, gameKey]);
 

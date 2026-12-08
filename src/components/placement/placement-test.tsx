@@ -56,6 +56,7 @@ export function PlacementTest() {
         saveLearnerProfile({ placementLevel: result.level as "A1" | "A2" | "B1" | "B2" }),
       );
     }
+    // استثناء مقصود: الحفظ مرة واحدة عند انتهاء التقييم. score وtotalAnswered صحيحان في الرندر الذي يصبح فيه finished = true.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [finished]);
 

@@ -108,12 +108,16 @@ export function RecordAndCompare({
     } as never);
   };
 
+  // آخر رابط تسجيل معروف: دالة التنظيف عند الإلغاء تُنشأ مرة واحدة فتقرأ القيمة من ref
+  const recordedUrlRef = React.useRef<string | null>(null);
+  React.useEffect(() => {
+    recordedUrlRef.current = recordedUrl;
+  }, [recordedUrl]);
   React.useEffect(() => {
     return () => {
-      cleanupObjectUrl();
+      if (recordedUrlRef.current) URL.revokeObjectURL(recordedUrlRef.current);
       stopSpeaking();
     };
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   return (

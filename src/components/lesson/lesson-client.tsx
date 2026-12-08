@@ -88,6 +88,7 @@ export function LessonClient({ lesson }: { lesson: Lesson }) {
     } catch {
       /* تجاهل */
     }
+    // استثناء مقصود: الاستعادة مرة واحدة لكل درس. sectionDefs تُحسب في كل رندر، وإضافتها تعيد الاستعادة فوق تنقّل المتعلم.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [lesson.id]);
 
@@ -157,6 +158,7 @@ export function LessonClient({ lesson }: { lesson: Lesson }) {
       : `lesson-section-${sectionDefs[currentSection]?.id}`;
     if (!targetId) return;
     return scrollToLessonTarget(targetId);
+    // استثناء مقصود: التمرير عند تغيّر القسم أو الوضع فقط. sectionDefs تُحسب في كل رندر، وإضافتها تمرّر الصفحة عند كل رندر.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [currentSection, stepMode]);
 

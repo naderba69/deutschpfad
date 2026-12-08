@@ -43,9 +43,11 @@ export function SatzbauGame() {
   };
 
   React.useEffect(() => {
-    if (current) loadPuzzle(current, false);
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [idx, level, round]);
+    if (!current) return;
+    setBank(shuffle(current.words));
+    setPicked([]);
+    setFeedback(null);
+  }, [current]);
 
   const pick = (w: string, bankIdx: number) => {
     if (feedback) return;
