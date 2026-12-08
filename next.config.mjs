@@ -20,6 +20,10 @@ const withPWA = withPWAInit({
   // (انظر قاعدة audio-files في runtimeCaching). الإبقاء على الافتراضي + الصوت.
   publicExcludes: ["!noprecache/**/*", "!audio/**/*"],
   disable: process.env.NODE_ENV === "development",
+  // صفحة بديلة للتنقل دون اتصال: إن لم تتوفر الصفحة في الكاش تُعرض /offline
+  fallbacks: {
+    document: "/offline",
+  },
   workboxOptions: {
     disableDevLogs: true,
     // حدّ الـ precache: مقطع المحتوى الدروسي ~2.65 MB ويجب أن يعمل دون إنترنت (PWA)،

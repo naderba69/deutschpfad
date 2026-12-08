@@ -8,7 +8,7 @@
 
 ## المتطلبات والتشغيل
 
-- Node.js 22 (الإصدار المحدد في `.nvmrc`؛ يتطلب المشروع Node.js 20.9 أو أحدث بحسب `package.json`).
+- Node.js 22.6 أو أحدث (الإصدار المحدد في `.nvmrc` هو 22، والحد الأدنى في `package.json` → `engines` هو 22.6).
 - npm، مع تثبيت الاعتماديات من `package-lock.json` باستخدام `npm ci`.
 
 ```bash

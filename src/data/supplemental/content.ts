@@ -196,7 +196,7 @@ export interface DailyMistake {
 }
 
 export const DAILY_MISTAKES: DailyMistake[] = [
-  { wrong: "Ich bin kalt.", right: "Es ist kalt. / Mir ist kalt.", why: "«أنا بارد» تعني شخصاً بارد المشاعر! للطقس: Es ist kalt. وللشعور: Mir ist kalt.", level: "A1" },
+  { wrong: "Ich bin Hunger.", right: "Ich habe Hunger.", why: "الجوع يُعبَّر عنه بـ haben: Ich habe Hunger. (Ich bin hungrig = أنا جائع، صفة)", level: "A1" },
   { wrong: "Ich habe 25 Jahre.", right: "Ich bin 25 Jahre alt.", why: "العمر مع sein وليس haben: Ich bin 25 (Jahre alt).", level: "A1" },
   { wrong: "Ich lerne Deutsch für zwei Jahre.", right: "Ich lerne seit zwei Jahren Deutsch.", why: "الاستمرار من الماضي للحاضر: seit + Dativ.", level: "A2" },
   { wrong: "Ich kenne die Antwort nicht.", right: "Ich weiß die Antwort nicht.", why: "wissen (يعرف معلومة) مقابل kennen (يعرف شخصاً/مكاناً): مع «die Antwort» (معلومة) يُستعمل wissen.", level: "B1" },

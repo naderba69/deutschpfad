@@ -1,10 +1,31 @@
 import {describe, expect, it} from "vitest";
 
-import {countdownRemaining, countdownTick, shouldFireExpiry} from "@/lib/tests/use-countdown";
+import {
+  countdownLeftAt,
+  countdownRemaining,
+  countdownTick,
+  shouldFireExpiry,
+} from "@/lib/tests/use-countdown";
 
 /**
  * منطق العدّ الصرف (إصلاح W1-4): الحدث يُطلق مرة واحدة، والمدة الجديدة لا تُظهر صفراً قديماً.
  */
+describe("العدّ بالساعة الحقيقية (س26)", () => {
+  it("المتبقي يُحسب من الموعد النهائي لا من عدد النبضات", () => {
+    const deadline = 10_000 + 60_000;
+    expect(countdownLeftAt(deadline, 10_000)).toBe(60);
+    // تبويب في الخلفية: مرّت 45 ثانية دون نبضات، فيظهر 15 لا 59
+    expect(countdownLeftAt(deadline, 55_000)).toBe(15);
+    expect(countdownLeftAt(deadline, 70_001)).toBe(0);
+    expect(countdownLeftAt(deadline, 999_999)).toBe(0);
+  });
+
+  it("الكسر الثانوي يُقرَّب للأعلى (لا تظهر 0 قبل الانتهاء)", () => {
+    expect(countdownLeftAt(1_500, 0)).toBe(2);
+    expect(countdownLeftAt(1_000, 0)).toBe(1);
+  });
+});
+
 describe("منطق العدّ التنازلي", () => {
   it("يتناقص ثانية لكل خطوة ويتوقف عند الصفر", () => {
     let s = {total: 3, left: 3};
