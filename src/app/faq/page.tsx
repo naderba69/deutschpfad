@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 };
 
 /** بيانات منظمة FAQPage للبحث */
-export const dynamic = "force-static";
+// لا force-static: الصفحة تحمل nonce لكل طلب عبر proxy.ts (انظر src/lib/security/csp.ts)
 
 export default function FaqPage() {
   return (
