@@ -39,6 +39,17 @@ const LS_EXCLUDED = new Set(["dp:llm:user-key"]);
 /** كل مخازن IndexedDB السبعة */
 const DB_STORES = ["progress", "cards", "events", "settings", "snapshots", "llm-cache", "llm-usage"] as const;
 
+/**
+ * مخازن لا تُمسح عند الاستبدال (استعادة نسخة أو لقطة): اللقطات نفسها — حتى لا
+ * تُحذف كل اللقطات الأخرى عند استعادة واحدة — وعداد استخدام LLM المحلي.
+ */
+const PRESERVED_ON_REPLACE: readonly string[] = ["snapshots", "llm-usage"];
+
+/** المخازن التي تُمسح فعلاً في وضع الاستبدال */
+export function storesToClearOnReplace<T extends string>(stores: readonly T[]): T[] {
+  return stores.filter((store) => !PRESERVED_ON_REPLACE.includes(store));
+}
+
 /** هل مفتاح localStorage مملوك للمنصة؟ */
 export function isOwnedLsKey(key: string): boolean {
   return LS_PREFIXES.some((p) => key.startsWith(p));
@@ -253,7 +264,7 @@ export async function writeBackupData(data: BackupData, mode: "merge" | "replace
   if (mode === "replace") {
     // ═══ استبدال ذري: transaction واحد متعدد المخازن — كل شيء أو لا شيء ═══
     const tx = db.transaction([...DB_STORES], "readwrite");
-    for (const store of DB_STORES) {
+    for (const store of storesToClearOnReplace(DB_STORES)) {
       await tx.objectStore(store).clear();
     }
     // التقدم الكامل (لا اختزال للوحدات)

@@ -21,7 +21,7 @@ import {HoerenTeilView, LesenTeilView, speakText} from "@/components/tests/goeth
 
 /**
  * ═══════════════════════════════════════════════════════════
- *  محرك امتحان Goethe-Zertifikat B2 الرسمي (صيغة 2019+)
+ *  محاكاة امتحان بنية Goethe-Zertifikat B2 (صيغة 2019+) — ليست امتحاناً رسمياً ولا تمنح شهادة
  *  — الأجزاء والمدد الحقيقية من وثائق Goethe-Institut —
  *   Lesen 65د (5 أجزاء / 30 سؤالاً) ← Hören 40د (4 أجزاء / 30)
  *   ← Schreiben 75د (مهمتان) ← Sprechen 15د (Vortrag + Diskussion)
@@ -516,7 +516,7 @@ export function GoetheB2Exam({ onFinish }: { onFinish?: () => void } = {}) {
             <Award className="mx-auto h-12 w-12 text-gold-strong" aria-hidden="true" />
             <h2 className="mt-2 text-2xl font-extrabold">نتيجة محاكاة Goethe-B2</h2>
             <p className="text-sm text-muted-foreground">
-              معايير رسمية: كل مكوّن 100 نقطة · نجاح من 60 · لكل مكوّن على حدة
+              معايير بنية الامتحان: كل مكوّن 100 نقطة · نجاح من 60 · لكل مكوّن على حدة
             </p>
           </div>
 
@@ -538,7 +538,7 @@ export function GoetheB2Exam({ onFinish }: { onFinish?: () => void } = {}) {
                     <span className="font-de shrink-0 text-lg font-extrabold">{sc.pct}%</span>
                   </div>
                   <p className="mt-1 text-xs text-muted-foreground">
-                    {sc.correct} من {sc.total} · {sc.passed ? "أنت في نطاق النجاح — راجع أخطاءك ثم كرر لترفع درجتك." : "النطاق الرسمي: أعِد تدريب هذا المكوّن في دروس B2 ثم كرر المحاكاة."}
+                    {sc.correct} من {sc.total} · {sc.passed ? "أنت في نطاق النجاح — راجع أخطاءك ثم كرر لترفع درجتك." : "نطاق النجاح غير متحقق: أعِد تدريب هذا المكوّن في دروس B2 ثم كرر المحاكاة."}
                   </p>
                 </div>
               );
@@ -547,7 +547,7 @@ export function GoetheB2Exam({ onFinish }: { onFinish?: () => void } = {}) {
 
           {!anyScore && <p className="text-center text-sm text-muted-foreground">لم تكمل أي مكوّن بعد — ابدأ من جديد.</p>}
 
-          {/* النقاط الرسمية وحدّ النجاح صريحاً — مشترك مع محرّك A1–B1 */}
+          {/* نقاط بنية الامتحان وحدّ النجاح صريحاً — مشترك مع محرّك A1–B1 */}
           <ExamOfficialSummary
             level="B2"
             rows={[
