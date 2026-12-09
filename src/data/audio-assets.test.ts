@@ -40,8 +40,11 @@ describe("أصول الصوت — حوارات الحياة اليومية", () 
     const missing: string[] = [];
     for (const d of DAILY_DIALOGUES) {
       const dir = `dialogues-${d.level.toLowerCase()}`;
-      d.turns.forEach((_, i) => {
-        const rel = `${dir}/${d.id}-${i + 1}.mp3`;
+      d.turns.forEach((turn, i) => {
+        // المسار الفعلي: audioSrc إن حُدّد (ومنه ai/)، وإلا المسار الافتراضي
+        const rel = typeof turn.audioSrc === "string"
+          ? turn.audioSrc.replace(/^\/audio\//, "")
+          : `${dir}/${d.id}-${i + 1}.mp3`;
         if (!isPlayableMp3(path.join(AUDIO_ROOT, rel))) missing.push(rel);
       });
     }
@@ -55,7 +58,12 @@ describe("أصول الصوت — حوارات الحياة اليومية", () 
       const expected = dialogues.reduce((n, d) => n + d.turns.length, 0);
       const dir = path.join(AUDIO_ROOT, `dialogues-${lv.toLowerCase()}`);
       const files = fs.readdirSync(dir).filter((f) => f.endsWith(".mp3"));
-      expect(files.length, `مقاطع ${lv}`).toBe(expected);
+      // مقاطع الجذر + الأسطر المُحوَّلة صراحةً إلى مجلد ai/ = كل الأسطر
+      const redirected = dialogues.reduce(
+        (n, d) => n + d.turns.filter((t) => typeof t.audioSrc === "string" && t.audioSrc.includes("/ai/")).length,
+        0,
+      );
+      expect(files.length + redirected, `مقاطع ${lv}`).toBe(expected);
       expect(files.every((f) => isPlayableMp3(path.join(dir, f))), `مقطع تالف في ${lv}`).toBe(true);
     }
   });

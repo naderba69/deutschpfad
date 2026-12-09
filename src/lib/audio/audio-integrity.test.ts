@@ -109,43 +109,42 @@ describe("سلامة الصوت الشاملة — كل ملفٍ صالح للت
 describe("سلامة الصوت الشاملة — الحوارات (366 ملفاً بعد حوار A1-16)", () => {
   const ALL: DailyDialogue[] = [...A1_DIALOGUES, ...A2_DIALOGUES, ...B1_DIALOGUES, ...B2_DIALOGUES];
 
-  it("كل سطرٍ في كل حوارٍ له ملف صوتي صالح", () => {
+  /**
+   * المسار الفعلي لكل سطر: إن حدّده السطر بـ audioSrc فهو المعتمد (ومنه مجلد ai/)،
+   * وإلا فالمسار الافتراضي `dialogues-<level>/<id>-<n>.mp3`. السطر بـ audioSrc = null بلا صوت.
+   */
+  const turnRelPath = (d: DailyDialogue, i: number): string | null => {
+    const turn = d.turns[i];
+    if (turn.audioSrc === null) return null;
+    if (typeof turn.audioSrc === "string") return turn.audioSrc.replace(/^\/audio\//, "");
+    return `dialogues-${d.level.toLowerCase()}/${d.id}-${i + 1}.mp3`;
+  };
+
+  it("كل سطرٍ في كل حوارٍ له ملف صوتي صالح عند مساره الفعلي", () => {
     const missing: string[] = [];
     let expected = 0;
     for (const d of ALL) {
-      const dir = path.join(ROOT, `dialogues-${d.level.toLowerCase()}`);
       d.turns.forEach((_, i) => {
+        const rel = turnRelPath(d, i);
+        if (rel === null) return;
         expected++;
-        const file = path.join(dir, `${d.id}-${i + 1}.mp3`);
-        if (!isPlayableMp3(file)) missing.push(`${d.id}-${i + 1}`);
+        if (!isPlayableMp3(path.join(ROOT, rel))) missing.push(`${d.id}-${i + 1} → ${rel}`);
       });
     }
     expect(missing, "حوارات بلا ملف صوتي").toEqual([]);
     expect(expected, `سطور=${expected} · الأرضية=366`).toBeGreaterThanOrEqual(366);
   });
 
-  it("لا ملف يتيم في مجلدات الحوارات", () => {
-    const expected = new Set<string>();
-    for (const d of ALL) {
-      d.turns.forEach((_, i) => expected.add(`${d.id}-${i + 1}.mp3`));
-    }
-    // مقاطع TTS المُعلنة في مجلد ai/ لا تُعدّ يتيمة إلا إن لم يشِر إليها أي دور صراحةً عبر audioSrc.
-    const referencedAi = new Set<string>();
-    for (const d of ALL) {
-      for (const turn of d.turns) {
-        if (typeof turn.audioSrc === "string" && turn.audioSrc.includes("/dialogues-") && turn.audioSrc.includes("/ai/")) {
-          referencedAi.add(turn.audioSrc.split("/").slice(-2).join("/"));
-        }
-      }
-    }
+  it("لا ملف يتيم في مجلدات الحوارات (كل ملف يشير إليه سطر بمساره الفعلي)", () => {
+    const referenced = new Set<string>();
+    for (const d of ALL) d.turns.forEach((_, i) => {
+      const rel = turnRelPath(d, i);
+      if (rel !== null) referenced.add(rel);
+    });
     const orphans: string[] = [];
     for (const dir of ["dialogues-a1", "dialogues-a2", "dialogues-b1", "dialogues-b2"]) {
       for (const f of listMp3(path.join(ROOT, dir))) {
-        if (f.startsWith("ai/")) {
-          if (!referencedAi.has(f)) orphans.push(`${dir}/${f}`);
-        } else if (!expected.has(f)) {
-          orphans.push(`${dir}/${f}`);
-        }
+        if (!referenced.has(`${dir}/${f}`)) orphans.push(`${dir}/${f}`);
       }
     }
     expect(orphans, "ملفات يتيمة").toEqual([]);

@@ -36,8 +36,11 @@ for (const level of LEVELS) {
     const turnsMatch = block.match(/turns: \[([\s\S]*?)\n    \],/);
     if (!turnsMatch) continue;
     const turns = (turnsMatch[1].match(/\{ speaker:/g) || []).length;
+    // كل سطر: المسار الفعلي هو audioSrc إن حُدّد (مثلاً مجلد ai/)، وإلا المسار الافتراضي
+    const turnChunks = turnsMatch[1].split(/\{ speaker:/).slice(1);
     for (let step = 1; step <= turns; step++) {
-      const rel = `dialogues-${level}/${id}-${step}.mp3`;
+      const src = turnChunks[step - 1]?.match(/audioSrc: "\/audio\/([^"]+)"/);
+      const rel = src ? src[1] : `dialogues-${level}/${id}-${step}.mp3`;
       referenced.add(rel);
       if (!existsSync(join(AUDIO, rel))) missing.push(rel);
     }
