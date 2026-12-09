@@ -518,7 +518,7 @@ describe("B2-09 lesson content audit", () => {
       "übte die personalabteilung offen kritik an einem vorschlag",
       "später wurde eine frist gesetzt",
       "in der ihre erfahrung besser zur geltung kam",
-      "sara nahm das angebot in betracht",
+      "sara zog das angebot in betracht",
       "am ersten arbeitstag wurde ihr ein pate zugeteilt",
       "einwände sachlich zu formulieren und rückmeldungen aufzunehmen",
       "nach drei monaten merkte sie, dass auch ihr pate",

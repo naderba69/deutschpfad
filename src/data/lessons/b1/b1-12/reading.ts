@@ -84,7 +84,7 @@ export const readingB112: ReadingText = {
         "Weil die Nachtschicht ihm mehr Freizeit gibt.",
       ],
       correctIndex: 0,
-      optionExplanations: [undefined, "لا — هذا كلام Frau Ahmadi عن امتحانها: «damit ich sie sicher bestehe»؛ وأما نوفاك فدافعه أبناؤه.", "لا — العمل منفرداً في الشركة لم يُذكر؛ بل زملاؤه شجّعوه: «haben ihn seine Kollegen dazu ermutigt».", "لا — الوردية الليلية لم تُذكر مصدراً للفراغ؛ وقوله: «Ich arbeite viel, damit meine Kinder später studieren können»."],
+      optionExplanations: ["نعم؛ برغر توصي بالتدرّب المنتظم، أي „Über mehrere Monate regelmäßig üben.“", "لا — برغر لا تطلب إيقاف الدورة؛ الخيار „Sie müssen den Kurs sofort abbrechen.“ يناقض نصيحتها بالمواظبة.", "لا — الوردية الليلية لم تُذكر مصدراً للفراغ؛ وقوله: «Ich arbeite viel, damit meine Kinder später studieren können».", "لا — لم يُذكر في النص إعادة الدورة عاماً قادماً؛ الخيار „Sie sollen den Kurs im nächsten Jahr wiederholen.“ غير مذكور."],
       paragraph: 3,
       explanation: "الفقرة 3: «Ich arbeite viel, damit meine Kinder später studieren können» — فاعلان مختلفان (هو يعمل، والأطفال يدرسون)، فوجب damit لا um … zu. ويُلاحظ الفرق في الفقرة نفسها بين wegen des Geldes و innerhalb von zwei Jahren.",
       errorType: "comprehension",

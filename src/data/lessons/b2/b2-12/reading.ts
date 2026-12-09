@@ -19,7 +19,7 @@ export const readingB212: ReadingText = {
     "Die Fallgeschichte stellt damit zwei Aspekte gegenüber: die geduldige Entwicklung und den Mut zur Veränderung. Beim Planen hilft es, nach jedem Schritt kurz zu prüfen, was gelernt wurde, und die eigenen Fortschritte ehrlich zu bewerten. So entsteht aus einer Stelle, die man zuerst nur angenommen hat, eine Aufgabe, die man mit Überzeugung erfüllt — und aus einem Beruf, der zufällig begonnen hat, eine bewusste Entscheidung für die Zukunft.",
   ],
   paragraphsAr: [
-    "القصة الآتية افتراضية ولا تصف قواعد عامة للتطوير المهني. في الشركة الواردة في المثال تعمل موظفة منذ ثلاث سنوات في الفريق. كُلّفت بمهام أكثر فأكثر، واعتُرفت الإدارة بإنجازاتها. ولو حصلت على الترقية، لتولت مسؤولية أكبر.",
+    "القصة الآتية افتراضية ولا تصف قواعد عامة للتطوير المهني. في الشركة الواردة في المثال تعمل موظفة منذ ثلاث سنوات في الفريق. كُلّفت بمهام أكثر فأكثر، واعترفت الإدارة بإنجازاتها. ولو حصلت على الترقية، لتولت مسؤولية أكبر.",
     "وفي هذه القصة تستعد للمقابلة مع الإدارة. وتفكر فيما أنجزته في السنوات الأخيرة، وكيف يمكنها صياغة أهدافها للمستقبل. ولو قامت بتدريب مستمر، لاستطاعت تقوية كفاءاتها القيادية. لذلك سجلت في دورة تبدأ في الخريف.",
     "وبعد الدورة ستقود في الشركة الافتراضية مشروعاً جديداً. وستُنقل إليها المهام من الإدارة، وسيُقاد الفريق منها. وفي القصة ترى أنها لولا دعم زملائها ما وصلت إلى هذا الحد. وتودّ مساعدة الآخرين على التطور أيضاً.",
     "في الشركة الافتراضية تُمنح الترقيات وفق معايير واضحة. ويجب توثيق الإنجازات، وتُناقش أهداف التطوير سنوياً. وتعترض موظفة في القصة: من ينتظر الترقية فقط يفوّت فرح العمل اليومي.",
@@ -119,7 +119,7 @@ export const readingB212: ReadingText = {
   redemittel: [
     { de: "Wenn sie die Beförderung bekäme, würde sie …", ar: "لو حصلت على الترقية، لفعلت…" },
     { de: "Würde sie eine Weiterbildung machen, könnte sie …", ar: "لو قامت بتدريب مستمر، لاستطاعت…" },
-    { de: "Die Leistungen wurden von der Geschäftsführung anerkannt.", ar: "اعتُرفت الإدارة بالإنجازات." },
+    { de: "Die Leistungen wurden von der Geschäftsführung anerkannt.", ar: "اعتُرف بالإنجازات من قِبل الإدارة." },
     { de: "Da das Team klein ist, können die Beteiligten …", ar: "لأن الفريق صغير يستطيع أعضاؤه…" },
     { de: "So entsteht aus einer Stelle eine bewusste Entscheidung.", ar: "وهكذا يتحول منصب إلى قرار واعٍ." },
   ],
