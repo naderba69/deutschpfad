@@ -4,7 +4,7 @@
  */
 import {describe, expect, it} from "vitest";
 
-import {capToExamLevel, examPassed, failingModules, isInternalEstimate, isModularExam, MODULE_PASS_PCT} from "./verdict";
+import {A1_WRITTEN_MIN, a1WrittenStatus, capToExamLevel, examPassed, failingModules, isInternalEstimate, isModularExam, MODULE_PASS_PCT} from "./verdict";
 
 const s = (skill: string, pct: number) => ({skill, pct});
 
@@ -107,5 +107,22 @@ describe("A2 تقدير داخلي: شرط إنجاز كل الأجزاء", () =
 
   it("A1 لا يتأثر بعدد الإجابات", () => {
     expect(examPassed("A1", [{skill: "lesen", pct: 60, answered: 0}])).toBe(true);
+  });
+});
+
+describe("قاعدة الكتابي في A1 (35 من 75)", () => {
+  it("غير ممكنة إن كان الاستماع+القراءة+أعلى كتابة (25) دون 35", () => {
+    expect(a1WrittenStatus(4, 5, null)).toBe("unreachable"); // 9 + 25 = 34
+  });
+  it("يحتاج تقييم الكتابة حين يكون الممكن 35 فأكثر ولم تُقيَّم الكتابة", () => {
+    expect(a1WrittenStatus(10, 10, null)).toBe("needs-schreiben"); // 20 + 25 = 45
+    expect(a1WrittenStatus(10, 0, null)).toBe("needs-schreiben"); // 10 + 25 = 35 بالضبط
+  });
+  it("دون 35 بعد الكتابة، أو مُستوفاة", () => {
+    expect(a1WrittenStatus(15, 10, 9)).toBe("below"); // 34
+    expect(a1WrittenStatus(15, 10, 10)).toBe("reached"); // 35
+  });
+  it("العتبة 35 من 75 بالضبط", () => {
+    expect(A1_WRITTEN_MIN).toBe(35);
   });
 });

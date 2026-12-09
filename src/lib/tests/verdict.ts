@@ -6,6 +6,7 @@
  *    أجاب إجابات صحيحة كلها (السقف يمنع استنتاجاً أعلى من الاختبار الذي أُجري).
  *  - في B1 وB2 كل وحدة تُقاس منفردة وتحتاج 60 نقطة (من 100). وحدة واحدة قوية
  *    لا تعوّض وحدة ضعيفة، وهذا ما تنص عليه صفحة نتائج Goethe-Institut لـB2 (الوحدة ناجحة عند 60 من 100 نقطة).
+ *  - في A1 قاعدة الكتابي (35 من 75) تُحسب بـ a1WrittenStatus وتُعرض في الملخص الرسمي، ولا تدخل examPassed (وهو تقدير داخلي).
  *  - في A1 النجاح على الإجمالي (متوسط الوحدات الأربع، كل منها 15 نقطة خام، وهو مكافئ لـ 60 من 100 بعد المعامل 1.66)،
  *    وهذا وفق Durchführungsbestimmungen A1 المعمول بها من 1 سبتمبر 2025 (§ 6.3: 100 نقطة، 75 كتابي و25 شفهي، والنجاح 60 فأكثر).
  *  - A2: الاختبار الرسمي يشترط 60 من 100، و45 من 75 في المكتوب، و15 من 25 في الشفهي، مع إكمال كل الأجزاء (Durchführungsbestimmungen A2، الإصدار 1 سبتمبر 2025، § 6.3؛ النسخة الألمانية معتمدة وفق § 8).
@@ -33,6 +34,34 @@ export function isModularExam(exam: TestLevel): boolean {
 export function failingModules(exam: TestLevel, skills: readonly {skill: string; pct: number}[]): string[] {
   if (!isModularExam(exam)) return [];
   return skills.filter((s) => s.pct < MODULE_PASS_PCT).map((s) => s.skill);
+}
+
+/**
+ * قاعدة الكتابي في A1 (Start Deutsch 1): إن كان الكتابي (استماع + قراءة + كتابة) أقل من 35 من 75،
+ * فالتحدث «غير sinnvoll» لأن 60 لم تعد ممكنة حتى بأعلى درجة فيه (الحد الأعلى للتحدث 25).
+ * المصدر: مدوّنات تقتبس إجراءات A1 (الإصدار 1 سبتمبر 2025) — النص الرسمي نفسه لم يُفتح بعد.
+ * الكتابة عندنا تُقيَّم ذاتياً ولا رقم لها، فالدالة تُرجع «يحتاج تقييم الكتابة» بدل أن تخترع درجة.
+ */
+export const A1_WRITTEN_MIN = 35;
+
+export type A1WrittenStatus = "unreachable" | "needs-schreiben" | "below" | "reached";
+
+/**
+ * @param hoerenPts  نقاط الاستماع الرسمية المحوّلة (من officialModulePoints)
+ * @param lesenPts   نقاط القراءة الرسمية المحوّلة
+ * @param schreibenPts نقاط الكتابة الذاتية، أو null إن لم تُقيَّم بعد
+ * @param schreibenMax سقف الكتابة الرسمي (25)
+ */
+export function a1WrittenStatus(
+  hoerenPts: number,
+  lesenPts: number,
+  schreibenPts: number | null,
+  schreibenMax = 25,
+): A1WrittenStatus {
+  const measured = hoerenPts + lesenPts;
+  if (measured + schreibenMax < A1_WRITTEN_MIN) return "unreachable";
+  if (schreibenPts === null) return "needs-schreiben";
+  return measured + schreibenPts >= A1_WRITTEN_MIN ? "reached" : "below";
 }
 
 /**
