@@ -17,6 +17,7 @@ import { isPlayableMp3 } from "@/lib/audio/mp3-file";
 import {
   LEVEL_AUDIO,
   LEVEL_AUDIO_BASE,
+  A1_MAIN_AUDIO_FILES,
   LEVEL_AUDIO_FILES,
   LEVEL_EXAM_DATA,
   MODEL2_AUDIO_BASE,
@@ -59,13 +60,13 @@ describe("صوت A1/A2/B1 — البيانات والقرص على اتفاق", 
     expect(missing).toEqual([]);
   });
 
-  it("14 ملفاً لنموذج A1 الأساسي لها ترويسة MP3 قابلة للتشغيل", () => {
+  it("3 ملفات لنموذج A1 الأساسي (البنية الرسمية) لها ترويسة MP3 قابلة للتشغيل", () => {
     const failures: string[] = [];
     for (const file of referenced("A1")) {
       const full = path.join(PUBLIC_DIR, LEVEL_AUDIO_BASE.A1, file);
       if (!isPlayableMp3(full)) failures.push(file);
     }
-    expect(referenced("A1")).toHaveLength(14);
+    expect(referenced("A1")).toHaveLength(3);
     expect(failures).toEqual([]);
   });
 
@@ -171,14 +172,20 @@ describe("صوت A1/A2/B1 — البيانات والقرص على اتفاق", 
     }
   });
 
-  it("جدول الملفات يغطي الأجزاء الأربعة بالبنية المُنتَجة (1 · 8 · 1 · 4)", () => {
+  it("A1 الأساسي: ملف واحد لكل جزء من الأجزاء الثلاثة الرسمية", () => {
+    expect(Object.keys(A1_MAIN_AUDIO_FILES).map(Number).sort()).toEqual([1, 2, 3]);
+    for (const t of [1, 2, 3]) expect(A1_MAIN_AUDIO_FILES[t], `جزء ${t}`).toHaveLength(1);
+  });
+
+  it("جدول الملفات المشترك (A2/B1) يغطي الأجزاء الأربعة بالبنية المُنتَجة (1 · 8 · 1 · 4)", () => {
     expect(Object.keys(LEVEL_AUDIO_FILES).map(Number).sort()).toEqual([1, 2, 3, 4]);
     expect(LEVEL_AUDIO_FILES[1]).toHaveLength(1);
     expect(LEVEL_AUDIO_FILES[2]).toHaveLength(8);
     expect(LEVEL_AUDIO_FILES[3]).toHaveLength(1);
     expect(LEVEL_AUDIO_FILES[4]).toHaveLength(4);
-    // 14 ملفاً لكل مستوى — الرقم الذي يقيسه اختبار E2E طلباً فعلياً
-    for (const level of LEVELS) expect(referenced(level), level).toHaveLength(14);
+    // A2/B1: 14 ملفاً لكل مستوى — الرقم الذي يقيسه اختبار E2E طلباً فعلياً؛ A1 الرئيسي: 3 ملفات (البنية الرسمية)
+    expect(referenced("A1"), "A1").toHaveLength(3);
+    for (const level of ["A2", "B1"] as ExamLevel[]) expect(referenced(level), level).toHaveLength(14);
   });
 
   it("عدد مرات التشغيل يتبع `allowRepeat` في البيانات (لا رقم الجزء)", () => {

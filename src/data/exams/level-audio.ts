@@ -48,11 +48,25 @@ export function maxPlaysFor(part: ExamHoerenTeil): number {
   return part.allowRepeat ? 2 : 1;
 }
 
+/**
+ * ملفات A1 الرئيسي بالبنية الرسمية (3 أجزاء، G4): ملف واحد لكل جزء.
+ * لا تُشارك خريطة المستويات الثلاثة لأن البنية هنا مختلفة (لا مجموعات a/b في الجزء 2).
+ */
+export const A1_MAIN_AUDIO_FILES: Record<number, string[]> = {
+  1: ["hoeren-a1-t1.mp3"],
+  2: ["hoeren-a1-t2.mp3"],
+  3: ["hoeren-a1-t3.mp3"],
+};
+
 /** مقاطع استماع مستوى كامل — بالترتيب نفسه لبيانات الجزء */
-export function levelAudioTracks(level: ExamLevel, parts: ExamHoerenTeil[]): ExamAudioTrack[] {
+export function levelAudioTracks(
+  level: ExamLevel,
+  parts: ExamHoerenTeil[],
+  files: Record<number, string[]> = LEVEL_AUDIO_FILES,
+): ExamAudioTrack[] {
   return parts.map((part) => ({
     base: LEVEL_AUDIO_BASE[level],
-    files: LEVEL_AUDIO_FILES[part.teil] ?? [],
+    files: files[part.teil] ?? [],
     fallbackText: part.audioText,
     maxPlays: maxPlaysFor(part),
   }));
@@ -60,7 +74,7 @@ export function levelAudioTracks(level: ExamLevel, parts: ExamHoerenTeil[]): Exa
 
 /** مقاطع الاستماع الجاهزة للمستويات الثلاثة */
 export const LEVEL_AUDIO: Record<ExamLevel, ExamAudioTrack[]> = {
-  A1: levelAudioTracks("A1", A1_HOEREN),
+  A1: levelAudioTracks("A1", A1_HOEREN, A1_MAIN_AUDIO_FILES),
   A2: levelAudioTracks("A2", A2_HOEREN),
   B1: levelAudioTracks("B1", B1_HOEREN),
 };

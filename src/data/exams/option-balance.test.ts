@@ -174,8 +174,8 @@ describe("موازنة موضع الإجابة — توازن التوزيع", (
     expect(balancedRows.length).toBe(219);
   });
 
-  // 54 = 56 − 2 (جزآ الاختيار الثلاثيان القديمان في A1-2 وA1-3) — وكل نموذج A1 صار له جزء A/B واحد ثنائي
-  it("كل جزء استماع/قراءة يوازن مواضع الخيارات في كل مجموعة مؤهلة (54 مجموعة)", () => {
+  // 53 = 54 − 1: الجزء الرابع الثلاثي (3 أسئلة) في النموذج الرئيسي A1 حُذف بالبنية الرسمية (G4)، وصار الجزآن 1 و3 (6 و5 أسئلة)
+  it("كل جزء استماع/قراءة يوازن مواضع الخيارات في كل مجموعة مؤهلة (53 مجموعة)", () => {
     const byPart = new Map<string, Map<number, number[]>>();
     for (const row of balancedRows) {
       const byArity = byPart.get(row.scope) ?? new Map<number, number[]>();
@@ -192,7 +192,7 @@ describe("موازنة موضع الإجابة — توازن التوزيع", (
         if (total >= Math.max(3, arity)) groups.push({ scope, arity, counts, total });
       }
     }
-    expect(groups).toHaveLength(54);
+    expect(groups).toHaveLength(53);
     for (const { scope, arity, counts } of groups) {
       expect(counts.every((count) => count > 0), `${scope}: ${counts.join("/")}`).toBe(true);
       // عندما لا يقبل العدد القسمة بالتساوي (مثلاً 6 أسئلة/4 خيارات)، فإن
@@ -211,7 +211,7 @@ describe("موازنة موضع الإجابة — توازن التوزيع", (
     // نماذج A1–B1 ثلاثية الخيارات، إلا جزء A/B في كل نموذج A1 (ثنائي بحكم البنية الرسمية)، ونماذج B2 رباعية.
     expect(Object.fromEntries(byArity)).toEqual({
       2: [6, 9],
-      3: [39, 48, 48],
+      3: [40, 47, 48],
       4: [15, 21, 18, 15],
     });
     for (const [arity, counts] of byArity) {

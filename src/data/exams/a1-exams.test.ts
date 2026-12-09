@@ -11,11 +11,17 @@ import type { ExamModel } from "./level-models";
 const MODELS: ExamModel[] = LEVEL_MODELS.A1;
 
 describe("نماذج A1 التدريبية — الاستماع", () => {
-  it("مجموع النقاط 100 والأجزاء مرقّمة 1..4", () => {
-    for (const model of MODELS) {
-      expect(model.hoeren.map((t) => t.teil), model.id).toEqual([1, 2, 3, 4]);
-      expect(model.hoeren.reduce((s, t) => s + t.points, 0), model.id).toBe(100);
-    }
+  // النموذج الرئيسي بالبنية الرسمية (3 أجزاء، 15 نقطة — G4)؛ النموذجان A1-2 وA1-3 ما زالا بالبنية القديمة (4 أجزاء، 100) حتى يُحوَّلا
+  it("النموذج الرئيسي: 3 أجزاء و15 نقطة؛ النماذج الأخرى: 4 أجزاء و100 نقطة (انتقالي)", () => {
+    MODELS.forEach((model, index) => {
+      if (index === 0) {
+        expect(model.hoeren.map((t) => t.teil), model.id).toEqual([1, 2, 3]);
+        expect(model.hoeren.reduce((s, t) => s + t.points, 0), model.id).toBe(15);
+      } else {
+        expect(model.hoeren.map((t) => t.teil), model.id).toEqual([1, 2, 3, 4]);
+        expect(model.hoeren.reduce((s, t) => s + t.points, 0), model.id).toBe(100);
+      }
+    });
   });
 
   it("كل جزء يحمل نصاً صوتياً وعناصر صحيحة", () => {

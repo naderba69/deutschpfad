@@ -35,8 +35,10 @@ describe("النماذج التدريبية — البنية", () => {
     for (const level of LEVELS) {
       for (const model of LEVEL_MODELS[level]) {
         const tag = `${model.id}`;
-        expect(model.hoeren.map((t) => t.teil), `${tag} استماع`).toEqual([1, 2, 3, 4]);
-        expect(model.hoeren.reduce((s, t) => s + t.points, 0), `${tag} نقاط الاستماع`).toBe(100);
+        // A1 الرئيسي بالبنية الرسمية (G4): استماع 3 أجزاء و15 نقطة؛ بقية النماذج والمستويات بالبنية القديمة (4 أجزاء، 100)
+        const mainA1 = level === "A1" && model.id === LEVEL_MODELS.A1[0].id;
+        expect(model.hoeren.map((t) => t.teil), `${tag} استماع`).toEqual(mainA1 ? [1, 2, 3] : [1, 2, 3, 4]);
+        expect(model.hoeren.reduce((s, t) => s + t.points, 0), `${tag} نقاط الاستماع`).toBe(mainA1 ? 15 : 100);
         // A1 بالبنية الرسمية كلها (3 أجزاء، 15 نقطة)؛ A2 وB1 ما زالا بالبنية القديمة (4 أجزاء، 100 نقطة)
         const official = level === "A1";
         expect(model.lesen.map((t) => t.teil), `${tag} قراءة`).toEqual(official ? [1, 2, 3] : [1, 2, 3, 4]);

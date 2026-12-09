@@ -377,20 +377,6 @@ public/audio/dialogues-b2/b2-16-ki-im-betrieb-3.mp3,حوارات B2,13773,3.41,2
 public/audio/dialogues-b2/b2-16-ki-im-betrieb-4.mp3,حوارات B2,29229,7.27,24000,1,64,yes,not-run,
 public/audio/dialogues-b2/b2-16-ki-im-betrieb-5.mp3,حوارات B2,26829,6.67,24000,1,64,yes,not-run,
 public/audio/dialogues-b2/b2-16-ki-im-betrieb-6.mp3,حوارات B2,29613,7.37,24000,1,64,yes,not-run,
-public/audio/exam-a1/hoeren-t1.mp3,امتحان A1,174515,21.81,44100,1,56,no,not-run,
-public/audio/exam-a1/hoeren-t2-g1-a.mp3,امتحان A1,15900,1.99,44100,1,56,no,not-run,
-public/audio/exam-a1/hoeren-t2-g1-b.mp3,امتحان A1,28439,3.55,44100,1,56,no,not-run,
-public/audio/exam-a1/hoeren-t2-g2-a.mp3,امتحان A1,11093,1.38,44100,1,56,no,not-run,
-public/audio/exam-a1/hoeren-t2-g2-b.mp3,امتحان A1,13940,1.99,44100,1,56,no,not-run,loudness-normalized-2026-10-13
-public/audio/exam-a1/hoeren-t2-g3-a.mp3,امتحان A1,13183,1.65,44100,1,56,no,not-run,
-public/audio/exam-a1/hoeren-t2-g3-b.mp3,امتحان A1,19791,2.82,44100,1,56,no,not-run,loudness-normalized-2026-10-13
-public/audio/exam-a1/hoeren-t2-g4-a.mp3,امتحان A1,9261,2.28,24000,1,64,no,not-run,
-public/audio/exam-a1/hoeren-t2-g4-b.mp3,امتحان A1,15900,1.99,44100,1,56,no,not-run,
-public/audio/exam-a1/hoeren-t3.mp3,امتحان A1,118300,14.79,44100,1,56,no,not-run,
-public/audio/exam-a1/hoeren-t4-a.mp3,امتحان A1,23423,2.93,44100,1,56,no,not-run,
-public/audio/exam-a1/hoeren-t4-b.mp3,امتحان A1,35544,4.44,44100,1,56,no,not-run,
-public/audio/exam-a1/hoeren-t4-c.mp3,امتحان A1,26140,3.27,44100,1,56,no,not-run,
-public/audio/exam-a1/hoeren-t4-d.mp3,امتحان A1,15768,2.25,44100,1,56,no,not-run,loudness-normalized-2026-10-13
 public/audio/exam-a1/m2/hoeren-t1.mp3,امتحان A1,174307,21.79,44100,1,56,no,not-run,
 public/audio/exam-a1/m2/hoeren-t2-g1-a.mp3,امتحان A1,27185,3.40,44100,1,56,no,not-run,
 public/audio/exam-a1/m2/hoeren-t2-g1-b.mp3,امتحان A1,15273,1.91,44100,1,56,no,not-run,
@@ -953,3 +939,6 @@ public/audio/speaking-b2/b/b-v1.mp3,تحدّث B2,229059,28.63,44100,1,56,no,not
 public/audio/speaking-b2/b/b-v2.mp3,تحدّث B2,229477,28.68,44100,1,56,no,not-run,
 public/audio/speaking-b2/b/b-v3.mp3,تحدّث B2,244106,30.51,44100,1,56,no,not-run,
 public/audio/speaking-b2/b/b-v4.mp3,تحدّث B2,237000,29.62,44100,1,56,no,not-run,
+public/audio/exam-a1/hoeren-a1-t1.mp3,امتحان A1,254061,63.4,24000,1,32,not-run,not-run,new-A1-official-6-4-5 pending-owner-acceptance
+public/audio/exam-a1/hoeren-a1-t2.mp3,امتحان A1,69261,17.2,24000,1,32,not-run,not-run,new-A1-official-6-4-5 pending-owner-acceptance
+public/audio/exam-a1/hoeren-a1-t3.mp3,امتحان A1,124269,30.96,24000,1,32,not-run,not-run,new-A1-official-6-4-5 pending-owner-acceptance

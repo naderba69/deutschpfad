@@ -103,11 +103,17 @@ describe("أصول الصوت — نماذج الاستماع A1/A2/B1", () => {
     "hoeren-t4-d.mp3",
   ];
 
+  const A1_MAIN_FILES = ["hoeren-a1-t1.mp3", "hoeren-a1-t2.mp3", "hoeren-a1-t3.mp3"];
+
   for (const lv of ["a1", "a2", "b1"]) {
-    it(`${lv}: 14 ملفاً لكل الأجزاء الأربعة`, () => {
-      for (const f of FILES) assertClip(`exam-${lv}/${f}`);
-      const dir = path.join(AUDIO_ROOT, `exam-${lv}`);
-      expect(fs.readdirSync(dir).filter((f) => f.endsWith(".mp3")).length).toBe(FILES.length);
+    // A1 الرئيسي بالبنية الرسمية (G4): ملف واحد لكل جزء من الأجزاء الثلاثة (تكمّلها نماذج A1-2/A1-3 في مجلداتها)
+    const expected = lv === "a1" ? A1_MAIN_FILES : FILES;
+    it(`${lv}: ${expected.length} ملفات للنموذج الأساسي`, () => {
+      for (const f of expected) assertClip(`exam-${lv}/${f}`);
+      if (lv !== "a1") {
+        const dir = path.join(AUDIO_ROOT, `exam-${lv}`);
+        expect(fs.readdirSync(dir).filter((f) => f.endsWith(".mp3")).length).toBe(FILES.length);
+      }
     });
   }
 });
