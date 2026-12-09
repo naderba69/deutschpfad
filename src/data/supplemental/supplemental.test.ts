@@ -17,6 +17,7 @@ import {
   DID_YOU_KNOW,
   EVERYDAY_PHRASES,
   REDEWENDUNGEN,
+  dailyMistakePool,
 } from "@/data/supplemental/content";
 import { DIALOGUES } from "@/data/supplemental/dialogues";
 import { OFFICIAL_FORMS } from "@/data/supplemental/forms";
@@ -149,5 +150,17 @@ describe("دقة ترجمة warm في حوار معاينة السكن", () => {
     expect(rentLine).toContain("600 يورو");
     expect(rentLine).toContain("التكاليف المشمولة عادةً");
     expect(rentLine).not.toContain("شامل.");
+  });
+});
+
+describe("خطأ اليوم حسب مستوى المتعلم (G17)", () => {
+  it("زائر بلا مستوى يرى أخطاء A1 فقط (لا B1 ولا B2)", () => {
+    const pool = dailyMistakePool();
+    expect(pool.length).toBeGreaterThan(0);
+    expect(pool.every((m) => m.level === "A1")).toBe(true);
+  });
+  it("المستوى المحدد يعرض أخطاء ذلك المستوى فقط", () => {
+    expect(dailyMistakePool("B1").every((m) => m.level === "B1")).toBe(true);
+    expect(dailyMistakePool("A2").every((m) => m.level === "A2")).toBe(true);
   });
 });
