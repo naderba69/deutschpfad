@@ -154,13 +154,12 @@ describe("النقاط الرسمية — الربط ببياناتنا الحق
     expect(c?.exact, model.id).toBe(true);
   });
 
-  it("A1-2 وA1-3: قراءة 12 سؤالاً (بنية قديمة لم تُحوَّل) ⇒ تناسبي معلَن", () => {
+  it("A1-2 وA1-3: قراءة 15 عنصراً بالبنية الرسمية ⇒ تحويل دقيق كـ A1-1", () => {
     for (const model of LEVEL_MODELS.A1.slice(1)) {
       const lTotal = totalOf(model.lesen);
-      expect(lTotal, model.id).toBe(12);
+      expect(lTotal, model.id).toBe(15);
       const c = officialModulePoints("A1", "lesen", { correct: lTotal, total: lTotal });
-      expect(c?.exact, model.id).toBe(false);
-      expect(c?.noteAr, model.id).toBeTruthy();
+      expect(c?.exact, model.id).toBe(true);
     }
   });
 

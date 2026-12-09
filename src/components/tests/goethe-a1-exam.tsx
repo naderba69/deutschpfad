@@ -102,7 +102,7 @@ export function GoetheA1Exam({ level = "A1", onFinish }: { level?: ExamLevel; on
               </div>
             </div>
           )}
-          <p>الاستماع: 4 أجزاء. القراءة: 4 أجزاء. الكتابة: مهمتان تقيّمهما بنفسك بالمعايير.</p>
+          <p>الاستماع: {model.hoeren.length} أجزاء. القراءة: {model.lesen.length} أجزاء. الكتابة: مهمتان تقيّمهما بنفسك بالمعايير.</p>
           <p className="text-sm text-muted-foreground" data-testid="exam-audio-note">
             {model.audioNoteAr} لا يمكنك الرجوع بعد إنهاء كل قسم.
           </p>

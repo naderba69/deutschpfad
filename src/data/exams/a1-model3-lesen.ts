@@ -1,93 +1,128 @@
 /**
  * ═══════════════════════════════════════════════════════════
- *  نموذج تدريبي (3) — قراءة A1
- *  ⚠️ نموذج تدريبي من إعداد المنصة، وليس نصاً رسمياً من Goethe-Institut.
- *  Lesen: 4 أجزاء · 12 عنصراً · 100 نقطة (25 لكل جزء) · ~25 دقيقة.
+ *  نموذج تدريبي (3) — قراءة A1 بالبنية الرسمية
+ *  ⚠️ النصوص والأسئلة من إعداد المنصة، وليست نصوصاً رسمية من Goethe-Institut.
+ *  البنية (Durchführungsbestimmungen، الإصدار 1 سبتمبر 2025):
+ *    3 أجزاء · 15 عنصراً · 25 دقيقة · 15 نقطة (نقطة لكل عنصر)
+ *    الجزء 1: نصّان، عبارات صح/خطأ (1–5)
+ *    الجزء 2: خمسة مواقف، لكل موقف إعلانان A وB (6–10)
+ *    الجزء 3: خمس ملاحظات قصيرة، عبارات صح/خطأ (11–15)
  * ═══════════════════════════════════════════════════════════
  */
 import type { ExamLesenTeil } from "@/types/exam";
 
 export const A1_MODEL3_LESEN: ExamLesenTeil[] = [
-  /* ═══════════ Teil 1 — kurze Mitteilungen: Auswahl ═══════════ */
+  /* ═══════════ Teil 1 — zwei kurze Texte: richtig / falsch (Aufgaben 1–5) ═══════════ */
   {
     teil: 1,
-    title: "Teil 1 — Kurze Mitteilungen",
-    titleAr: "الجزء 1 — رسائل قصيرة",
-    minutes: 6,
-    points: 25,
-    kind: "mcq",
-    introAr: "اقرأ الرسائل القصيرة. لكل سؤال اختر الجواب الصحيح من بين 3 خيارات.",
+    title: "Teil 1 — Zwei kurze Texte",
+    titleAr: "الجزء 1 — نصّان قصيران",
+    minutes: 8,
+    points: 5,
+    kind: "rf",
+    introAr: "اقرأ النصّين (أ) و(ب). لكل عبارة حدّد Richtig أو Falsch.",
     text:
-      "(a) Hallo Mina, der Deutschkurs beginnt heute um 18 Uhr, nicht um 17 Uhr. Bis später! Sara\n" +
-      "(b) Achtung: Der Supermarkt ist heute wegen einer Feier erst ab 12 Uhr offen.\n" +
-      "(c) Guten Tag Herr Adam, Ihr Termin beim Zahnarzt ist am Dienstag um 15 Uhr. Bitte kommen Sie zehn Minuten früher.",
-    questions: [
-      { id: "m3l1-q1", q: "Wann beginnt der Deutschkurs?", qAr: "متى يبدأ درس الألمانية؟", options: ["Um 17 Uhr", "Um 18 Uhr", "Um 12 Uhr"], correct: 1, whyAr: "في (a): beginnt heute um 18 Uhr, nicht um 17 Uhr." },
-      { id: "m3l1-q2", q: "Wann öffnet der Supermarkt heute?", qAr: "متى يفتح السوق اليوم؟", options: ["Um 12 Uhr", "Um 10 Uhr", "Den ganzen Tag zu"], correct: 0, whyAr: "في (b): erst ab 12 Uhr offen." },
-      { id: "m3l1-q3", q: "Wann ist der Termin beim Zahnarzt?", qAr: "متى موعد طبيب الأسنان؟", options: ["Am Montag um 15 Uhr", "Am Dienstag um 15 Uhr", "Am Dienstag um 10 Uhr"], correct: 1, whyAr: "في (c): am Dienstag um 15 Uhr." },
+      "(a) Hallo Lisa, ich habe am Dienstag frei. Hast du Zeit für einen Kaffee? Ich komme um drei zu dir. Gruß, Ali\n" +
+      "(b) Information: Das Museum ist am Wochenende bis 18 Uhr geöffnet. Am Montag bleibt es geschlossen. Der Eintritt kostet fünf Euro.",
+    statements: [
+      { id: "m3-l1-s1", de: "Ali hat am Dienstag frei.", ar: "علي عنده يوم الثلاثاء إجازة.", isTrue: true, whyAr: "في (أ): ich habe am Dienstag frei." },
+      { id: "m3-l1-s2", de: "Ali kommt um drei zu Lisa.", ar: "علي يأتي إلى ليزا في الثالثة.", isTrue: true, whyAr: "في (أ): Ich komme um drei zu dir." },
+      { id: "m3-l1-s3", de: "Lisa muss in die Stadt gehen.", ar: "على ليزا أن تذهب إلى المدينة.", isTrue: false, whyAr: "في (أ): Ich komme um drei zu dir، أي علي هو من يأتي." },
+      { id: "m3-l1-s4", de: "Das Museum ist am Montag geöffnet.", ar: "المتحف مفتوح يوم الاثنين.", isTrue: false, whyAr: "في (ب): Am Montag bleibt es geschlossen." },
+      { id: "m3-l1-s5", de: "Der Eintritt kostet fünf Euro.", ar: "الدخول يكلّف خمسة يورو.", isTrue: true, whyAr: "في (ب): Der Eintritt kostet fünf Euro." },
     ],
   },
 
-  /* ═══════════ Teil 2 — Anzeige: richtig / falsch ═══════════ */
+  /* ═══════════ Teil 2 — fünf Situationen, Anzeige A oder B (Aufgaben 6–10) ═══════════ */
   {
     teil: 2,
-    title: "Teil 2 — Anzeige",
-    titleAr: "الجزء 2 — إعلان",
-    minutes: 6,
-    points: 25,
-    kind: "rf",
-    introAr: "اقرأ الإعلان. لكل عبارة حدّد Richtig أو Falsch.",
+    title: "Teil 2 — Situationen und Anzeigen",
+    titleAr: "الجزء 2 — مواقف وإعلانات",
+    minutes: 9,
+    points: 5,
+    kind: "mcq",
+    introAr: "لكل موقف إعلانان (A وB). اختر الإعلان المناسب للموقف.",
     text:
-      "Fahrradwerkstatt Rad & Co — Wir reparieren Fahrräder.\n" +
-      "Öffnungszeiten: Montag bis Freitag von 9 bis 18 Uhr, Samstag von 9 bis 13 Uhr.\n" +
-      "Am Sonntag geschlossen.\n" +
-      "Wir verkaufen auch Helme.\n" +
-      "Reparatur ab 15 Euro.",
-    statements: [
-      { id: "m3l2-s1", de: "Am Samstagnachmittag ist die Werkstatt offen.", ar: "بعد ظهر السبت تكون الورشة مفتوحة.", isTrue: false, whyAr: "قيل: Samstag von 9 bis 13 Uhr — أي تُغلق قبل بعد الظهر." },
-      { id: "m3l2-s2", de: "Am Sonntag kann man kein Fahrrad reparieren lassen.", ar: "يوم الأحد لا يمكن إصلاح دراجة.", isTrue: true, whyAr: "قيل: Am Sonntag geschlossen." },
-      { id: "m3l2-s3", de: "Man kann dort Helme kaufen.", ar: "يمكن شراء خوذات هناك.", isTrue: true, whyAr: "قيل: Wir verkaufen auch Helme." },
-      { id: "m3l2-s4", de: "Jede Reparatur kostet genau 15 Euro.", ar: "كل إصلاح يكلف 15 يورو بالضبط.", isTrue: false, whyAr: "قيل: ab 15 Euro، أي «بدءاً من» لا سعراً ثابتاً." },
+      "Situation 6: Sie möchten ein Buch für Ihre Tochter kaufen.\n" +
+      "Anzeige A: Buchladen Seiten, Kinderbücher im Angebot.\n" +
+      "Anzeige B: Schuhgeschäft Step, Sommerschuhe.\n\n" +
+      "Situation 7: Sie brauchen neue Sandalen für den Sommer.\n" +
+      "Anzeige A: Apotheke Sonne, geöffnet bis 20 Uhr.\n" +
+      "Anzeige B: Schuhgeschäft Step, Sandalen 20 Euro.\n\n" +
+      "Situation 8: Sie möchten Deutsch lernen und suchen eine Gruppe.\n" +
+      "Anzeige A: Sprachschule Zentrum, Anfängergruppe am Abend.\n" +
+      "Anzeige B: Tanzschule Rhythmus, Kurse am Morgen.\n\n" +
+      "Situation 9: Sie möchten schwimmen gehen.\n" +
+      "Anzeige A: Fitnessstudio Power, nur am Montag.\n" +
+      "Anzeige B: Schwimmbad Welle, täglich 8 bis 20 Uhr.\n\n" +
+      "Situation 10: Sie suchen einen Kinderarzt.\n" +
+      "Anzeige A: Kinderarztpraxis Dr. Berg, Termine nach Vereinbarung.\n" +
+      "Anzeige B: Tierarzt Dr. Kraus, Hunde und Katzen.",
+    questions: [
+      {
+        id: "m3-l2-q6",
+        q: "Situation 6: Welche Anzeige passt? (A oder B)",
+        qAr: "الموقف 6: أيّ إعلان يناسب؟ (A أو B)",
+        options: ["Anzeige A", "Anzeige B"],
+        correct: 0,
+        whyAr: "الموقف يطلب كتاباً لابنة: الإعلان A، „Buchladen Seiten, Kinderbücher im Angebot“.",
+      },
+      {
+        id: "m3-l2-q7",
+        q: "Situation 7: Welche Anzeige passt? (A oder B)",
+        qAr: "الموقف 7: أيّ إعلان يناسب؟ (A أو B)",
+        options: ["Anzeige A", "Anzeige B"],
+        correct: 1,
+        whyAr: "الموقف يطلب صنداله: الإعلان B، „Schuhgeschäft Step, Sandalen 20 Euro“.",
+      },
+      {
+        id: "m3-l2-q8",
+        q: "Situation 8: Welche Anzeige passt? (A oder B)",
+        qAr: "الموقف 8: أيّ إعلان يناسب؟ (A أو B)",
+        options: ["Anzeige A", "Anzeige B"],
+        correct: 0,
+        whyAr: "الموقف يطلب مجموعة لتعلّم الألمانية: الإعلان A، „Sprachschule Zentrum, Anfängergruppe“.",
+      },
+      {
+        id: "m3-l2-q9",
+        q: "Situation 9: Welche Anzeige passt? (A oder B)",
+        qAr: "الموقف 9: أيّ إعلان يناسب؟ (A أو B)",
+        options: ["Anzeige A", "Anzeige B"],
+        correct: 1,
+        whyAr: "الموقف يطلب السباحة: الإعلان B، „Schwimmbad Welle, täglich 8 bis 20 Uhr“.",
+      },
+      {
+        id: "m3-l2-q10",
+        q: "Situation 10: Welche Anzeige passt? (A oder B)",
+        qAr: "الموقف 10: أيّ إعلان يناسب؟ (A أو B)",
+        options: ["Anzeige A", "Anzeige B"],
+        correct: 0,
+        whyAr: "الموقف يطلب طبيب أطفال: الإعلان A، „Kinderarztpraxis Dr. Berg“.",
+      },
     ],
   },
 
-  /* ═══════════ Teil 3 — kurzer Text über eine Person: Auswahl ═══════════ */
+  /* ═══════════ Teil 3 — fünf kurze Notizen: richtig / falsch (Aufgaben 11–15) ═══════════ */
   {
     teil: 3,
-    title: "Teil 3 — Kurzer Text",
-    titleAr: "الجزء 3 — نص قصير",
-    minutes: 7,
-    points: 25,
-    kind: "mcq",
-    introAr: "اقرأ النص وأجب عن الأسئلة باختيار الخيار الصحيح من بين 3.",
+    title: "Teil 3 — Kurze Notizen",
+    titleAr: "الجزء 3 — ملاحظات قصيرة",
+    minutes: 8,
+    points: 5,
+    kind: "rf",
+    introAr: "اقرأ الملاحظات الخمس. لكل عبارة حدّد Richtig أو Falsch.",
     text:
-      "Ich heiße Bilal und wohne in Leipzig. Ich bin Busfahrer. " +
-      "Ich beginne um fünf Uhr morgens und arbeite bis dreizehn Uhr. " +
-      "Am Nachmittag schlafe ich zwei Stunden. Am Freitag habe ich frei; " +
-      "dann spiele ich Fußball mit meinen Freunden.",
-    questions: [
-      { id: "m3l3-q1", q: "Was ist Bilal von Beruf?", qAr: "ما مهنة بلال؟", options: ["Busfahrer", "Lehrer", "Fußballspieler"], correct: 0, whyAr: "قال: Ich bin Busfahrer." },
-      { id: "m3l3-q2", q: "Wann beginnt Bilal?", qAr: "متى يبدأ بلال عمله؟", options: ["Um fünf Uhr morgens", "Um dreizehn Uhr", "Am Nachmittag"], correct: 0, whyAr: "قال: Ich beginne um fünf Uhr morgens." },
-      { id: "m3l3-q3", q: "Was macht Bilal am Freitag?", qAr: "ماذا يفعل بلال يوم الجمعة؟", options: ["Er arbeitet im Bus", "Er spielt Fußball", "Er schläft zwei Stunden"], correct: 1, whyAr: "قال: Am Freitag habe ich frei; dann spiele ich Fußball." },
-    ],
-  },
-
-  /* ═══════════ Teil 4 — Nachricht im Alltag: Auswahl ═══════════ */
-  {
-    teil: 4,
-    title: "Teil 4 — Alltagsnachricht",
-    titleAr: "الجزء 4 — رسالة من الحياة اليومية",
-    minutes: 6,
-    points: 25,
-    kind: "mcq",
-    introAr: "اقرأ الرسالة وأجب عن السؤالين. اختر الجواب الصحيح من بين 3 خيارات.",
-    text:
-      "Hallo Leila, ich bin krank und kann heute nicht zum Kurs kommen. " +
-      "Kannst du mir bitte die Hausaufgaben schicken? " +
-      "Meine E-Mail-Adresse ist nora@post.de. Danke und bis morgen, Nora",
-    questions: [
-      { id: "m3l4-q1", q: "Warum schreibt Nora?", qAr: "لماذا تكتب نورا؟", options: ["Sie kommt nicht zum Kurs", "Sie sucht ihre E-Mail-Adresse", "Sie hat keine Hausaufgaben"], correct: 0, whyAr: "قالت: ich bin krank und kann heute nicht zum Kurs kommen." },
-      { id: "m3l4-q2", q: "Was braucht Nora?", qAr: "ماذا تحتاج نورا؟", options: ["Die Hausaufgaben", "Ein neues Buch", "Eine E-Mail-Adresse"], correct: 0, whyAr: "قالت: Kannst du mir bitte die Hausaufgaben schicken?" },
+      "(1) Liebe Frau Schmidt, Ihr Paket ist angekommen. Sie können es bis Freitag im Büro abholen. Herr Otto\n" +
+      "(2) Achtung! Die Straße ist wegen Bauarbeiten bis Mittwoch gesperrt. Bitte fahren Sie über die Brücke.\n" +
+      "(3) Kurs Deutsch A1: Der Kurs beginnt am Montag um 18 Uhr. Bitte bringen Sie Ihr Buch mit.\n" +
+      "(4) Mama, ich schlafe heute bei Tom. Morgen komme ich nach dem Frühstück nach Hause. Max\n" +
+      "(5) Wichtig: Die Bäckerei ist am Sonntag nur bis 11 Uhr geöffnet.",
+    statements: [
+      { id: "m3-l3-s11", de: "Das Paket kann man im Büro abholen.", ar: "يمكن استلام الطرد من المكتب.", isTrue: true, whyAr: "في (1): Sie können es bis Freitag im Büro abholen." },
+      { id: "m3-l3-s12", de: "Die Straße ist bis Freitag gesperrt.", ar: "الشارع مغلق حتى يوم الجمعة.", isTrue: false, whyAr: "في (2): bis Mittwoch gesperrt." },
+      { id: "m3-l3-s13", de: "Der Kurs beginnt am Montag um 18 Uhr.", ar: "الدورة تبدأ يوم الاثنين في السادسة مساءً.", isTrue: true, whyAr: "في (3): Der Kurs beginnt am Montag um 18 Uhr." },
+      { id: "m3-l3-s14", de: "Max kommt heute nach Hause.", ar: "ماكس يعود إلى البيت اليوم.", isTrue: false, whyAr: "في (4): ich schlafe heute bei Tom، والعودة غداً." },
+      { id: "m3-l3-s15", de: "Die Bäckerei schließt am Sonntag um 11 Uhr.", ar: "المخبز يغلق يوم الأحد في الحادية عشرة.", isTrue: true, whyAr: "في (5): am Sonntag nur bis 11 Uhr geöffnet." },
     ],
   },
 ];

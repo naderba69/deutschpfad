@@ -36,18 +36,11 @@ describe("نماذج A1 التدريبية — الاستماع", () => {
 });
 
 describe("نماذج A1 التدريبية — القراءة", () => {
-  // النموذج الأول بالبنية الرسمية (3 أجزاء، 15 نقطة)؛ النموذجان الثاني والثالث ما زالا بالبنية القديمة (4 أجزاء، 100 نقطة)
-  it("النموذج A1-1 بالبنية الرسمية: 3 أجزاء مرقّمة، 15 نقطة", () => {
-    const model = MODELS[0];
-    expect(model.id).toBe("A1-1");
-    expect(model.lesen.map((t) => t.teil), model.id).toEqual([1, 2, 3]);
-    expect(model.lesen.reduce((s, t) => s + t.points, 0), model.id).toBe(15);
-  });
-
-  it("النموذجان A1-2 وA1-3 (بنية قديمة لم تُحوَّل بعد): 4 أجزاء و100 نقطة", () => {
-    for (const model of MODELS.slice(1)) {
-      expect(model.lesen.map((t) => t.teil), model.id).toEqual([1, 2, 3, 4]);
-      expect(model.lesen.reduce((s, t) => s + t.points, 0), model.id).toBe(100);
+  // النماذج الثلاثة كلها بالبنية الرسمية (3 أجزاء، 15 نقطة)
+  it("كل نماذج A1 بالبنية الرسمية: 3 أجزاء مرقّمة، 15 نقطة", () => {
+    for (const model of MODELS) {
+      expect(model.lesen.map((t) => t.teil), model.id).toEqual([1, 2, 3]);
+      expect(model.lesen.reduce((s, t) => s + t.points, 0), model.id).toBe(15);
     }
   });
 
