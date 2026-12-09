@@ -116,7 +116,7 @@ export const A2_VOCAB: Record<string, VocabEntry[]> = {
     { de: "das Präteritum", ar: "الماضي البسيط", g: "das", ex: "Das Präteritum von sein ist war.", exAr: "الماضي البسيط للفعل sein هو war." },
     { de: "war / hatte", ar: "كان / كان عنده (ماضٍ)", g: "v", ex: "Gestern war ich im Büro, aber ich hatte keine Zeit.", exAr: "أمس كنت في المكتب، لكن لم يكن عندي وقت." },
     { de: "Sehr geehrte/r …", ar: "السيد/السيدة المحترم/ة… (افتتاح رسالة رسمية)", g: "other", ex: "Sehr geehrte Frau Müller, … / Sehr geehrter Herr Müller, …", exAr: "سيدتي العزيزة السيدة موللر، … / سيدي العزيز السيد موللر، …" },
-    { de: "Mit freundlichen Grüßen", ar: "مع خالص التحيات", g: "other", ex: "Mit freundlichen Grüßen, Anna Berger.", exAr: "مع خالص التحيات، آنا برغر." },
+    { de: "Mit freundlichen Grüßen", ar: "مع خالص التحيات", g: "other", ex: "Mit freundlichen Grüßen\nAnna Berger.", exAr: "مع خالص التحيات، آنا برغر." },
     { de: "die Firma", ar: "الشركة", g: "die", ex: "Die Firma sucht neue Mitarbeiter.", exAr: "الشركة تبحث عن موظفين جدد." },
     { de: "der Termin", ar: "الموعد", g: "der", ex: "Ich habe um drei einen Termin.", exAr: "عندي موعد الساعة الثالثة." },
     { de: "verschieben", ar: "يؤجل", g: "v", ex: "Wir verschieben die Besprechung auf Freitag.", exAr: "نؤجل الاجتماع إلى يوم الجمعة." },

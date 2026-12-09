@@ -1,4 +1,5 @@
 import type { TestQuestion } from "@/types/test";
+import { balanceQuestions } from "@/lib/tests/balance-options";
 
 /**
  * مكتبة نصوص القراءة المتدرجة (Graded Readers) — A1 → B2
@@ -19,7 +20,8 @@ export interface ReadingText {
   questions: TestQuestion["questions"];
 }
 
-export const READING_LIBRARY: ReadingText[] = [
+/** المصدر قبل الموازنة. لا تستهلكه الواجهة مباشرة؛ استهلك READING_LIBRARY. */
+const RAW_READING_LIBRARY: ReadingText[] = [
   /* ── A1 ── */
   {
     id: "rd-a1-1",
@@ -251,3 +253,13 @@ export const READING_LIBRARY: ReadingText[] = [
     ],
   },
 ];
+
+/**
+ * موازنة موضع الإجابة الصحيحة (G-bundle #61): 45 من 51 سؤالاً كانت إجابتها في الموضع 0 (88%)،
+ * فيمكن اجتياز المكتبة باختيار الخيار الأول. نفس الدوران المعلن المستخدم في الامتحانات
+ * (`balanceQuestions` في `src/lib/tests/balance-options.ts`)، والنص الصحيح والبدائل لا تتغير.
+ */
+export const READING_LIBRARY: ReadingText[] = RAW_READING_LIBRARY.map((text) => ({
+  ...text,
+  questions: text.questions ? balanceQuestions(text.questions, 1) : text.questions,
+}));
