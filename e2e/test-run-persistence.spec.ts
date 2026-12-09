@@ -17,6 +17,10 @@ test("الاختبار الأسبوعي: الإجابة تبقى بعد إعاد
   await page.waitForTimeout(300); // الحفظ يتم بعد التصيير مباشرة
 
   await page.reload({ waitUntil: "networkidle" });
+  // W1-4: قبل الاستعادة يُسأل المتعلم «متابعة الاختبار؟» — نختار المتابعة
+  const resume = page.getByRole("button", { name: "متابعة الاختبار" });
+  await expect(resume).toBeVisible({ timeout: 15000 });
+  await resume.click();
   const restoredGroup = page.getByRole("radiogroup").first();
   await expect(restoredGroup).toBeVisible({ timeout: 15000 });
   await expect(restoredGroup.getByRole("radio").nth(1)).toBeChecked();

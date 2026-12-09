@@ -166,13 +166,14 @@ test("A1: المسار الكامل حتى شاشة النتيجة ثم إعاد
   await expect(page.getByText(/القراءة \(Lesen\): \d+ من \d+/)).toBeVisible();
 
   // صدق الشاشة: النقاط الرسمية · قيمة السؤال الدقيقة · حدّ النجاح صريحاً ·
-  // وتحويل تناسبي معلَن لقراءتنا (12 سؤالاً مقابل 15 رسمياً)
+  // (صدق الشاشة) سقف النقاط وحدّ النجاح معلنان؛ عدد الأسئلة مطابق للرسمي فلا تحويل
   const official = page.getByTestId("official-summary");
   await expect(official).toBeVisible();
   await expect(official).toContainText(/النقاط الرسمية: \d+ من 25/);
   await expect(official).toContainText("≈ 1.67");
   await expect(official).toContainText("النجاح الرسمي: 60 من 100");
-  await expect(official).toContainText("مقابل 15 في النموذج الرسمي");
+  // A1 بالبنية الرسمية (15 سؤالاً لكل جزء): لا تحويل تناسبي، فلا تظهر ملاحظة «عدد أسئلتنا … مقابل»
+  await expect(official).not.toContainText(/عدد أسئلتنا \d+ مقابل/);
   await expect(official).toContainText("محاكاة تدريبية لا امتحان رسمي");
 
   // مراجعة الأدلة (الدفعة 117): كل سؤالٍ يعرض جوابَه والصحيح وشاهدَه الألماني —
