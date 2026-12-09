@@ -259,7 +259,8 @@ const RAW_READING_LIBRARY: ReadingText[] = [
  * فيمكن اجتياز المكتبة باختيار الخيار الأول. نفس الدوران المعلن المستخدم في الامتحانات
  * (`balanceQuestions` في `src/lib/tests/balance-options.ts`)، والنص الصحيح والبدائل لا تتغير.
  */
-export const READING_LIBRARY: ReadingText[] = RAW_READING_LIBRARY.map((text) => ({
+export const READING_LIBRARY: ReadingText[] = RAW_READING_LIBRARY.map((text, textIndex) => ({
   ...text,
-  questions: text.questions ? balanceQuestions(text.questions, 1) : text.questions,
+  // إزاحة مختلفة لكل نص (textIndex + 1)، حتى يصل الموضع 3 إلى الأسئلة ذات الأربعة خيارات
+  questions: text.questions ? balanceQuestions(text.questions, textIndex + 1) : text.questions,
 }));

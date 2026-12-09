@@ -16,6 +16,11 @@ describe("مكتبة القراءة: موضع الإجابة الصحيحة مو
     expect(max / questions.length).toBeLessThanOrEqual(0.4);
   });
 
+  it("الموضع 3 يُستعمل بنسبة لا تقل عن 15% (قبل الإزاحة لكل نص: 4 من 51 = 8%)", () => {
+    const pos3 = questions.filter((q) => q.correct === 3).length;
+    expect(pos3 / questions.length).toBeGreaterThanOrEqual(0.15);
+  });
+
   it("كل إجابة صحيحة تُشير إلى خيار موجود", () => {
     for (const q of questions) {
       expect(q.correct).toBeGreaterThanOrEqual(0);
