@@ -46,6 +46,9 @@ test("البوابة: تمنع دخول المرحلة التالية قبل إ�
   await expect(page.getByText("أكمل أقسام «التمهيد والاسترجاع» أولاً", { exact: false }).first()).toBeVisible({
     timeout: 4000,
   });
+
+  // النقر المرفوض يُعلن سببه فوراً (role=alert)، لا صمتاً
+  await expect(page.getByRole("alert").filter({ hasText: "أكمل أقسام" }).first()).toBeVisible({ timeout: 4000 });
 });
 
 test("عرض الكل: لا يكشف أقسام المرحلة المقفلة", async ({ page }) => {

@@ -1,7 +1,7 @@
 "use client";
 
 import {LessonSectionBody} from "@/components/lesson/lesson-section-body";
-import {lastOpenIndex} from "@/lib/session/gate-nav";
+import {advanceBlockedMessage, lastOpenIndex} from "@/lib/session/gate-nav";
 import * as React from "react";
 import Link from "next/link";
 import {ArrowLeft, ArrowRight, CheckCircle2, Clock, ListChecks, Printer, Sparkles, Trophy} from "lucide-react";
@@ -119,6 +119,14 @@ export function LessonClient({ lesson }: { lesson: Lesson }) {
   const progressPct = Math.round((visited.size / total) * 100);
   // سبب قفل القسم التالي في وضع الخطوات (null إن لم يكن مقفلاً)
   const lockMessageNext = gate.lockMessage(currentSection + 1);
+  /** سبب رفض «التالي» بعد نقرة (يظهر فوراً؛ رسالة القفل الثابتة قد تكون مخفية على الجوال) */
+  const [gateNotice, setGateNotice] = React.useState<string | null>(null);
+  React.useEffect(() => { setGateNotice(null); }, [currentSection]);
+  const gateNoticeEl = gateNotice ? (
+    <p role="alert" className="mb-2 rounded-lg border border-warning/40 bg-warning/10 p-2 text-xs font-bold text-warning">
+      {gateNotice}
+    </p>
+  ) : null;
 
   const markVisited = (id: string) => {
     setVisited((prev) => {
@@ -142,7 +150,21 @@ export function LessonClient({ lesson }: { lesson: Lesson }) {
   /** «التالي» من قسم شرح/قراءة يُسجَّل إنجازه بالتأكيد؛ أقسام التمارين تسجّل نفسها */
   // إنهاء الدرس من آخر قسم: قسم الإقرار الأخير يُثبت إنجازه قبل الانتقال (وإلا بقي معلّقاً في تقدّم المراحل)
   const finishLesson = () => { const id = sectionDefs[currentSection]?.id; if (id) acknowledgeOnAdvance(lesson.id, id); handleCompleteLesson(); };
-  const advanceFrom = (index: number) => { const id = sectionDefs[index]?.id; if (!id) return; const acked = acknowledgeOnAdvance(lesson.id, id); if (acked) gate.markLocal(id); goTo(index + 1, acked ? new Set([...gate.completed, id]) : gate.completed); };
+  const advanceFrom = (index: number) => {
+    const id = sectionDefs[index]?.id;
+    if (!id) return;
+    const acked = acknowledgeOnAdvance(lesson.id, id);
+    if (acked) gate.markLocal(id);
+    const done = acked ? new Set([...gate.completed, id]) : gate.completed;
+    const nextId = sectionDefs[index + 1]?.id;
+    // الرفض يُعلَن بالنص لا بالصمت: كان النقر يفشل دون أي أثر مرئي
+    if (nextId && !gate.canOpen(index + 1, done)) {
+      setGateNotice(advanceBlockedMessage(sectionDefs.map((d) => d.id), done, nextId));
+      return;
+    }
+    setGateNotice(null);
+    goTo(index + 1, done);
+  };
 
   // ═══ إصلاح السكرول: عند تغيير القسم ننتقل تلقائياً «لأول المحتوى» ═══
   // يُنفَّذ بعد اكتمال الرندر (useEffect) لا قبله (requestAnimationFrame)
@@ -398,6 +420,7 @@ export function LessonClient({ lesson }: { lesson: Lesson }) {
                 <p className="hidden text-xs font-bold text-warning md:block">{lockMessageNext}</p>
               </div>
             ) : null}
+            {gateNoticeEl}
             <div className="flex flex-wrap items-center justify-between gap-3">
               {/* على الجوال يبقى زر واحد ظاهر (التالي)؛ الرجوع متاح من شريط الأقسام */}
               <Button variant="outline" onClick={() => goTo(currentSection - 1)} disabled={currentSection === 0} className="hidden gap-1.5 md:inline-flex">
@@ -465,6 +488,7 @@ export function LessonClient({ lesson }: { lesson: Lesson }) {
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
               السابق
             </Button>
+            {gateNoticeEl}
             {currentSection < total - 1 ? (
               <Button onClick={() => advanceFrom(currentSection)} className="gap-1.5">
                 {sectionDefs[currentSection + 1].short}
