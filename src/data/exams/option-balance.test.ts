@@ -169,11 +169,13 @@ describe("موازنة موضع الإجابة — منع الغش بالحرف"
 });
 
 describe("موازنة موضع الإجابة — توازن التوزيع", () => {
-  it("حجم العيّنة المفحوصة كامل (228 سؤال اختيار مع النماذج 3)", () => {
-    expect(balancedRows.length).toBe(228);
+  // 225 = 228 − 8 (أسئلة A1-1 القديمة ثلاثية الخيارات) + 5 (جزء A/B الرسمي ثنائي الخيارات)
+  it("حجم العيّنة المفحوصة كامل (225 سؤال اختيار مع النماذج 3)", () => {
+    expect(balancedRows.length).toBe(225);
   });
 
-  it("كل جزء استماع/قراءة يوازن مواضع الخيارات في كل مجموعة مؤهلة (57 مجموعة)", () => {
+  // 56 = 57 − 2 (أجزاء A1-1 الثلاثية القديمة) + 1 (جزء A/B الرسمي)
+  it("كل جزء استماع/قراءة يوازن مواضع الخيارات في كل مجموعة مؤهلة (56 مجموعة)", () => {
     const byPart = new Map<string, Map<number, number[]>>();
     for (const row of balancedRows) {
       const byArity = byPart.get(row.scope) ?? new Map<number, number[]>();
@@ -190,7 +192,7 @@ describe("موازنة موضع الإجابة — توازن التوزيع", (
         if (total >= Math.max(3, arity)) groups.push({ scope, arity, counts, total });
       }
     }
-    expect(groups).toHaveLength(57);
+    expect(groups).toHaveLength(56);
     for (const { scope, arity, counts } of groups) {
       expect(counts.every((count) => count > 0), `${scope}: ${counts.join("/")}`).toBe(true);
       // عندما لا يقبل العدد القسمة بالتساوي (مثلاً 6 أسئلة/4 خيارات)، فإن
@@ -199,16 +201,17 @@ describe("موازنة موضع الإجابة — توازن التوزيع", (
     }
   });
 
-  it("يوزّع الإجابات داخل كل مجموعة بحسب عدد الخيارات (قياس 228 سؤالاً)", () => {
+  it("يوزّع الإجابات داخل كل مجموعة بحسب عدد الخيارات (قياس 225 سؤالاً)", () => {
     const byArity = new Map<number, number[]>();
     for (const row of balancedRows) {
       const counts = byArity.get(row.options.length) ?? Array(row.options.length).fill(0);
       counts[row.correct] += 1;
       byArity.set(row.options.length, counts);
     }
-    // جميع نماذج A1–B1 خياراتها ثلاثية، ونماذج B2 رباعية.
+    // نماذج A1–B1 ثلاثية الخيارات، إلا جزء A/B في A1-1 (ثنائي بحكم البنية الرسمية)، ونماذج B2 رباعية.
     expect(Object.fromEntries(byArity)).toEqual({
-      3: [48, 57, 54],
+      2: [2, 3],
+      3: [45, 54, 52],
       4: [15, 21, 18, 15],
     });
     for (const [arity, counts] of byArity) {

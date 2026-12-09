@@ -37,8 +37,10 @@ describe("النماذج التدريبية — البنية", () => {
         const tag = `${model.id}`;
         expect(model.hoeren.map((t) => t.teil), `${tag} استماع`).toEqual([1, 2, 3, 4]);
         expect(model.hoeren.reduce((s, t) => s + t.points, 0), `${tag} نقاط الاستماع`).toBe(100);
-        expect(model.lesen.map((t) => t.teil), `${tag} قراءة`).toEqual([1, 2, 3, 4]);
-        expect(model.lesen.reduce((s, t) => s + t.points, 0), `${tag} نقاط القراءة`).toBe(100);
+        // A1-1 بالبنية الرسمية (3 أجزاء، 15 نقطة)؛ غيره ما زال بالبنية القديمة (4 أجزاء، 100 نقطة)
+        const official = model.id === "A1-1";
+        expect(model.lesen.map((t) => t.teil), `${tag} قراءة`).toEqual(official ? [1, 2, 3] : [1, 2, 3, 4]);
+        expect(model.lesen.reduce((s, t) => s + t.points, 0), `${tag} نقاط القراءة`).toBe(official ? 15 : 100);
         expect(model.schreiben.map((t) => t.teil), `${tag} كتابة`).toEqual([1, 2]);
         expect(model.sprechen.map((t) => t.teil), `${tag} تحدث`).toEqual([1, 2, 3]);
       }
@@ -52,6 +54,8 @@ describe("النماذج التدريبية — البنية", () => {
    * في رأس كل ملف بيانات. أي نموذج جديد يخالف مستوىً يوقفه هذا الحارس.
    */
   const LESEN_ITEMS: Record<ExamLevel, number> = { A1: 12, A2: 14, B1: 14 };
+  /** A1-1 بالبنية الرسمية: 15 عنصراً (5 + 5 + 5) */
+  const LESEN_ITEMS_OFFICIAL_A1_1 = 15;
 
   it("عدد العناصر القابلة للتصحيح مطابق للمعلن لكل مستوى", () => {
     for (const level of LEVELS) {
@@ -65,7 +69,7 @@ describe("النماذج التدريبية — البنية", () => {
           0,
         );
         expect(hItems, `${model.id} استماع`).toBe(15);
-        expect(lItems, `${model.id} قراءة`).toBe(LESEN_ITEMS[level]);
+        expect(lItems, `${model.id} قراءة`).toBe(model.id === "A1-1" ? LESEN_ITEMS_OFFICIAL_A1_1 : LESEN_ITEMS[level]);
       }
     }
   });
