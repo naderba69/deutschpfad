@@ -73,7 +73,7 @@ export function HomeContent() {
     <>
       <Hero />
       <StatsBar />
-      <LearnerJourney />
+      <LearnerJourney compact />
       <Features />
       <LevelsPreview />
       <HowItWorks />

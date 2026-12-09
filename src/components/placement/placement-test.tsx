@@ -53,7 +53,10 @@ export function PlacementTest() {
     if (finished && totalAnswered > 0) {
       const result = getQuickPlacementSuggestion(score, totalAnswered);
       void import("@/lib/storage/learner").then(({saveLearnerProfile}) =>
-        saveLearnerProfile({ placementLevel: result.level as "A1" | "A2" | "B1" | "B2" }),
+        saveLearnerProfile({
+          placementLevel: result.level as "A1" | "A2" | "B1" | "B2",
+          placementScore: { correct: score, total: totalAnswered, at: new Date().toISOString() },
+        }),
       );
     }
     // استثناء مقصود: الحفظ مرة واحدة عند انتهاء التقييم. score وtotalAnswered صحيحان في الرندر الذي يصبح فيه finished = true.

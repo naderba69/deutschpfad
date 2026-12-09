@@ -2,6 +2,15 @@
 
 import * as React from "react";
 import type { Exercise, FeedbackResult } from "@/types/lesson";
+import { readRevealed, revealedStorageKey, writeRevealed } from "@/components/lesson/exercises/revealed-store";
+
+function localStore(): Storage | null {
+  try {
+    return typeof window === "undefined" ? null : window.localStorage;
+  } catch {
+    return null;
+  }
+}
 
 /** عدد الأخطاء المتتالية قبل تفعيل «وضع عدم الإحباط» */
 export const FRUSTRATION_THRESHOLD = 3;
@@ -17,6 +26,16 @@ export function useExerciseState(exercise: Exercise) {
   const [consecutiveErrors, setConsecutiveErrors] = React.useState(0);
   const [revealedSolution, setRevealedSolution] = React.useState(false);
   const [attempts, setAttempts] = React.useState(0);
+
+  // حالة «الحل مكشوف» تُستعاد بعد مغادرة القسم وعودته (G-owner point 2، الحل المكشوف).
+  // تُقرأ بعد الترطيب لا في الرندر الأول، حتى لا يختلف HTML الخادم عن العميل.
+  const storageKey = React.useMemo(
+    () => (typeof window === "undefined" ? "" : revealedStorageKey(window.location.pathname, exercise.id)),
+    [exercise.id],
+  );
+  React.useEffect(() => {
+    if (storageKey && readRevealed(localStore(), storageKey)) setRevealedSolution(true);
+  }, [storageKey]);
 
   const frustrated = consecutiveErrors >= FRUSTRATION_THRESHOLD;
 
@@ -39,14 +58,16 @@ export function useExerciseState(exercise: Exercise) {
   const revealSolution = React.useCallback(() => {
     setRevealedSolution(true);
     setResult(null);
-  }, []);
+    if (storageKey) writeRevealed(localStore(), storageKey, true);
+  }, [storageKey]);
 
   const reset = React.useCallback(() => {
     setResult(null);
     setConsecutiveErrors(0);
     setRevealedSolution(false);
     setAttempts(0);
-  }, []);
+    if (storageKey) writeRevealed(localStore(), storageKey, false);
+  }, [storageKey]);
 
   return {
     result,

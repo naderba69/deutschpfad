@@ -42,6 +42,7 @@ import {DailyPlanCard} from "@/components/home/daily-plan";
 import {CertificatePath} from "@/components/home/certificate-path";
 import {JourneyPreferences} from "@/components/home/journey-preferences";
 import {BackupCard, JourneySection} from "@/components/home/learner-journey-sections";
+import {AdvancedJourneySections} from "@/components/home/learner-journey-advanced";
 import {LangDe} from "@/components/shared/lang-de";
 import {Button} from "@/components/ui/button";
 import {Card, CardContent} from "@/components/ui/card";
@@ -68,7 +69,21 @@ const LEVEL_AR: Record<string, string> = { A1: "المبتدئ", A2: "ما قب�
  * ═══════════════════════════════════════════════════════════
  */
 
-export function LearnerJourney() {
+/** أقسام «تطورك» و«أدواتك»: مطوية للزائر الجديد لتقليل الدعوات المتنافسة (G18) */
+function CollapsibleAdvanced({children}: {children: React.ReactNode}) {
+  return (
+    <details className="group rounded-2xl border bg-card/60 p-4">
+      <summary className="cursor-pointer list-none text-sm font-extrabold text-primary">
+        أدوات متقدمة: تطورك، وأدواتك وتخصيصك ▾
+      </summary>
+      <div className="mt-6 space-y-10">{children}</div>
+    </details>
+  );
+}
+
+export function LearnerJourney({compact = false}: {compact?: boolean} = {}) {
+  // compact: الزائر الجديد على الصفحة الرئيسية؛ الأقسام المتقدمة تُطوى تحت <details>
+  const Advanced = compact ? CollapsibleAdvanced : React.Fragment;
   const { completedUnits, completedLessonsSet, sealedLevels, isHydrated } = useProgress();
   // قراءة المرآة فوراً — لا يظهر نموذج الاسم بعد الريفريش أبداً
   const [profile, setProfile] = React.useState<LearnerProfile | null>(() => getLearnerProfileSync());
@@ -516,73 +531,8 @@ export function LearnerJourney() {
         </div>
       </JourneySection>
 
-      {/* ⑤ تطورك — نمو مرئي */}
-      <JourneySection step="٥" title="تطورك" subtitle="رتبتك ونموك ومصفوفة إتقانك">
-        <div className="grid grid-cols-1 gap-3 lg:grid-cols-2">
-          <WeeklyLeague />
-          <PredictivePath />
-        </div>
-        <CertificatePath />
-        <GrowthDashboard />
-      </JourneySection>
-
-      {/* ⑥ أدواتك وتخصيصك */}
-      <JourneySection step="٦" title="أدواتك وتخصيصك" subtitle="خطط، خصّص، احفظ، وادعُ">
-        {/* روابط سريعة */}
-        <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
-          <Button asChild variant="outline" size="sm" className="justify-start">
-            <Link href="/learning-path">
-              <BookOpen className="h-4 w-4" aria-hidden="true" /> خارطة المسار
-            </Link>
-          </Button>
-          <Button asChild variant="outline" size="sm" className="justify-start">
-            <Link href="/tests/level/a1">
-              <Award className="h-4 w-4" aria-hidden="true" /> اختبر تقدمك
-            </Link>
-          </Button>
-          <Button asChild variant="outline" size="sm" className="justify-start">
-            <Link href="/sound-check">
-              <Mic className="h-4 w-4" aria-hidden="true" /> فحص الصوت
-            </Link>
-          </Button>
-          <Button asChild variant="outline" size="sm" className="justify-start">
-            <Link href="/dashboard/report">
-              <FileText className="h-4 w-4" aria-hidden="true" /> تقريرك (PDF)
-            </Link>
-          </Button>
-        </div>
-
-        {/* أدوات الإثراء الجديدة (Vercel مجاني 100% — بلا خادم) */}
-        <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
-          <Button asChild variant="outline" size="sm" className="justify-start">
-            <Link href="/picture-dictionary">
-              <Images className="h-4 w-4 text-primary" aria-hidden="true" /> المعجم المصوّر
-            </Link>
-          </Button>
-          <Button asChild variant="outline" size="sm" className="justify-start">
-            <Link href="/conversations">
-              <MessagesSquare className="h-4 w-4 text-primary" aria-hidden="true" /> حوار تفاعلي
-            </Link>
-          </Button>
-          <Button asChild variant="outline" size="sm" className="justify-start">
-            <Link href="/umformung">
-              <Wand2 className="h-4 w-4 text-primary" aria-hidden="true" /> تحويل الأزمنة
-            </Link>
-          </Button>
-          <Button asChild variant="outline" size="sm" className="justify-start">
-            <Link href="/shop">
-              <ShoppingBag className="h-4 w-4 text-gold-strong" aria-hidden="true" /> سوق الجواهر
-            </Link>
-          </Button>
-        </div>
-
-        <div className="grid grid-cols-1 gap-4 lg:grid-cols-2">
-          <StudyPlan profile={profile} onSaved={setProfile} />
-          <JourneyPreferences />
-          <BackupCard />
-          <InviteCard />
-        </div>
-      </JourneySection>
+      {/* ⑤⑥ متقدّم: مطوي للزائر الجديد (compact) ومفتوح للمتعلم العائد */}
+      <AdvancedJourneySections profile={profile} onProfileSaved={setProfile} Advanced={Advanced} />
     </div>
   );
 }

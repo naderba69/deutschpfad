@@ -17,6 +17,8 @@ export interface LearnerProfile {
   lastLessonId?: string;
   /** نتيجة اختبار تحديد المستوى */
   placementLevel?: "A1" | "A2" | "B1" | "B2";
+  /** تفاصيل آخر تحديد للمستوى (G18): الإجابات الصحيحة من المجموع، والتاريخ */
+  placementScore?: {correct: number; total: number; at: string};
   /** هل أُكمل «تأكيد الاسم» من قبل؟ */
   onboarded?: boolean;
   /** الطابع الزمني لآخر دخول */
