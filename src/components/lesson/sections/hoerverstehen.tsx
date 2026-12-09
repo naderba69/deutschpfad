@@ -46,7 +46,7 @@ export function HoerverstehenSection({
   questions: ListeningQuestion[];
   lessonId: string;
 }) {
-  const report = useExerciseSectionCompletion(lessonId, "hoerverstehen", questions.map((q) => q.id));
+  const {report, progress} = useExerciseSectionCompletion(lessonId, "hoerverstehen", questions.map((q) => q.id));
   const [rate, setRate] = React.useState<number>(1);
   const [visibleTranscripts, setVisibleTranscripts] = React.useState<Record<string, boolean>>({});
   const [revealedTranscripts, setRevealedTranscripts] = React.useState<Record<string, boolean>>({});
@@ -242,6 +242,9 @@ export function HoerverstehenSection({
             icon: <Headphones className="h-3.5 w-3.5" aria-hidden="true" />,
             content: (
               <div className="space-y-5">
+                <p role="status" className="text-sm font-bold text-muted-foreground">
+                  أجبت صحيحاً على {progress.solved} من {progress.total}. يكتمل القسم عند الإجابة الصحيحة على كل الأسئلة.
+                </p>
                 {questions.map((q) => (
                   <MultipleChoiceExercise
                     key={q.id}

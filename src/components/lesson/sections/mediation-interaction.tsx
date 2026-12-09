@@ -127,7 +127,7 @@ export function MediationSection({ tasks, lessonId }: { tasks: MediationTask[]; 
 /** ── التفاعل ── */
 export function InteractionSection({ tasks, lessonId }: { tasks: InteractionTask[]; lessonId: string }) {
   // كل جولة حوار = تمرين له إجابة صحيحة واحدة (الخيار الأفضل)
-  const report = useExerciseSectionCompletion(
+  const {report} = useExerciseSectionCompletion(
     lessonId,
     "interaction",
     tasks.flatMap((t) => (t.rounds ?? []).map((_, i) => `${t.id}#${i}`)),

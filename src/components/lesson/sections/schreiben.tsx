@@ -12,7 +12,7 @@ import type { Lesson, WritingExercise } from "@/types/lesson";
  * 6) الكتابة (Schreiben) — إنشاء جمل، إكمال فراغات، إملاء، ومسودة للمراجعة الذاتية
  */
 export function SchreibenSection({ exercises, lesson }: { exercises: WritingExercise[]; lesson: Lesson }) {
-  const report = useExerciseSectionCompletion(lesson.id, "schreiben", exercises.map((e) => e.id));
+  const {report} = useExerciseSectionCompletion(lesson.id, "schreiben", exercises.map((e) => e.id));
   return (
     <div className="space-y-5">
       <div className="flex items-center gap-2 text-muted-foreground">

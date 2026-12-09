@@ -1,5 +1,5 @@
 import {describe, expect, it} from "vitest";
-import {isSectionSolved} from "./solved";
+import {countSolvedRequired, isSectionSolved} from "./solved";
 
 describe("إتمام قسم التمارين", () => {
   it("قسم بلا تمارين لا يكتمل", () => {
@@ -12,5 +12,11 @@ describe("إتمام قسم التمارين", () => {
   });
   it("إجابات زائدة لا تُفسد الاكتمال", () => {
     expect(isSectionSolved(["a"], new Set(["a", "zz"]))).toBe(true);
+  });
+  it("يعدّ المفاتيح المطلوبة فقط ولا يتجاوز مجموعها", () => {
+    expect(countSolvedRequired(["a", "b", "c"], new Set(["a", "zz"]))).toBe(1);
+    expect(countSolvedRequired(["a", "b"], new Set(["a", "b"]))).toBe(2);
+    expect(countSolvedRequired(["a", "a"], new Set(["a"]))).toBe(1);
+    expect(countSolvedRequired([], new Set(["a"]))).toBe(0);
   });
 });
