@@ -66,6 +66,8 @@ export function TestRunner(props: TestRunnerProps) {
     ? testRunStorageKey({ kind, level, title, resetKey: resetKey ?? 0 })
     : null;
   const [loaded, setLoaded] = React.useState<{ key: string; run: SavedTestRun | null } | null>(null);
+  /** قرار المتعلم في تقدّم محفوظ: لا يُستعاد شيء قبل أن يختار «متابعة» (الخطة W1-4) */
+  const [decision, setDecision] = React.useState<"pending" | "resume" | "fresh">("pending");
 
   React.useEffect(() => {
     if (!persistKey) return;
@@ -75,12 +77,37 @@ export function TestRunner(props: TestRunnerProps) {
   // لا نُصيّر حتى نقرأ مفتاح هذا الاختبار بالذات (تجنّب بيانات اختبار سابق)
   if (persistKey && loaded?.key !== persistKey) return null;
 
+  // تقدّم محفوظ ينتظر القرار: «متابعة الاختبار؟» — لا تُعرض الأسئلة قبل الاختيار
+  if (persistKey && loaded?.run && decision === "pending") {
+    return (
+      <section className="rounded-2xl border border-primary/30 bg-primary/5 p-5 text-center" aria-labelledby="resume-title">
+        <h2 id="resume-title" className="text-lg font-extrabold">متابعة الاختبار؟</h2>
+        <p className="mt-2 text-sm text-muted-foreground">
+          وجدنا تقدّماً محفوظاً من محاولتك السابقة لهذا الاختبار (الإجابات والقسم والسؤال). عند المتابعة يعود المؤقت متوقفاً،
+          وتبدأه من زر «ابدأ المؤقت».
+        </p>
+        <div className="mt-4 flex flex-wrap justify-center gap-3">
+          <Button onClick={() => setDecision("resume")}>متابعة الاختبار</Button>
+          <Button
+            variant="outline"
+            onClick={() => {
+              clearTestRun(persistKey);
+              setDecision("fresh");
+            }}
+          >
+            بدء من جديد
+          </Button>
+        </div>
+      </section>
+    );
+  }
+
   return (
     <TestRunnerSession
       key={persistKey ?? "no-persist"}
       {...props}
       persistKey={persistKey}
-      initial={persistKey ? loaded?.run ?? null : null}
+      initial={persistKey && decision === "resume" ? loaded?.run ?? null : null}
     />
   );
 }
