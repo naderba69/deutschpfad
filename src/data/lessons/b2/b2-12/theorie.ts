@@ -72,7 +72,7 @@ export const theory: NonNullable<Lesson["theory"]> = [
       { de: "Er wurde mit allen Aufgaben betraut.", ar: "كُلّف بجميع المهام." },
       { de: "Die Unterlagen müssen sorgfältig geprüft werden.", ar: "يجب فحص الأوراق بعناية." },
       { de: "Das Team ist von mir geleitet worden.", ar: "قدتُ الفريق (الماضي المركّب)." },
-      { de: "Die Leistung wurde von der Geschäftsführung anerkannt.", ar: "اعتُرفت الإدارة بالأداء." },
+      { de: "Die Leistung wurde von der Geschäftsführung anerkannt.", ar: "اعتُرف بالأداء من قِبل الإدارة." },
       { de: "Das Projekt soll bis Juni abgeschlossen werden.", ar: "يُفترض إنجاز المشروع بحلول يونيو." },
       { de: "Das lässt sich leicht erklären.", ar: "يمكن شرح ذلك بسهولة." },
     ],

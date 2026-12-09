@@ -33,7 +33,7 @@ export const listening: Lesson["listening"] = {
         audioNoteAr: "الصوت مولّد آلياً (TTS)، وليس تسجيلاً بشرياً.",
         lines: [
           { speaker: "Mira", de: "Unser Team hat das Projekt fast abgeschlossen, aber im letzten Gespräch gab es ein Missverständnis.", ar: "أوشك فريقنا على إنهاء المشروع، لكن حدث سوء فهم في الاجتماع الأخير.", audioSrc: "/audio/lessons/b2-05/ls-b2-05-3-1.mp3" },
-          { speaker: "Jonas", de: "Was ist passiert? Mira: Ich habe einen Vorschlag gemacht, ohne die Erwartungen der anderen genau zu kennen.", ar: "ماذا حدث؟ ميرا: قدمت اقتراحاً دون أن أعرف توقعات الآخرين بدقة.", audioSrc: "/audio/lessons/b2-05/ls-b2-05-3-2.mp3" },
+          { speaker: "Jonas", de: "Was ist passiert? Du hast einen Vorschlag gemacht, ohne die Erwartungen der anderen genau zu kennen.", ar: "ماذا حدث؟ قدمتِ اقتراحاً دون أن تعرفي توقعات الآخرين بدقة.", audioSrc: "/audio/lessons/b2-05/ls-b2-05-3-2.mp3" },
           { speaker: "Jonas", de: "Dann sollten wir zuerst aktiv zuhören, anstatt sofort zu antworten. Vielleicht klären wir die Aufgaben dadurch besser.", ar: "إذاً ينبغي أن نصغي أولاً بدلاً من الرد فوراً. ربما نوضح المهام بهذه الطريقة.", audioSrc: "/audio/lessons/b2-05/ls-b2-05-3-3.mp3" },
           { speaker: "Mira", de: "Einverstanden. Ich frage nach, es sei denn, jemand möchte zuerst seine Sicht erklären.", ar: "موافقة. سأستفسر، إلا إذا أراد أحدهم أن يشرح وجهة نظره أولاً.", audioSrc: "/audio/lessons/b2-05/ls-b2-05-3-4.mp3" },
           { speaker: "Jonas", de: "Je nachdem, was wir dabei erfahren, teilen wir die Aufgaben neu auf.", ar: "بحسب ما نعرفه، سنعيد توزيع المهام.", audioSrc: "/audio/lessons/b2-05/ls-b2-05-3-5.mp3" },
