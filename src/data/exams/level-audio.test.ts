@@ -70,13 +70,13 @@ describe("صوت A1/A2/B1 — البيانات والقرص على اتفاق", 
     expect(failures).toEqual([]);
   });
 
-  it("14 ملفاً لنموذج A2 الأساسي لها ترويسة MP3 قابلة للتشغيل", () => {
+  it("4 ملفات لنموذج A2 الأساسي (ملف لكل جزء، G5) لها ترويسة MP3 قابلة للتشغيل", () => {
     const failures: string[] = [];
     for (const file of referenced("A2")) {
       const full = path.join(PUBLIC_DIR, LEVEL_AUDIO_BASE.A2, file);
       if (!isPlayableMp3(full)) failures.push(file);
     }
-    expect(referenced("A2")).toHaveLength(14);
+    expect(referenced("A2")).toHaveLength(4);
     expect(failures).toEqual([]);
   });
 
@@ -100,9 +100,9 @@ describe("صوت A1/A2/B1 — البيانات والقرص على اتفاق", 
     }
   });
 
-  it("17 ملفاً لنموذج A2 الثاني لها ترويسة MP3 قابلة للتشغيل", () => {
+  it("4 ملفات لنموذج A2 الثاني (ملف لكل جزء، G5) لها ترويسة MP3 قابلة للتشغيل", () => {
     const files = Object.values(MODEL2_FILE_PLAN.A2).flat();
-    expect(files).toHaveLength(17);
+    expect(files).toHaveLength(4);
     for (const file of files) {
       const full = path.join(PUBLIC_DIR, MODEL2_AUDIO_BASE.A2, file);
       expect(fs.existsSync(full), full).toBe(true);
@@ -120,9 +120,9 @@ describe("صوت A1/A2/B1 — البيانات والقرص على اتفاق", 
     }
   });
 
-  it("15 ملفاً لنموذج A2 الثالث لها ترويسة MP3 قابلة للتشغيل", () => {
+  it("4 ملفات لنموذج A2 الثالث (ملف لكل جزء، G5) لها ترويسة MP3 قابلة للتشغيل", () => {
     const files = Object.values(MODEL3_FILE_PLAN.A2).flat();
-    expect(files).toHaveLength(15);
+    expect(files).toHaveLength(4);
     for (const file of files) {
       const full = path.join(PUBLIC_DIR, MODEL3_AUDIO_BASE.A2, file);
       expect(fs.existsSync(full), full).toBe(true);
@@ -183,9 +183,10 @@ describe("صوت A1/A2/B1 — البيانات والقرص على اتفاق", 
     expect(LEVEL_AUDIO_FILES[2]).toHaveLength(8);
     expect(LEVEL_AUDIO_FILES[3]).toHaveLength(1);
     expect(LEVEL_AUDIO_FILES[4]).toHaveLength(4);
-    // A2/B1: 14 ملفاً لكل مستوى — الرقم الذي يقيسه اختبار E2E طلباً فعلياً؛ A1 الرئيسي: 3 ملفات (البنية الرسمية)
+    // B1: 14 ملفاً على الجدول المشترك · A1 الرئيسي: 3 ملفات · A2 الرئيسي: 4 ملفات (البنية الرسمية، G5)
     expect(referenced("A1"), "A1").toHaveLength(3);
-    for (const level of ["A2", "B1"] as ExamLevel[]) expect(referenced(level), level).toHaveLength(14);
+    expect(referenced("A2"), "A2").toHaveLength(4);
+    expect(referenced("B1"), "B1").toHaveLength(14);
   });
 
   it("عدد مرات التشغيل يتبع `allowRepeat` في البيانات (لا رقم الجزء)", () => {
@@ -197,8 +198,8 @@ describe("صوت A1/A2/B1 — البيانات والقرص على اتفاق", 
         .filter((x) => x.track.maxPlays === 2)
         .map((x) => x.teil);
       expect(doubled, level).toEqual(repeats);
-      // الأجزاء التي تُشغَّل مرتين في النماذج الثلاثة: 1 و3 (كما في النص التعريفي)
-      expect(repeats, level).toEqual([1, 3]);
+      // الأجزاء التي تُشغَّل مرتين: A1 وB1 = 1 و3، وA2 = 1 و4 (البنية الرسمية لـ A2: الجزآن 2 و3 يُشغَّلان مرة واحدة — G5)
+      expect(repeats, level).toEqual(level === "A2" ? [1, 4] : [1, 3]);
     }
   });
 });

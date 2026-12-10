@@ -72,11 +72,12 @@ export interface ExamModel {
 function recordedModel(
   level: ExamLevel,
   parts: { hoeren: ExamHoerenTeil[]; lesen: ExamLesenTeil[]; schreiben: ExamSchreibaufgabe[]; sprechen: A1SpeakingPart[] },
+  audioNoteAr = "مقاطع الاستماع مسجّلة صوتياً، والجزآن 1 و3 يُشغَّلان مرتين.",
 ): ExamModel {
   return {
     id: `${level}-1`,
     label: "النموذج 1 (صوت مُسجَّل)",
-    audioNoteAr: "مقاطع الاستماع مسجّلة صوتياً، والجزآن 1 و3 يُشغَّلان مرتين.",
+    audioNoteAr,
     speakingAudioBase: `/audio/speaking-${level.toLowerCase()}`,
     ...parts,
     // موازنة موضع الإجابة الصحيحة (تدقيق 2026-10-16: 59% منها في الخيار الثاني)
@@ -118,14 +119,18 @@ export const LEVEL_MODELS: Record<ExamLevel, ExamModel[]> = {
     },
   ],
   A2: [
-    recordedModel("A2", { hoeren: A2_HOEREN, lesen: A2_LESEN, schreiben: A2_SCHREIBEN, sprechen: A2_SPRECHEN }),
+    recordedModel(
+      "A2",
+      { hoeren: A2_HOEREN, lesen: A2_LESEN, schreiben: A2_SCHREIBEN, sprechen: A2_SPRECHEN },
+      "مقاطع الأجزاء الأربعة مسجّلة بصوت واحد (ملف لكل جزء — G5)، والجزآن 1 و4 يُشغَّلان مرتين.",
+    ),
     {
       id: "A2-2",
       label: "النموذج 2 (مسجّل بالكامل)",
-      // الحالة الحقيقية: الأجزاء الأربعة مسجّلة (17 مقطعاً) — والحارس يفشل إن
+      // الحالة الحقيقية: الأجزاء الأربعة مسجّلة (4 مقاطع، ملف لكل جزء، بصوت واحد) — والحارس يفشل إن
       // بقي جزء بلا ملفات بلا إعلان نطق آلي، فلا تتقادم هذه الجملة بصمت
       audioNoteAr:
-        "مقاطع الأجزاء الأربعة مسجّلة بصوتين (رجل وامرأة) — 17 مقطعاً — والجزآن 1 و3 يُشغَّلان مرتين.",
+        "مقاطع الأجزاء الأربعة مسجّلة بصوت واحد — 4 مقاطع (ملف لكل جزء) — والجزآن 1 و4 يُشغَّلان مرتين.",
       hoeren: balanceTeile(A2_MODEL2_HOEREN),
       lesen: balanceTeile(A2_MODEL2_LESEN),
       schreiben: A2_MODEL2_SCHREIBEN,
@@ -135,10 +140,10 @@ export const LEVEL_MODELS: Record<ExamLevel, ExamModel[]> = {
     {
       id: "A2-3",
       label: "النموذج 3 (مسجّل بالكامل)",
-      // الحالة الحقيقية: الأجزاء الأربعة مسجّلة (15 مقطعاً) — والحارس يفشل إن
+      // الحالة الحقيقية: الأجزاء الأربعة مسجّلة (4 مقاطع، ملف لكل جزء، بصوت واحد) — والحارس يفشل إن
       // بقي جزء بلا ملفات بلا إعلان نطق آلي، فلا تتقادم هذه الجملة بصمت
       audioNoteAr:
-        "مقاطع الأجزاء الأربعة مسجّلة بصوتين (رجل وامرأة) — 15 مقطعاً — والجزآن 1 و3 يُشغَّلان مرتين.",
+        "مقاطع الأجزاء الأربعة مسجّلة بصوت واحد — 4 مقاطع (ملف لكل جزء) — والجزآن 1 و4 يُشغَّلان مرتين.",
       hoeren: balanceTeile(A2_MODEL3_HOEREN),
       lesen: balanceTeile(A2_MODEL3_LESEN),
       schreiben: A2_MODEL3_SCHREIBEN,

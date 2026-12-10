@@ -1,137 +1,246 @@
 /**
  * ═══════════════════════════════════════════════════════════
- *  نموذج تدريبي (2) — استماع A2
+ *  نموذج تدريبي (2) — استماع A2 (البنية الرسمية لـ Goethe-Zertifikat A2)
  *  ⚠️ نموذج تدريبي من إعداد المنصة، وليس نصاً رسمياً من Goethe-Institut.
- *  Hören: 4 أجزاء · 20 عنصراً (5 + 5 + 5 + 5) · 100 نقطة · الجزآن 1 و3 يُشغَّلان مرتين.
- *  المستوى: جمل مركّبة بسيطة، Perfekt، أفعال مساعدة، جمل تابعة بـ weil/dass/wenn.
- *  الصوت: 17 مقطعاً مسجّلاً في `public/audio/exam-a2/m2/`، ووالنطق الآلي في المتصفح احتياط معلَن عند غياب أي ملف.
+ *  Hören: 4 أجزاء · 30 دقيقة · 20 عنصراً (5 + 5 + 5 + 5)
+ *  الصوت: 4 مقاطع مسجّلة في `public/audio/exam-a2/m2/` (ملف لكل جزء: `hoeren-a2-t1..t4.mp3`)،
+ *  والنطق الآلي في المتصفح احتياط معلَن عند غياب أي ملف.
  * ═══════════════════════════════════════════════════════════
  */
 import type { ExamHoerenTeil } from "@/types/exam";
 
 export const A2_MODEL2_HOEREN: ExamHoerenTeil[] = [
-  /* ═══════════ Teil 1 — Ansagen im Alltag: richtig / falsch ═══════════ */
+  /* ═══════════ Teil 1 — Kurze Texte: a / b / c ═══════════ */
   {
     teil: 1,
-    title: "Teil 1 — Ansagen",
+    title: "Teil 1 — Durchsagen",
     titleAr: "الجزء 1 — إعلانات",
-    minutes: 5,
-    points: 20,
-    kind: "rf",
-    introAr: "تسمع 4 إعلانات قصيرة. لكل عبارة حدّد Richtig أو Falsch (قد تتعلق عبارتان بإعلان واحد). الجزء يُشغَّل مرتين.",
+    minutes: 8,
+    points: 25,
+    kind: "mcq",
+    introAr: "تسمع 5 إعلانات قصيرة. لكل إعلان سؤال: اختر a أو b أو c. يُشغَّل الجزء مرتين.",
     allowRepeat: true,
     audioText:
-      "Ansage 1: Der Kurs für Anfänger beginnt am Montag um neun Uhr im Raum zwei. " +
-      "Ansage 2: Wegen einer Reparatur bleibt das Schwimmbad bis Freitag geschlossen. " +
-      "Ansage 3: Der Schnellzug nach Wien hat heute zwanzig Minuten Verspätung. " +
-      "Ansage 4: Die Praxis Doktor Wolf ist am Mittwochnachmittag geschlossen und am Donnerstag wieder geöffnet.",
+      "Der Zug nach Hamburg hat heute zwanzig Minuten Verspätung. Er fährt von Gleis sieben. " +
+      "Die Bäckerei am Bahnhof hat ab Montag bis acht Uhr geöffnet. " +
+      "Das Fundbüro finden Sie neben dem Ausgang Süd. " +
+      "Liebe Kundinnen und Kunden, die Kasse Nummer drei ist heute geschlossen. Bitte nutzen Sie die anderen Kassen. " +
+      "Achtung: Die Straßenbahn Linie vier fährt heute nur bis zum Hauptbahnhof.",
     audioSegments: [
-      "Ansage 1: Der Kurs für Anfänger beginnt am Montag um neun Uhr im Raum zwei. " +
-        "Ansage 2: Wegen einer Reparatur bleibt das Schwimmbad bis Freitag geschlossen. " +
-        "Ansage 3: Der Schnellzug nach Wien hat heute zwanzig Minuten Verspätung. " +
-        "Ansage 4: Die Praxis Doktor Wolf ist am Mittwochnachmittag geschlossen und am Donnerstag wieder geöffnet.",
+      "Der Zug nach Hamburg hat heute zwanzig Minuten Verspätung. Er fährt von Gleis sieben. " +
+        "Die Bäckerei am Bahnhof hat ab Montag bis acht Uhr geöffnet. " +
+        "Das Fundbüro finden Sie neben dem Ausgang Süd. " +
+        "Liebe Kundinnen und Kunden, die Kasse Nummer drei ist heute geschlossen. Bitte nutzen Sie die anderen Kassen. " +
+        "Achtung: Die Straßenbahn Linie vier fährt heute nur bis zum Hauptbahnhof.",
     ],
-    statements: [
-      { id: "m2a1-s1", de: "Der Kurs beginnt am Montag.", ar: "الدورة تبدأ يوم الاثنين.", isTrue: true, whyAr: "قيل: Der Kurs beginnt am Montag um neun Uhr." },
-      { id: "m2a1-s2", de: "Das Schwimmbad ist am Donnerstag geöffnet.", ar: "المسبح مفتوح يوم الخميس.", isTrue: false, whyAr: "قيل: bleibt bis Freitag geschlossen، أي إنه مغلق حتى الجمعة." },
-      { id: "m2a1-s3", de: "Der Zug fährt pünktlich.", ar: "القطار ينطلق في وقته.", isTrue: false, whyAr: "قيل: zwanzig Minuten Verspätung — هناك تأخير." },
-      { id: "m2a1-s4", de: "Die Praxis ist am Donnerstag wieder geöffnet.", ar: "العيادة تعود للعمل يوم الخميس.", isTrue: true, whyAr: "قيل: am Donnerstag wieder geöffnet." },
-      { id: "m2a1-s5", de: "Die Praxis Doktor Wolf ist am Mittwochnachmittag geschlossen.", ar: "عيادة الدكتور وولف مغلقة بعد ظهر الأربعاء.", isTrue: true, whyAr: "قيل: Die Praxis Doktor Wolf ist am Mittwochnachmittag geschlossen." },
+    questions: [
+      {
+        id: "m2h1-q1",
+        q: "Was ist mit dem Zug nach Hamburg?",
+        qAr: "ماذا عن القطار المتجه إلى هامبورغ؟",
+        options: ["Er fällt aus.", "Er hat Verspätung.", "Er fährt früher."],
+        correct: 1,
+        whyAr: "قيل: Der Zug nach Hamburg hat zwanzig Minuten Verspätung.",
+      },
+      {
+        id: "m2h1-q2",
+        q: "Wann ist die Bäckerei geöffnet?",
+        qAr: "متى يكون المخبز مفتوحاً؟",
+        options: ["Bis acht Uhr", "Bis zwanzig Uhr", "Den ganzen Tag"],
+        correct: 0,
+        whyAr: "قيل: hat ab Montag bis acht Uhr geöffnet.",
+      },
+      {
+        id: "m2h1-q3",
+        q: "Wo ist das Fundbüro?",
+        qAr: "أين مكتب المفقودات؟",
+        options: ["Neben dem Ausgang Nord", "Neben dem Ausgang Süd", "Am Gleis sieben"],
+        correct: 1,
+        whyAr: "قيل: Das Fundbüro finden Sie neben dem Ausgang Süd.",
+      },
+      {
+        id: "m2h1-q4",
+        q: "Welche Kasse ist geschlossen?",
+        qAr: "أي صندوق مغلق؟",
+        options: ["Kasse eins", "Kasse zwei", "Kasse drei"],
+        correct: 2,
+        whyAr: "قيل: die Kasse Nummer drei ist heute geschlossen.",
+      },
+      {
+        id: "m2h1-q5",
+        q: "Wohin fährt die Straßenbahn Linie vier?",
+        qAr: "إلى أين تسير الترام رقم أربعة؟",
+        options: ["Bis zum Hauptbahnhof", "Bis zum Stadtpark", "Bis zum Flughafen"],
+        correct: 0,
+        whyAr: "قيل: fährt heute nur bis zum Hauptbahnhof.",
+      },
     ],
   },
 
-  /* ═══════════ Teil 2 — Gespräche unterwegs: Auswahl ═══════════ */
+  /* ═══════════ Teil 2 — Gespräch: Tage ↔ Aktivitäten (a–i) ═══════════ */
   {
     teil: 2,
-    title: "Teil 2 — Gespräche",
-    titleAr: "الجزء 2 — حوارات",
+    title: "Teil 2 — Gespräch über Pläne",
+    titleAr: "الجزء 2 — حوار عن الخطط",
     minutes: 6,
-    points: 20,
-    kind: "mcq",
-    introAr: "تسمع 4 حوارات قصيرة. لكل سؤال اختر الإجابة الصحيحة من بين 3 خيارات. يُشغَّل الجزء مرة واحدة.",
+    points: 25,
+    kind: "zuordnung",
+    introAr:
+      "تسمع محادثة عن خطط الأسبوع. ماذا يفعل الرجل والمرأة في كل يوم؟ اختر لكل يوم نشاطاً من a إلى i. كل نشاط يُستخدم مرة واحدة فقط. يُشغَّل الجزء مرة واحدة.",
+    allowRepeat: false,
     audioText:
-      "Gespräch 1. Frau: Können wir das Treffen auf Donnerstag verschieben? Mann: Donnerstag habe ich leider einen Termin. Wie wäre es am Freitag? " +
-      "Gespräch 2. Mann: Wie bist du heute zur Arbeit gekommen? Frau: Mit dem Fahrrad, weil der Bus zu voll war. " +
-      "Gespräch 3. Frau: Hast du schon für die Prüfung gelernt? Mann: Nur wenig. Ich lerne lieber morgens, nicht abends. " +
-      "Gespräch 4. Mann: Warum ist die Heizung aus? Frau: Der Hausmeister hat sie gestern repariert, aber heute funktioniert sie wieder nicht.",
+      "Kommst du am Montag mit ins Museum? Am Montag muss ich zum Zahnarzt, am Dienstag habe ich Zeit. Gut, dann am Dienstag. " +
+      "Am Mittwoch besuche ich meine Großeltern. Ich lerne am Donnerstag für die Prüfung. " +
+      "Und am Freitag spielen wir Fußball, kommst du mit? Gerne!",
     audioSegments: [
-      "Können wir das Treffen auf Donnerstag verschieben?",
-      "Donnerstag habe ich leider einen Termin. Wie wäre es am Freitag?",
-      "Wie bist du heute zur Arbeit gekommen?",
-      "Mit dem Fahrrad, weil der Bus zu voll war.",
-      "Hast du schon für die Prüfung gelernt?",
-      "Nur wenig. Ich lerne lieber morgens, nicht abends.",
-      "Warum ist die Heizung aus?",
-      "Der Hausmeister hat sie gestern repariert, aber heute funktioniert sie wieder nicht.",
+      "Kommst du am Montag mit ins Museum? Am Montag muss ich zum Zahnarzt, am Dienstag habe ich Zeit. Gut, dann am Dienstag. " +
+        "Am Mittwoch besuche ich meine Großeltern. Ich lerne am Donnerstag für die Prüfung. " +
+        "Und am Freitag spielen wir Fußball, kommst du mit? Gerne!",
     ],
-    questions: [
-      { id: "m2a2-q1", q: "Wann treffen sich die beiden?", qAr: "متى يلتقي الاثنان؟", options: ["Am Donnerstag", "Am Freitag", "Am Montag"], correct: 1, whyAr: "قال: Donnerstag habe ich einen Termin. Wie wäre es am Freitag?" },
-      { id: "m2a2-q2", q: "Warum ist die Frau mit dem Fahrrad gefahren?", qAr: "لماذا ركبت المرأة الدراجة؟", options: ["Weil das Wetter schön war", "Weil der Bus zu voll war", "Weil ihr Auto kaputt ist"], correct: 1, whyAr: "قالت: weil der Bus zu voll war." },
-      { id: "m2a2-q3", q: "Wann lernt der Mann lieber?", qAr: "متى يفضّل الرجل الدراسة؟", options: ["Morgens", "Abends", "Nachts"], correct: 0, whyAr: "قال: Ich lerne lieber morgens, nicht abends." },
-      { id: "m2a2-q4", q: "Was ist mit der Heizung?", qAr: "ما مشكلة التدفئة؟", options: ["Sie funktioniert wieder nicht", "Sie ist ganz neu gekauft", "Sie ist zu warm eingestellt"], correct: 0, whyAr: "قالت: heute funktioniert sie wieder nicht." },
-      { id: "m2a2-q5", q: "Wer hat die Heizung repariert?", qAr: "من أصلح التدفئة؟", options: ["Der Hausmeister", "Der Nachbar im Haus", "Die Frau im Büro"], correct: 0, whyAr: "قالت: Der Hausmeister hat sie gestern repariert." },
+    categories: [
+      { id: "a", de: "Sie joggen im Park.", ar: "يركضان في الحديقة." },
+      { id: "b", de: "Sie gehen zum Zahnarzt.", ar: "يذهب إلى طبيب الأسنان." },
+      { id: "c", de: "Sie kaufen Blumen.", ar: "يشتريان الزهور." },
+      { id: "d", de: "Sie besuchen die Großeltern.", ar: "يزور الأجداد." },
+      { id: "e", de: "Sie gehen ins Museum.", ar: "يذهبان إلى المتحف." },
+      { id: "f", de: "Sie spielen Fußball.", ar: "يلعبان كرة القدم." },
+      { id: "g", de: "Sie lernen für die Prüfung.", ar: "تتعلم للامتحان." },
+      { id: "h", de: "Sie malen ein Bild.", ar: "يرسم لوحة." },
+      { id: "i", de: "Sie fahren nach Berlin.", ar: "يسافران إلى برلين." },
+    ],
+    items: [
+      { id: "m2h2-i1", de: "Montag", ar: "الاثنين", categoryId: "b" },
+      { id: "m2h2-i2", de: "Dienstag", ar: "الثلاثاء", categoryId: "e" },
+      { id: "m2h2-i3", de: "Mittwoch", ar: "الأربعاء", categoryId: "d" },
+      { id: "m2h2-i4", de: "Donnerstag", ar: "الخميس", categoryId: "g" },
+      { id: "m2h2-i5", de: "Freitag", ar: "الجمعة", categoryId: "f" },
     ],
   },
 
-  /* ═══════════ Teil 3 — Radiobeitrag / Anruf: Auswahl ═══════════ */
+  /* ═══════════ Teil 3 — Kurze Gespräche: a / b / c ═══════════ */
   {
     teil: 3,
-    title: "Teil 3 — Radio und Telefon",
-    titleAr: "الجزء 3 — راديو وهاتف",
+    title: "Teil 3 — Kurze Gespräche",
+    titleAr: "الجزء 3 — محادثات قصيرة",
     minutes: 6,
-    points: 30,
+    points: 25,
     kind: "mcq",
-    introAr: "تسمع مقطعاً من الراديو ورسالة هاتفية. أجب عن 5 أسئلة. الجزء يُشغَّل مرتين.",
-    allowRepeat: true,
+    introAr: "تسمع 5 محادثات قصيرة. لكل محادثة سؤال: اختر a أو b أو c. يُشغَّل الجزء مرة واحدة.",
+    allowRepeat: false,
     audioText:
-      "Sie hören das Stadtradio. Wegen der Bauarbeiten in der Goethestraße fährt die Linie vier seit Montag eine andere Route. " +
-      "Die Haltestelle Marktplatz wird nicht angefahren. Fahrgäste können die Haltestelle Rathaus benutzen, sie liegt fünf Minuten zu Fuß entfernt. " +
-      "Die Bauarbeiten dauern bis Ende Oktober. " +
-      "Anruf: Guten Tag, hier ist Familie Weber. Wir haben Ihr Inserat für die Wohnung gelesen. Ist die Wohnung noch frei? Bitte rufen Sie uns bis achtzehn Uhr an.",
+      "Hallo, ich möchte eine Fahrkarte nach Köln. Einfach oder hin und zurück? Hin und zurück, bitte. " +
+      "Kommst du heute Abend zum Essen? Ich würde gern, aber ich muss um acht noch arbeiten. " +
+      "Ich habe leider meinen Schlüssel verloren. Können Sie mir helfen? Gehen Sie zum Hausmeister, der sitzt im Erdgeschoss. " +
+      "Wann fährt der nächste Bus zum Stadion? In zehn Minuten, an Gleis zwei. " +
+      "Der Kurs fängt um neun an, aber wir haben einen neuen Raum. Er ist im dritten Stock, Raum 312.",
     audioSegments: [
-      "Sie hören das Stadtradio. Wegen der Bauarbeiten in der Goethestraße fährt die Linie vier seit Montag eine andere Route. " +
-        "Die Haltestelle Marktplatz wird nicht angefahren. Fahrgäste können die Haltestelle Rathaus benutzen, sie liegt fünf Minuten zu Fuß entfernt. " +
-        "Die Bauarbeiten dauern bis Ende Oktober.",
-      "Guten Tag, hier ist Familie Weber. Wir haben Ihr Inserat für die Wohnung gelesen. Ist die Wohnung noch frei? " +
-        "Bitte rufen Sie uns bis achtzehn Uhr an.",
+      "Hallo, ich möchte eine Fahrkarte nach Köln. Einfach oder hin und zurück? Hin und zurück, bitte. " +
+        "Kommst du heute Abend zum Essen? Ich würde gern, aber ich muss um acht noch arbeiten. " +
+        "Ich habe leider meinen Schlüssel verloren. Können Sie mir helfen? Gehen Sie zum Hausmeister, der sitzt im Erdgeschoss. " +
+        "Wann fährt der nächste Bus zum Stadion? In zehn Minuten, an Gleis zwei. " +
+        "Der Kurs fängt um neun an, aber wir haben einen neuen Raum. Er ist im dritten Stock, Raum 312.",
     ],
     questions: [
-      { id: "m2a3-q1", q: "Warum fährt die Linie vier anders?", qAr: "لماذا تسير الحافلة رقم 4 في مسار آخر؟", options: ["Wegen Bauarbeiten", "Wegen eines Unfalls", "Wegen eines Festes"], correct: 0, whyAr: "قيل: Wegen der Bauarbeiten in der Goethestraße." },
-      { id: "m2a3-q2", q: "Welche Haltestelle können die Fahrgäste benutzen?", qAr: "أي موقف يمكن للركاب استخدامه؟", options: ["Haltestelle Marktplatz", "Haltestelle Rathaus", "Haltestelle Goethestraße"], correct: 1, whyAr: "الموقف المقصود هو Rathaus؛ أمّا Marktplatz فلا يخدمه هذا الخط بحسب الإعلان." },
-      { id: "m2a3-q3", q: "Wie lange dauern die Bauarbeiten?", qAr: "كم تستمر أشغال البناء؟", options: ["Bis Ende Oktober", "Bis Ende September", "Eine Woche"], correct: 0, whyAr: "قيل: dauern bis Ende Oktober." },
-      { id: "m2a3-q4", q: "Warum ruft Familie Weber an?", qAr: "لماذا تتصل عائلة فيبر؟", options: ["Um sich für die Wohnung zu interessieren", "Um sich zu beschweren", "Um einen Termin beim Arzt zu machen"], correct: 0, whyAr: "قالت: Ist die Wohnung noch frei?" },
-      { id: "m2a3-q5", q: "Bis wann soll man zurückrufen?", qAr: "حتى متى يُطلب الاتصال للرد؟", options: ["Bis achtzehn Uhr", "Bis neun Uhr", "Bis morgen früh"], correct: 0, whyAr: "قيل: Bitte rufen Sie uns bis achtzehn Uhr an." },
+      {
+        id: "m2h3-q1",
+        q: "Welche Fahrkarte möchte die Person?",
+        qAr: "أي تذكرة تريد الشخص؟",
+        options: ["Einfach nach Köln", "Hin und zurück nach Köln", "Hin und zurück nach Berlin"],
+        correct: 1,
+        whyAr: "قال: Hin und zurück, bitte.",
+      },
+      {
+        id: "m2h3-q2",
+        q: "Warum kann die Person nicht sofort kommen?",
+        qAr: "لماذا لا يستطيع الشخص الحضور فوراً؟",
+        options: ["Sie ist krank.", "Sie muss noch arbeiten.", "Sie hat keine Lust."],
+        correct: 1,
+        whyAr: "قالت: ich muss um acht noch arbeiten.",
+      },
+      {
+        id: "m2h3-q3",
+        q: "Wo bekommt die Person Hilfe?",
+        qAr: "أين يحصل الشخص على المساعدة؟",
+        options: ["Beim Hausmeister", "Bei der Polizei", "Im Supermarkt"],
+        correct: 0,
+        whyAr: "قيل: Gehen Sie zum Hausmeister, der sitzt im Erdgeschoss.",
+      },
+      {
+        id: "m2h3-q4",
+        q: "Wann fährt der Bus?",
+        qAr: "متى تنطلق الحافلة؟",
+        options: ["In zehn Minuten", "In einer Stunde", "Um zwölf Uhr"],
+        correct: 0,
+        whyAr: "قيل: In zehn Minuten, an Gleis zwei.",
+      },
+      {
+        id: "m2h3-q5",
+        q: "Wo ist der Kurs?",
+        qAr: "أين الدورة؟",
+        options: ["Im ersten Stock", "Im dritten Stock", "Im Keller"],
+        correct: 1,
+        whyAr: "قيل: Er ist im dritten Stock, Raum 312.",
+      },
     ],
   },
 
-  /* ═══════════ Teil 4 — Längeres Gespräch: Auswahl ═══════════ */
+  /* ═══════════ Teil 4 — Interview: Richtig / Falsch (Ja / Nein) ═══════════ */
   {
     teil: 4,
-    title: "Teil 4 — Gespräch im Büro",
-    titleAr: "الجزء 4 — حوار في المكتب",
-    minutes: 5,
-    points: 30,
-    kind: "mcq",
-    introAr: "تسمع حواراً أطول. أجب عن 5 أسئلة. يُشغَّل الجزء مرة واحدة.",
+    title: "Teil 4 — Interview",
+    titleAr: "الجزء 4 — مقابلة",
+    minutes: 6,
+    points: 25,
+    kind: "rf",
+    introAr: "تسمع مقابلة مع مسؤولة في المكتبة. لكل عبارة حدّد Richtig (ja) أو Falsch (nein). يُشغَّل الجزء مرتين.",
+    allowRepeat: true,
     audioText:
-      "Frau Berg: Herr Novak, könnten Sie nächste Woche die Schulung übernehmen? Herr Novak: Nächste Woche habe ich Urlaub, aber in der Woche danach ist es möglich. " +
-      "Frau Berg: Gut, dann plane ich Sie für Dienstag ein. Die Teilnehmer kommen aus der Produktion. " +
-      "Herr Novak: Soll ich die Unterlagen vorbereiten? Frau Berg: Ja, bitte schicken Sie mir die Folien bis Freitag. " +
-      "Herr Novak: Dann reserviere ich auch einen Raum mit Beamer.",
+      "Frau Schulz, die Stadtbibliothek ist seit einem Monat geöffnet. Ja, und wir haben schon viele neue Besucher. " +
+      "Ist die Bibliothek am Wochenende auch offen? Am Samstag von zehn bis achtzehn Uhr, am Sonntag bleibt sie geschlossen. " +
+      "Und kann man dort Computer benutzen? Ja, aber nur eine Stunde pro Tag. Man braucht dafür keinen Ausweis. " +
+      "Und die Bücher? Man kann bis zu zehn Bücher gleichzeitig ausleihen, für vier Wochen.",
     audioSegments: [
-      "Herr Novak, könnten Sie nächste Woche die Schulung übernehmen?",
-      "Nächste Woche habe ich Urlaub, aber in der Woche danach ist es möglich.",
-      "Gut, dann plane ich Sie für Dienstag ein. Die Teilnehmer kommen aus der Produktion.",
-      "Soll ich die Unterlagen vorbereiten?",
-      "Ja, bitte schicken Sie mir die Folien bis Freitag.",
-      "Dann reserviere ich auch einen Raum mit Beamer.",
+      "Frau Schulz, die Stadtbibliothek ist seit einem Monat geöffnet. Ja, und wir haben schon viele neue Besucher. " +
+        "Ist die Bibliothek am Wochenende auch offen? Am Samstag von zehn bis achtzehn Uhr, am Sonntag bleibt sie geschlossen. " +
+        "Und kann man dort Computer benutzen? Ja, aber nur eine Stunde pro Tag. Man braucht dafür keinen Ausweis. " +
+        "Und die Bücher? Man kann bis zu zehn Bücher gleichzeitig ausleihen, für vier Wochen.",
     ],
-    questions: [
-      { id: "m2a4-q1", q: "Warum kann Herr Novak nächste Woche nicht?", qAr: "لماذا لا يستطيع السيد نوفاك الأسبوع القادم؟", options: ["Er hat Urlaub", "Er ist krank", "Er hat eine Schulung"], correct: 0, whyAr: "قال: Nächste Woche habe ich Urlaub." },
-      { id: "m2a4-q2", q: "Bis wann soll er die Folien schicken?", qAr: "حتى متى يجب أن يرسل الشرائح؟", options: ["Bis Dienstag", "Bis Freitag", "Bis Montag"], correct: 1, whyAr: "قالت: schicken Sie mir die Folien bis Freitag." },
-      { id: "m2a4-q3", q: "Was reserviert Herr Novak zusätzlich?", qAr: "ماذا يحجز السيد نوفاك إضافةً؟", options: ["Einen Raum mit Beamer", "Einen Tisch im Restaurant", "Ein Taxi"], correct: 0, whyAr: "قال: reserviere ich auch einen Raum mit Beamer." },
-      { id: "m2a4-q4", q: "Für welchen Tag wird Herr Novak eingeplant?", qAr: "لأي يوم سيُدرج السيد نوفاك؟", options: ["Montag", "Dienstag", "Freitag"], correct: 1, whyAr: "قالت: Gut, dann plane ich Sie für Dienstag ein." },
-      { id: "m2a4-q5", q: "Wer nimmt an der Schulung teil?", qAr: "من يشارك في التدريب؟", options: ["Leute aus der Produktion", "Kunden aus dem Ausland", "Neue Auszubildende"], correct: 0, whyAr: "قالت: Die Teilnehmer kommen aus der Produktion." },
+    statements: [
+      {
+        id: "m2h4-s1",
+        de: "Die Bibliothek ist seit einem Monat geöffnet.",
+        ar: "المكتبة مفتوحة منذ شهر.",
+        isTrue: true,
+        whyAr: "قالت: die Stadtbibliothek ist seit einem Monat geöffnet.",
+      },
+      {
+        id: "m2h4-s2",
+        de: "Die Bibliothek ist am Sonntag geöffnet.",
+        ar: "المكتبة مفتوحة يوم الأحد.",
+        isTrue: false,
+        whyAr: "قالت: am Sonntag bleibt sie geschlossen.",
+      },
+      {
+        id: "m2h4-s3",
+        de: "Man braucht einen Ausweis für den Computer.",
+        ar: "يحتاج المرء إلى بطاقة هوية للحاسوب.",
+        isTrue: false,
+        whyAr: "قالت: Man braucht dafür keinen Ausweis.",
+      },
+      {
+        id: "m2h4-s4",
+        de: "Man kann eine Stunde pro Tag am Computer arbeiten.",
+        ar: "يمكن العمل على الحاسوب ساعة واحدة في اليوم.",
+        isTrue: true,
+        whyAr: "قالت: aber nur eine Stunde pro Tag.",
+      },
+      {
+        id: "m2h4-s5",
+        de: "Man kann höchstens fünf Bücher ausleihen.",
+        ar: "يمكن استعارة خمسة كتب كحد أقصى.",
+        isTrue: false,
+        whyAr: "قالت: bis zu zehn Bücher gleichzeitig ausleihen.",
+      },
     ],
   },
 ];

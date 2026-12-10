@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { A2_HOEREN } from "./a2-hoeren";
+import { A2_MODEL2_HOEREN } from "./a2-model2-hoeren";
 import { A2_LESEN } from "./a2-lesen";
 import { A2_SCHREIBEN } from "./a2-schreiben";
 
@@ -8,12 +9,12 @@ describe("نموذج A2 التدريبي — الاستماع", () => {
     expect(A2_HOEREN.map((t) => t.teil)).toEqual([1, 2, 3, 4]);
     expect(A2_HOEREN.reduce((s, t) => s + t.points, 0)).toBe(100);
   });
-  it("يحفظ دلالة neben dem Ausgang Süd بوصفها مجاورة مكانية", () => {
-    const part = A2_HOEREN.find((item) => item.teil === 1)!;
-    const statement = part.statements?.find((item) => item.id === "a2h1-s3");
+  it("يحفظ دلالة neben dem Ausgang Süd بوصفها مجاورة مكانية (النموذج 2 · جزء 1)", () => {
+    const part = A2_MODEL2_HOEREN.find((item) => item.teil === 1)!;
+    const question = part.questions?.find((item) => item.id === "m2h1-q3");
     expect(part.audioText).toContain("neben dem Ausgang Süd");
-    expect(statement?.ar).toBe("مكتب المفقودات بجوار مخرج الجنوب.");
-    expect(statement?.whyAr).toContain("neben dem Ausgang Süd");
+    expect(question?.options[question.correct]).toBe("Neben dem Ausgang Süd");
+    expect(question?.whyAr).toContain("neben dem Ausgang Süd");
   });
 
   it("كل إجابة صحيحة ضمن الخيارات، ولكل عبارة سبب بالعربية", () => {

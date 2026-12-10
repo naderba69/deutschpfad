@@ -4,7 +4,7 @@
  *  يتأكد أن كل ملف صوتي تشير إليه المنصة موجود فعلاً و MP3 صالح
  *  (لا ملف فارغ ولا ملف Placeholder):
  *   · حوارات الحياة اليومية A1–B2 (96 مقطعاً لكل مستوى = جولة لكل ملف)
- *   · صوت الاستماع A1/A2/B1 (14 ملفاً لكل مستوى) — تسجيلات صوتية
+ *   · صوت الاستماع A1/A2/B1 (الرئيسي: A1 ثلاثة، A2 أربعة، B1 أربعة عشر) — تسجيلات صوتية
  *   · صوت الاستماع B2 (5 ملفات mp3 لكل نموذج a/b/c في public/audio/exam-b2/)
  *   · وترويسات مصادر الاستماع تعلن **حالة الصوت الحقيقية** المُقاسة على القرص
  *     (مسجّل بعدده أو آلي) — فلا تتقادم جملة «غير مسجّلة بعد» بصمت
@@ -104,15 +104,17 @@ describe("أصول الصوت — نماذج الاستماع A1/A2/B1", () => {
   ];
 
   const A1_MAIN_FILES = ["hoeren-a1-t1.mp3", "hoeren-a1-t2.mp3", "hoeren-a1-t3.mp3"];
+  // A2 الرئيسي بالبنية الرسمية (G5): ملف واحد لكل جزء من الأجزاء الأربعة
+  const A2_MAIN_FILES = ["hoeren-a2-t1.mp3", "hoeren-a2-t2.mp3", "hoeren-a2-t3.mp3", "hoeren-a2-t4.mp3"];
 
   for (const lv of ["a1", "a2", "b1"]) {
     // A1 الرئيسي بالبنية الرسمية (G4): ملف واحد لكل جزء من الأجزاء الثلاثة (تكمّلها نماذج A1-2/A1-3 في مجلداتها)
-    const expected = lv === "a1" ? A1_MAIN_FILES : FILES;
+    const expected = lv === "a1" ? A1_MAIN_FILES : lv === "a2" ? A2_MAIN_FILES : FILES;
     it(`${lv}: ${expected.length} ملفات للنموذج الأساسي`, () => {
       for (const f of expected) assertClip(`exam-${lv}/${f}`);
       if (lv !== "a1") {
         const dir = path.join(AUDIO_ROOT, `exam-${lv}`);
-        expect(fs.readdirSync(dir).filter((f) => f.endsWith(".mp3")).length).toBe(FILES.length);
+        expect(fs.readdirSync(dir).filter((f) => f.endsWith(".mp3")).length).toBe(expected.length);
       }
     });
   }
