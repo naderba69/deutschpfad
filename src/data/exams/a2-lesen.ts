@@ -1,146 +1,274 @@
 /**
  * ═══════════════════════════════════════════════════════════
- *  نموذج تدريبي — قراءة A2 (بنية شبيهة بـ Goethe-Zertifikat A2)
+ *  نموذج تدريبي — قراءة A2 (البنية الرسمية لـ Goethe-Zertifikat A2)
  *  ⚠️ نموذج تدريبي من إعداد المنصة، وليس نصاً رسمياً من Goethe-Institut.
- *  Lesen: 4 أجزاء · ~30 دقيقة · 20 عنصراً (5 + 5 + 5 + 5) — العدد الرسمي
+ *  Lesen: 4 أجزاء · 30 دقيقة · 20 عنصراً (5 + 5 + 5 + 5) — العدد الرسمي
+ *  Teil 1: نص صحفي، 5 أسئلة a/b/c · Teil 2: لوحة طوابق المتجر، c = anderer Stock
+ *  Teil 3: بريد إلكتروني، 5 أسئلة a/b/c · Teil 4: 5 أشخاص ↔ 6 إعلانات (a–f) + X
  *  والنتيجة تُحوَّل تناسبياً (20 × 1.25 = 25 لكل قراءة).
  * ═══════════════════════════════════════════════════════════
  */
 import type { ExamLesenTeil } from "@/types/exam";
 
 export const A2_LESEN: ExamLesenTeil[] = [
-  /* ═══════════ Teil 1 — Kurznachrichten: Auswahl ═══════════ */
+  /* ═══════════ Teil 1 — Zeitungstext: a / b / c ═══════════ */
   {
     teil: 1,
-    title: "Teil 1 — Nachrichten",
-    titleAr: "الجزء 1 — رسائل",
+    title: "Teil 1 — Zeitungstext",
+    titleAr: "الجزء 1 — نص صحفي",
     minutes: 7,
     points: 25,
     kind: "mcq",
-    introAr: "اقرأ الرسائل. لكل سؤال اختر الجواب الصحيح من بين 3 خيارات.",
+    introAr: "اقرأ النص من الجريدة. لكل سؤال اختر الجواب الصحيح: a أو b أو c.",
     text:
-      "(a) Liebe Sara, ich habe leider die Verabredung vergessen. Können wir uns morgen um drei treffen? Lars\n" +
-      "(b) Hallo Familie Müller, am Samstag feiern wir Opas Geburtstag. Bitte bringt einen Salat mit! Jana\n" +
-      "(c) Achtung Kunden: Die Bibliothek ist wegen Renovierung bis Ende März geschlossen.\n" +
-      "(d) Liebe Anna, der Kurs am Montag fällt aus, weil der Lehrer krank ist. Wir treffen uns am Mittwoch. Tom\n" +
-      "(e) Achtung Radfahrer: Der Weg am See ist wegen Bauarbeiten bis Mai gesperrt.",
+      "Die Bäckerin Lena Hoffmann\n\n" +
+      "Früher war Lena Hoffmann Krankenschwester. Heute steht sie jeden Morgen um vier Uhr in ihrer kleinen Bäckerei am Stadtrand. Ihre Brote sind bei den Nachbarn sehr beliebt. Sie backt nur mit Mehl aus der Region und verwendet keine künstlichen Zusatzstoffe.\n" +
+      "Vor drei Jahren hat sie die Bäckerei von ihrem Onkel übernommen. Damals hatte sie keine Erfahrung im Backen. Deshalb besuchte sie einen Kurs an der Bäckerschule und lernte viel von erfahrenen Bäckern.\n" +
+      "Jeden Samstag gibt es bei ihr einen Kuchen-Tag für Kinder. Dann dürfen die Kleinen selbst Teig kneten. Lena sagt: „Das macht mir fast so viel Freude wie das Brotbacken.“\n" +
+      "Ab dem nächsten Monat öffnet die Bäckerei übrigens auch am Sonntagvormittag.",
     questions: [
       {
-        id: "a2l1-q1",
-        q: "Was hat Lars vergessen?",
-        qAr: "ماذا نسي لارس؟",
-        options: ["Das Buch", "Die Verabredung", "Den Namen von Sara"],
-        correct: 1,
-        whyAr: "في (a): ich habe leider die Verabredung vergessen.",
-      },
+          id: "a2l1-q1",
+          q: "Was hat Lena Hoffmann früher beruflich gemacht?",
+          qAr: "ماذا كانت لينا هوفمان تعمل قبل ذلك؟",
+          options: ["Verkäuferin im Laden", "Krankenschwester", "Lehrerin in der Schule"],
+          correct: 1,
+          whyAr: "قيل: Früher war Lena Hoffmann Krankenschwester.",
+        },
       {
         id: "a2l1-q2",
-        q: "Was sollen die Gäste zur Feier mitbringen?",
-        qAr: "ماذا يجب أن يحضر الضيوف إلى الحفل؟",
-        options: ["Kuchen und Kekse", "Einen frischen Salat", "Blumen und eine Karte"],
+        q: "Woher kommt das Mehl für ihre Brote?",
+        qAr: "من أين يأتي الدقيق لخبزها؟",
+        options: ["Aus dem Ausland", "Aus der Region", "Aus dem Supermarkt"],
         correct: 1,
-        whyAr: "في (b): bringt einen Salat mit.",
+        whyAr: "قيل: Sie backt nur mit Mehl aus der Region.",
       },
       {
         id: "a2l1-q3",
-        q: "Warum ist die Bibliothek geschlossen?",
-        qAr: "لماذا المكتبة مغلقة؟",
-        options: ["Wegen eines Feiertags", "Wegen Renovierung", "Wegen Personalmangels"],
+        q: "Was hat Lena gemacht, bevor sie die Bäckerei übernahm?",
+        qAr: "ماذا فعلت لينا قبل أن تتولى المخبز؟",
+        options: ["Sie hat im Ausland gearbeitet", "Sie hat einen Backkurs besucht", "Sie hat ein Café eröffnet"],
         correct: 1,
-        whyAr: "في (c): wegen Renovierung bis Ende März geschlossen.",
+        whyAr: "قيل: besuchte sie einen Kurs an der Bäckerschule.",
       },
-      { id: "a2l1-q4", q: "Warum fällt der Kurs am Montag aus?", qAr: "لماذا يُلغى الدرس يوم الاثنين؟", options: ["Der Lehrer ist krank", "Der Raum ist zu klein", "Es kommen zu wenige Leute"], correct: 0, whyAr: "في (d): weil der Lehrer krank ist." },
-      { id: "a2l1-q5", q: "Warum ist der Weg am See gesperrt?", qAr: "لماذا الطريق قرب البحيرة مغلق؟", options: ["Wegen eines Festes", "Wegen Bauarbeiten", "Wegen Hochwassers"], correct: 1, whyAr: "في (e): wegen Bauarbeiten bis Mai gesperrt." },
+      {
+        id: "a2l1-q4",
+        q: "Was dürfen die Kinder am Samstag machen?",
+        qAr: "ماذا يُسمح للأطفال أن يفعلوا يوم السبت؟",
+        options: ["Brot verkaufen", "Teig kneten", "Kuchen bestellen"],
+        correct: 1,
+        whyAr: "قيل: dürfen die Kleinen selbst Teig kneten.",
+      },
+      {
+        id: "a2l1-q5",
+        q: "Was ändert sich ab dem nächsten Monat?",
+        qAr: "ماذا يتغير ابتداءً من الشهر القادم؟",
+        options: ["Die Bäckerei schließt früher", "Es gibt neue Brotsorten", "Die Bäckerei öffnet am Sonntag"],
+        correct: 2,
+        whyAr: "قيل: öffnet die Bäckerei auch am Sonntagvormittag.",
+      },
     ],
   },
 
-  /* ═══════════ Teil 2 — Anzeige: richtig / falsch ═══════════ */
+  /* ═══════════ Teil 2 — Etagen-Wegweiser: a / b / c (c = anderer Stock) ═══════════ */
   {
     teil: 2,
-    title: "Teil 2 — Wohnungsanzeige",
-    titleAr: "الجزء 2 — إعلان سكن",
+    title: "Teil 2 — Wegweiser im Kaufhaus",
+    titleAr: "الجزء 2 — دليل المتجر حسب الطوابق",
     minutes: 7,
     points: 25,
-    kind: "rf",
-    introAr: "اقرأ الإعلان. لكل عبارة حدّد Richtig أو Falsch.",
+    kind: "mcq",
+    introAr:
+      "أمامك دليل طوابق متجر «Merkur». لكل مهمة اختر الطابق المناسب: a أو b. إذا لم يكن الطابق المناسب في الخيارين فاختر c «anderer Stock».",
     text:
-      "Zu vermieten: 2-Zimmer-Wohnung in Köln-Ehrenfeld, 58 m², zweiter Stock mit Aufzug.\n" +
-      "Miete: 780 Euro warm, Kaution drei Monatsmieten. Die Wohnung ist ab 1. Juli frei.\n" +
-      "Haustiere sind nicht erlaubt. Besichtigung nur nach Terminvereinbarung unter 0221-5550.",
-    statements: [
-      { id: "a2l2-s1", de: "Das Haus hat einen Aufzug.", ar: "في المبنى مصعد.", isTrue: true, whyAr: "قيل: zweiter Stock mit Aufzug؛ أي إن المبنى مزوّد بمصعد." },
-      { id: "a2l2-s2", de: "Die Miete kostet 780 Euro ohne Nebenkosten.", ar: "الإيجار 780 يورو دون التكاليف الإضافية.", isTrue: false, whyAr: "قيل: 780 Euro warm؛ أي مع التكاليف المشمولة عادةً في الإيجار، لا من دونها. ويُرجع إلى تفاصيل العرض لمعرفة البنود المشمولة." },
-      { id: "a2l2-s3", de: "Man kann die Wohnung sofort besichtigen.", ar: "يمكن معاينة الشقة فوراً.", isTrue: false, whyAr: "قيل: Besichtigung nur nach Terminvereinbarung، أي بموعد مسبق." },
-      { id: "a2l2-s4", de: "Mit einem Hund darf man einziehen.", ar: "يُسمح بالسكن مع كلب.", isTrue: false, whyAr: "قيل: Haustiere sind nicht erlaubt." },
-      { id: "a2l2-s5", de: "Die Kaution beträgt drei Monatsmieten.", ar: "الضمان يساوي ثلاثة أشهر من الإيجار.", isTrue: true, whyAr: "قيل: Kaution drei Monatsmieten." },
+      "Kaufhaus Merkur\n" +
+      "3. Stock: Fernseher, Computer, Kameras, Sportkleidung, Kunden-WC\n" +
+      "2. Stock: Herrenmode, Möbel, Lampen, Bettwäsche, Handtücher\n" +
+      "1. Stock: Damenmode, Schuhe, Kinderkleidung, Haushaltswaren, Babybedarf\n" +
+      "Erdgeschoss: Uhren, Schmuck, Parfüm, Blumen, Schreibwaren, Geschenkkarten\n" +
+      "Untergeschoss: Bäckerei, Supermarkt, Zeitschriften, Geldautomat, Fotoservice",
+    questions: [
+      {
+          id: "a2l2-q6",
+          q: "Sie suchen eine Lampe für Ihr Wohnzimmer.",
+          qAr: "تبحث عن مصباح لغرفة المعيشة.",
+          options: ["im 2. Stock", "im Erdgeschoss", "anderer Stock"],
+          correct: 0,
+          whyAr: "قيل في 2. Stock: Lampen.",
+        },
+      {
+          id: "a2l2-q7",
+          q: "Sie möchten Ihrer Mutter Blumen kaufen.",
+          qAr: "تريد أن تشتري زهوراً لأمك.",
+          options: ["im 1. Stock", "im Erdgeschoss", "anderer Stock"],
+          correct: 1,
+          whyAr: "قيل في Erdgeschoss: Blumen.",
+        },
+      {
+          id: "a2l2-q8",
+          q: "Sie möchten Brot und eine Zeitschrift kaufen.",
+          qAr: "تريد أن تشتري خبزاً ومجلة.",
+          options: ["im Untergeschoss", "im 3. Stock", "anderer Stock"],
+          correct: 0,
+          whyAr: "قيل في Untergeschoss: Bäckerei, Zeitschriften.",
+        },
+      {
+          id: "a2l2-q9",
+          q: "Sie brauchen einen neuen Fernseher.",
+          qAr: "تحتاج إلى تلفاز جديد.",
+          options: ["im Untergeschoss", "im 3. Stock", "anderer Stock"],
+          correct: 1,
+          whyAr: "قيل في 3. Stock: Fernseher.",
+        },
+      {
+          id: "a2l2-q10",
+          q: "Sie suchen Schuhe für Ihre Tochter.",
+          qAr: "تبحث عن أحذية لابنتك.",
+          options: ["im 2. Stock", "im 3. Stock", "anderer Stock"],
+          correct: 2,
+          whyAr: "Schuhe stehen im 1. Stock، ليس بين الخيارين، لذلك c.",
+        },
     ],
   },
 
-  /* ═══════════ Teil 3 — Texte: Auswahl ═══════════ */
+  /* ═══════════ Teil 3 — E-Mail: a / b / c ═══════════ */
   {
     teil: 3,
-    title: "Teil 3 — Kurzer Bericht",
-    titleAr: "الجزء 3 — تقرير قصير",
+    title: "Teil 3 — E-Mail",
+    titleAr: "الجزء 3 — بريد إلكتروني",
     minutes: 8,
     points: 25,
     kind: "mcq",
-    introAr: "اقرأ النص وأجب عن الأسئلة باختيار الخيار الصحيح من بين 3.",
+    introAr: "اقرأ الرسالة الإلكترونية. لكل سؤال اختر الجواب الصحيح: a أو b أو c.",
     text:
-      "Letzten Sommer habe ich zum ersten Mal an einem Sprachkurs in Berlin teilgenommen. " +
-      "Der Unterricht war sehr interessant, aber am Anfang habe ich viele Fehler gemacht. " +
-      "Mit der Zeit wurde es besser. Heute kann ich mich im Alltag gut verständigen. " +
-      "Ich empfehle jedem, im Ausland einen Kurs zu besuchen, weil man dort viel schneller lernt. " +
-      "Mein Kurs dauerte drei Monate.",
+      "Liebe Tom,\n\n" +
+      "am Samstag ziehe ich in meine neue Wohnung in der Lindenstraße. Der Umzug ist schon organisiert, aber ich brauche noch Hilfe beim Tragen der Möbel. Hättest du um neun Uhr Zeit? Mein Bruder kommt auch mit seinem Transporter.\n\n" +
+      "Wenn du Lust hast, essen wir danach zusammen. Ich lade dich ein, ich koche meine berühmte Gemüsesuppe.\n\n" +
+      "Ach ja, die Waschmaschine in der neuen Wohnung ist leider kaputt. Ich habe dem Vermieter schon geschrieben, aber er antwortet nicht. Vielleicht weißt du, an wen ich mich wenden kann?\n\n" +
+      "Liebe Grüße\nLisa",
     questions: [
       {
-        id: "a2l3-q1",
-        q: "Wo hat die Person den Kurs besucht?",
-        qAr: "أين حضر الشخص الدورة؟",
-        options: ["In Hamburg", "In Berlin", "Im Ausland, in Wien"],
+        id: "a2l3-q11",
+        q: "Lisa zieht am Samstag...",
+        qAr: "ستنتقل ليزا يوم السبت...",
+        options: ["in eine andere Stadt", "in eine neue Wohnung", "zu ihrem Bruder"],
         correct: 1,
-        whyAr: "قال: an einem Sprachkurs in Berlin.",
+        whyAr: "قيل: ziehe ich in meine neue Wohnung in der Lindenstraße.",
       },
       {
-        id: "a2l3-q2",
-        q: "Wie war der Anfang?",
-        qAr: "كيف كانت البداية؟",
-        options: ["Sehr leicht und gut erklärt", "Schwierig, mit vielen Fehlern", "Langweilig und ohne Beispiele"],
+          id: "a2l3-q12",
+          q: "Lisa braucht Tom, weil sie...",
+          qAr: "ليزا تحتاج توم لأنها...",
+          options: ["ein Auto für den Umzug sucht", "einen Tisch für die Küche sucht", "Hilfe beim Tragen der Möbel braucht"],
+          correct: 2,
+          whyAr: "قيل: ich brauche noch Hilfe beim Tragen der Möbel.",
+        },
+      {
+        id: "a2l3-q13",
+        q: "Was machen Lisa und Tom nach dem Umzug?",
+        qAr: "ماذا تفعل لينا وتوم بعد الانتقال؟",
+        options: ["Sie sehen einen Film", "Sie essen zusammen", "Tom fährt nach Hause"],
         correct: 1,
-        whyAr: "قال: habe ich viele Fehler gemacht.",
+        whyAr: "قالت: essen wir danach zusammen.",
       },
       {
-        id: "a2l3-q3",
-        q: "Was empfiehlt die Person?",
-        qAr: "ماذا يوصي الشخص؟",
-        options: ["Zu Hause allein zu lernen", "Einen Kurs im Ausland zu besuchen", "Ein Buch über das Land zu kaufen"],
-        correct: 1,
-        whyAr: "قال: ich empfehle jedem, im Ausland einen Kurs zu besuchen.",
+        id: "a2l3-q14",
+        q: "Was ist mit der Waschmaschine?",
+        qAr: "ما خبر الغسالة؟",
+        options: ["Sie ist kaputt", "Sie ist neu", "Sie steht im Keller"],
+        correct: 0,
+        whyAr: "قيل: die Waschmaschine ... ist leider kaputt.",
       },
-      { id: "a2l3-q4", q: "Wie lange dauerte der Kurs?", qAr: "كم استغرقت الدورة؟", options: ["Drei Wochen", "Drei Monate", "Ein Jahr"], correct: 1, whyAr: "قال: Mein Kurs dauerte drei Monate." },
-      { id: "a2l3-q5", q: "Wie gut kann die Person heute Deutsch?", qAr: "ما مدى جودة ألمانية الشخص اليوم؟", options: ["Gar nicht", "Im Alltag gut", "Nur mit einem Wörterbuch"], correct: 1, whyAr: "قال: Heute kann ich mich im Alltag gut verständigen." },
+      {
+        id: "a2l3-q15",
+        q: "Was möchte Lisa von Tom wissen?",
+        qAr: "ماذا تريد ليزا أن تعرفه من توم؟",
+        options: ["Wer ihr die Waschmaschine reparieren kann", "Wo sie einen neuen Vermieter findet", "Wann der Umzug beginnt"],
+        correct: 0,
+        whyAr: "سألت: an wen ich mich wenden kann؟ أي من يمكنها أن تلجأ إليه.",
+      },
     ],
   },
 
-  /* ═══════════ Teil 4 — Alltagstexte: richtig / falsch ═══════════ */
+  /* ═══════════ Teil 4 — Zuordnung: 5 Personen ↔ 6 Anzeigen (a–f) + X ═══════════ */
   {
     teil: 4,
-    title: "Teil 4 — Aushang im Betrieb",
-    titleAr: "الجزء 4 — إعلان في مكان العمل",
+    title: "Teil 4 — Anzeigen",
+    titleAr: "الجزء 4 — إعلانات",
     minutes: 8,
     points: 25,
-    kind: "rf",
-    introAr: "اقرأ الإعلان. لكل عبارة حدّد Richtig أو Falsch.",
-    text:
-      "Liebe Kolleginnen und Kollegen,\n" +
-      "ab nächster Woche gibt es in der Kantine ein neues Mittagsmenü. Es gibt jeden Tag ein vegetarisches Gericht.\n" +
-      "Die Kantine ist montags geschlossen, weil dann renoviert wird. Bitte melden Sie Allergien bis Freitag bei Frau Koch.\n" +
-      "Viele Grüße, die Personalabteilung",
-    statements: [
-      { id: "a2l4-s1", de: "Jeden Tag gibt es ein vegetarisches Gericht.", ar: "كل يوم توجد وجبة نباتية.", isTrue: true, whyAr: "قيل: jeden Tag ein vegetarisches Gericht." },
-      { id: "a2l4-s2", de: "Die Kantine ist am Montag geöffnet.", ar: "المطعم مفتوح يوم الاثنين.", isTrue: false, whyAr: "قيل: montags geschlossen." },
-      { id: "a2l4-s3", de: "Allergien soll man bis Freitag melden.", ar: "يجب الإبلاغ عن الحساسية حتى الجمعة.", isTrue: true, whyAr: "قيل: bis Freitag bei Frau Koch." },
-      { id: "a2l4-s4", de: "Das neue Menü beginnt heute.", ar: "القائمة الجديدة تبدأ اليوم.", isTrue: false, whyAr: "قيل: ab nächster Woche." },
-      { id: "a2l4-s5", de: "Der Aushang stammt von der Personalabteilung.", ar: "الإعلان صادر عن قسم الموارد البشرية.", isTrue: true, whyAr: "قيل في آخر الإعلان: Viele Grüße, die Personalabteilung." },
+    kind: "zuordnung",
+    introAr:
+      "خمسة أشخاص يبحثون عن مكان للطعام أو الحفلات. اختر لكل شخص الإعلان المناسب (a–f). لا يُستخدم الإعلان إلا مرة واحدة. إن لم يوجد إعلان مناسب فاختر X.",
+    allowRepeat: false,
+    categories: [
+      {
+        id: "a",
+        de: "a — Café Sonnenhof: Kuchen, Torten und Eis. Großer Spielplatz im Garten. Täglich außer montags geöffnet.",
+        ar: "a — مقهى سونهوف: كعك وتورتات وآيس كريم. ملعب كبير في الحديقة. مفتوح يومياً ما عدا الاثنين.",
+      },
+      {
+        id: "b",
+        de: "b — Weinhandel Berger: Weine aus Italien und Spanien. Lieferung nach Hause. Probierpaket ab 25 Euro.",
+        ar: "b — تاجر النبيذ بيرغر: نبيذ من إيطاليا وإسبانيا. توصيل إلى المنزل. حزمة تذوّق من 25 يورو.",
+      },
+      {
+        id: "c",
+        de: "c — Festsaal Zur Linde: Platz für bis zu 150 Gäste. Hochzeiten, Feiern und Firmenfeiern. Buffet auf Wunsch.",
+        ar: "c — قاعة الحفلات «تسور لينده»: تتسع لـ150 ضيفاً. أعراس وحفلات وحفلات شركات. بوفيه حسب الطلب.",
+      },
+      {
+        id: "d",
+        de: "d — Partyservice Lecker: Fertige Menüs für Ihre Gäste, zum Abholen oder mit Lieferung. Ab 15 Euro pro Person.",
+        ar: "d — خدمة الحفلات «ليكر»: قوائم جاهزة لضيوفك، للاستلام أو بالتوصيل. من 15 يورو للشخص.",
+      },
+      {
+        id: "e",
+        de: "e — Restaurant Am Markt: Ruhige Atmosphäre, gute Küche und ein Besprechungsraum für 12 Personen.",
+        ar: "e — مطعم «أم ماركت»: أجواء هادئة ومطبخ جيد وقاعة اجتماعات لـ12 شخصاً.",
+      },
+      {
+        id: "f",
+        de: "f — Tanzschule Schritt für Schritt: Kurse für Anfänger und Fortgeschrittene. Anmeldung online.",
+        ar: "f — مدرسة الرقص «خطوة بخطوة»: دورات للمبتدئين والمتقدمين. التسجيل عبر الإنترنت.",
+      },
+      {
+        id: "x",
+        de: "X — Keine Anzeige passt.",
+        ar: "X — لا يوجد إعلان مناسب.",
+      },
+    ],
+    items: [
+      {
+        id: "a2l4-p1",
+        de: "Sara heiratet bald und möchte mit vielen Gästen in einem Lokal feiern.",
+        ar: "سارة ستتزوج قريباً وتريد الاحتفال مع ضيوف كثيرين في مكان.",
+        categoryId: "c",
+      },
+      {
+        id: "a2l4-p2",
+        de: "Petra möchte mit Geschäftspartnern in der Stadt essen gehen und über die Arbeit sprechen.",
+        ar: "بترا تريد أن تأكل مع شركاء عمل في المدينة وتتحدث عن العمل.",
+        categoryId: "e",
+      },
+      {
+        id: "a2l4-p3",
+        de: "Jens feiert seinen Geburtstag zu Hause und möchte guten Wein anbieten.",
+        ar: "يانس يحتفل بعيد ميلاده في البيت ويريد أن يقدم نبيذاً جيداً.",
+        categoryId: "b",
+      },
+      {
+        id: "a2l4-p4",
+        de: "Karsten lädt am Abend Gäste zu sich nach Hause ein, möchte aber nicht kochen.",
+        ar: "كارستن يدعو ضيوفاً إلى بيته مساءً لكنه لا يريد الطبخ.",
+        categoryId: "d",
+      },
+      {
+        id: "a2l4-p5",
+        de: "Gabriele sucht eine Sporthalle für ein Fußballturnier ihrer Kinder.",
+        ar: "غابرييله تبحث عن صالة رياضية لبطولة كرة قدم لأولادها.",
+        categoryId: "x",
+      },
     ],
   },
 ];

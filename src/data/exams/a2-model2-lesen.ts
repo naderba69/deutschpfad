@@ -1,105 +1,271 @@
 /**
  * ═══════════════════════════════════════════════════════════
- *  نموذج تدريبي (2) — قراءة A2
+ *  نموذج تدريبي (2) — قراءة A2 (البنية الرسمية لـ Goethe-Zertifikat A2)
  *  ⚠️ نموذج تدريبي من إعداد المنصة، وليس نصاً رسمياً من Goethe-Institut.
- *  Lesen: 4 أجزاء · 20 عنصراً · 100 نقطة (25 لكل جزء) · ~30 دقيقة.
- *  البنية المتبعة في A2: mcq(5) · rf(5) · mcq(5) · rf(5).
+ *  Lesen: 4 أجزاء · 30 دقيقة · 20 عنصراً (5 + 5 + 5 + 5)
+ *  Teil 1: نص صحفي · Teil 2: دليل طوابق مركز رياضي · Teil 3: بريد · Teil 4: 5 ↔ 6 + X
  * ═══════════════════════════════════════════════════════════
  */
 import type { ExamLesenTeil } from "@/types/exam";
 
 export const A2_MODEL2_LESEN: ExamLesenTeil[] = [
-  /* ═══════════ Teil 1 — Mitteilungen im Alltag: Auswahl ═══════════ */
+  /* ═══════════ Teil 1 — Zeitungstext: a / b / c ═══════════ */
   {
     teil: 1,
-    title: "Teil 1 — Mitteilungen",
-    titleAr: "الجزء 1 — رسائل يومية",
+    title: "Teil 1 — Zeitungsartikel",
+    titleAr: "الجزء 1 — مقال صحفي",
     minutes: 7,
     points: 25,
     kind: "mcq",
-    introAr: "اقرأ الرسائل القصيرة. لكل سؤال اختر الجواب الصحيح من بين 3 خيارات.",
+    introAr: "اقرأ المقال من الجريدة. لكل سؤال اختر الجواب الصحيح: a أو b أو c.",
     text:
-      "(a) Hallo Amin, mein Zug kommt um 18:40 Uhr an. Kannst du mich am Bahnhof abholen? Sonst nehme ich ein Taxi. Gruß, Lena\n" +
-      "(b) Liebe Nachbarn, am Samstag feiern wir Geburtstag. Die Musik ist bis 22 Uhr zu hören. Wir bitten um Verständnis. Familie Krüger\n" +
-      "(c) Sehr geehrte Frau Hamdi, Ihr Termin am Dienstag muss leider verschoben werden. Der neue Termin ist am Freitag um 14 Uhr.\n" +
-      "(d) Hallo Paul, kannst du heute Abend den Schlüssel bei Frau Berg abholen? Ich bin bis acht im Büro. Mara\n" +
-      "(e) Achtung: Der Aufzug im Haus B ist heute wegen einer Reparatur außer Betrieb. Bitte nehmen Sie die Treppe. Hausverwaltung",
+      "Der Fahrradkurier Max Berg\n\n" +
+      "Max Berg fährt seit fünf Jahren als Fahrradkurier in Leipzig. Bei Wind und Regen ist er immer unterwegs, nur bei Eis bleibt er zu Hause. Seine Strecke ist täglich ungefähr 60 Kilometer lang.\n" +
+      "Dass er diesen Beruf gewählt hat, war eher Zufall. Nach dem Abitur wollte er Architektur studieren, aber er bekam keinen Studienplatz. Also fing er als Fahrer an und entdeckte, wie viel ihm die Arbeit im Freien gefällt.\n" +
+      "Im Winter trägt Max eine warme Jacke mit reflektierenden Streifen. Er sagt, Sicherheit sei das Wichtigste. Deshalb trägt er auch immer einen Helm, auch wenn viele Kollegen keinen tragen.\n" +
+      "Nächstes Jahr möchte er eine eigene Firma gründen und zwei Fahrer einstellen.",
     questions: [
-      { id: "m2b1-q1", q: "Was möchte Lena?", qAr: "ماذا تريد لينا؟", options: ["Abgeholt werden", "Ein Taxi bestellen", "Später kommen"], correct: 0, whyAr: "في (a): Kannst du mich am Bahnhof abholen?" },
-      { id: "m2b1-q2", q: "Warum schreibt Familie Krüger?", qAr: "لماذا تكتب عائلة كروغر؟", options: ["Um sich zu entschuldigen", "Um einzuladen", "Um sich zu beschweren"], correct: 0, whyAr: "في (b): Wir bitten um Verständnis — اعتذار عن الضجيج." },
-      { id: "m2b1-q3", q: "Wann ist der neue Termin?", qAr: "متى الموعد الجديد؟", options: ["Dienstag", "Freitag", "Samstag"], correct: 1, whyAr: "في (c): Der neue Termin ist am Freitag um 14 Uhr." },
-      { id: "m2b1-q4", q: "Wo soll Paul den Schlüssel abholen?", qAr: "أين يُفترض أن يأخذ بول المفتاح؟", options: ["Im Büro nebenan", "Bei Frau Berg", "Im Haus B im Hof"], correct: 1, whyAr: "في (d): den Schlüssel bei Frau Berg abholen." },
-      { id: "m2b1-q5", q: "Warum ist der Aufzug außer Betrieb?", qAr: "لماذا المصعد معطّل؟", options: ["Wegen eines Stromausfalls", "Wegen einer Reparatur", "Wegen eines Umzugs"], correct: 1, whyAr: "في (e): wegen einer Reparatur außer Betrieb." },
+      {
+        id: "m2l1-q1",
+        q: "Wie viele Kilometer fährt Max täglich?",
+        qAr: "كم كيلومتراً يقطع ماكس يومياً؟",
+        options: ["etwa 60 Kilometer", "etwa 16 Kilometer", "etwa 600 Kilometer"],
+        correct: 0,
+        whyAr: "قيل: ungefähr 60 Kilometer täglich.",
+      },
+      {
+        id: "m2l1-q2",
+        q: "Warum ist Max Fahrradkurier geworden?",
+        qAr: "لماذا أصبح ماكس ساعي دراجة؟",
+        options: ["Er hat schon Architektur studiert.", "Er hat keinen Studienplatz bekommen.", "Er wollte lieber im Büro arbeiten."],
+        correct: 1,
+        whyAr: "قيل: bekam keinen Studienplatz، فبدأ عملاً آخر.",
+      },
+      {
+        id: "m2l1-q3",
+        q: "Wann bleibt Max zu Hause?",
+        qAr: "متى يبقى ماكس في البيت؟",
+        options: ["Bei Regen", "Bei Eis", "Bei Wind"],
+        correct: 1,
+        whyAr: "قيل: nur bei Eis bleibt er zu Hause.",
+      },
+      {
+        id: "m2l1-q4",
+        q: "Was ist Max bei der Arbeit besonders wichtig?",
+        qAr: "ما الأهم لماكس في العمل؟",
+        options: ["Die Farbe seiner Jacke", "Sein Gehalt", "Die Sicherheit"],
+        correct: 2,
+        whyAr: "قال: Sicherheit sei das Wichtigste.",
+      },
+      {
+        id: "m2l1-q5",
+        q: "Was plant Max für das nächste Jahr?",
+        qAr: "ماذا يخطط ماكس للعام القادم؟",
+        options: ["Ein Studium", "Eine eigene Firma", "Einen Umzug nach Berlin"],
+        correct: 1,
+        whyAr: "قال: eine eigene Firma gründen.",
+      },
     ],
   },
 
-  /* ═══════════ Teil 2 — Anzeigen: richtig / falsch ═══════════ */
+  /* ═══════════ Teil 2 — Etagen-Wegweiser: a / b / c (c = anderer Stock) ═══════════ */
   {
     teil: 2,
-    title: "Teil 2 — Anzeige",
-    titleAr: "الجزء 2 — إعلان",
+    title: "Teil 2 — Wegweiser im Sportzentrum",
+    titleAr: "الجزء 2 — دليل المركز الرياضي",
     minutes: 7,
     points: 25,
-    kind: "rf",
-    introAr: "اقرأ الإعلان. لكل عبارة حدّد Richtig أو Falsch.",
+    kind: "mcq",
+    introAr:
+      "أمامك دليل طوابق «المركز الرياضي نورد-بارك». لكل مهمة اختر الطابق المناسب: a أو b. إذا لم يكن الطابق المناسب في الخيارين فاختر c «anderer Stock».",
     text:
-      "Fahrradverleih am See\n" +
-      "Wir verleihen City-Fahrräder und E-Bikes. Ein City-Fahrrad kostet 8 Euro pro Tag, ein E-Bike 18 Euro.\n" +
-      "Für Kinder gibt es kleinere Fahrräder ohne Gebühr, wenn ein Erwachsener mietet.\n" +
-      "Wir sind täglich von 9 bis 19 Uhr geöffnet. Bei Regen bleibt der Verleih geschlossen.\n" +
-      "Helme sind im Preis enthalten.",
-    statements: [
-      { id: "m2b2-s1", de: "Ein E-Bike kostet mehr als ein City-Fahrrad.", ar: "الدراجة الكهربائية أغلى من العادية.", isTrue: true, whyAr: "قيل: E-Bike 18 Euro مقابل City-Fahrrad 8 Euro." },
-      { id: "m2b2-s2", de: "Kinderfahrräder kosten immer extra.", ar: "دراجات الأطفال بمقابل دائماً.", isTrue: false, whyAr: "قيل: ohne Gebühr، إن استأجر شخص بالغ." },
-      { id: "m2b2-s3", de: "Der Verleih ist auch bei Regen offen.", ar: "التأجير مفتوح حتى في المطر.", isTrue: false, whyAr: "قيل: Bei Regen bleibt der Verleih geschlossen." },
-      { id: "m2b2-s4", de: "Die Helme muss man nicht extra bezahlen.", ar: "لا يُدفع للخوذة مبلغ إضافي.", isTrue: true, whyAr: "قيل: Helme sind im Preis enthalten." },
-      { id: "m2b2-s5", de: "Der Verleih öffnet täglich um 9 Uhr.", ar: "التأجير يُفتح يومياً في التاسعة.", isTrue: true, whyAr: "قيل: Wir sind täglich von 9 bis 19 Uhr geöffnet." },
+      "Sportzentrum Nordpark\n" +
+      "3. Stock: Fitnessraum, Kraftgeräte, Cafeteria mit Blick auf den Park\n" +
+      "2. Stock: Yoga, Tanzkurse, Massage, Umkleiden\n" +
+      "1. Stock: Kurse für Kinder, Kletterwand\n" +
+      "Erdgeschoss: Information, Kasse, Kiosk, Sportartikel\n" +
+      "Untergeschoss: Schwimmbad, Sauna, Schließfächer",
+    questions: [
+      {
+          id: "m2l2-q6",
+          q: "Sie möchten Sportschuhe kaufen.",
+          qAr: "تريد أن تشتري أحذية رياضية.",
+          options: ["im 1. Stock", "im Erdgeschoss", "anderer Stock"],
+          correct: 1,
+          whyAr: "قيل في Erdgeschoss: Sportartikel.",
+        },
+      {
+          id: "m2l2-q7",
+          q: "Sie wollen am Nachmittag Yoga machen.",
+          qAr: "تريد أن تمارس اليوغا بعد الظهر.",
+          options: ["im 2. Stock", "im 3. Stock", "anderer Stock"],
+          correct: 0,
+          whyAr: "قيل في 2. Stock: Yoga.",
+        },
+      {
+          id: "m2l2-q8",
+          q: "Ihr Sohn möchte klettern lernen.",
+          qAr: "ابنك يريد أن يتعلم التسلق.",
+          options: ["im 1. Stock", "im Erdgeschoss", "anderer Stock"],
+          correct: 0,
+          whyAr: "قيل في 1. Stock: Kletterwand.",
+        },
+      {
+          id: "m2l2-q9",
+          q: "Sie möchten nach dem Training einen Kaffee trinken.",
+          qAr: "تريد أن تشرب قهوة بعد التمرين.",
+          options: ["im Untergeschoss", "im 3. Stock", "anderer Stock"],
+          correct: 1,
+          whyAr: "قيل في 3. Stock: Cafeteria.",
+        },
+      {
+          id: "m2l2-q10",
+          q: "Sie suchen einen Termin für eine Massage.",
+          qAr: "تبحث عن موعد للتدليك.",
+          options: ["im 1. Stock", "im 3. Stock", "anderer Stock"],
+          correct: 2,
+          whyAr: "Massage steht im 2. Stock، ليس بين الخيارين، لذلك c.",
+        },
     ],
   },
 
-  /* ═══════════ Teil 3 — Bericht aus dem Alltag: Auswahl ═══════════ */
+  /* ═══════════ Teil 3 — E-Mail: a / b / c ═══════════ */
   {
     teil: 3,
-    title: "Teil 3 — Bericht",
-    titleAr: "الجزء 3 — تقرير من الحياة اليومية",
+    title: "Teil 3 — E-Mail",
+    titleAr: "الجزء 3 — بريد إلكتروني",
     minutes: 8,
     points: 25,
     kind: "mcq",
-    introAr: "اقرأ النص وأجب عن الأسئلة باختيار الخيار الصحيح من بين 3.",
+    introAr: "اقرأ الرسالة الإلكترونية. لكل سؤال اختر الجواب الصحيح: a أو b أو c.",
     text:
-      "Seit drei Monaten arbeite ich in einem Hotel in Hamburg. Am Anfang war alles schwierig: Ich habe die Aufgaben nicht verstanden und " +
-      "meine Kollegen sprachen sehr schnell. Deshalb habe ich jeden Abend zehn neue Wörter gelernt und mit meiner Kollegin Sara geübt. " +
-      "Heute telefoniere ich selbst mit Gästen und schreibe E-Mails auf Deutsch. Im September mache ich die Prüfung A2, " +
-      "und danach möchte ich eine Ausbildung als Hotelfachfrau beginnen. Außerdem möchte ich einen Computerkurs besuchen.",
+      "Liebe Hanna,\n\n" +
+      "vielen Dank für deine Einladung zu deinem Geburtstag! Leider kann ich am Freitag nicht kommen, weil ich bis 18 Uhr im Büro arbeiten muss. Am Samstag komme ich aber gern. Soll ich etwas mitbringen? Ich könnte einen Salat machen oder Getränke kaufen.\n\n" +
+      "Außerdem habe ich eine Frage: Kennst du ein gutes Hotel in Hamburg? Mein Freund und ich möchten im Juni für zwei Tage hinfahren. Wir suchen etwas Ruhiges, das nicht zu teuer ist.\n\n" +
+      "Viele Grüße\nAnja",
     questions: [
-      { id: "m2b3-q1", q: "Warum war der Anfang schwierig?", qAr: "لماذا كانت البداية صعبة؟", options: ["Das Hotel war zu groß", "Sie verstand die Aufgaben nicht", "Sie hatte keinen Vertrag"], correct: 1, whyAr: "قالت: Ich habe die Aufgaben nicht verstanden." },
-      { id: "m2b3-q2", q: "Was hat ihr geholfen?", qAr: "ما الذي ساعدها؟", options: ["Jeden Abend zehn Wörter lernen", "Ein neuer Kurs am Wochenende", "Die Arbeit im Restaurant"], correct: 0, whyAr: "قالت: habe ich jeden Abend zehn neue Wörter gelernt." },
-      { id: "m2b3-q3", q: "Was möchte sie nach der Prüfung machen?", qAr: "ماذا تريد أن تفعل بعد الامتحان؟", options: ["In ein anderes Hotel wechseln", "Eine Ausbildung beginnen", "Zurück in ihr Land fahren"], correct: 1, whyAr: "قالت: möchte ich eine Ausbildung als Hotelfachfrau beginnen." },
-      { id: "m2b3-q4", q: "Mit wem hat sie geübt?", qAr: "مع من تدرّبت؟", options: ["Mit ihrem Chef, Herrn Koch", "Mit ihrer Kollegin Sara", "Mit einem Lehrer aus dem Kurs"], correct: 1, whyAr: "قالت: mit meiner Kollegin Sara geübt." },
-      { id: "m2b3-q5", q: "Was plant sie außerdem?", qAr: "ماذا تخطط أيضاً؟", options: ["Einen Computerkurs besuchen", "Nach Berlin in eine andere Stadt", "Das Hotel nach zwei Jahren wechseln"], correct: 0, whyAr: "قالت: möchte ich außerdem einen Computerkurs besuchen." },
+      {
+        id: "m2l3-q11",
+        q: "Warum kann Anja am Freitag nicht kommen?",
+        qAr: "لماذا لا تستطيع آنيا الحضور يوم الجمعة؟",
+        options: ["Sie ist krank.", "Sie muss im Büro arbeiten.", "Sie fährt nach Hamburg."],
+        correct: 1,
+        whyAr: "قالت: weil ich bis 18 Uhr im Büro arbeiten muss.",
+      },
+      {
+          id: "m2l3-q12",
+          q: "Was kann Anja zur Feier mitbringen?",
+          qAr: "ماذا يمكن أن تحضر آنيا للحفل؟",
+          options: ["Einen Salat oder Getränke", "Einen Kuchen für alle Gäste", "Einen Stuhl für den Garten"],
+          correct: 0,
+          whyAr: "قالت: Ich könnte einen Salat machen oder Getränke kaufen.",
+        },
+      {
+        id: "m2l3-q13",
+        q: "Was sucht Anja?",
+        qAr: "ماذا تبحث آنيا؟",
+        options: ["Ein Restaurant", "Einen Kurs", "Ein Hotel"],
+        correct: 2,
+        whyAr: "قالت: Kennst du ein gutes Hotel in Hamburg?",
+      },
+      {
+        id: "m2l3-q14",
+        q: "Wann möchte Anja nach Hamburg fahren?",
+        qAr: "متى تريد آنيا السفر إلى هامبورغ؟",
+        options: ["Im Mai", "Im Juni", "Im Juli"],
+        correct: 1,
+        whyAr: "قالت: im Juni für zwei Tage.",
+      },
+      {
+        id: "m2l3-q15",
+        q: "Wie soll das Hotel sein?",
+        qAr: "كيف يجب أن يكون الفندق؟",
+        options: ["Groß und teuer", "Im Zentrum mit Pool", "Ruhig und nicht zu teuer"],
+        correct: 2,
+        whyAr: "قالت: etwas Ruhiges, das nicht zu teuer ist.",
+      },
     ],
   },
 
-  /* ═══════════ Teil 4 — Aushänge: richtig / falsch ═══════════ */
+  /* ═══════════ Teil 4 — Zuordnung: 5 Personen ↔ 6 Anzeigen (a–f) + X ═══════════ */
   {
     teil: 4,
-    title: "Teil 4 — Aushänge",
-    titleAr: "الجزء 4 — لوحات إعلانية",
+    title: "Teil 4 — Kurse und Betreuung",
+    titleAr: "الجزء 4 — دورات ورعاية",
     minutes: 8,
     points: 25,
-    kind: "rf",
-    introAr: "اقرأ لوحات الإعلانات. لكل عبارة حدّد Richtig أو Falsch.",
-    text:
-      "Stadtbibliothek — Neues Angebot\n" +
-      "Ab Januar können Sie Bücher und DVDs online verlängern. Dafür brauchen Sie Ihre Lesernummer und ein Passwort.\n" +
-      "Die Bibliothek bleibt am 1. Januar geschlossen. An allen anderen Tagen gilt: Montag bis Freitag 10 bis 19 Uhr, Samstag 10 bis 14 Uhr.\n" +
-      "Für Studenten ist die Anmeldung kostenlos, andere Besucher zahlen 20 Euro pro Jahr.",
-    statements: [
-      { id: "m2b4-s1", de: "Man kann Bücher ab Januar online verlängern.", ar: "يمكن تمديد الكتب إلكترونياً من يناير.", isTrue: true, whyAr: "قيل: Ab Januar können Sie Bücher und DVDs online verlängern." },
-      { id: "m2b4-s2", de: "Die Bibliothek ist am Samstagnachmittag geöffnet.", ar: "المكتبة مفتوحة بعد ظهر السبت.", isTrue: false, whyAr: "قيل: Samstag 10 bis 14 Uhr — يغلق بعد الظهر." },
-      { id: "m2b4-s3", de: "Studenten zahlen eine kleine Gebühr.", ar: "الطلبة يدفعون رسماً صغيراً.", isTrue: false, whyAr: "قيل: Für Studenten ist die Anmeldung kostenlos." },
-      { id: "m2b4-s4", de: "Für die Verlängerung online braucht man ein Passwort.", ar: "للتمديد الإلكتروني يُحتاج إلى كلمة مرور.", isTrue: true, whyAr: "قيل: brauchen Sie Ihre Lesernummer und ein Passwort." },
-      { id: "m2b4-s5", de: "Die Bibliothek ist am 1. Januar geschlossen.", ar: "المكتبة مغلقة في الأول من يناير.", isTrue: true, whyAr: "قيل: Die Bibliothek bleibt am 1. Januar geschlossen." },
+    kind: "zuordnung",
+    introAr:
+      "خمسة أشخاص يبحثون عن دورة أو رعاية. اختر لكل شخص الإعلان المناسب (a–f). لا يُستخدم الإعلان إلا مرة واحدة. إن لم يوجد إعلان مناسب فاختر X.",
+    allowRepeat: false,
+    categories: [
+      {
+        id: "a",
+        de: "a — Sprachschule Lingua: Abendkurse Deutsch für Erwachsene, montags und mittwochs von 18 bis 20 Uhr.",
+        ar: "a — مدرسة اللغات «لينغوا»: دورات ألمانية مسائية للبالغين، الاثنين والأربعاء من 18 إلى 20.",
+      },
+      {
+        id: "b",
+        de: "b — Krabbelgruppe Sonnenschein: Betreuung für Kinder bis drei Jahre, vormittags von Montag bis Freitag.",
+        ar: "b — مجموعة الحضانة «زونننشاين»: رعاية للأطفال حتى ثلاث سنوات، صباحاً من الاثنين إلى الجمعة.",
+      },
+      {
+        id: "c",
+        de: "c — Computerschule Digital: Kurse für Senioren und Anfänger, dienstags und donnerstags nachmittags.",
+        ar: "c — مدرسة الحاسوب «ديجيتال»: دورات لكبار السن والمبتدئين، الثلاثاء والخميس بعد الظهر.",
+      },
+      {
+        id: "d",
+        de: "d — Nachhilfe Schulerfolg: Mathe und Englisch für Schülerinnen und Schüler, auch online.",
+        ar: "d — دروس الدعم «نجاح دراسي»: رياضيات وإنجليزية للتلاميذ، ويمكن أونلاين أيضاً.",
+      },
+      {
+        id: "e",
+        de: "e — Kochschule Topf und Pfanne: Kurse für Gemüse-Gerichte, für alle Niveaus.",
+        ar: "e — مدرسة الطبخ «توبف أوند بفانه»: دورات لأطباق الخضار، لكل المستويات.",
+      },
+      {
+        id: "f",
+        de: "f — Musikschule Akkord: Gitarre, Klavier und Gesang für Erwachsene.",
+        ar: "f — مدرسة الموسيقى «أكورد»: غيتار وبيانو وغناء للبالغين.",
+      },
+      {
+        id: "x",
+        de: "X — Keine Anzeige passt.",
+        ar: "X — لا يوجد إعلان مناسب.",
+      },
+    ],
+    items: [
+      {
+        id: "m2l4-p1",
+        de: "Ein Ingenieur möchte am Abend Deutsch lernen.",
+        ar: "مهندس يريد أن يتعلم الألمانية مساءً.",
+        categoryId: "a",
+      },
+      {
+        id: "m2l4-p2",
+        de: "Eine Mutter sucht eine Betreuung für ihr Baby am Vormittag.",
+        ar: "أم تبحث عن رعاية لطفلها الرضيع في الصباح.",
+        categoryId: "b",
+      },
+      {
+        id: "m2l4-p3",
+        de: "Ein Rentner möchte einen Computerkurs besuchen.",
+        ar: "متقاعد يريد أن يحضر دورة حاسوب.",
+        categoryId: "c",
+      },
+      {
+        id: "m2l4-p4",
+        de: "Eine Schülerin braucht Hilfe bei Mathematik.",
+        ar: "تلميذة تحتاج مساعدة في الرياضيات.",
+        categoryId: "d",
+      },
+      {
+        id: "m2l4-p5",
+        de: "Ein Student sucht einen Chor, der am Wochenende probt.",
+        ar: "طالب يبحث عن جوقة تتدرب في عطلة نهاية الأسبوع.",
+        categoryId: "x",
+      },
     ],
   },
 ];

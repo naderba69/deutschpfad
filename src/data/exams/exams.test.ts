@@ -161,10 +161,10 @@ describe("محرك امتحان Goethe-B2 الرسمي", () => {
     expect(section?.textAr).not.toContain("المستخدم غير الصحيح");
   });
 
-  it("يستعمل الفعل الانعكاسي في اقتراح إعادة اللقاء", () => {
-    const messagePart = A2_LESEN.find((part) => part.teil === 1);
-    expect(messagePart?.text).toContain("Können wir uns morgen um drei treffen?");
-    expect(messagePart?.text).not.toContain("Können wir morgen um drei treffen?");
+  it("يستعمل صيغة الاقتراح الصحيحة في رسالة قراءة A2 (Hättest du … Zeit?)", () => {
+    const emailPart = A2_LESEN.find((part) => part.teil === 3);
+    expect(emailPart?.text).toContain("Hättest du um neun Uhr Zeit?");
+    expect(emailPart?.text).not.toContain("Hättest du neun Uhr Zeit?");
   });
 
   it("يستخدم صيغة سليمة لـ Auto المحايد في نص الاستدامة", () => {
