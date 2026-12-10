@@ -5,6 +5,7 @@
  *  Lesen: 5 أجزاء · 65 دقيقة · 30 عنصراً (6 + 6 + 7 + 7 + 4)
  *  Teil 1: 6 اختيار من 3 · Teil 2: 6 Richtig/Falsch · Teil 3: 7 ↔ إعلانات A–J + X
  *  Teil 4: 7 Richtig/Falsch · Teil 5: 4 فجوات (اختيار من 3)
+ *  ترتيب الأنواع متطابق في النماذج الثلاثة: mcq · rf · zuordnung · rf · mcq (قرار المالك)
  * ═══════════════════════════════════════════════════════════
  */
 import type { ExamLesenTeil } from "@/types/exam";

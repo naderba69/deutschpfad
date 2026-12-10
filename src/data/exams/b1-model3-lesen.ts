@@ -4,7 +4,8 @@
  *  ⚠️ نموذج تدريبي من إعداد المنصة، وليس نصاً رسمياً من Goethe-Institut.
  *  Lesen: 5 أجزاء · 65 دقيقة · 30 عنصراً (6 + 6 + 7 + 7 + 4)
  *  Teil 1: 6 اختيار من 3 · Teil 2: 6 Richtig/Falsch · Teil 3: 7 ↔ عروض عمل A–J + X
- *  Teil 4: 7 اختيار من 3 (آراء القرّاء) · Teil 5: 4 فجوات (اختيار من 3)
+ *  Teil 4: 7 Richtig/Falsch (آراء القرّاء) · Teil 5: 4 فجوات (اختيار من 3)
+ *  ترتيب الأنواع متطابق في النماذج الثلاثة: mcq · rf · zuordnung · rf · mcq (قرار المالك)
  * ═══════════════════════════════════════════════════════════
  */
 import type { ExamLesenTeil } from "@/types/exam";
@@ -145,71 +146,22 @@ export const B1_MODEL3_LESEN: ExamLesenTeil[] = [
     titleAr: "الجزء 4 — رسائل القرّاء",
     minutes: 15,
     points: 23,
-    kind: "mcq",
-    introAr: "اقرأ die Leserbriefe zum Thema Arbeitszeit. لكل سؤال اختر الجواب الصحيح: a أو b أو c.",
+    kind: "rf",
+    introAr: "اقرأ الرسائل. لكل عبارة حدّد Richtig (صحيحة) أو Falsch (خاطئة) حسب الرسائل.",
     text:
       "Leserbriefe zum Thema Arbeitszeit\n" +
       "Ulla (Hamburg): Ich arbeite seit zehn Jahren in der Pflege. Wenn der Dienstplan kurzfristig geändert wird, habe ich kaum Zeit für meine Familie. Ich wünsche mir feste Arbeitszeiten.\n" +
       "Jens (Essen): Ich finde die Vier-Tage-Woche gut. Ich habe dann einen freien Tag mehr für Hobbys und Sport. Die Arbeit wird trotzdem fertig.\n" +
       "Mehmet (Stuttgart): Der Vorschlag ist nicht realistisch. In unserer Firma gibt es jeden Tag Kunden, und die müssen versorgt werden.\n" +
       "Greta (Leipzig): Früher war es normal, bis zum Abend zu arbeiten. Heute sollte man flexibel sein dürfen, zum Beispiel von zu Hause aus.",
-    questions: [
-      {
-        id: "m3b1l4-q1",
-        q: "Was stört Ulla an ihrer Arbeit?",
-        qAr: "ما الذي يزعج أولا في عملها؟",
-        options: ["Der Dienstplan ändert sich kurzfristig.", "Sie bekommt für die Arbeit zu wenig Geld.", "Der Weg zur Arbeit ist für sie sehr lang."],
-        correct: 0,
-        whyAr: "قالت: Wenn der Dienstplan kurzfristig geändert wird.",
-      },
-      {
-        id: "m3b1l4-q2",
-        q: "Was wünscht sich Ulla?",
-        qAr: "ماذا تتمنى أولا؟",
-        options: ["Feste Arbeitszeiten.", "Mehr Urlaub im Sommer.", "Eine bessere Bezahlung."],
-        correct: 0,
-        whyAr: "قالت: Ich wünsche mir feste Arbeitszeiten.",
-      },
-      {
-        id: "m3b1l4-q3",
-        q: "Was gefällt Jens an der Vier-Tage-Woche?",
-        qAr: "ما الذي يعجب ينس في أسبوع الأربعة أيام؟",
-        options: ["Er hat einen freien Tag mehr.", "Er verdient mehr Geld.", "Er muss weniger Kunden betreuen."],
-        correct: 0,
-        whyAr: "قال: Ich habe dann einen freien Tag mehr.",
-      },
-      {
-        id: "m3b1l4-q4",
-        q: "Was meint Jens zur Arbeit mit vier Tagen?",
-        qAr: "ماذا يرى ينس بخصوص العمل؟",
-        options: ["Sie wird trotzdem fertig.", "Sie wird dadurch langweilig.", "Sie wird an Freunde verteilt."],
-        correct: 0,
-        whyAr: "قال: Die Arbeit wird trotzdem fertig.",
-      },
-      {
-        id: "m3b1l4-q5",
-        q: "Warum hält Mehmet den Vorschlag für unrealistisch?",
-        qAr: "لماذا يرى مَحمت الاقتراح غير واقعي؟",
-        options: ["Die Kunden müssen jeden Tag versorgt werden.", "Die Firma hat keinen Platz für Autos.", "Die Mitarbeiter wollen lieber früher gehen."],
-        correct: 0,
-        whyAr: "قال: In unserer Firma gibt es jeden Tag Kunden, und die müssen versorgt werden.",
-      },
-      {
-        id: "m3b1l4-q6",
-        q: "Was sagt Greta über früher?",
-        qAr: "ماذا تقول غريتا عن الماضي؟",
-        options: ["Man arbeitete oft bis am Abend.", "Man hatte immer einen freien Samstag.", "Man konnte von zu Hause arbeiten."],
-        correct: 0,
-        whyAr: "قالت: Früher war es normal, bis zum Abend zu arbeiten.",
-      },
-      {
-        id: "m3b1l4-q7",
-        q: "Was wünscht sich Greta heute?",
-        qAr: "ماذا تتمنى غريتا اليوم؟",
-        options: ["Flexibel arbeiten dürfen, auch zu Hause.", "Mehr Kollegen in ihrer Firma.", "Eine größere Wohnung in Leipzig."],
-        correct: 0,
-        whyAr: "قالت: Heute sollte man flexibel sein dürfen, zum Beispiel von zu Hause aus.",
-      },
+    statements: [
+      { id: "m3b1l4-s1", de: "Ulla wünscht sich feste Arbeitszeiten.", ar: "أولا تتمنى ساعات عمل ثابتة.", isTrue: true, whyAr: "قالت: Ich wünsche mir feste Arbeitszeiten." },
+      { id: "m3b1l4-s2", de: "Ulla findet kurzfristige Änderungen im Dienstplan gut.", ar: "أولا ترى أن التغييرات القصيرة في جدول المناوبات جيدة.", isTrue: false, whyAr: "قالت: habe ich kaum Zeit für meine Familie." },
+      { id: "m3b1l4-s3", de: "Jens findet die Vier-Tage-Woche gut.", ar: "ينس يرى أن أسبوع الأربعة أيام جيد.", isTrue: true, whyAr: "قال: Ich finde die Vier-Tage-Woche gut." },
+      { id: "m3b1l4-s4", de: "Jens glaubt, dass die Arbeit darunter leidet.", ar: "ينس يعتقد أن العمل يتضرر بسبب ذلك.", isTrue: false, whyAr: "قال: Die Arbeit wird trotzdem fertig." },
+      { id: "m3b1l4-s5", de: "Mehmet hält den Vorschlag für realistisch.", ar: "مَحمت يرى الاقتراح واقعياً.", isTrue: false, whyAr: "قال: Der Vorschlag ist nicht realistisch." },
+      { id: "m3b1l4-s6", de: "Greta sagt, früher war es normal, bis zum Abend zu arbeiten.", ar: "غريتا تقول إن العمل حتى المساء كان أمراً عادياً في الماضي.", isTrue: true, whyAr: "قالت: Früher war es normal, bis zum Abend zu arbeiten." },
+      { id: "m3b1l4-s7", de: "Greta möchte heute flexibel arbeiten, zum Beispiel von zu Hause.", ar: "غريتا تريد اليوم أن تعمل بمرونة، مثلاً من البيت.", isTrue: true, whyAr: "قالت: Heute sollte man flexibel sein dürfen, zum Beispiel von zu Hause aus." },
     ],
   },
 

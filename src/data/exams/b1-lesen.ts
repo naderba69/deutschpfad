@@ -3,35 +3,78 @@
  *  نموذج تدريبي — قراءة B1 (البنية الرسمية لـ Goethe-Zertifikat B1)
  *  ⚠️ نموذج تدريبي من إعداد المنصة، وليس نصاً رسمياً من Goethe-Institut.
  *  Lesen: 5 أجزاء · 65 دقيقة · 30 عنصراً (6 + 6 + 7 + 7 + 4) — العدد الرسمي (Stand 1.9.2025)
- *  Teil 1: 6 Richtig/Falsch · Teil 2: 6 اختيار من 3 · Teil 3: 7 ↔ إعلانات A–J + X
- *  Teil 4: 7 Ja/Nein · Teil 5: 4 فجوات (اختيار من 3)
+ *  Teil 1: 6 اختيار من 3 · Teil 2: 6 Richtig/Falsch · Teil 3: 7 ↔ إعلانات A–J + X
+ *  Teil 4: 7 Richtig/Falsch · Teil 5: 4 فجوات (اختيار من 3)
+ *  ترتيب الأنواع متطابق في النماذج الثلاثة: mcq · rf · zuordnung · rf · mcq (قرار المالك)
  *  درجات الأجزاء (20+20+23+23+14 = 100) تقريب لـ 30 عنصراً × 3.33؛ التحويل الرسمي في `official-points.ts`.
  * ═══════════════════════════════════════════════════════════
  */
 import type { ExamLesenTeil } from "@/types/exam";
 
 export const B1_LESEN: ExamLesenTeil[] = [
-  /* ═══════════ Teil 1 — persönliche Mitteilung: Richtig / Falsch ═══════════ */
+  /* ═══════════ Teil 1 — persönliche Mitteilung: a / b / c ═══════════ */
   {
     teil: 1,
     title: "Teil 1 — Persönliche Mitteilung",
     titleAr: "الجزء 1 — رسالة شخصية",
     minutes: 10,
     points: 20,
-    kind: "rf",
-    introAr: "اقرأ الرسالة. لكل عبارة حدّد Richtig (صحيحة) أو Falsch (خاطئة) حسب ما ورد في النص.",
+    kind: "mcq",
+    introAr: "اقرأ الرسالة. لكل سؤال اختر الإجابة الصحيحة: a أو b أو c.",
     text:
       "Lieber Jonas,\n" +
       "vielen Dank für deine Einladung zu deinem Geburtstag am Samstag. Leider kann ich nicht kommen, weil ich am Wochenende nach Hamburg fahre. Meine Schwester heiratet dort. Ich habe schon einen Zug gebucht, er fährt am Freitagabend um 18 Uhr.\n" +
       "Ich bin aber sehr froh über deine Nachricht. Ich möchte dir ein Geschenk schicken. Außerdem habe ich schon mit Paul gesprochen. Er kommt bestimmt, und er bringt seine Gitarre mit.\n" +
       "Liebe Grüße\nLena",
-    statements: [
-      { id: "b1l1-s1", de: "Lena kommt zu Jonas' Geburtstag.", ar: "لينا ستحضر عيد ميلاد جوناس.", isTrue: false, whyAr: "قيل: Leider kann ich nicht kommen." },
-      { id: "b1l1-s2", de: "Lena fährt am Wochenende nach Hamburg.", ar: "لينا تسافر إلى هامبورغ في عطلة الأسبوع.", isTrue: true, whyAr: "قيل: weil ich am Wochenende nach Hamburg fahre." },
-      { id: "b1l1-s3", de: "Die Hochzeit findet in Hamburg statt.", ar: "حفل الزفاف يُقام في هامبورغ.", isTrue: true, whyAr: "قيل: Meine Schwester heiratet dort." },
-      { id: "b1l1-s4", de: "Lena fährt schon am Freitagmorgen ab.", ar: "لينا تغادر صباح الجمعة.", isTrue: false, whyAr: "قيل: der Zug fährt am Freitagabend um 18 Uhr." },
-      { id: "b1l1-s5", de: "Paul bringt ein Musikinstrument mit.", ar: "بول يحضر آلة موسيقية.", isTrue: true, whyAr: "قيل: er bringt seine Gitarre mit." },
-      { id: "b1l1-s6", de: "Lena hat Paul noch nicht gefragt.", ar: "لينا لم تسأل بول بعد.", isTrue: false, whyAr: "قيل: habe ich schon mit Paul gesprochen." },
+    questions: [
+      {
+        id: "b1l1-q1",
+        q: "Warum kann Lena nicht zum Geburtstag kommen?",
+        qAr: "لماذا لا تستطيع لينا الحضور إلى عيد الميلاد؟",
+        options: ["Sie fährt am Wochenende nach Hamburg.", "Sie ist seit einer Woche krank und muss im Bett bleiben.", "Sie hat am Samstag schon eine andere Feier."],
+        correct: 0,
+        whyAr: "قيل: weil ich am Wochenende nach Hamburg fahre.",
+      },
+      {
+        id: "b1l1-q2",
+        q: "Wann fährt Lenas Zug ab?",
+        qAr: "متى ينطلق قطار لينا؟",
+        options: ["Am Freitagmorgen um acht Uhr.", "Am Freitagabend um 18 Uhr.", "Am Samstagabend um 18 Uhr."],
+        correct: 1,
+        whyAr: "قيل: er fährt am Freitagabend um 18 Uhr.",
+      },
+      {
+        id: "b1l1-q3",
+        q: "Was schickt Lena dem Geburtstagskind?",
+        qAr: "ماذا ترسل لينا للمحتفى به؟",
+        options: ["Eine Karte.", "Einen Kuchen.", "Ein Geschenk."],
+        correct: 2,
+        whyAr: "قيل: Ich möchte dir ein Geschenk schicken.",
+      },
+      {
+        id: "b1l1-q4",
+        q: "Was bringt Paul zur Feier mit?",
+        qAr: "ماذا يحضر بول إلى الحفلة؟",
+        options: ["Seine Gitarre.", "Einen Kuchen.", "Ein Fahrrad."],
+        correct: 0,
+        whyAr: "قيل: er bringt seine Gitarre mit.",
+      },
+      {
+        id: "b1l1-q5",
+        q: "Was weiß Lena über Paul?",
+        qAr: "ماذا تعرف لينا عن بول؟",
+        options: ["Er kommt wahrscheinlich nicht.", "Er kommt bestimmt zur Feier.", "Er hat Lena ein Geschenk gemacht."],
+        correct: 1,
+        whyAr: "قيل: Er kommt bestimmt.",
+      },
+      {
+        id: "b1l1-q6",
+        q: "Wie findet Lena die Nachricht von Jonas?",
+        qAr: "كيف تجد لينا رسالة جوناس؟",
+        options: ["Sie ist verärgert.", "Sie hat die Nachricht noch nicht gelesen.", "Sie freut sich sehr über die Nachricht."],
+        correct: 2,
+        whyAr: "قيل: Ich bin aber sehr froh über deine Nachricht.",
+      },
     ],
   },
 
@@ -42,62 +85,20 @@ export const B1_LESEN: ExamLesenTeil[] = [
     titleAr: "الجزء 2 — مقالات صحفية",
     minutes: 20,
     points: 20,
-    kind: "mcq",
-    introAr: "اقرأ النصّين. أسئلة النص الأول 7–9، وأسئلة النص الثاني 10–12. اختر a أو b أو c.",
+    kind: "rf",
+    introAr: "اقرأ النصّين. لكل عبارة حدّد Richtig (صحيحة) أو Falsch (خاطئة) حسب النصّين.",
     text:
       "Text 1: Kürzere Arbeitswoche\n" +
       "Ein Betrieb in Bremen hat seit Januar eine Vier-Tage-Woche eingeführt. Die Beschäftigten arbeiten jeden Tag etwas länger, haben dafür aber freitags frei. Die Geschäftsführung berichtet, dass die Zahl der Krankmeldungen gesunken ist. Die Produktion ist dagegen nicht zurückgegangen.\n\n" +
       "Text 2: Hunde im Stadtpark\n" +
       "Im Kölner Stadtpark müssen Hunde seit diesem Sommer an der Leine geführt werden. Die Stadt möchte damit die Vögel schützen, die im Frühjahr im Gebüsch brüten. Viele Hundebesitzer finden die Regel übertrieben. Eine Umfrage zeigt aber, dass die Mehrheit der Kölner die Regel unterstützt.",
-    questions: [
-      {
-        id: "b1l2-q1",
-        q: "Was ist seit Januar neu in dem Betrieb?",
-        qAr: "ما الجديد في الشركة منذ يناير؟",
-        options: ["Die Arbeitszeit ist länger geworden.", "Die Beschäftigten haben freitags frei.", "Die Firma hat neue Maschinen gekauft."],
-        correct: 1,
-        whyAr: "قيل: haben dafür aber freitags frei.",
-      },
-      {
-        id: "b1l2-q2",
-        q: "Was berichtet die Geschäftsführung über die Krankmeldungen?",
-        qAr: "ماذا تقول الإدارة عن الإجازات المرضية؟",
-        options: ["Sie sind mehr geworden.", "Sie sind gleich geblieben.", "Sie sind gesunken."],
-        correct: 2,
-        whyAr: "قيل: die Zahl der Krankmeldungen gesunken ist.",
-      },
-      {
-        id: "b1l2-q3",
-        q: "Wie hat sich die Produktion entwickelt?",
-        qAr: "كيف تطوّر الإنتاج؟",
-        options: ["Sie ist deutlich gesunken.", "Sie ist nicht zurückgegangen.", "Sie hat sich verdoppelt."],
-        correct: 1,
-        whyAr: "قيل: Die Produktion ist dagegen nicht zurückgegangen.",
-      },
-      {
-        id: "b1l2-q4",
-        q: "Warum müssen Hunde im Kölner Stadtpark an der Leine bleiben?",
-        qAr: "لماذا يجب أن تبقى الكلاب مربوطة في حديقة كولن؟",
-        options: ["Damit die Vögel im Frühjahr geschützt sind.", "Weil es im Park zu wenig Platz gibt.", "Damit die Hunde keinen Ärger machen."],
-        correct: 0,
-        whyAr: "قيل: Die Stadt möchte damit die Vögel schützen.",
-      },
-      {
-        id: "b1l2-q5",
-        q: "Was finden viele Hundebesitzer über die Regel?",
-        qAr: "ماذا يرى كثير من أصحاب الكلاب في القاعدة؟",
-        options: ["Sie finden sie übertrieben.", "Sie finden sie sehr gut.", "Sie kennen die Regel nicht."],
-        correct: 0,
-        whyAr: "قيل: Viele Hundebesitzer finden die Regel übertrieben.",
-      },
-      {
-        id: "b1l2-q6",
-        q: "Was zeigt die Umfrage?",
-        qAr: "ماذا تُظهر الاستطلاعات؟",
-        options: ["Die Mehrheit ist gegen die Regel.", "Die Mehrheit unterstützt die Regel.", "Es gibt keine Umfrage dazu."],
-        correct: 1,
-        whyAr: "قيل: die Mehrheit der Kölner die Regel unterstützt.",
-      },
+    statements: [
+      { id: "b1l2-s1", de: "Die Beschäftigten arbeiten seit Januar jeden Tag kürzer.", ar: "الموظفون يعملون منذ يناير كل يوم أقصر.", isTrue: false, whyAr: "قيل: arbeiten jeden Tag etwas länger." },
+      { id: "b1l2-s2", de: "Die Beschäftigten haben freitags frei.", ar: "الموظفون لديهم أيام الجمعة إجازة.", isTrue: true, whyAr: "قيل: haben dafür aber freitags frei." },
+      { id: "b1l2-s3", de: "Die Produktion ist deutlich gesunken.", ar: "الإنتاج انخفض بشكل ملحوظ.", isTrue: false, whyAr: "قيل: Die Produktion ist dagegen nicht zurückgegangen." },
+      { id: "b1l2-s4", de: "Die Stadt möchte die Vögel schützen.", ar: "المدينة تريد حماية الطيور.", isTrue: true, whyAr: "قيل: Die Stadt möchte damit die Vögel schützen." },
+      { id: "b1l2-s5", de: "Viele Hundebesitzer finden die Regel gut.", ar: "كثير من أصحاب الكلاب يرون القاعدة جيدة.", isTrue: false, whyAr: "قيل: Viele Hundebesitzer finden die Regel übertrieben." },
+      { id: "b1l2-s6", de: "Die Mehrheit der Kölner unterstützt die Regel.", ar: "أغلبية سكان كولن تؤيد القاعدة.", isTrue: true, whyAr: "قيل: die Mehrheit der Kölner die Regel unterstützt." },
     ],
   },
 
