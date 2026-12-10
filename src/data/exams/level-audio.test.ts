@@ -70,13 +70,13 @@ describe("صوت A1/A2/B1 — البيانات والقرص على اتفاق", 
     expect(failures).toEqual([]);
   });
 
-  it("4 ملفات لنموذج A2 الأساسي (ملف لكل جزء، G5) لها ترويسة MP3 قابلة للتشغيل", () => {
+  it("8 ملفات لنموذج A2 الأساسي (ملف لكل جزء، والجزء 3 خمسة ملفات، G5) لها ترويسة MP3 قابلة للتشغيل", () => {
     const failures: string[] = [];
     for (const file of referenced("A2")) {
       const full = path.join(PUBLIC_DIR, LEVEL_AUDIO_BASE.A2, file);
       if (!isPlayableMp3(full)) failures.push(file);
     }
-    expect(referenced("A2")).toHaveLength(4);
+    expect(referenced("A2")).toHaveLength(8);
     expect(failures).toEqual([]);
   });
 
@@ -177,15 +177,15 @@ describe("صوت A1/A2/B1 — البيانات والقرص على اتفاق", 
     for (const t of [1, 2, 3]) expect(A1_MAIN_AUDIO_FILES[t], `جزء ${t}`).toHaveLength(1);
   });
 
-  it("جدول الملفات المشترك (A2/B1) يغطي الأجزاء الأربعة بالبنية المُنتَجة (1 · 8 · 1 · 4)", () => {
+  it("جدول الملفات المشترك (A2/B1) يغطي الأجزاء الأربعة بالبنية المُنتَجة (A2 الأساسي 1 · 1 · 5 · 1)", () => {
     expect(Object.keys(LEVEL_AUDIO_FILES).map(Number).sort()).toEqual([1, 2, 3, 4]);
     expect(LEVEL_AUDIO_FILES[1]).toHaveLength(1);
     expect(LEVEL_AUDIO_FILES[2]).toHaveLength(8);
     expect(LEVEL_AUDIO_FILES[3]).toHaveLength(1);
     expect(LEVEL_AUDIO_FILES[4]).toHaveLength(4);
-    // B1: 13 ملفاً (جدوله الرئيسي الخاص بالبنية الرسمية) · A1 الرئيسي: 3 ملفات · A2 الرئيسي: 4 ملفات (البنية الرسمية، G5)
+    // B1: 13 ملفاً (جدوله الرئيسي الخاص بالبنية الرسمية) · A1 الرئيسي: 3 ملفات · A2 الرئيسي: 8 ملفات (1 · 1 · 5 · 1، البنية الرسمية، G5)
     expect(referenced("A1"), "A1").toHaveLength(3);
-    expect(referenced("A2"), "A2").toHaveLength(4);
+    expect(referenced("A2"), "A2").toHaveLength(8);
     expect(referenced("B1"), "B1").toHaveLength(13);
   });
 

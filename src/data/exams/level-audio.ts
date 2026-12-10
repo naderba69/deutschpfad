@@ -59,13 +59,14 @@ export const A1_MAIN_AUDIO_FILES: Record<number, string[]> = {
 };
 
 /**
- * ملفات A2 الرئيسي بالبنية الرسمية (4 أجزاء، G5 — §4.2): ملف واحد لكل جزء،
- * بالترتيب نفسه لنصّ الجزء (`audioSegments`). لا تُشارك جدول B1 لأن البنية مختلفة.
+ * ملفات A2 الرئيسي بالبنية الرسمية (4 أجزاء، G5 — §4.2): ملف لكل جزء في 1 و2 و4،
+ * والجزء 3 خمسة ملفات (محادثة لكل ملف)، بالترتيب نفسه لنصّ الجزء (`audioSegments`).
+ * الجزآن 2 و3 بصوتين (مقطع لكل دور). لا تُشارك جدول B1 لأن البنية مختلفة.
  */
 export const A2_MAIN_AUDIO_FILES: Record<number, string[]> = {
   1: ["hoeren-a2-t1.mp3"],
   2: ["hoeren-a2-t2.mp3"],
-  3: ["hoeren-a2-t3.mp3"],
+  3: ["hoeren-a2-t3-g1.mp3", "hoeren-a2-t3-g2.mp3", "hoeren-a2-t3-g3.mp3", "hoeren-a2-t3-g4.mp3", "hoeren-a2-t3-g5.mp3"],
   4: ["hoeren-a2-t4.mp3"],
 };
 

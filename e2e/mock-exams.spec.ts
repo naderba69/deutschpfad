@@ -17,7 +17,7 @@ import {test, expect, type Page} from "@playwright/test";
  */
 const AUDIO_FILES: Record<string, string[]> = {
   A1: ["hoeren-a1-t1.mp3", "hoeren-a1-t2.mp3", "hoeren-a1-t3.mp3"],
-  A2: ["hoeren-a2-t1.mp3", "hoeren-a2-t2.mp3", "hoeren-a2-t3.mp3", "hoeren-a2-t4.mp3"],
+  A2: ["hoeren-a2-t1.mp3", "hoeren-a2-t2.mp3", "hoeren-a2-t3-g1.mp3", "hoeren-a2-t3-g2.mp3", "hoeren-a2-t3-g3.mp3", "hoeren-a2-t3-g4.mp3", "hoeren-a2-t3-g5.mp3", "hoeren-a2-t4.mp3"],
   B1: [
     "hoeren-b1-t1-1.mp3",
     "hoeren-b1-t1-2.mp3",

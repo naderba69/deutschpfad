@@ -104,8 +104,8 @@ describe("أصول الصوت — نماذج الاستماع A1/A2/B1", () => {
   ];
 
   const A1_MAIN_FILES = ["hoeren-a1-t1.mp3", "hoeren-a1-t2.mp3", "hoeren-a1-t3.mp3"];
-  // A2 الرئيسي بالبنية الرسمية (G5): ملف واحد لكل جزء من الأجزاء الأربعة
-  const A2_MAIN_FILES = ["hoeren-a2-t1.mp3", "hoeren-a2-t2.mp3", "hoeren-a2-t3.mp3", "hoeren-a2-t4.mp3"];
+  // A2 الرئيسي بالبنية الرسمية (G5): ملف لكل جزء (الجزء 3 خمسة ملفات، محادثة لكل ملف)
+  const A2_MAIN_FILES = ["hoeren-a2-t1.mp3", "hoeren-a2-t2.mp3", "hoeren-a2-t3-g1.mp3", "hoeren-a2-t3-g2.mp3", "hoeren-a2-t3-g3.mp3", "hoeren-a2-t3-g4.mp3", "hoeren-a2-t3-g5.mp3", "hoeren-a2-t4.mp3"];
 
   for (const lv of ["a1", "a2", "b1"]) {
     // A1 الرئيسي بالبنية الرسمية (G4): ملف واحد لكل جزء من الأجزاء الثلاثة (تكمّلها نماذج A1-2/A1-3 في مجلداتها)
