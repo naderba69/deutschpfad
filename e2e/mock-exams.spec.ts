@@ -19,20 +19,19 @@ const AUDIO_FILES: Record<string, string[]> = {
   A1: ["hoeren-a1-t1.mp3", "hoeren-a1-t2.mp3", "hoeren-a1-t3.mp3"],
   A2: ["hoeren-a2-t1.mp3", "hoeren-a2-t2.mp3", "hoeren-a2-t3.mp3", "hoeren-a2-t4.mp3"],
   B1: [
-    "hoeren-t1.mp3",
-    "hoeren-t2-g1-a.mp3",
-    "hoeren-t2-g1-b.mp3",
-    "hoeren-t2-g2-a.mp3",
-    "hoeren-t2-g2-b.mp3",
-    "hoeren-t2-g3-a.mp3",
-    "hoeren-t2-g3-b.mp3",
-    "hoeren-t2-g4-a.mp3",
-    "hoeren-t2-g4-b.mp3",
-    "hoeren-t3.mp3",
-    "hoeren-t4-a.mp3",
-    "hoeren-t4-b.mp3",
-    "hoeren-t4-c.mp3",
-    "hoeren-t4-d.mp3",
+    "hoeren-b1-t1-1.mp3",
+    "hoeren-b1-t1-2.mp3",
+    "hoeren-b1-t1-3.mp3",
+    "hoeren-b1-t1-4.mp3",
+    "hoeren-b1-t1-5.mp3",
+    "hoeren-b1-t2-g1.mp3",
+    "hoeren-b1-t2-g2.mp3",
+    "hoeren-b1-t2-g3.mp3",
+    "hoeren-b1-t2-g4.mp3",
+    "hoeren-b1-t2-g5.mp3",
+    "hoeren-b1-t3.mp3",
+    "hoeren-b1-t4-a.mp3",
+    "hoeren-b1-t4-b.mp3",
   ],
 };
 
@@ -227,23 +226,20 @@ test("النموذج الثالث: النماذج الثلاثة مسجّلة ب
   await expect.poll(() => m3Reqs.length, {timeout: 20_000}).toBe(t2Before + 1);
   expect(m3Reqs.slice(-1).map((r) => r.file)).toEqual(["hoeren-a2-t2.mp3"]);
 
-  // ── B1-3: مسجّل بالكامل — 19 مقطعاً، والجزء 2 يطلب حواراته الثمانية ──
+  // ── B1-3: مسجّل بالكامل — 13 مقطعاً، والجزء 2 يطلب حواراته الخمسة (ملف لكل حوار) ──
   await page.goto("/tests/b1-exam");
   await page.getByRole("button", {name: "النموذج 3 (مسجّل بالكامل)"}).click();
-  await expect(page.getByText(/19 مقطعاً/)).toBeVisible();
+  await expect(page.getByText(/13 مقطعاً/)).toBeVisible();
   const b1T2Before = m3Reqs.length;
   await page.getByRole("button", {name: "ابدأ الاستماع"}).click();
   await page.locator("[data-audio-mode]").nth(1).getByRole("button", {name: /استمع/}).first().click();
-  await expect.poll(() => m3Reqs.length, {timeout: 20_000}).toBe(b1T2Before + 8);
-  expect(m3Reqs.slice(-8).map((r) => r.file)).toEqual([
-    "hoeren-t2-g1-a.mp3",
-    "hoeren-t2-g1-b.mp3",
-    "hoeren-t2-g2-a.mp3",
-    "hoeren-t2-g2-b.mp3",
-    "hoeren-t2-g3-a.mp3",
-    "hoeren-t2-g3-b.mp3",
-    "hoeren-t2-g4-a.mp3",
-    "hoeren-t2-g4-b.mp3",
+  await expect.poll(() => m3Reqs.length, {timeout: 20_000}).toBe(b1T2Before + 5);
+  expect(m3Reqs.slice(-5).map((r) => r.file)).toEqual([
+    "hoeren-b1-t2-g1.mp3",
+    "hoeren-b1-t2-g2.mp3",
+    "hoeren-b1-t2-g3.mp3",
+    "hoeren-b1-t2-g4.mp3",
+    "hoeren-b1-t2-g5.mp3",
   ]);
 });
 

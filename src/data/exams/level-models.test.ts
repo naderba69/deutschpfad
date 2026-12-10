@@ -39,9 +39,10 @@ describe("النماذج التدريبية — البنية", () => {
         const mainA1 = level === "A1" && model.id === LEVEL_MODELS.A1[0].id;
         expect(model.hoeren.map((t) => t.teil), `${tag} استماع`).toEqual(mainA1 ? [1, 2, 3] : [1, 2, 3, 4]);
         expect(model.hoeren.reduce((s, t) => s + t.points, 0), `${tag} نقاط الاستماع`).toBe(mainA1 ? 15 : 100);
-        // A1 بالبنية الرسمية كلها (3 أجزاء، 15 نقطة)؛ A2 وB1 ما زالا بالبنية القديمة (4 أجزاء، 100 نقطة)
+        // A1 بالبنية الرسمية كلها (3 أجزاء، 15 نقطة)؛ B1 بخمسة أجزاء (البنية الرسمية، 100 نقطة)؛ A2 بأربعة أجزاء (100 نقطة) حتى تحويله
         const official = level === "A1";
-        expect(model.lesen.map((t) => t.teil), `${tag} قراءة`).toEqual(official ? [1, 2, 3] : [1, 2, 3, 4]);
+        const lesenParts = level === "B1" ? [1, 2, 3, 4, 5] : official ? [1, 2, 3] : [1, 2, 3, 4];
+        expect(model.lesen.map((t) => t.teil), `${tag} قراءة`).toEqual(lesenParts);
         expect(model.lesen.reduce((s, t) => s + t.points, 0), `${tag} نقاط القراءة`).toBe(official ? 15 : 100);
         expect(model.schreiben.map((t) => t.teil), `${tag} كتابة`).toEqual([1, 2]);
         expect(model.sprechen.map((t) => t.teil), `${tag} تحدث`).toEqual([1, 2, 3]);
@@ -55,8 +56,8 @@ describe("النماذج التدريبية — البنية", () => {
    * (5 + 5 + 5) و20 في A2 (5+5+5+5 بالبنية الرسمية، G5)، و14 في B1 (جزؤه الرابع rf بأربع عبارات) — وهي الأرقام المعلنة
    * في رأس كل ملف بيانات. أي نموذج جديد يخالف مستوىً يوقفه هذا الحارس.
    */
-  const HOEREN_ITEMS: Record<ExamLevel, number> = { A1: 15, A2: 20, B1: 15 };
-  const LESEN_ITEMS: Record<ExamLevel, number> = { A1: 15, A2: 20, B1: 14 };
+  const HOEREN_ITEMS: Record<ExamLevel, number> = { A1: 15, A2: 20, B1: 30 };
+  const LESEN_ITEMS: Record<ExamLevel, number> = { A1: 15, A2: 20, B1: 30 };
 
   it("عدد العناصر القابلة للتصحيح مطابق للمعلن لكل مستوى", () => {
     for (const level of LEVELS) {

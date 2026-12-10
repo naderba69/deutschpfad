@@ -85,11 +85,35 @@ export function levelAudioTracks(
   }));
 }
 
+/**
+ * ملفات B1 الرئيسي بالبنية الرسمية (4 أجزاء، 30 عنصراً): مقطع لكل نص في الجزء 1
+ * (5 نصوص)، ومقطع لكل حوار في الجزء 2 (5 حوارات بصوتين)، وملف واحد للجزء 3 (مقابلة
+ * بصوتين) ومقطعان للجزء 4 (البنود 1–4 و5–8). بالترتيب نفسه لـ `audioSegments`.
+ */
+export const B1_MAIN_AUDIO_FILES: Record<number, string[]> = {
+  1: [
+    "hoeren-b1-t1-1.mp3",
+    "hoeren-b1-t1-2.mp3",
+    "hoeren-b1-t1-3.mp3",
+    "hoeren-b1-t1-4.mp3",
+    "hoeren-b1-t1-5.mp3",
+  ],
+  2: [
+    "hoeren-b1-t2-g1.mp3",
+    "hoeren-b1-t2-g2.mp3",
+    "hoeren-b1-t2-g3.mp3",
+    "hoeren-b1-t2-g4.mp3",
+    "hoeren-b1-t2-g5.mp3",
+  ],
+  3: ["hoeren-b1-t3.mp3"],
+  4: ["hoeren-b1-t4-a.mp3", "hoeren-b1-t4-b.mp3"],
+};
+
 /** مقاطع الاستماع الجاهزة للمستويات الثلاثة */
 export const LEVEL_AUDIO: Record<ExamLevel, ExamAudioTrack[]> = {
   A1: levelAudioTracks("A1", A1_HOEREN, A1_MAIN_AUDIO_FILES),
   A2: levelAudioTracks("A2", A2_HOEREN, A2_MAIN_AUDIO_FILES),
-  B1: levelAudioTracks("B1", B1_HOEREN),
+  B1: levelAudioTracks("B1", B1_HOEREN, B1_MAIN_AUDIO_FILES),
 };
 
 /** المستويات وبياناتها — للمكوّن والحارس */
@@ -148,21 +172,24 @@ export const MODEL2_FILE_PLAN: Record<ExamLevel, Record<number, string[]>> = {
     3: ["hoeren-a2-t3.mp3"],
     4: ["hoeren-a2-t4.mp3"],
   },
-  // 1 · 8 · 1 · 5 = 15 مقطعاً — الحوارات بطرفين، وجلسة الاستشارة خمسة أدوار
+  // 5 · 5 · 1 · 2 = 13 مقطعاً — نموذج 2: إعلانات، 5 حوارات بطرفين، مقابلة بصوتين، إعلان مقسّم
   B1: {
-    1: ["hoeren-t1.mp3"],
-    2: [
-      "hoeren-t2-g1-a.mp3",
-      "hoeren-t2-g1-b.mp3",
-      "hoeren-t2-g2-a.mp3",
-      "hoeren-t2-g2-b.mp3",
-      "hoeren-t2-g3-a.mp3",
-      "hoeren-t2-g3-b.mp3",
-      "hoeren-t2-g4-a.mp3",
-      "hoeren-t2-g4-b.mp3",
+    1: [
+      "hoeren-b1-t1-1.mp3",
+      "hoeren-b1-t1-2.mp3",
+      "hoeren-b1-t1-3.mp3",
+      "hoeren-b1-t1-4.mp3",
+      "hoeren-b1-t1-5.mp3",
     ],
-    3: ["hoeren-t3.mp3"],
-    4: ["hoeren-t4-a.mp3", "hoeren-t4-b.mp3", "hoeren-t4-c.mp3", "hoeren-t4-d.mp3", "hoeren-t4-e.mp3"],
+    2: [
+      "hoeren-b1-t2-g1.mp3",
+      "hoeren-b1-t2-g2.mp3",
+      "hoeren-b1-t2-g3.mp3",
+      "hoeren-b1-t2-g4.mp3",
+      "hoeren-b1-t2-g5.mp3",
+    ],
+    3: ["hoeren-b1-t3.mp3"],
+    4: ["hoeren-b1-t4-a.mp3", "hoeren-b1-t4-b.mp3"],
   },
 };
 
@@ -248,28 +275,24 @@ export const MODEL3_FILE_PLAN: Record<ExamLevel, Record<number, string[]>> = {
     3: ["hoeren-a2-t3.mp3"],
     4: ["hoeren-a2-t4.mp3"],
   },
-  // 1 · 8 · 4 · 6 = 19 مقطعاً — T3 تقرير إذاعي بأربعة أدوار، و T4 مشاورة بستة
+  // 5 · 5 · 1 · 2 = 13 مقطعاً — نموذج 3: إعلانات، 5 حوارات بطرفين، برنامج إذاعي بصوت واحد، إعلان مقسّم
   B1: {
-    1: ["hoeren-t1.mp3"],
+    1: [
+      "hoeren-b1-t1-1.mp3",
+      "hoeren-b1-t1-2.mp3",
+      "hoeren-b1-t1-3.mp3",
+      "hoeren-b1-t1-4.mp3",
+      "hoeren-b1-t1-5.mp3",
+    ],
     2: [
-      "hoeren-t2-g1-a.mp3",
-      "hoeren-t2-g1-b.mp3",
-      "hoeren-t2-g2-a.mp3",
-      "hoeren-t2-g2-b.mp3",
-      "hoeren-t2-g3-a.mp3",
-      "hoeren-t2-g3-b.mp3",
-      "hoeren-t2-g4-a.mp3",
-      "hoeren-t2-g4-b.mp3",
+      "hoeren-b1-t2-g1.mp3",
+      "hoeren-b1-t2-g2.mp3",
+      "hoeren-b1-t2-g3.mp3",
+      "hoeren-b1-t2-g4.mp3",
+      "hoeren-b1-t2-g5.mp3",
     ],
-    3: ["hoeren-t3-a.mp3", "hoeren-t3-b.mp3", "hoeren-t3-c.mp3", "hoeren-t3-d.mp3"],
-    4: [
-      "hoeren-t4-a.mp3",
-      "hoeren-t4-b.mp3",
-      "hoeren-t4-c.mp3",
-      "hoeren-t4-d.mp3",
-      "hoeren-t4-e.mp3",
-      "hoeren-t4-f.mp3",
-    ],
+    3: ["hoeren-b1-t3.mp3"],
+    4: ["hoeren-b1-t4-a.mp3", "hoeren-b1-t4-b.mp3"],
   },
 };
 

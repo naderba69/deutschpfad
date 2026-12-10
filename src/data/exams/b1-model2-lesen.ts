@@ -1,105 +1,220 @@
 /**
  * ═══════════════════════════════════════════════════════════
- *  نموذج تدريبي (2) — قراءة B1
+ *  نموذج تدريبي (2) — قراءة B1 (البنية الرسمية لـ Goethe-Zertifikat B1)
  *  ⚠️ نموذج تدريبي من إعداد المنصة، وليس نصاً رسمياً من Goethe-Institut.
- *  Lesen: 4 أجزاء · 14 عنصراً · 100 نقطة (25 لكل جزء) · ~65 دقيقة.
- *  البنية المتبعة في B1: mcq(3) · rf(4) · mcq(3) · rf(4).
+ *  Lesen: 5 أجزاء · 65 دقيقة · 30 عنصراً (6 + 6 + 7 + 7 + 4)
+ *  Teil 1: 6 اختيار من 3 · Teil 2: 6 Richtig/Falsch · Teil 3: 7 ↔ إعلانات A–J + X
+ *  Teil 4: 7 Richtig/Falsch · Teil 5: 4 فجوات (اختيار من 3)
  * ═══════════════════════════════════════════════════════════
  */
 import type { ExamLesenTeil } from "@/types/exam";
 
 export const B1_MODEL2_LESEN: ExamLesenTeil[] = [
-  /* ═══════════ Teil 1 — Mitteilungen im Betrieb: Auswahl ═══════════ */
+  /* ═══════════ Teil 1 — Mitteilung an alle Mitarbeiter: Auswahl a / b / c ═══════════ */
   {
     teil: 1,
-    title: "Teil 1 — Mitteilungen",
-    titleAr: "الجزء 1 — رسائل",
-    minutes: 12,
-    points: 25,
+    title: "Teil 1 — Mitteilung im Betrieb",
+    titleAr: "الجزء 1 — تعميم داخل الشركة",
+    minutes: 10,
+    points: 20,
     kind: "mcq",
-    introAr: "اقرأ الرسائل القصيرة. لكل سؤال اختر الجواب الصحيح من بين 3 خيارات.",
+    introAr: "اقرأ التعميم. لكل سؤال اختر الجواب الصحيح: a أو b أو c.",
     text:
-      "(a) Liebe Kolleginnen und Kollegen, wegen der Umstellung auf ein neues System bleibt das Lager am Donnerstag geschlossen. " +
-      "Sendungen können erst ab Freitag wieder bearbeitet werden. Die Geschäftsleitung\n" +
-      "(b) Achtung an alle Teilnehmer des Sprachkurses: Der Kursraum hat sich geändert. Wir treffen uns ab nächster Woche in Raum 204 statt 108.\n" +
-      "(c) Sehr geehrter Herr Demir, Ihre Bewerbung ist eingegangen. Da wir viele Bewerbungen erhalten haben, kann das Gespräch erst in der zweiten Aprilwoche stattfinden.",
+      "Mitteilung an alle Mitarbeiter\n" +
+      "Liebe Kolleginnen und Kollegen,\n" +
+      "das Teammeeting am Donnerstag um 10 Uhr findet nicht im Raum 3 statt, sondern im Konferenzraum im zweiten Stock. Der Raum 3 ist wegen einer Reparatur der Heizung gesperrt.\n" +
+      "Die Kantine ist vom 20. bis 24. Oktober geschlossen. In dieser Woche bekommen Sie Essensgutscheine für das Restaurant gegenüber.\n" +
+      "Ab nächstem Monat müssen Sie Ihre Arbeitszeit digital erfassen. Eine Schulung dazu gibt es am Dienstag, den 4. November, um 14 Uhr. Die Teilnahme ist Pflicht.\n" +
+      "Urlaubsanträge geben Sie bitte bis Ende des Monats im Personalbüro ab, nicht mehr per E-Mail.\n" +
+      "Mit freundlichen Grüßen\nIhre Personalabteilung",
     questions: [
-      { id: "m2d1-q1", q: "Warum bleibt das Lager geschlossen?", qAr: "لماذا يبقى المخزن مغلقاً؟", options: ["Wegen eines neuen Systems", "Wegen eines Feiertags", "Wegen einer Kontrolle"], correct: 0, whyAr: "في (a): wegen der Umstellung auf ein neues System." },
-      { id: "m2d1-q2", q: "Was ändert sich für die Kursteilnehmer?", qAr: "ما الذي يتغير للمشاركين في الدورة؟", options: ["Der Kursraum", "Die Kurszeit", "Der Kursleiter"], correct: 0, whyAr: "في (b): Der Kursraum hat sich geändert … Raum 204 statt 108." },
-      { id: "m2d1-q3", q: "Was erfährt Herr Demir?", qAr: "ماذا يعرف السيد دمير؟", options: ["Das Gespräch kommt später", "Er hat die Stelle", "Seine Bewerbung fehlt"], correct: 0, whyAr: "في (c): kann das Gespräch erst in der zweiten Aprilwoche stattfinden." },
+      {
+        id: "m2b1l1-q1",
+        q: "Warum findet das Meeting nicht im Raum 3 statt?",
+        qAr: "لماذا لا يُعقد الاجتماع في الغرفة 3؟",
+        options: ["Der Raum ist wegen einer Reparatur gesperrt.", "Der Chef wollte lieber einen anderen Raum.", "Die meisten Kollegen konnten nicht kommen."],
+        correct: 0,
+        whyAr: "قيل: Der Raum 3 ist wegen einer Reparatur der Heizung gesperrt.",
+      },
+      {
+        id: "m2b1l1-q2",
+        q: "Wann ist die Kantine geschlossen?",
+        qAr: "متى تكون الكافتيريا مغلقة؟",
+        options: ["Vom 20. bis 24. Oktober.", "Am Donnerstag um zehn Uhr.", "Ab dem nächsten Monat."],
+        correct: 0,
+        whyAr: "قيل: Die Kantine ist vom 20. bis 24. Oktober geschlossen.",
+      },
+      {
+        id: "m2b1l1-q3",
+        q: "Was bekommen die Mitarbeiter in dieser Woche?",
+        qAr: "ماذا يحصل عليه الموظفون في هذا الأسبوع؟",
+        options: ["Essensgutscheine für ein Restaurant.", "Eine neue Kantine im Gebäude.", "Einen zusätzlichen freien Tag."],
+        correct: 0,
+        whyAr: "قيل: bekommen Sie Essensgutscheine für das Restaurant gegenüber.",
+      },
+      {
+        id: "m2b1l1-q4",
+        q: "Was müssen alle ab dem nächsten Monat tun?",
+        qAr: "ماذا يجب على الجميع فعله ابتداءً من الشهر القادم؟",
+        options: ["Ihre Arbeitszeit digital erfassen.", "Eine Pause im Büro einplanen.", "Die Kantine wieder öffnen lassen."],
+        correct: 0,
+        whyAr: "قيل: müssen Sie Ihre Arbeitszeit digital erfassen.",
+      },
+      {
+        id: "m2b1l1-q5",
+        q: "Wie sollen Urlaubsanträge abgegeben werden?",
+        qAr: "كيف تُقدَّم طلبات الإجازة؟",
+        options: ["Im Personalbüro, nicht per E-Mail.", "Per E-Mail an die Geschäftsleitung.", "Am Telefon bei der Kantine."],
+        correct: 0,
+        whyAr: "قيل: im Personalbüro ab, nicht mehr per E-Mail.",
+      },
+      {
+        id: "m2b1l1-q6",
+        q: "Wann findet die Schulung statt?",
+        qAr: "متى تُعقد الدورة التدريبية؟",
+        options: ["Am Dienstag um 14 Uhr im Konferenzraum.", "Am Donnerstag um zehn Uhr im Büro.", "Am Montag um neun Uhr im Konferenzraum."],
+        correct: 0,
+        whyAr: "قيل: Eine Schulung dazu gibt es am Dienstag, den 4. November, um 14 Uhr.",
+      },
     ],
   },
 
-  /* ═══════════ Teil 2 — Sachtext: richtig / falsch ═══════════ */
+  /* ═══════════ Teil 2 — Zeitungsartikel: Richtig / Falsch ═══════════ */
   {
     teil: 2,
-    title: "Teil 2 — Sachtext",
-    titleAr: "الجزء 2 — نص معلوماتي",
-    minutes: 15,
-    points: 25,
+    title: "Teil 2 — Zeitungsartikel",
+    titleAr: "الجزء 2 — مقال صحفي",
+    minutes: 20,
+    points: 20,
     kind: "rf",
-    introAr: "اقرأ النص. لكل عبارة حدّد Richtig أو Falsch.",
+    introAr: "اقرأ المقال. لكل عبارة حدّد Richtig أو Falsch.",
     text:
-      "Reparatur statt Neukauf — ein Trend in deutschen Werkstätten\n" +
-      "Immer mehr Menschen lassen Elektrogeräte reparieren, statt neue zu kaufen. In einer Umfrage des Umweltbundesamts gaben 68 Prozent der Befragten an, " +
-      "dass ihnen die Haltbarkeit eines Geräts wichtiger ist als der Preis. Besonders beliebt sind Reparaturcafés: Dort helfen Freiwillige kostenlos, " +
-      "Kaffeemaschinen, Radios oder Staubsauger wieder zum Laufen zu bringen. Wer selbst nichts reparieren kann, bringt das Gerät einfach mit. " +
-      "Allerdings lohnt sich die Reparatur nicht immer: Bei sehr alten Geräten fehlen oft Ersatzteile, und die Hersteller verlangen dafür hohe Preise. " +
-      "Deshalb fordert der Verbraucherverband, dass Ersatzteile mindestens zehn Jahre verfügbar sein müssen. " +
-      "Für viele Haushalte ist der wichtigste Grund für die Reparatur übrigens nicht der Umweltschutz, sondern das gesparte Geld.",
+      "Elektroautos im Stadtverkehr\n" +
+      "In vielen deutschen Städten fahren inzwischen mehr Elektroautos als früher. Vor allem Carsharing-Anbieter setzen auf elektrische Fahrzeuge, weil sie leise sind und keine Abgase ausstoßen.\n" +
+      "Viele Autofahrer haben aber noch Angst, dass die Batterie während der Fahrt leer wird. Experten sagen, dass die Reichweite für den Alltag in der Stadt meistens ausreicht. Wer längere Strecken fährt, sollte allerdings vorher planen, wo er laden kann.\n" +
+      "Die Preise für Elektroautos sind immer noch höher als für Benziner. Doch der Staat fördert den Kauf, und die Wartung ist günstiger, weil es weniger bewegliche Teile gibt.\n" +
+      "Ein Problem bleibt die Ladeinfrastruktur. In manchen Wohnvierteln gibt es kaum Ladestationen, und Mieter können oft nicht selbst eine Wallbox installieren.",
     statements: [
-      { id: "m2d2-s1", de: "Für die Befragten ist Haltbarkeit wichtiger als der Preis.", ar: "لدى المستطلَعين أن المتانة أهم من السعر.", isTrue: true, whyAr: "قيل: dass ihnen die Haltbarkeit … wichtiger ist als der Preis." },
-      { id: "m2d2-s2", de: "In Reparaturcafés muss man für die Hilfe bezahlen.", ar: "في مقاهي التصليح يجب الدفع مقابل المساعدة.", isTrue: false, whyAr: "قيل: helfen Freiwillige kostenlos — بلا مقابل." },
-      { id: "m2d2-s3", de: "Bei sehr alten Geräten gibt es manchmal keine Ersatzteile.", ar: "في الأجهزة القديمة جداً لا تتوفر قطع غيار أحياناً.", isTrue: true, whyAr: "قيل: Bei sehr alten Geräten fehlen oft Ersatzteile." },
-      { id: "m2d2-s4", de: "Der wichtigste Grund für die Reparatur ist der Umweltschutz.", ar: "أهم سبب للتصليح هو حماية البيئة.", isTrue: false, whyAr: "قيل: nicht der Umweltschutz, sondern das gesparte Geld." },
+      { id: "m2b1l2-s1", de: "Carsharing-Firmen nutzen oft Elektroautos.", ar: "شركات تقاسم السيارات تستعمل غالباً السيارات الكهربائية.", isTrue: true, whyAr: "قيل: setzen auf elektrische Fahrzeuge." },
+      { id: "m2b1l2-s2", de: "Die Reichweite reicht für die Stadt meistens nicht aus.", ar: "المدى لا يكفي في المدينة في أغلب الأحيان.", isTrue: false, whyAr: "قيل: die Reichweite ... meistens ausreicht." },
+      { id: "m2b1l2-s3", de: "Elektroautos sind bei der Anschaffung teurer als Benziner.", ar: "السيارات الكهربائية أغلى عند الشراء من البنزين.", isTrue: true, whyAr: "قيل: Die Preise für Elektroautos sind immer noch höher." },
+      { id: "m2b1l2-s4", de: "Die Wartung von Elektroautos ist teurer.", ar: "صيانة السيارات الكهربائية أغلى.", isTrue: false, whyAr: "قيل: die Wartung ist günstiger." },
+      { id: "m2b1l2-s5", de: "In manchen Wohnvierteln gibt es wenige Ladestationen.", ar: "في بعض الأحياء السكنية توجد محطات شحن قليلة.", isTrue: true, whyAr: "قيل: In manchen Wohnvierteln gibt es kaum Ladestationen." },
+      { id: "m2b1l2-s6", de: "Mieter dürfen überall eine Wallbox installieren.", ar: "المستأجرون يحق لهم تركيب Wallbox في كل مكان.", isTrue: false, whyAr: "قيل: Mieter können oft nicht selbst eine Wallbox installieren." },
     ],
   },
 
-  /* ═══════════ Teil 3 — Bericht: Auswahl ═══════════ */
+  /* ═══════════ Teil 3 — Kursangebote: Zuordnung A–J / X ═══════════ */
   {
     teil: 3,
-    title: "Teil 3 — Bericht",
-    titleAr: "الجزء 3 — تقرير",
-    minutes: 18,
-    points: 25,
-    kind: "mcq",
-    introAr: "اقرأ النص وأجب عن الأسئلة باختيار الخيار الصحيح من بين 3.",
-    text:
-      "„Ich habe meinen Beruf gewechselt — mit 42“\n" +
-      "Zwölf Jahre lang war Sandro K. Lagerleiter in einem Möbelhaus. Als die Firma umstrukturierte, verlor er seine Stelle. " +
-      "Statt sofort eine ähnliche Arbeit zu suchen, nutzte er die Zeit für eine Umschulung zum Altenpfleger. " +
-      "„Am Anfang war ich unsicher, weil ich in der Schule nie gut war“, erzählt er. „Aber im Kurs haben wir viel praktisch geübt, und das liegt mir.“ " +
-      "Finanziell war das erste Jahr schwer: Er lebte von Ersparnissen und einem Zuschuss der Arbeitsagentur. " +
-      "Heute arbeitet er in einem Pflegeheim und verdient weniger als früher, „aber ich gehe morgens gern zur Arbeit — das war vorher nicht so“. " +
-      "Sein Rat an andere: erst Praktika machen, dann entscheiden. Rund ein Drittel seiner Klasse hat den Kurs abgebrochen, weil sie sich die Arbeit anders vorgestellt hatten.",
-    questions: [
-      { id: "m2d3-q1", q: "Warum begann Sandro die Umschulung?", qAr: "لماذا بدأ ساندرو إعادة التأهيل المهني؟", options: ["Er verlor seine Stelle bei einer Umstrukturierung", "Sein Gehalt war zu niedrig für die Familie", "Er wollte mehr Freizeit für die Kinder"], correct: 0, whyAr: "قيل: Als die Firma umstrukturierte, verlor er seine Stelle." },
-      { id: "m2d3-q2", q: "Wie beschreibt er den Kurs?", qAr: "كيف يصف الدورة؟", options: ["Viel praktische Übung", "Zu viel Theorie im Kurs", "Zu schnell für Anfänger"], correct: 0, whyAr: "قال: im Kurs haben wir viel praktisch geübt, und das liegt mir." },
-      { id: "m2d3-q3", q: "Wie verdient er heute?", qAr: "كيف وضعه المالي اليوم؟", options: ["Weniger als früher", "Mehr als früher", "Genauso viel"], correct: 0, whyAr: "قيل: verdient weniger als früher." },
+    title: "Teil 3 — Angebote",
+    titleAr: "الجزء 3 — عروض",
+    minutes: 10,
+    points: 23,
+    kind: "zuordnung",
+    introAr:
+      "تقرأ سبع حالات (13–19) وعشرة عروض (A–J). لكل حالة اختر العرض المناسب. لا يُستعمل العرض إلا مرة واحدة. إن لم يوجد عرض مناسب فاختر X.",
+    allowRepeat: false,
+    categories: [
+      { id: "a", de: "A — Sprachreise Berlin: Intensivkurs Deutsch, vier Wochen, Unterkunft in einer Gastfamilie.", ar: "A — رحلة لغوية إلى برلين: دورة ألمانية مكثفة، أربعة أسابيع، والسكن عند عائلة مضيفة." },
+      { id: "b", de: "B — Yoga für Anfänger: abends um 19 Uhr im Park, bei Regen im Gemeindesaal.", ar: "B — يوغا للمبتدئين: مساءً الساعة 19 في الحديقة، وعند المطر في قاعة المجتمع." },
+      { id: "c", de: "C — Bibliothek Nord: Lesekreis für Erwachsene, jeden ersten Mittwoch im Monat.", ar: "C — مكتبة الشمال: حلقة قراءة للبالغين، أول أربعاء من كل شهر." },
+      { id: "d", de: "D — Städtereisen mit Führung: Wochenende, Hotel inklusive, ab 199 Euro.", ar: "D — رحلات مدن مع مرشد: عطلة الأسبوع، الفندق مشمول، من 199 يورو." },
+      { id: "e", de: "E — Bewerbungstraining: Lebenslauf schreiben und Vorstellungsgespräch üben, auch online.", ar: "E — تدريب على التقديم: كتابة السيرة الذاتية والتدرّب على المقابلة، ويمكن أونلاين." },
+      { id: "f", de: "F — Ferienbetreuung für Schulkinder: täglich von 8 bis 16 Uhr, Mittagessen inklusive.", ar: "F — رعاية الأطفال في العطلة: يومياً من 8 إلى 16، والغداء مشمول." },
+      { id: "g", de: "G — Gartenverein Sonnenhof: Parzellen zu vermieten, Wartezeit etwa ein Jahr.", ar: "G — جمعية حدائق «سونهوف»: قطع أرض للإيجار، وفترة الانتظار نحو سنة." },
+      { id: "h", de: "H — Klavierunterricht für Kinder und Erwachsene, auch samstags möglich.", ar: "H — دروس البيانو للأطفال والبالغين، وممكنة أيضاً يوم السبت." },
+      { id: "i", de: "I — Kochabend für Paare: italienische Küche, Freitag um 18 Uhr, Anmeldung bis Mittwoch.", ar: "I — أمسية طبخ للأزواج: المطبخ الإيطالي، الجمعة الساعة 18، التسجيل حتى الأربعاء." },
+      { id: "j", de: "J — Schwimmkurs für Erwachsene: Anfänger willkommen, dienstags und donnerstags.", ar: "J — دورة سباحة للبالغين: المبتدئون مرحّب بهم، الثلاثاء والخميس." },
+      { id: "x", de: "X — Kein Angebot passt.", ar: "X — لا يوجد عرض مناسب." },
+    ],
+    items: [
+      { id: "m2b1l3-p1", de: "13. Frau Demir möchte Deutsch in einem anderen Land lernen.", ar: "13. السيدة ديمير تريد تعلّم الألمانية في بلد آخر.", categoryId: "a" },
+      { id: "m2b1l3-p2", de: "14. Herr Krüger möchte nach der Arbeit entspannen, am liebsten mit Atemübungen.", ar: "14. السيد كروغر يريد الاسترخاء بعد العمل، ويفضّل تمارين التنفس.", categoryId: "b" },
+      { id: "m2b1l3-p3", de: "15. Ein Rentner sucht Menschen, mit denen er Bücher besprechen kann.", ar: "15. متقاعد يبحث عن أناس يتحدث معهم عن الكتب.", categoryId: "c" },
+      { id: "m2b1l3-p4", de: "16. Familie Lehmann braucht im Sommer eine Betreuung für die Kinder bis 16 Uhr.", ar: "16. عائلة ليمان تحتاج رعاية للأطفال حتى الساعة 16 في الصيف.", categoryId: "f" },
+      { id: "m2b1l3-p5", de: "17. Anna möchte bald eine Stelle finden und ihre Unterlagen verbessern.", ar: "17. آنا تريد أن تجد عملاً قريباً وتحسّن أوراقها.", categoryId: "e" },
+      { id: "m2b1l3-p6", de: "18. Herr Yilmaz möchte selbst ein Instrument lernen und hat am Samstag Zeit.", ar: "18. السيد يلماز يريد أن يتعلم آلة موسيقية بنفسه، ولديه وقت يوم السبت.", categoryId: "h" },
+      { id: "m2b1l3-p7", de: "19. Eine Studentin sucht eine Stelle als Übersetzerin für Französisch.", ar: "19. طالبة تبحث عن وظيفة مترجمة من الفرنسية.", categoryId: "x" },
     ],
   },
 
-  /* ═══════════ Teil 4 — Leserbrief: richtig / falsch ═══════════ */
+  /* ═══════════ Teil 4 — Forum: Richtig / Falsch ═══════════ */
   {
     teil: 4,
-    title: "Teil 4 — Leserbrief",
-    titleAr: "الجزء 4 — رسالة قارئ",
-    minutes: 20,
-    points: 25,
+    title: "Teil 4 — Forum: Homeoffice",
+    titleAr: "الجزء 4 — منتدى: العمل من المنزل",
+    minutes: 15,
+    points: 23,
     kind: "rf",
-    introAr: "اقرأ رسالة القارئ. لكل عبارة حدّد Richtig أو Falsch.",
+    introAr:
+      "اقرأ آراء الأشخاص في المنتدى حول العمل من المنزل. لكل عبارة حدّد Richtig (صحيحة) أو Falsch (خاطئة) حسب ما ورد في النص.",
     text:
-      "Leserbrief von Amelie R.: Handyverbot in der Schule\n" +
-      "Ich bin Lehrerin an einer Gesamtschule und halte wenig von einem totalen Handyverbot. Seit wir in den Pausen Handys erlauben, " +
-      "ist es draußen ruhiger geworden, weil die Schülerinnen und Schüler ihre Musik hören statt zu diskutieren. " +
-      "Im Unterricht sammeln wir die Geräte in einer Box — das funktioniert gut, wenn die Regel konsequent gilt. " +
-      "Ein Verbot löst außerdem das eigentliche Problem nicht: Wir müssten vielmehr zeigen, wie man Informationen prüft und wie man mit Bildern verantwortlich umgeht. " +
-      "Wer Handys einfach verbietet, verschiebt die Diskussion auf später — und die Eltern tragen dann die Diskussion allein.",
+      "Forum: Homeoffice – gut oder schlecht?\n\n" +
+      "Nina: Im Homeoffice spare ich jeden Tag zwei Stunden Fahrzeit. Das ist für mich der größte Vorteil.\n" +
+      "Tobias: Zu Hause kann ich mich schlecht konzentrieren. Meine Kinder sind laut, und ich vermisse die Kollegen.\n" +
+      "Petra: Ich finde, man sollte selbst wählen dürfen, wo man arbeitet. Die Firma sollte das aber schriftlich regeln.\n" +
+      "Karim: Für Teamprojekte ist das Büro besser. Man klärt Dinge schneller, wenn man zusammen sitzt.",
     statements: [
-      { id: "m2d4-s1", de: "Amelie R. ist für ein totales Handyverbot.", ar: "أميلي مع منع كامل للهاتف.", isTrue: false, whyAr: "قالت: halte wenig von einem totalen Handyverbot." },
-      { id: "m2d4-s2", de: "In den Pausen sind die Handys erlaubt.", ar: "في الاستراحات يُسمح بالهاتف.", isTrue: true, whyAr: "قيل: Seit wir in den Pausen Handys erlauben." },
-      { id: "m2d4-s3", de: "Im Unterricht werden die Geräte gesammelt.", ar: "في الحصص تُجمع الأجهزة.", isTrue: true, whyAr: "قيل: sammeln wir die Geräte in einer Box." },
-      { id: "m2d4-s4", de: "Sie findet, ein Verbot löst das Problem vollständig.", ar: "ترى أن المنع يحل المشكلة تماماً.", isTrue: false, whyAr: "قالت: Ein Verbot löst außerdem das eigentliche Problem nicht." },
+      { id: "m2b1l4-s1", de: "Nina freut sich über die gesparte Fahrzeit.", ar: "نينا سعيدة بالوقت الذي توفره من الطريق.", isTrue: true, whyAr: "قالت: spare ich jeden Tag zwei Stunden Fahrzeit." },
+      { id: "m2b1l4-s2", de: "Tobias arbeitet zu Hause sehr konzentriert.", ar: "توبياس يعمل بتركيز كبير في البيت.", isTrue: false, whyAr: "قال: Zu Hause kann ich mich schlecht konzentrieren." },
+      { id: "m2b1l4-s3", de: "Tobias vermisst seine Kollegen.", ar: "توبياس يفتقد زملاءه.", isTrue: true, whyAr: "قال: ich vermisse die Kollegen." },
+      { id: "m2b1l4-s4", de: "Petra möchte selbst entscheiden, wo sie arbeitet.", ar: "بيترا تريد أن تقرر بنفسها مكان عملها.", isTrue: true, whyAr: "قالت: man sollte selbst wählen dürfen, wo man arbeitet." },
+      { id: "m2b1l4-s5", de: "Petra meint, die Firma braucht keine schriftliche Regel.", ar: "بيترا ترى أن الشركة لا تحتاج قاعدة مكتوبة.", isTrue: false, whyAr: "قالت: Die Firma sollte das aber schriftlich regeln." },
+      { id: "m2b1l4-s6", de: "Karim findet das Büro für Teamarbeit besser.", ar: "كريم يرى أن المكتب أفضل للعمل الجماعي.", isTrue: true, whyAr: "قال: Für Teamprojekte ist das Büro besser." },
+      { id: "m2b1l4-s7", de: "Karim sagt, Entscheidungen dauern im Büro länger.", ar: "كريم يقول إن القرارات تستغرق وقتاً أطول في المكتب.", isTrue: false, whyAr: "قال: Man klärt Dinge schneller, wenn man zusammen sitzt." },
+    ],
+  },
+
+  /* ═══════════ Teil 5 — Brief an die Vermieterin: Lückentext a / b / c ═══════════ */
+  {
+    teil: 5,
+    title: "Teil 5 — Brief an die Vermieterin",
+    titleAr: "الجزء 5 — رسالة إلى المؤجِّرة",
+    minutes: 10,
+    points: 14,
+    kind: "mcq",
+    introAr: "اقرأ الرسالة. für die Lücken 27–30 wählen Sie das passende Wort a, b oder c.",
+    text:
+      "Sehr geehrte Frau Berger,\n" +
+      "seit Montag funktioniert die Heizung in meiner Wohnung nicht. Bitte schicken Sie ___(27)___ einen Techniker.\n" +
+      "Ich habe die Nachbarn ___(28)___ informiert, damit sie wissen, was los ist.\n" +
+      "Ich bin ___(29)___ Freitag den ganzen Tag zu Hause.\n" +
+      "Ich hoffe auf eine ___(30)___ Antwort.\n" +
+      "Mit freundlichen Grüßen\nMarion Keller",
+    questions: [
+      {
+        id: "m2b1l5-q1",
+        q: "Lücke (27): Welches Wort passt?",
+        qAr: "الفراغ (27): أي كلمة مناسبة؟",
+        options: ["sofort", "gestern", "vorgestern"],
+        correct: 0,
+        whyAr: "المعنى: يُرسَل فنيّ فوراً — sofort.",
+      },
+      {
+        id: "m2b1l5-q2",
+        q: "Lücke (28): Welches Wort passt?",
+        qAr: "الفراغ (28): أي كلمة مناسبة؟",
+        options: ["schon", "noch", "nie"],
+        correct: 0,
+        whyAr: "المعنى: أبلغت الجيران بالفعل — schon.",
+      },
+      {
+        id: "m2b1l5-q3",
+        q: "Lücke (29): Welches Wort passt?",
+        qAr: "الفراغ (29): أي كلمة مناسبة؟",
+        options: ["am", "im", "um"],
+        correct: 0,
+        whyAr: "التعبير الزمني الصحيح مع اليوم: am Freitag.",
+      },
+      {
+        id: "m2b1l5-q4",
+        q: "Lücke (30): Welches Wort passt?",
+        qAr: "الفراغ (30): أي كلمة مناسبة؟",
+        options: ["baldige", "gestrige", "vergangene"],
+        correct: 0,
+        whyAr: "المعنى: إجابة قريبة — baldige Antwort.",
+      },
     ],
   },
 ];

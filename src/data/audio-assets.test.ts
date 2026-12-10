@@ -4,7 +4,7 @@
  *  يتأكد أن كل ملف صوتي تشير إليه المنصة موجود فعلاً و MP3 صالح
  *  (لا ملف فارغ ولا ملف Placeholder):
  *   · حوارات الحياة اليومية A1–B2 (96 مقطعاً لكل مستوى = جولة لكل ملف)
- *   · صوت الاستماع A1/A2/B1 (الرئيسي: A1 ثلاثة، A2 أربعة، B1 أربعة عشر) — تسجيلات صوتية
+ *   · صوت الاستماع A1/A2/B1 (الرئيسي: A1 ثلاثة، A2 أربعة، B1 ثلاثة عشر) — تسجيلات صوتية
  *   · صوت الاستماع B2 (5 ملفات mp3 لكل نموذج a/b/c في public/audio/exam-b2/)
  *   · وترويسات مصادر الاستماع تعلن **حالة الصوت الحقيقية** المُقاسة على القرص
  *     (مسجّل بعدده أو آلي) — فلا تتقادم جملة «غير مسجّلة بعد» بصمت
@@ -86,21 +86,21 @@ describe("أصول الصوت — حوارات الحياة اليومية", () 
 });
 
 describe("أصول الصوت — نماذج الاستماع A1/A2/B1", () => {
+  // B1 الرئيسي بالبنية الرسمية: 5 نصوص (ج1) + 5 حوارات (ج2) + مقابلة (ج3) + مقطعان (ج4)
   const FILES = [
-    "hoeren-t1.mp3",
-    "hoeren-t2-g1-a.mp3",
-    "hoeren-t2-g1-b.mp3",
-    "hoeren-t2-g2-a.mp3",
-    "hoeren-t2-g2-b.mp3",
-    "hoeren-t2-g3-a.mp3",
-    "hoeren-t2-g3-b.mp3",
-    "hoeren-t2-g4-a.mp3",
-    "hoeren-t2-g4-b.mp3",
-    "hoeren-t3.mp3",
-    "hoeren-t4-a.mp3",
-    "hoeren-t4-b.mp3",
-    "hoeren-t4-c.mp3",
-    "hoeren-t4-d.mp3",
+    "hoeren-b1-t1-1.mp3",
+    "hoeren-b1-t1-2.mp3",
+    "hoeren-b1-t1-3.mp3",
+    "hoeren-b1-t1-4.mp3",
+    "hoeren-b1-t1-5.mp3",
+    "hoeren-b1-t2-g1.mp3",
+    "hoeren-b1-t2-g2.mp3",
+    "hoeren-b1-t2-g3.mp3",
+    "hoeren-b1-t2-g4.mp3",
+    "hoeren-b1-t2-g5.mp3",
+    "hoeren-b1-t3.mp3",
+    "hoeren-b1-t4-a.mp3",
+    "hoeren-b1-t4-b.mp3",
   ];
 
   const A1_MAIN_FILES = ["hoeren-a1-t1.mp3", "hoeren-a1-t2.mp3", "hoeren-a1-t3.mp3"];
