@@ -104,7 +104,8 @@ export interface ExamHoerenTeil {
 /* ═══════════ الكتابة ═══════════ */
 
 export interface ExamSchreibaufgabe {
-  teil: 1 | 2;
+  /** B1 لها ثلاث مهام؛ A1/A2 مهمتان */
+  teil: 1 | 2 | 3;
   title: string;
   titleAr: string;
   minutes: number;

@@ -44,7 +44,10 @@ describe("النماذج التدريبية — البنية", () => {
         const lesenParts = level === "B1" ? [1, 2, 3, 4, 5] : official ? [1, 2, 3] : [1, 2, 3, 4];
         expect(model.lesen.map((t) => t.teil), `${tag} قراءة`).toEqual(lesenParts);
         expect(model.lesen.reduce((s, t) => s + t.points, 0), `${tag} نقاط القراءة`).toBe(official ? 15 : 100);
-        expect(model.schreiben.map((t) => t.teil), `${tag} كتابة`).toEqual([1, 2]);
+        expect(model.schreiben.map((t) => t.teil), `${tag} كتابة`).toEqual(level === "B1" ? [1, 2, 3] : [1, 2]);
+        if (level === "B1") {
+          expect(model.schreiben.map((t) => t.points), `${tag} نقاط الكتابة`).toEqual([33, 33, 34]);
+        }
         expect(model.sprechen.map((t) => t.teil), `${tag} تحدث`).toEqual([1, 2, 3]);
       }
     }

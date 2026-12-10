@@ -33,7 +33,7 @@ export function GoetheA1Exam({ level = "A1", onFinish }: { level?: ExamLevel; on
   const [phase, setPhase] = React.useState<Phase>("intro");
   const [hAns, setHAns] = React.useState<Record<string, boolean | number>>({});
   const [lAns, setLAns] = React.useState<Record<string, boolean | number>>({});
-  const [writing, setWriting] = React.useState<string[]>(["", ""]);
+  const [writing, setWriting] = React.useState<string[]>(() => data.schreiben.map(() => ""));
   const [heard, setHeard] = React.useState<Record<number, boolean>>({});
 
   // إبلاغ المُستدعي (مثلاً الامتحان الكامل) عند عرض النتيجة
@@ -50,7 +50,7 @@ export function GoetheA1Exam({ level = "A1", onFinish }: { level?: ExamLevel; on
   const reset = () => {
     setHAns({});
     setLAns({});
-    setWriting(["", ""]);
+    setWriting(data.schreiben.map(() => ""));
     setHeard({});
     setPhase("intro");
   };
@@ -175,7 +175,8 @@ export function GoetheA1Exam({ level = "A1", onFinish }: { level?: ExamLevel; on
       {phase === "schreiben" && (
         <section className="space-y-6">
           {data.schreiben.map((t, i) => {
-            const words = writing[i].trim() ? writing[i].trim().split(/\s+/).length : 0;
+            const text = writing[i] ?? "";
+            const words = text.trim() ? text.trim().split(/\s+/).length : 0;
             return (
               <div key={t.teil} className="space-y-3 rounded-2xl border bg-card p-5">
                 <h2 className="font-extrabold">{t.titleAr}</h2>
@@ -184,7 +185,7 @@ export function GoetheA1Exam({ level = "A1", onFinish }: { level?: ExamLevel; on
                 <p className="text-xs text-muted-foreground">الحد الأدنى: {t.minWords} كلمة · كتبت: {words}</p>
                 <textarea
                   aria-label={`إجابة الكتابة: ${t.titleAr}`}
-                  value={writing[i]}
+                  value={text}
                   onChange={(e) => setWriting((w) => w.map((x, j) => (j === i ? e.target.value : x)))}
                   rows={5}
                   className="w-full rounded-xl border bg-background p-3 font-de text-sm"

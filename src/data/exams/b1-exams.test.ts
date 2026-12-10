@@ -59,16 +59,18 @@ describe("نموذج B1 التدريبي — القراءة", () => {
 
 describe("نموذج B1 التدريبي — الكتابة", () => {
   it("تصوغ طلب الشكوى إلى Hausverwaltung بترجمة عربية طبيعية", () => {
-    const task = B1_SCHREIBEN.find((item) => item.teil === 1)!;
+    const task = B1_SCHREIBEN.find((item) => item.teil === 3)!;
     expect(task.aufgabeDe).toContain("an die Hausverwaltung");
     expect(task.aufgabeAr).toContain("ووضّح أثرها عليك");
     expect(task.aufgabeAr).not.toContain("نتائجها عليك");
   });
 
-  it("مهمتان بحد أدنى 80 كلمة ومعايير مكتوبة بالعربية", () => {
-    expect(B1_SCHREIBEN.map((t) => t.teil)).toEqual([1, 2]);
+  it("ثلاث مهام بالدرجات 33/33/34 وحد أدنى 80 كلمة (40 للرسمية)", () => {
+    expect(B1_SCHREIBEN.map((t) => t.teil)).toEqual([1, 2, 3]);
+    expect(B1_SCHREIBEN.map((t) => t.points)).toEqual([33, 33, 34]);
+    expect(B1_SCHREIBEN.reduce((s, t) => s + t.points, 0)).toBe(100);
+    expect(B1_SCHREIBEN.map((t) => t.minWords)).toEqual([80, 80, 40]);
     for (const t of B1_SCHREIBEN) {
-      expect(t.minWords).toBeGreaterThanOrEqual(80);
       expect(t.requires.length).toBeGreaterThanOrEqual(3);
       expect(t.aufgabeAr.length).toBeGreaterThan(10);
     }
