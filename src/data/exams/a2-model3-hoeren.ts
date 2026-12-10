@@ -2,7 +2,7 @@
  * ═══════════════════════════════════════════════════════════
  *  نموذج تدريبي (3) — استماع A2
  *  ⚠️ نموذج تدريبي من إعداد المنصة، وليس نصاً رسمياً من Goethe-Institut.
- *  Hören: 4 أجزاء · 15 عنصراً · 100 نقطة · الجزآن 1 و3 يُشغَّلان مرتين.
+ *  Hören: 4 أجزاء · 20 عنصراً (5 + 5 + 5 + 5) · 100 نقطة · الجزآن 1 و3 يُشغَّلان مرتين.
  *  الصوت كامل: 15 مقطعاً مسجّلاً في `public/audio/exam-a2/m3/`، ووالنطق الآلي في المتصفح احتياط معلَن عند غياب أي ملف.
  * ═══════════════════════════════════════════════════════════
  */
@@ -17,7 +17,7 @@ export const A2_MODEL3_HOEREN: ExamHoerenTeil[] = [
     minutes: 5,
     points: 20,
     kind: "rf",
-    introAr: "تسمع 4 إعلانات. لكل إعلان عبارة واحدة: حدّد Richtig أو Falsch. الجزء يُشغَّل مرتين.",
+    introAr: "تسمع 4 إعلانات. لكل عبارة حدّد Richtig أو Falsch (قد تتعلق عبارتان بإعلان واحد). الجزء يُشغَّل مرتين.",
     allowRepeat: true,
     audioText:
       "Ansage 1: Der ICE nach München fährt heute außerplanmäßig von Gleis elf statt von Gleis neun. " +
@@ -35,6 +35,7 @@ export const A2_MODEL3_HOEREN: ExamHoerenTeil[] = [
       { id: "m3h1-s2", de: "Die Straße vor dem Rathaus ist bis Freitag gesperrt.", ar: "الشارع أمام البلدية مغلق حتى الجمعة.", isTrue: true, whyAr: "قيل: bis Freitag gesperrt." },
       { id: "m3h1-s3", de: "Der Eintritt ins Stadtmuseum ist immer kostenlos.", ar: "الدخول إلى متحف المدينة مجاني دائماً.", isTrue: false, whyAr: "قيل: am ersten Montag im Monat kostenlos، أي في الاثنين الأول فقط." },
       { id: "m3h1-s4", de: "Die Praxis bleibt heute länger offen als sonst.", ar: "العيادة تبقى اليوم مفتوحة أكثر من المعتاد.", isTrue: false, whyAr: "قيل: schließt heute schon um fünfzehn Uhr — أي تُغلق أبكر." },
+      { id: "m3h1-s5", de: "Bei Notfällen soll man die Klinik am Park kontaktieren.", ar: "في حالات الطوارئ يُفترض الاتصال بكلينيك أم بارك.", isTrue: true, whyAr: "قيل: Notfälle bitte über die Klinik am Park." },
     ],
   },
 
@@ -72,6 +73,7 @@ export const A2_MODEL3_HOEREN: ExamHoerenTeil[] = [
       { id: "m3h2-q2", q: "Was braucht die Kundin zum Umtausch?", qAr: "ماذا تحتاج الزبونة للاستبدال؟", options: ["Den Kassenbon", "Eine Gutschrift", "Eine neue Jacke"], correct: 0, whyAr: "قيل: Haben Sie den Kassenbon dabei? وبدونها تُقبل Gutschrift فقط — المطلوب إذن البون." },
       { id: "m3h2-q3", q: "Warum bittet der Nachbar um Ruhe?", qAr: "لماذا يطلب الجار الهدوء؟", options: ["Sein Sohn schläft noch", "Er arbeitet am Sonntag", "Er ist krank"], correct: 0, whyAr: "قال: Mein Sohn schläft bis neun." },
       { id: "m3h2-q4", q: "An welchen Tagen ist der Deutschkurs?", qAr: "في أي أيام درس الألمانية؟", options: ["Montag und Mittwoch", "Dienstag und Donnerstag", "Freitag und Samstag"], correct: 1, whyAr: "قيل: dienstags und donnerstags von achtzehn bis zwanzig Uhr." },
+      { id: "m3h2-q5", q: "Warum möchte die Kundin die Jacke umtauschen?", qAr: "لماذا تريد الزبونة استبدال الجاكيت؟", options: ["Sie ist zu klein", "Sie ist kaputt", "Sie gefällt ihr nicht"], correct: 0, whyAr: "قالت: Sie ist zu klein." },
     ],
   },
 
@@ -83,7 +85,7 @@ export const A2_MODEL3_HOEREN: ExamHoerenTeil[] = [
     minutes: 6,
     points: 30,
     kind: "mcq",
-    introAr: "تسمع نشرة مرور ورسالة هاتفية من مدرسة لغات. أجب عن 4 أسئلة. الجزء يُشغَّل مرتين.",
+    introAr: "تسمع نشرة مرور ورسالة هاتفية من مدرسة لغات. أجب عن 5 أسئلة. الجزء يُشغَّل مرتين.",
     allowRepeat: true,
     audioText:
       "Verkehrsmeldung: Auf der A3 Richtung Frankfurt gibt es zwischen der Ausfahrt Waldau und dem Kreuz Ost einen Stau von acht Kilometern. " +
@@ -100,6 +102,7 @@ export const A2_MODEL3_HOEREN: ExamHoerenTeil[] = [
       { id: "m3h3-q2", q: "Wann fällt der Kurs aus?", qAr: "متى يُلغى الدرس؟", options: ["Am Montag", "Am Mittwoch", "Am Freitag"], correct: 0, whyAr: "قيل: Ihr Kurs A2 am Montag fällt leider aus." },
       { id: "m3h3-q3", q: "Wann beginnt der Kurs wieder?", qAr: "متى يبدأ الدرس من جديد؟", options: ["Mittwoch um achtzehn Uhr", "Montag um zwanzig Uhr", "Donnerstag um neun Uhr"], correct: 0, whyAr: "قيل: beginnt wieder am Mittwoch um achtzehn Uhr in Raum drei." },
       { id: "m3h3-q4", q: "Was soll man mitbringen?", qAr: "ماذا يجب أن يُحضر المرء؟", options: ["Das neue Kursbuch", "Den Kassenbon", "Die Lesernummer"], correct: 0, whyAr: "قيل: Bitte bringen Sie Ihr neues Kursbuch mit." },
+      { id: "m3h3-q5", q: "In welchem Raum findet der Kurs statt?", qAr: "في أي قاعة يُقام الدرس؟", options: ["Raum eins", "Raum zwei", "Raum drei"], correct: 2, whyAr: "قيل: Der Kurs beginnt wieder am Mittwoch um achtzehn Uhr in Raum drei." },
     ],
   },
 
@@ -111,7 +114,7 @@ export const A2_MODEL3_HOEREN: ExamHoerenTeil[] = [
     minutes: 5,
     points: 30,
     kind: "mcq",
-    introAr: "تسمع حواراً في المكتب وإعلاناً داخلياً. أجب عن 3 أسئلة. يُشغَّل الجزء مرة واحدة.",
+    introAr: "تسمع حواراً في المكتب وإعلاناً داخلياً. أجب عن 5 أسئلة. يُشغَّل الجزء مرة واحدة.",
     audioText: [
       "Frau Berger, die Besprechung am Donnerstag muss leider verschoben werden.",
       "Kein Problem. Wäre Dienstag um zehn Uhr besser? Da ist der große Raum frei.",
@@ -128,6 +131,8 @@ export const A2_MODEL3_HOEREN: ExamHoerenTeil[] = [
       { id: "m3h4-q1", q: "Warum sprechen die Kollegen?", qAr: "لماذا يتحدث الزميلان؟", options: ["Sie verschieben eine Besprechung", "Sie planen einen Urlaub zusammen", "Sie suchen einen Raum für die Party"], correct: 0, whyAr: "قيل: die Besprechung am Donnerstag muss leider verschoben werden." },
       { id: "m3h4-q2", q: "Wann ist die neue Besprechung?", qAr: "متى الاجتماع الجديد؟", options: ["Donnerstag um zehn Uhr", "Dienstag um zehn Uhr", "Dienstag um zwölf Uhr"], correct: 1, whyAr: "قيل: Wäre Dienstag um zehn Uhr besser? Da ist der große Raum frei." },
       { id: "m3h4-q3", q: "Wofür soll man den Aufzug benutzen?", qAr: "لماذا يُستخدم المصعد؟", options: ["Nur für schwere Sachen", "Für alle Wege zur Arbeit", "Nur morgens in der Stadt"], correct: 0, whyAr: "قيل: benutzen Sie den Aufzug nur für schwere Sachen." },
+      { id: "m3h4-q4", q: "Welcher Raum ist frei?", qAr: "أي قاعة فارغة؟", options: ["Der kleine Raum", "Der große Raum", "Der Konferenzraum im Keller"], correct: 1, whyAr: "قيل: Da ist der große Raum frei." },
+      { id: "m3h4-q5", q: "Was macht die Person danach?", qAr: "ماذا تفعل الشخص بعد ذلك؟", options: ["Sie schreibt allen eine E-Mail", "Sie sagt die Besprechung ab", "Sie bucht einen Raum"], correct: 0, whyAr: "قالت: Ich schreibe allen eine E-Mail." },
     ],
   },
 ];

@@ -55,6 +55,7 @@ describe("النماذج التدريبية — البنية", () => {
    * (5 + 5 + 5) و20 في A2 (5+5+5+5 بالبنية الرسمية، G5)، و14 في B1 (جزؤه الرابع rf بأربع عبارات) — وهي الأرقام المعلنة
    * في رأس كل ملف بيانات. أي نموذج جديد يخالف مستوىً يوقفه هذا الحارس.
    */
+  const HOEREN_ITEMS: Record<ExamLevel, number> = { A1: 15, A2: 20, B1: 15 };
   const LESEN_ITEMS: Record<ExamLevel, number> = { A1: 15, A2: 20, B1: 14 };
 
   it("عدد العناصر القابلة للتصحيح مطابق للمعلن لكل مستوى", () => {
@@ -68,7 +69,7 @@ describe("النماذج التدريبية — البنية", () => {
           (s, t) => s + (t.statements?.length ?? 0) + (t.questions?.length ?? 0) + (t.items?.length ?? 0) + (t.gap?.gapOrder.length ?? 0),
           0,
         );
-        expect(hItems, `${model.id} استماع`).toBe(15);
+        expect(hItems, `${model.id} استماع`).toBe(HOEREN_ITEMS[level]);
         expect(lItems, `${model.id} قراءة`).toBe(LESEN_ITEMS[level]);
       }
     }
