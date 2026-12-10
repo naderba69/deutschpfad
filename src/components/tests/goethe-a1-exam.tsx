@@ -15,9 +15,10 @@ import { Button } from "@/components/ui/button";
 import { FilterChip } from "@/components/ui/filter-chip";
 import { GoetheA1Speaking } from "@/components/tests/goethe-a1-speaking";
 import { ExamAudioPlayer } from "@/components/tests/exam-audio-player";
-import { ExamMcqListCompact, ExamStatementsListCompact, ExamReviewList } from "@/components/tests/exam-question-views";
+import { ExamMcqListCompact, ExamStatementsListCompact, ExamZuordnungListCompact, ExamReviewList } from "@/components/tests/exam-question-views";
 import { ExamOfficialSummary } from "@/components/tests/exam-official-summary";
 import { gradeTeile } from "@/lib/tests/exam-scoring";
+import { examInputKind } from "@/lib/tests/exam-input-kind";
 import { LEVEL_MODELS, examModel } from "@/data/exams/level-models";
 
 export type ExamLevel = "A1" | "A2" | "B1";
@@ -31,8 +32,8 @@ export function GoetheA1Exam({ level = "A1", onFinish }: { level?: ExamLevel; on
   const model = examModel(level, modelId);
   const data = model;
   const [phase, setPhase] = React.useState<Phase>("intro");
-  const [hAns, setHAns] = React.useState<Record<string, boolean | number>>({});
-  const [lAns, setLAns] = React.useState<Record<string, boolean | number>>({});
+  const [hAns, setHAns] = React.useState<Record<string, boolean | number | string>>({});
+  const [lAns, setLAns] = React.useState<Record<string, boolean | number | string>>({});
   const [writing, setWriting] = React.useState<string[]>(() => data.schreiben.map(() => ""));
   const [heard, setHeard] = React.useState<Record<number, boolean>>({});
 
@@ -121,11 +122,20 @@ export function GoetheA1Exam({ level = "A1", onFinish }: { level?: ExamLevel; on
                 label={null}
                 onPlayed={() => setHeard((h) => ({ ...h, [t.teil]: true }))}
               />
-              {t.kind === "rf" ? (
+              {examInputKind(t) === "statements" ? (
                 <ExamStatementsListCompact
                   statements={t.statements ?? []}
                   answers={hAns as Record<string, boolean>}
                   onPick={(id, v) => setHAns((a) => ({ ...a, [id]: v }))}
+                  disabled={!heard[t.teil]}
+                />
+              ) : examInputKind(t) === "zuordnung" ? (
+                <ExamZuordnungListCompact
+                  categories={t.categories ?? []}
+                  items={t.items ?? []}
+                  allowRepeat={t.allowRepeat ?? false}
+                  answers={hAns as Record<string, string>}
+                  onPick={(id, cat) => setHAns((a) => ({ ...a, [id]: cat }))}
                   disabled={!heard[t.teil]}
                 />
               ) : (
@@ -153,11 +163,19 @@ export function GoetheA1Exam({ level = "A1", onFinish }: { level?: ExamLevel; on
                   {t.text}
                 </pre>
               )}
-              {t.kind === "rf" ? (
+              {examInputKind(t) === "statements" ? (
                 <ExamStatementsListCompact
                   statements={t.statements ?? []}
                   answers={lAns as Record<string, boolean>}
                   onPick={(id, v) => setLAns((a) => ({ ...a, [id]: v }))}
+                />
+              ) : examInputKind(t) === "zuordnung" ? (
+                <ExamZuordnungListCompact
+                  categories={t.categories ?? []}
+                  items={t.items ?? []}
+                  allowRepeat={t.allowRepeat ?? false}
+                  answers={lAns as Record<string, string>}
+                  onPick={(id, cat) => setLAns((a) => ({ ...a, [id]: cat }))}
                 />
               ) : (
                 <ExamMcqListCompact
