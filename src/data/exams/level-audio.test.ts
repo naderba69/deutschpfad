@@ -100,9 +100,9 @@ describe("صوت A1/A2/B1 — البيانات والقرص على اتفاق", 
     }
   });
 
-  it("4 ملفات لنموذج A2 الثاني (ملف لكل جزء، G5) لها ترويسة MP3 قابلة للتشغيل", () => {
+  it("8 ملفات لنموذج A2 الثاني (1 · 1 · 5 · 1، G5) لها ترويسة MP3 قابلة للتشغيل", () => {
     const files = Object.values(MODEL2_FILE_PLAN.A2).flat();
-    expect(files).toHaveLength(4);
+    expect(files).toHaveLength(8);
     for (const file of files) {
       const full = path.join(PUBLIC_DIR, MODEL2_AUDIO_BASE.A2, file);
       expect(fs.existsSync(full), full).toBe(true);
@@ -120,9 +120,9 @@ describe("صوت A1/A2/B1 — البيانات والقرص على اتفاق", 
     }
   });
 
-  it("4 ملفات لنموذج A2 الثالث (ملف لكل جزء، G5) لها ترويسة MP3 قابلة للتشغيل", () => {
+  it("8 ملفات لنموذج A2 الثالث (1 · 1 · 5 · 1، G5) لها ترويسة MP3 قابلة للتشغيل", () => {
     const files = Object.values(MODEL3_FILE_PLAN.A2).flat();
-    expect(files).toHaveLength(4);
+    expect(files).toHaveLength(8);
     for (const file of files) {
       const full = path.join(PUBLIC_DIR, MODEL3_AUDIO_BASE.A2, file);
       expect(fs.existsSync(full), full).toBe(true);

@@ -166,11 +166,11 @@ export const MODEL2_FILE_PLAN: Record<ExamLevel, Record<number, string[]>> = {
     3: ["hoeren-t3.mp3"],
     4: ["hoeren-t4-a.mp3", "hoeren-t4-b.mp3", "hoeren-t4-c.mp3"],
   },
-  // 1 · 1 · 1 · 1 = 4 مقاطع — ملف واحد لكل جزء (البنية الرسمية، G5)
+  // 1 · 1 · 5 · 1 = 8 مقاطع — ملف لكل جزء، والجزء 3 خمسة ملفات (محادثة لكل ملف، G5)
   A2: {
     1: ["hoeren-a2-t1.mp3"],
     2: ["hoeren-a2-t2.mp3"],
-    3: ["hoeren-a2-t3.mp3"],
+    3: ["hoeren-a2-t3-g1.mp3", "hoeren-a2-t3-g2.mp3", "hoeren-a2-t3-g3.mp3", "hoeren-a2-t3-g4.mp3", "hoeren-a2-t3-g5.mp3"],
     4: ["hoeren-a2-t4.mp3"],
   },
   // 5 · 5 · 1 · 2 = 13 مقطعاً — نموذج 2: إعلانات، 5 حوارات بطرفين، مقابلة بصوتين، إعلان مقسّم
@@ -269,11 +269,11 @@ export const MODEL3_FILE_PLAN: Record<ExamLevel, Record<number, string[]>> = {
     3: ["hoeren-t3.mp3"],
     4: ["hoeren-t4-a.mp3", "hoeren-t4-b.mp3", "hoeren-t4-c.mp3"],
   },
-  // 1 · 1 · 1 · 1 = 4 مقاطع — ملف واحد لكل جزء (البنية الرسمية، G5)
+  // 1 · 1 · 5 · 1 = 8 مقاطع — ملف لكل جزء، والجزء 3 خمسة ملفات (محادثة لكل ملف، G5)
   A2: {
     1: ["hoeren-a2-t1.mp3"],
     2: ["hoeren-a2-t2.mp3"],
-    3: ["hoeren-a2-t3.mp3"],
+    3: ["hoeren-a2-t3-g1.mp3", "hoeren-a2-t3-g2.mp3", "hoeren-a2-t3-g3.mp3", "hoeren-a2-t3-g4.mp3", "hoeren-a2-t3-g5.mp3"],
     4: ["hoeren-a2-t4.mp3"],
   },
   // 5 · 5 · 1 · 2 = 13 مقطعاً — نموذج 3: إعلانات، 5 حوارات بطرفين، برنامج إذاعي بصوت واحد، إعلان مقسّم

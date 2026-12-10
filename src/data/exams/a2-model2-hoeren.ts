@@ -3,7 +3,8 @@
  *  نموذج تدريبي (2) — استماع A2 (البنية الرسمية لـ Goethe-Zertifikat A2)
  *  ⚠️ نموذج تدريبي من إعداد المنصة، وليس نصاً رسمياً من Goethe-Institut.
  *  Hören: 4 أجزاء · 30 دقيقة · 20 عنصراً (5 + 5 + 5 + 5)
- *  الصوت: 4 مقاطع مسجّلة في `public/audio/exam-a2/m2/` (ملف لكل جزء: `hoeren-a2-t1..t4.mp3`)،
+ *  الصوت: 8 ملفات مسجّلة في `public/audio/exam-a2/m2/`: الجزء 1 والجزء 2 والجزء 4 ملف لكل جزء،
+ *  والجزء 3 خمسة ملفات (محادثة لكل ملف، `hoeren-a2-t3-g1..g5`). الجزء 2 والجزء 3 بصوتين: `voice-36` للمرأة و`voice-37` للرجل، مقطع لكل دور.
  *  والنطق الآلي في المتصفح احتياط معلَن عند غياب أي ملف.
  * ═══════════════════════════════════════════════════════════
  */
@@ -134,11 +135,11 @@ export const A2_MODEL2_HOEREN: ExamHoerenTeil[] = [
       "Wann fährt der nächste Bus zum Stadion? In zehn Minuten, an Gleis zwei. " +
       "Der Kurs fängt um neun an, aber wir haben einen neuen Raum. Er ist im dritten Stock, Raum 312.",
     audioSegments: [
-      "Hallo, ich möchte eine Fahrkarte nach Köln. Einfach oder hin und zurück? Hin und zurück, bitte. " +
-        "Kommst du heute Abend zum Essen? Ich würde gern, aber ich muss um acht noch arbeiten. " +
-        "Ich habe leider meinen Schlüssel verloren. Können Sie mir helfen? Gehen Sie zum Hausmeister, der sitzt im Erdgeschoss. " +
-        "Wann fährt der nächste Bus zum Stadion? In zehn Minuten, an Gleis zwei. " +
-        "Der Kurs fängt um neun an, aber wir haben einen neuen Raum. Er ist im dritten Stock, Raum 312.",
+      "Hallo, ich möchte eine Fahrkarte nach Köln. Einfach oder hin und zurück? Hin und zurück, bitte.",
+      "Kommst du heute Abend zum Essen? Ich würde gern, aber ich muss um acht noch arbeiten.",
+      "Ich habe leider meinen Schlüssel verloren. Können Sie mir helfen? Gehen Sie zum Hausmeister, der sitzt im Erdgeschoss.",
+      "Wann fährt der nächste Bus zum Stadion? In zehn Minuten, an Gleis zwei.",
+      "Der Kurs fängt um neun an, aber wir haben einen neuen Raum. Er ist im dritten Stock, Raum 312.",
     ],
     questions: [
       {

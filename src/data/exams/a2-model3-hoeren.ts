@@ -3,7 +3,8 @@
  *  نموذج تدريبي (3) — استماع A2 (البنية الرسمية لـ Goethe-Zertifikat A2)
  *  ⚠️ نموذج تدريبي من إعداد المنصة، وليس نصاً رسمياً من Goethe-Institut.
  *  Hören: 4 أجزاء · 30 دقيقة · 20 عنصراً (5 + 5 + 5 + 5)
- *  الصوت: 4 مقاطع مسجّلة في `public/audio/exam-a2/m3/` (ملف لكل جزء: `hoeren-a2-t1..t4.mp3`)،
+ *  الصوت: 8 ملفات مسجّلة في `public/audio/exam-a2/m3/`: الجزء 1 والجزء 2 والجزء 4 ملف لكل جزء،
+ *  والجزء 3 خمسة ملفات (محادثة لكل ملف، `hoeren-a2-t3-g1..g5`). الجزء 2 والجزء 3 بصوتين: `voice-36` للمرأة و`voice-37` للرجل، مقطع لكل دور.
  *  والنطق الآلي في المتصفح احتياط معلَن عند غياب أي ملف.
  * ═══════════════════════════════════════════════════════════
  */
@@ -132,11 +133,11 @@ export const A2_MODEL3_HOEREN: ExamHoerenTeil[] = [
       "Ich habe am Dienstag um vierzehn Uhr einen Arzttermin. Kannst du mich begleiten? " +
       "Wir brauchen noch Eier und Milch für den Kuchen. Ich kaufe das im Supermarkt.",
     audioSegments: [
-      "Wie war dein Urlaub? Super, wir waren drei Wochen am Meer. " +
-        "Kannst du mir bei den Hausaufgaben helfen? Ja, gern, nach dem Mittagessen. " +
-        "Entschuldigung, ist hier noch frei? Ja, bitte setzen Sie sich. " +
-        "Ich habe am Dienstag um vierzehn Uhr einen Arzttermin. Kannst du mich begleiten? " +
-        "Wir brauchen noch Eier und Milch für den Kuchen. Ich kaufe das im Supermarkt.",
+      "Wie war dein Urlaub? Super, wir waren drei Wochen am Meer.",
+      "Kannst du mir bei den Hausaufgaben helfen? Ja, gern, nach dem Mittagessen.",
+      "Entschuldigung, ist hier noch frei? Ja, bitte setzen Sie sich.",
+      "Ich habe am Dienstag um vierzehn Uhr einen Arzttermin. Kannst du mich begleiten?",
+      "Wir brauchen noch Eier und Milch für den Kuchen. Ich kaufe das im Supermarkt.",
     ],
     questions: [
       {
