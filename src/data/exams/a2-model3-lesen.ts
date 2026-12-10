@@ -2,7 +2,7 @@
  * ═══════════════════════════════════════════════════════════
  *  نموذج تدريبي (3) — قراءة A2
  *  ⚠️ نموذج تدريبي من إعداد المنصة، وليس نصاً رسمياً من Goethe-Institut.
- *  Lesen: 4 أجزاء · 14 عنصراً · 100 نقطة (25 لكل جزء) · ~30 دقيقة.
+ *  Lesen: 4 أجزاء · 20 عنصراً (5 + 5 + 5 + 5) · 100 نقطة (25 لكل جزء) · ~30 دقيقة.
  * ═══════════════════════════════════════════════════════════
  */
 import type { ExamLesenTeil } from "@/types/exam";
@@ -20,11 +20,15 @@ export const A2_MODEL3_LESEN: ExamLesenTeil[] = [
     text:
       "(a) Hallo Tim, ich habe am Freitag einen Arzttermin und kann meine Schicht nicht machen. Könntest du tauschen? Ich übernehme dann deine Samstagsschicht. Grüße, Alina\n" +
       "(b) Sehr geehrte Familie Omar, ab dem ersten Oktober steigen die Nebenkosten um 30 Euro monatlich. Der Grund sind höhere Heizkosten.\n" +
-      "(c) Liebe Mitglieder, das Training am Mittwoch findet diesmal in der Halle zwei statt, weil die große Halle renoviert wird. Bitte bringt Hallenschuhe mit.",
+      "(c) Liebe Mitglieder, das Training am Mittwoch findet diesmal in der Halle zwei statt, weil die große Halle renoviert wird. Bitte bringt Hallenschuhe mit.\n" +
+      "(d) Hallo Oma, ich komme am Sonntag zum Mittagessen. Kann ich deinen Kuchen probieren? Lea\n" +
+      "(e) Achtung Gäste: Der Parkplatz hinter dem Haus ist heute wegen eines Festes gesperrt.",
     questions: [
       { id: "m3l1-q1", q: "Warum schreibt Alina?", qAr: "لماذا تكتب ألينا؟", options: ["Sie möchte die Schicht tauschen", "Sie sucht einen Arzt für ihren Sohn", "Sie hat am Samstag frei"], correct: 0, whyAr: "في (a): kann meine Schicht nicht machen. Könntest du tauschen?" },
       { id: "m3l1-q2", q: "Warum steigen die Nebenkosten?", qAr: "لماذا ترتفع المصاريف الإضافية؟", options: ["Wegen höherer Heizkosten", "Wegen neuer Möbel", "Wegen der Reinigung"], correct: 0, whyAr: "في (b): Der Grund sind höhere Heizkosten." },
       { id: "m3l1-q3", q: "Wo ist das Training am Mittwoch?", qAr: "أين التدريب يوم الأربعاء؟", options: ["In der großen Halle", "In der Halle zwei", "Draußen"], correct: 1, whyAr: "في (c): findet diesmal in der Halle zwei statt." },
+      { id: "m3l1-q4", q: "Was möchte Lea am Sonntag?", qAr: "ماذا تريد ليا يوم الأحد؟", options: ["Kuchen probieren", "Einen Arzt besuchen", "Ihre Schicht tauschen"], correct: 0, whyAr: "في (d): Kann ich deinen Kuchen probieren?" },
+      { id: "m3l1-q5", q: "Warum ist der Parkplatz gesperrt?", qAr: "لماذا موقف السيارات مغلق؟", options: ["Wegen eines Festes", "Wegen Schnees", "Wegen einer Baustelle"], correct: 0, whyAr: "في (e): Der Parkplatz hinter dem Haus ist heute wegen eines Festes gesperrt." },
     ],
   },
 
@@ -48,6 +52,7 @@ export const A2_MODEL3_LESEN: ExamLesenTeil[] = [
       { id: "m3l2-s2", de: "Der Besuch kostet nichts.", ar: "الحضور بلا مقابل.", isTrue: true, whyAr: "قيل: Die Teilnahme ist kostenlos." },
       { id: "m3l2-s3", de: "Man kann ab 18 Uhr den Aufzug benutzen.", ar: "يمكن استخدام المصعد بعد الساعة 18.", isTrue: false, whyAr: "قيل: der Aufzug ist ab 18 Uhr außer Betrieb." },
       { id: "m3l2-s4", de: "An Feiertagen gibt es kein Sprachcafé.", ar: "في الأعياد لا يوجد مقهى اللغة.", isTrue: true, whyAr: "قيل: An Feiertagen findet das Sprachcafé nicht statt." },
+      { id: "m3l2-s5", de: "Das Sprachcafé findet jeden Donnerstag statt.", ar: "مقهى اللغة يُقام كل يوم خميس.", isTrue: true, whyAr: "قيل: jeden Donnerstag ab 19 Uhr." },
     ],
   },
 
@@ -71,6 +76,8 @@ export const A2_MODEL3_LESEN: ExamLesenTeil[] = [
       { id: "m3l3-q1", q: "Wie lange arbeitet Karim in der Firma?", qAr: "كم مضى على عمل كريم في الشركة؟", options: ["Vier Wochen", "Sechs Monate", "Einen Monat im Lager zwei"], correct: 0, whyAr: "قال: Ich arbeite seit vier Wochen als Lagermitarbeiter." },
       { id: "m3l3-q2", q: "Was war am schwierigsten?", qAr: "ما كان الأصعب؟", options: ["Der frühe Arbeitsbeginn", "Die Kollegen", "Die Kaffeemaschine"], correct: 0, whyAr: "قال: Am schwierigsten war der frühe Beginn um sechs Uhr." },
       { id: "m3l3-q3", q: "Was macht Karim im nächsten Monat?", qAr: "ما سيفعله كريم الشهر القادم؟", options: ["Einen Kurs für den Staplerführerschein", "Urlaub im Ausland mit der Familie", "Er wechselt die Firma im nächsten Monat"], correct: 0, whyAr: "قال: mache ich einen Kurs für den Staplerführerschein." },
+      { id: "m3l3-q4", q: "Wer hat Karim am Anfang geholfen?", qAr: "من ساعد كريم في البداية؟", options: ["Seine Kollegin Melanie", "Sein Chef im Lager", "Ein Lehrer aus dem Kurs"], correct: 0, whyAr: "قال: Meine Kollegin Melanie hat mir in der ersten Woche alles gezeigt." },
+      { id: "m3l3-q5", q: "Wann steht Karim heute auf?", qAr: "متى يستيقظ كريم اليوم؟", options: ["Um halb fünf", "Um halb sechs", "Um halb sieben"], correct: 0, whyAr: "قال: jetzt stehe ich um halb fünf auf." },
     ],
   },
 
@@ -95,6 +102,7 @@ export const A2_MODEL3_LESEN: ExamLesenTeil[] = [
       { id: "m3b4-s2", de: "Der Yogakurs ist am Mittwoch.", ar: "درس اليوغا يوم الأربعاء.", isTrue: false, whyAr: "قيل: Yoga am Dienstag und Donnerstag، والأربعاء لـ Rückenfit." },
       { id: "m3b4-s3", de: "Man kann jetzt im Haus schwimmen.", ar: "يمكن السباحة في المبنى الآن.", isTrue: false, whyAr: "قيل: Das Schwimmbad ist bis Ende März geschlossen." },
       { id: "m3b4-s4", de: "Mitglieder parken kostenlos.", ar: "الأعضاء يوقفون سياراتهم مجاناً.", isTrue: true, whyAr: "قيل: Für Mitglieder ist der Parkplatz kostenlos." },
+      { id: "m3b4-s5", de: "Das Fitnessstudio hat am Samstag geöffnet.", ar: "النادي مفتوح يوم السبت.", isTrue: true, whyAr: "قيل: am Wochenende von 9 bis 18 Uhr." },
     ],
   },
 ];

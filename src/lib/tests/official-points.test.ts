@@ -163,14 +163,17 @@ describe("النقاط الرسمية — الربط ببياناتنا الحق
     }
   });
 
-  it("A2/B1: أعداد أسئلتنا تختلف عن الرسمي ⇒ كل تحويلاتها تناسبية معلَنة", () => {
+  // A2 قراءة: 20 عنصراً في النماذج الثلاثة (مطابقة للرسمي، G5) ⇒ تحويل دقيق.
+  // بقية الوحدات (A2 استماع 15، وB1 قراءة/استماع) ما زالت أعدادها تختلف ⇒ تحويل تناسبي معلَن.
+  it("A2 قراءة مطابقة للرسمي (20) ⇒ تحويل دقيق، والباقي تناسبي معلَن", () => {
     for (const level of ["A2", "B1"] as const) {
       for (const model of LEVEL_MODELS[level]) {
         for (const key of ["hoeren", "lesen"] as const) {
           const total = totalOf(model[key]);
           const c = officialModulePoints(level, key, { correct: total, total });
-          expect(c?.exact, `${model.id} ${key}`).toBe(false);
-          expect(c?.noteAr, `${model.id} ${key}`).toBeTruthy();
+          const exact = level === "A2" && key === "lesen";
+          expect(c?.exact, `${model.id} ${key}`).toBe(exact);
+          if (!exact) expect(c?.noteAr, `${model.id} ${key}`).toBeTruthy();
         }
       }
     }

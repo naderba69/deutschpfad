@@ -2,8 +2,8 @@
  * ═══════════════════════════════════════════════════════════
  *  نموذج تدريبي — قراءة A2 (بنية شبيهة بـ Goethe-Zertifikat A2)
  *  ⚠️ نموذج تدريبي من إعداد المنصة، وليس نصاً رسمياً من Goethe-Institut.
- *  Lesen: 4 أجزاء · ~30 دقيقة · 14 عنصراً في النموذج
- *  العدد الرسمي لقراءة A2 هو 20 عنصراً، والنتيجة تُحوَّل تناسبياً.
+ *  Lesen: 4 أجزاء · ~30 دقيقة · 20 عنصراً (5 + 5 + 5 + 5) — العدد الرسمي
+ *  والنتيجة تُحوَّل تناسبياً (20 × 1.25 = 25 لكل قراءة).
  * ═══════════════════════════════════════════════════════════
  */
 import type { ExamLesenTeil } from "@/types/exam";
@@ -21,7 +21,9 @@ export const A2_LESEN: ExamLesenTeil[] = [
     text:
       "(a) Liebe Sara, ich habe leider die Verabredung vergessen. Können wir uns morgen um drei treffen? Lars\n" +
       "(b) Hallo Familie Müller, am Samstag feiern wir Opas Geburtstag. Bitte bringt einen Salat mit! Jana\n" +
-      "(c) Achtung Kunden: Die Bibliothek ist wegen Renovierung bis Ende März geschlossen.",
+      "(c) Achtung Kunden: Die Bibliothek ist wegen Renovierung bis Ende März geschlossen.\n" +
+      "(d) Liebe Anna, der Kurs am Montag fällt aus, weil der Lehrer krank ist. Wir treffen uns am Mittwoch. Tom\n" +
+      "(e) Achtung Radfahrer: Der Weg am See ist wegen Bauarbeiten bis Mai gesperrt.",
     questions: [
       {
         id: "a2l1-q1",
@@ -47,6 +49,8 @@ export const A2_LESEN: ExamLesenTeil[] = [
         correct: 1,
         whyAr: "في (c): wegen Renovierung bis Ende März geschlossen.",
       },
+      { id: "a2l1-q4", q: "Warum fällt der Kurs am Montag aus?", qAr: "لماذا يُلغى الدرس يوم الاثنين؟", options: ["Der Lehrer ist krank", "Der Raum ist zu klein", "Es kommen zu wenige Leute"], correct: 0, whyAr: "في (d): weil der Lehrer krank ist." },
+      { id: "a2l1-q5", q: "Warum ist der Weg am See gesperrt?", qAr: "لماذا الطريق قرب البحيرة مغلق؟", options: ["Wegen eines Festes", "Wegen Bauarbeiten", "Wegen Hochwassers"], correct: 1, whyAr: "في (e): wegen Bauarbeiten bis Mai gesperrt." },
     ],
   },
 
@@ -68,6 +72,7 @@ export const A2_LESEN: ExamLesenTeil[] = [
       { id: "a2l2-s2", de: "Die Miete kostet 780 Euro ohne Nebenkosten.", ar: "الإيجار 780 يورو دون التكاليف الإضافية.", isTrue: false, whyAr: "قيل: 780 Euro warm؛ أي مع التكاليف المشمولة عادةً في الإيجار، لا من دونها. ويُرجع إلى تفاصيل العرض لمعرفة البنود المشمولة." },
       { id: "a2l2-s3", de: "Man kann die Wohnung sofort besichtigen.", ar: "يمكن معاينة الشقة فوراً.", isTrue: false, whyAr: "قيل: Besichtigung nur nach Terminvereinbarung، أي بموعد مسبق." },
       { id: "a2l2-s4", de: "Mit einem Hund darf man einziehen.", ar: "يُسمح بالسكن مع كلب.", isTrue: false, whyAr: "قيل: Haustiere sind nicht erlaubt." },
+      { id: "a2l2-s5", de: "Die Kaution beträgt drei Monatsmieten.", ar: "الضمان يساوي ثلاثة أشهر من الإيجار.", isTrue: true, whyAr: "قيل: Kaution drei Monatsmieten." },
     ],
   },
 
@@ -84,7 +89,8 @@ export const A2_LESEN: ExamLesenTeil[] = [
       "Letzten Sommer habe ich zum ersten Mal an einem Sprachkurs in Berlin teilgenommen. " +
       "Der Unterricht war sehr interessant, aber am Anfang habe ich viele Fehler gemacht. " +
       "Mit der Zeit wurde es besser. Heute kann ich mich im Alltag gut verständigen. " +
-      "Ich empfehle jedem, im Ausland einen Kurs zu besuchen, weil man dort viel schneller lernt.",
+      "Ich empfehle jedem, im Ausland einen Kurs zu besuchen, weil man dort viel schneller lernt. " +
+      "Mein Kurs dauerte drei Monate.",
     questions: [
       {
         id: "a2l3-q1",
@@ -110,6 +116,8 @@ export const A2_LESEN: ExamLesenTeil[] = [
         correct: 1,
         whyAr: "قال: ich empfehle jedem, im Ausland einen Kurs zu besuchen.",
       },
+      { id: "a2l3-q4", q: "Wie lange dauerte der Kurs?", qAr: "كم استغرقت الدورة؟", options: ["Drei Wochen", "Drei Monate", "Ein Jahr"], correct: 1, whyAr: "قال: Mein Kurs dauerte drei Monate." },
+      { id: "a2l3-q5", q: "Wie gut kann die Person heute Deutsch?", qAr: "ما مدى جودة ألمانية الشخص اليوم؟", options: ["Gar nicht", "Im Alltag gut", "Nur mit einem Wörterbuch"], correct: 1, whyAr: "قال: Heute kann ich mich im Alltag gut verständigen." },
     ],
   },
 
@@ -132,6 +140,7 @@ export const A2_LESEN: ExamLesenTeil[] = [
       { id: "a2l4-s2", de: "Die Kantine ist am Montag geöffnet.", ar: "المطعم مفتوح يوم الاثنين.", isTrue: false, whyAr: "قيل: montags geschlossen." },
       { id: "a2l4-s3", de: "Allergien soll man bis Freitag melden.", ar: "يجب الإبلاغ عن الحساسية حتى الجمعة.", isTrue: true, whyAr: "قيل: bis Freitag bei Frau Koch." },
       { id: "a2l4-s4", de: "Das neue Menü beginnt heute.", ar: "القائمة الجديدة تبدأ اليوم.", isTrue: false, whyAr: "قيل: ab nächster Woche." },
+      { id: "a2l4-s5", de: "Der Aushang stammt von der Personalabteilung.", ar: "الإعلان صادر عن قسم الموارد البشرية.", isTrue: true, whyAr: "قيل في آخر الإعلان: Viele Grüße, die Personalabteilung." },
     ],
   },
 ];
