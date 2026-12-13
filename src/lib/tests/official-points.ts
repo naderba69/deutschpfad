@@ -69,7 +69,10 @@ export const OFFICIAL_MODELS: Record<OfficialLevel, OfficialExamModel> = {
     total: 100,
     pass: 60,
     passRuleAr: "النجاح الرسمي: 60 من 100 في المجموع (الكتابي 75 + التحدث 25).",
-    hurdlesAr: ["الأجزاء الأربعة تُقدَّم كلها — ولا عتبة لكل جزء على حدة."],
+    hurdlesAr: [
+      "الأجزاء الأربعة تُقدَّم كلها — ولا عتبة لكل جزء على حدة.",
+      "35 على الأقل من 75 في الكتابي (استماع + قراءة + كتابة)؛ دونها لا يُنصح بالتحدث.",
+    ],
     modules: {
       hoeren: { max: 25, itemsBased: true, officialItems: 15 },
       lesen: { max: 25, itemsBased: true, officialItems: 15 },

@@ -100,7 +100,7 @@ export const listening: NonNullable<Lesson["listening"]> = {
         audioNoteAr: "يُقرأ هذا الحوار بصوت ألماني مولّد من المتصفح (SpeechSynthesis)، لا بتسجيل ثابت؛ يختلف الصوت والتوفر حسب الجهاز.",
         lines: [
           {speaker: "Kundin", de: "Guten Tag. Was kostet ein Kilo Äpfel?", ar: "طاب يومك. كم ثمن كيلوغرام من التفاح؟"},
-          {speaker: "Verkäufer", de: "Ein Kilo kostet zwei Euro vierzig.", ar: "ثمن الكيلوغرام يورو وأربعون سنتاً."},
+          {speaker: "Verkäufer", de: "Ein Kilo kostet zwei Euro vierzig.", ar: "ثمن الكيلوغرام يوروان وأربعون سنتاً."},
           {speaker: "Kundin", de: "Dann nehme ich ein Kilo, bitte. Und ich möchte zwei Orangen.", ar: "إذن سآخذ كيلوغراماً، من فضلك. وأريد برتقالتين."},
           {speaker: "Verkäufer", de: "Gern. Die Orangen kosten zusammen einen Euro.", ar: "بكل سرور. ثمن البرتقالتين يورو واحد."},
         ],

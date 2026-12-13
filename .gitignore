@@ -37,6 +37,7 @@ next-env.d.ts
 # pwa (تولّد تلقائياً في كل build)
 /public/sw.js
 /public/workbox-*.js
+/public/fallback-*.js
 /public/sw.js.map
 
 # عدّاد LLM اليومي (ملف تشغيل مؤقت على الخادم)

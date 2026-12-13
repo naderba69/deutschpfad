@@ -102,6 +102,10 @@ export function HoerenTeilView({
   return (
     <div className="space-y-4">
       <div className="rounded-xl border bg-muted/20 p-3 text-sm text-muted-foreground">{teil.introAr}</div>
+      {/* G7 (قرار المالك 12): صوت B2 آلي (جهاز)، مُعلَن قبل الاستماع لا بعده */}
+      <p role="note" className="rounded-xl border border-amber-500/40 bg-amber-500/5 p-3 text-sm text-amber-900 dark:text-amber-200">
+        تنبيه: يُقرأ الاستماع في امتحان B2 هنا بصوت الجهاز (نطق آلي)، وليس بتسجيل بشري.
+      </p>
       <ExamAudioPlayer track={specToTrack(audio)} />
       {teil.kind === "rf" && teil.statements && (
         <ExamStatementsList

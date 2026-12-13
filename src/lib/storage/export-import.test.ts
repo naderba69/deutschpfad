@@ -2,7 +2,7 @@ import {afterEach, describe, expect, it, vi} from "vitest";
 
 import {validateBackupData, isOwnedLsKey, isRestorableLsKey, deduplicateAnalyticsEvents, withoutAnalyticsEventId, BACKUP_VERSION, clearRestorableLocalStorage, restoreLocalStorage, collectOwnedLsKeys} from "@/lib/storage/export-import";
 import type { BackupData } from "@/types/storage";
-import {snapshotsToPrune} from "@/lib/storage/export-import";
+import {snapshotsToPrune, storesToClearOnReplace} from "@/lib/storage/export-import";
 
 /**
  * اختبارات عقد النسخ الاحتياطي (P0-01 من تدقيق 2026-08-15):
@@ -142,5 +142,21 @@ describe("تقليم اللقطات التلقائية (إصلاح W1-5)", () =>
   it("لا حذف عند بلوغ السقف بالضبط أو دونه", () => {
     expect(snapshotsToPrune(newestFirst.slice(0, 14), 14)).toEqual([]);
     expect(snapshotsToPrune([], 14)).toEqual([]);
+  });
+});
+
+describe("استبدال الاستعادة لا يمسح اللقطات ولا عداد LLM (W1-5)", () => {
+  const ALL = ["progress", "cards", "events", "settings", "snapshots", "llm-cache", "llm-usage"];
+
+  it("لا يمسح مخزن اللقطات عند الاستعادة، فتبقى اللقطات الأخرى", () => {
+    expect(storesToClearOnReplace(ALL)).not.toContain("snapshots");
+  });
+
+  it("لا يصفّر عداد llm-usage عند الاستعادة", () => {
+    expect(storesToClearOnReplace(ALL)).not.toContain("llm-usage");
+  });
+
+  it("يمسح بقية المخازن فعلاً (لا تعطيل للاستبدال كله)", () => {
+    expect(storesToClearOnReplace(ALL)).toEqual(["progress", "cards", "events", "settings", "llm-cache"]);
   });
 });

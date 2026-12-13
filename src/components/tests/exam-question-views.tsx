@@ -466,9 +466,86 @@ export function ExamMcqListCompact({
                 dir="ltr"
                 lang="de"
               >
-                {opt}
+                {q.optionImages?.[idx] ? (
+                  <img src={q.optionImages[idx]} alt={opt} loading="lazy" className="mx-auto h-24 w-auto object-contain" />
+                ) : (
+                  opt
+                )}
               </button>
             ))}
+          </div>
+        </div>
+      ))}
+    </div>
+  );
+}
+
+/* ════════════ عارض Zuordnung المدمج (A1/A2/B1) ════════════
+ * مفتاح الإجابة: معرّف الفئة لكل عنصر. الفئات تُعرض في قائمة مرجعية بحرفها
+ * ونصّها الألماني الكامل أو صورتها (إن وُجدت)، والأزرار أحرف فقط — فالإعلانات
+ * الطويلة (B1) لا تتكرر نصوصها في كل صف. العرض الرسمي B2 لا يتغيّر.
+ * `disabled` يقفل الإجابة قبل تشغيل الصوت (الاستماع). */
+export function ExamZuordnungListCompact({
+  categories,
+  items,
+  allowRepeat,
+  answers,
+  onPick,
+  disabled,
+}: {
+  categories: ExamZuordnungCategory[];
+  items: ExamZuordnungItem[];
+  allowRepeat: boolean;
+  answers: Record<string, string>;
+  onPick: (itemId: string, catId: string) => void;
+  disabled?: boolean;
+}) {
+  const used = new Set(Object.values(answers));
+  return (
+    <div className="space-y-3">
+      <ul className="grid gap-2 sm:grid-cols-2" aria-label="الفئات">
+        {categories.map((c) => (
+          <li key={c.id} className="flex items-start gap-2 rounded-lg border bg-muted/20 p-2 text-sm">
+            <span className="font-de inline-flex min-w-6 shrink-0 items-center justify-center rounded bg-primary/10 px-1 text-xs font-extrabold text-primary">
+              {c.id}
+            </span>
+            {c.image ? (
+              <img src={c.image} alt={c.de} loading="lazy" className="h-24 w-auto rounded object-contain" />
+            ) : (
+              <span dir="ltr" lang="de" className="font-de">{c.de}</span>
+            )}
+          </li>
+        ))}
+      </ul>
+      {items.map((it, i) => (
+        <div key={it.id} className="rounded-lg border p-3">
+          <p className="text-sm font-semibold">
+            <span className="ms-1 inline-flex h-5 w-5 items-center justify-center rounded-full bg-muted text-[11px] font-bold">{i + 1}</span>
+            <span dir="ltr" lang="de" className="font-de">{it.de}</span>
+          </p>
+          {it.ar && <p className="mt-0.5 text-xs text-muted-foreground">{it.ar}</p>}
+          <div role="group" aria-label={`الفئة للعنصر ${i + 1}`} className="mt-2 flex flex-wrap gap-1.5">
+            {categories.map((c) => {
+              const isSel = answers[it.id] === c.id;
+              const blocked = !allowRepeat && used.has(c.id) && !isSel;
+              return (
+                <button
+                  key={c.id}
+                  type="button"
+                  disabled={disabled || blocked}
+                  aria-pressed={isSel}
+                  aria-label={c.de}
+                  onClick={() => onPick(it.id, c.id)}
+                  className={cn(
+                    "font-de min-w-10 rounded-md border px-2.5 py-1 text-sm font-bold transition-colors",
+                    isSel ? "border-primary bg-primary/10 text-primary" : "border-muted bg-background hover:border-primary/40",
+                    blocked && "opacity-30",
+                  )}
+                >
+                  {c.id}
+                </button>
+              );
+            })}
           </div>
         </div>
       ))}

@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { A2_HOEREN } from "./a2-hoeren";
+import { A2_MODEL2_HOEREN } from "./a2-model2-hoeren";
 import { A2_LESEN } from "./a2-lesen";
 import { A2_SCHREIBEN } from "./a2-schreiben";
 
@@ -8,12 +9,12 @@ describe("نموذج A2 التدريبي — الاستماع", () => {
     expect(A2_HOEREN.map((t) => t.teil)).toEqual([1, 2, 3, 4]);
     expect(A2_HOEREN.reduce((s, t) => s + t.points, 0)).toBe(100);
   });
-  it("يحفظ دلالة neben dem Ausgang Süd بوصفها مجاورة مكانية", () => {
-    const part = A2_HOEREN.find((item) => item.teil === 1)!;
-    const statement = part.statements?.find((item) => item.id === "a2h1-s3");
+  it("يحفظ دلالة neben dem Ausgang Süd بوصفها مجاورة مكانية (النموذج 2 · جزء 1)", () => {
+    const part = A2_MODEL2_HOEREN.find((item) => item.teil === 1)!;
+    const question = part.questions?.find((item) => item.id === "m2h1-q3");
     expect(part.audioText).toContain("neben dem Ausgang Süd");
-    expect(statement?.ar).toBe("مكتب المفقودات بجوار مخرج الجنوب.");
-    expect(statement?.whyAr).toContain("neben dem Ausgang Süd");
+    expect(question?.options[question.correct]).toBe("Neben dem Ausgang Süd");
+    expect(question?.whyAr).toContain("neben dem Ausgang Süd");
   });
 
   it("كل إجابة صحيحة ضمن الخيارات، ولكل عبارة سبب بالعربية", () => {
@@ -30,38 +31,27 @@ describe("نموذج A2 التدريبي — الاستماع", () => {
   });
 });
 
-describe("نموذج A2 التدريبي — القراءة", () => {
-  it("ينسب المصعد إلى المبنى لا إلى الشقة في إعلان السكن", () => {
-    const part = A2_LESEN.find((item) => item.teil === 2)!;
-    const statement = part.statements?.find((item) => item.id === "a2l2-s1");
-    expect(statement?.de).toBe("Das Haus hat einen Aufzug.");
-    expect(statement?.ar).toBe("في المبنى مصعد.");
-    expect(statement?.isTrue).toBe(true);
+describe("نموذج A2 التدريبي — القراءة (البنية الرسمية)", () => {
+  it("الجزء 2 (دليل الطوابق): كل سؤال يحمل c = anderer Stock، والجزء 4 يحوي X", () => {
+    const teil2 = A2_LESEN.find((item) => item.teil === 2)!;
+    for (const q of teil2.questions ?? []) {
+      expect(q.options[2]).toBe("anderer Stock");
+    }
+    const teil4 = A2_LESEN.find((item) => item.teil === 4)!;
+    expect(teil4.kind).toBe("zuordnung");
+    expect(teil4.categories?.some((c) => c.id === "x")).toBe(true);
   });
-
-  it("يميّز warm في إعلان السكن عن الإيجار من دون التكاليف", () => {
-    const part = A2_LESEN.find((item) => item.teil === 2)!;
-    const statement = part.statements?.find((item) => item.id === "a2l2-s2");
-    expect(part.text).toContain("780 Euro warm");
-    expect(statement?.isTrue).toBe(false);
-    expect(statement?.whyAr).toContain("التكاليف المشمولة عادةً");
-    expect(statement?.whyAr).toContain("تفاصيل العرض");
-    expect(statement?.whyAr).not.toContain("شامل التكاليف.");
-  });
-
   it("مجموع النقاط 100 والأجزاء مرقّمة 1..4", () => {
     expect(A2_LESEN.map((t) => t.teil)).toEqual([1, 2, 3, 4]);
     expect(A2_LESEN.reduce((s, t) => s + t.points, 0)).toBe(100);
   });
-  it("كل إجابة صحيحة ضمن الخيارات، ولكل عبارة سبب بالعربية", () => {
+  it("كل إجابة صحيحة ضمن الخيارات، ولكل سؤال سبب بالعربية", () => {
     for (const t of A2_LESEN) {
-      if (t.kind === "rf") {
-        for (const s of t.statements ?? []) expect(s.whyAr.length).toBeGreaterThan(5);
-      } else {
-        for (const q of t.questions ?? []) {
-          expect(q.correct).toBeGreaterThanOrEqual(0);
-          expect(q.correct).toBeLessThan(q.options.length);
-        }
+      if (t.kind === "zuordnung") continue;
+      for (const q of t.questions ?? []) {
+        expect(q.correct).toBeGreaterThanOrEqual(0);
+        expect(q.correct).toBeLessThan(q.options.length);
+        expect((q.whyAr ?? "").length).toBeGreaterThan(5);
       }
     }
   });

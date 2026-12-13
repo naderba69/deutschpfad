@@ -33,7 +33,7 @@ const TEXT_TYPE_LABEL: Record<ReadingText["textType"], string> = {
  * البداية يجعل العين تقفز إلى العربية فلا تُقرأ الألمانية أصلاً.
  */
 export function LesetextSection({reading, lessonId}: {reading: ReadingText; lessonId: string}) {
-  const report = useExerciseSectionCompletion(lessonId, "lesetext", reading.questions.map((q) => q.id));
+  const {report, progress} = useExerciseSectionCompletion(lessonId, "lesetext", reading.questions.map((q) => q.id));
   const [showTranslation, setShowTranslation] = React.useState(false);
   const [openGloss, setOpenGloss] = React.useState(false);
   const fullText = reading.paragraphs.join(" ");
@@ -160,6 +160,9 @@ export function LesetextSection({reading, lessonId}: {reading: ReadingText; less
             </CardTitle>
           </CardHeader>
           <CardContent className="space-y-4">
+            <p role="status" className="text-sm font-bold text-muted-foreground">
+              أجبت صحيحاً على {progress.solved} من {progress.total}. يكتمل القسم عند الإجابة الصحيحة على كل الأسئلة.
+                </p>
             {reading.questions.map((q) => (
               <MultipleChoiceExercise
                 key={q.id}

@@ -393,7 +393,7 @@ export const practiceBank: NonNullable<Lesson["practiceBank"]> = [
       type: "true-false",
       instructionAr: "اقرأ تفاصيل الموقف نفسه ثمّ احكم على العبارات",
       textDe:
-        "Herr Haddad sitzt im Gasthaus. Der Kellner fragt: „Hat es Ihnen geschmeckt?“ Herr Haddad antwortet: „Der Fisch war ein bisschen trocken, aber die Suppe war ausgezeichnet.“ Der Kellner entschuldigt sich und bringt dem Bruder einen neuen Teller. Die Rechnung beträgt 21,40 Euro. Herr Haddad rundet freiwillig auf 23 Euro auf und gibt 1,60 Euro Trinkgeld.",
+        "Herr Haddad sitzt im Gasthaus. Der Kellner fragt: „Hat es Ihnen geschmeckt?“ Herr Haddad antwortet: „Der Fisch war ein bisschen trocken, aber die Suppe war ausgezeichnet.“ Der Kellner entschuldigt sich und bringt ihm einen neuen Teller. Die Rechnung beträgt 21,40 Euro. Herr Haddad rundet freiwillig auf 23 Euro auf und gibt 1,60 Euro Trinkgeld.",
       statements: [
         {
           id: "s1",
@@ -418,8 +418,8 @@ export const practiceBank: NonNullable<Lesson["practiceBank"]> = [
         },
         {
           id: "s4",
-          de: "Der Kellner hat dem Bruder keinen neuen Teller gebracht.",
-          ar: "لم يُحضر النادل طبقاً جديداً للأخ.",
+          de: "Der Kellner hat ihm keinen neuen Teller gebracht.",
+          ar: "لم يُحضر النادل طبقاً جديداً للسيد حدّاد.",
           isTrue: false,
           whyAr: "النص يقول إن النادل اعتذر وأحضر له طبقاً جديداً.",
         },

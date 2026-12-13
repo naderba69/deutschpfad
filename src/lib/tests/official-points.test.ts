@@ -146,24 +146,33 @@ describe("النقاط الرسمية — الربط ببياناتنا الحق
     }
   });
 
-  it("A1: قراءة النموذجين 12 سؤالاً ⇒ تناسبي معلَن (لا ادّعاء دقة)", () => {
-    for (const model of LEVEL_MODELS.A1) {
+  it("A1-1: قراءة بالبنية الرسمية 15 عنصراً ⇒ تحويل دقيق", () => {
+    const model = LEVEL_MODELS.A1[0];
+    const lTotal = totalOf(model.lesen);
+    expect(lTotal, model.id).toBe(15);
+    const c = officialModulePoints("A1", "lesen", { correct: lTotal, total: lTotal });
+    expect(c?.exact, model.id).toBe(true);
+  });
+
+  it("A1-2 وA1-3: قراءة 15 عنصراً بالبنية الرسمية ⇒ تحويل دقيق كـ A1-1", () => {
+    for (const model of LEVEL_MODELS.A1.slice(1)) {
       const lTotal = totalOf(model.lesen);
-      expect(lTotal, model.id).toBe(12);
+      expect(lTotal, model.id).toBe(15);
       const c = officialModulePoints("A1", "lesen", { correct: lTotal, total: lTotal });
-      expect(c?.exact, model.id).toBe(false);
-      expect(c?.noteAr, model.id).toBeTruthy();
+      expect(c?.exact, model.id).toBe(true);
     }
   });
 
-  it("A2/B1: أعداد أسئلتنا تختلف عن الرسمي ⇒ كل تحويلاتها تناسبية معلَنة", () => {
+  // A2 (20 عنصراً، G5) وB1 (30 عنصراً، البنية الرسمية) في النماذج الثلاثة ⇒ تحويل دقيق.
+  it("A2 (20) وB1 (30) قراءة واستماع مطابقان للرسمي ⇒ تحويل دقيق", () => {
     for (const level of ["A2", "B1"] as const) {
       for (const model of LEVEL_MODELS[level]) {
         for (const key of ["hoeren", "lesen"] as const) {
           const total = totalOf(model[key]);
           const c = officialModulePoints(level, key, { correct: total, total });
-          expect(c?.exact, `${model.id} ${key}`).toBe(false);
-          expect(c?.noteAr, `${model.id} ${key}`).toBeTruthy();
+          const exact = true;
+          expect(c?.exact, `${model.id} ${key}`).toBe(exact);
+          if (!exact) expect(c?.noteAr, `${model.id} ${key}`).toBeTruthy();
         }
       }
     }

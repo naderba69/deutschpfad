@@ -461,3 +461,16 @@
   from { width: 0%; }
   to { width: 100%; }
 }
+
+/* ═══ الشريط اللاصق للدرس يغطي أسفل الشاشة (G19) ═══
+   عند التركيز (لوحة المفاتيح) أو «scrollIntoView» يُمرَّر الخيار إلى حافة الشاشة السفلية،
+   فيختفي تحت الشريط. مسافة التمرير السفلية تُبقي العنصر المُركَّز فوق الشريط.
+   الجوال: الشريط يرتفع فوق شريط التنقل السفلي (4.5rem) ويزيد ارتفاعه عند رسالة القفل. */
+html:has(#lesson-step-content) {
+  scroll-padding-bottom: 12rem;
+}
+@media (min-width: 768px) {
+  html:has(#lesson-step-content) {
+    scroll-padding-bottom: 8rem;
+  }
+}

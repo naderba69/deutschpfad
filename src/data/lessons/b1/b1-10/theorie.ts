@@ -72,10 +72,10 @@ export const theory: NonNullable<Lesson["theory"]> = [
         { de: "Wäre ich in deiner Lage, hätte ich schon längst gefragt.", ar: "لو كنت في مكانك لسألت من زمان." }
       ],
       comparisonWithArabic: "يمكن تقريب بعض أمثلة Konjunktiv II العربية بـ«لو ... لَـ...»، لكن المقابلة ليست آلية ولا تكفي أداة عربية وحدها لاختيار الصيغة الألمانية. حدّد أولاً هل المتكلم يصف احتمالاً واقعياً أم افتراضاً مخالفاً للواقع، ثم اختر الصيغة المناسبة. وفي النمط المستهدف هنا تظهر صيغ مثل hätte و wäre و würde.\n\nوفي الماضي غير الواقعي، يشيع في الألمانية نمط hätte/wäre + Partizip II في جملة الشرط والنتيجة، كما في المثال. لا تفترض أن كل جملة عربية تبدأ بـ«لو» تتحول آلياً إلى الصيغة نفسها.",
-      eselsbruecke: "الشرط الممتنع في الماضي يضع hätte أو wäre في الجملتين معاً، مع اسم المفعول في آخر كل جملة. إن رأيت صيغة Konjunktiv فالجملة تتحدث عمّا لم يحدث أو عمّا يتمناه المتكلم.",
+      eselsbruecke: "الشرط الممتنع في الماضي يضع hätte أو wäre في الجملتين معاً، مع التصريف الثالث (Partizip II) في آخر كل جملة. إن رأيت صيغة Konjunktiv فالجملة تتحدث عمّا لم يحدث أو عمّا يتمناه المتكلم.",
       commonMistakes: [
         { wrong: "في النمط المستهدف هنا: Wenn ich Zeit hätte, komme ich.", right: "Wenn ich Zeit hätte, käme ich.", whyAr: "يعرض هذا التمرين النمط الشائع الذي يستخدم Konjunktiv II في الشرط والنتيجة. وقد تختلف الصياغة في سياقات أخرى؛ فلا تُعامل كل مزج للصيغ على أنه خطأ مطلق." },
-        { wrong: "Wenn ich das gewusst habe, hätte ich geholfen.", right: "Wenn ich das gewusst hätte, hätte ich geholfen.", whyAr: "الشرط الممتنع في الماضي يُصاغ بـ hätte مع اسم المفعول لا بصيغة Perfekt العادية." },
+        { wrong: "Wenn ich das gewusst habe, hätte ich geholfen.", right: "Wenn ich das gewusst hätte, hätte ich geholfen.", whyAr: "الشرط الممتنع في الماضي يُصاغ بـ hätte مع التصريف الثالث (Partizip II) لا بصيغة Perfekt العادية." },
         { wrong: "Wenn ich reich wäre, ich würde reisen.", right: "Wenn ich reich wäre, würde ich reisen.", whyAr: "الجملة الشرطية المتصدّرة تشغل المرتبة الأولى فيليها الفعل مباشرة." },
       ],
       relatedRuleComparison: {

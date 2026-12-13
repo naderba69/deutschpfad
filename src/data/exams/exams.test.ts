@@ -44,10 +44,11 @@ describe("مراجعة سياق الصفة sauber", () => {
 });
 
 describe("محرك امتحان Goethe-B2 الرسمي", () => {
-  it("يسمي موقف Rathaus موقفاً لا مبنى البلدية في سؤال الاستماع A2", () => {
+  it("الاستماع A2 (النموذج 2 · جزء 3): الإجابة الصحيحة تطابق نطق المقطع نفسه (Hin und zurück)", () => {
     const teil3 = A2_MODEL2_HOEREN.find((teil) => teil.teil === 3)!;
-    const question = teil3.questions?.find((item) => item.id === "m2a3-q2");
-    expect(question?.options[question.correct]).toBe("Haltestelle Rathaus");
+    const question = teil3.questions?.find((item) => item.id === "m2h3-q1");
+    expect(question?.options[question.correct]).toBe("Hin und zurück nach Köln");
+    expect(teil3.audioText).toContain("Hin und zurück, bitte");
   });
 
   it("القراءة: 5 أجزاء و30 سؤالاً بالضبط (كما في الامتحان الرسمي)", () => {
@@ -161,10 +162,10 @@ describe("محرك امتحان Goethe-B2 الرسمي", () => {
     expect(section?.textAr).not.toContain("المستخدم غير الصحيح");
   });
 
-  it("يستعمل الفعل الانعكاسي في اقتراح إعادة اللقاء", () => {
-    const messagePart = A2_LESEN.find((part) => part.teil === 1);
-    expect(messagePart?.text).toContain("Können wir uns morgen um drei treffen?");
-    expect(messagePart?.text).not.toContain("Können wir morgen um drei treffen?");
+  it("يستعمل صيغة الاقتراح الصحيحة في رسالة قراءة A2 (Hättest du … Zeit?)", () => {
+    const emailPart = A2_LESEN.find((part) => part.teil === 3);
+    expect(emailPart?.text).toContain("Hättest du um neun Uhr Zeit?");
+    expect(emailPart?.text).not.toContain("Hättest du neun Uhr Zeit?");
   });
 
   it("يستخدم صيغة سليمة لـ Auto المحايد في نص الاستدامة", () => {

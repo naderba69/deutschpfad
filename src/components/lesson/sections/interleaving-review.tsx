@@ -22,7 +22,7 @@ export function InterleavingReview({
   levelLabel: string;
   lessonId: string;
 }) {
-  const report = useExerciseSectionCompletion(lessonId, "review", review.map((e) => e.id));
+  const {report} = useExerciseSectionCompletion(lessonId, "review", review.map((e) => e.id));
   if (review.length === 0) return null;
 
   return (

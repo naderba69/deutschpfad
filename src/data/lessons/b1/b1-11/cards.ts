@@ -30,7 +30,7 @@ export const miniTest: NonNullable<Lesson["miniTest"]> = [
       instructionAr: "أكمل بالحرف الصحيح",
       template: "Ich lerne Deutsch, ___ in Deutschland zu studieren.",
       blanks: [{ correct: "um", options: ["um", "damit", "zu"] }],
-      explanation: "نفس الفاعل + مصدر → um...zu.",
+      explanation: "ما بعد الفراغ مصدر مع zu ⇒ um؛ لأن damit يليها جملة كاملة بفاعل وفعل مصرّف.",
       errorType: "grammar",
     },
     {

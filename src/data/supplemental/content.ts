@@ -195,8 +195,17 @@ export interface DailyMistake {
   level: "A1" | "A2" | "B1" | "B2";
 }
 
+/**
+ * أخطاء «خطأ اليوم» المناسبة لمستوى المتعلم. بلا مستوى (زائر جديد) أو بلا أخطاء لهذا المستوى
+ * تُعرض أخطاء A1: كان الاختيار من كل المستويات، فيظهر لمبتدئ في أول يوم خطأ B1 أو B2.
+ */
+export function dailyMistakePool(level?: DailyMistake["level"]): DailyMistake[] {
+  const pool = level ? DAILY_MISTAKES.filter((m) => m.level === level) : [];
+  return pool.length > 0 ? pool : DAILY_MISTAKES.filter((m) => m.level === "A1");
+}
+
 export const DAILY_MISTAKES: DailyMistake[] = [
-  { wrong: "Ich bin kalt.", right: "Es ist kalt. / Mir ist kalt.", why: "«أنا بارد» تعني شخصاً بارد المشاعر! للطقس: Es ist kalt. وللشعور: Mir ist kalt.", level: "A1" },
+  { wrong: "Ich bin Hunger.", right: "Ich habe Hunger.", why: "الجوع يُعبَّر عنه بـ haben: Ich habe Hunger. (Ich bin hungrig = أنا جائع، صفة)", level: "A1" },
   { wrong: "Ich habe 25 Jahre.", right: "Ich bin 25 Jahre alt.", why: "العمر مع sein وليس haben: Ich bin 25 (Jahre alt).", level: "A1" },
   { wrong: "Ich lerne Deutsch für zwei Jahre.", right: "Ich lerne seit zwei Jahren Deutsch.", why: "الاستمرار من الماضي للحاضر: seit + Dativ.", level: "A2" },
   { wrong: "Ich kenne die Antwort nicht.", right: "Ich weiß die Antwort nicht.", why: "wissen (يعرف معلومة) مقابل kennen (يعرف شخصاً/مكاناً): مع «die Antwort» (معلومة) يُستعمل wissen.", level: "B1" },

@@ -19,4 +19,10 @@ describe("visibleSectionDefs — الإنتاج الشفهي حسب بيانات
     const ids = visibleSectionDefs({...lesson, oralProduction: []}, false, false).map((d) => d.id);
     expect(ids).not.toContain("oral-production");
   });
+
+  it("درس بموضوع شفهي معرَّف (ORAL_PROMPTS_BY_LESSON) يعرض الخطوة حتى بلا مهام خاصة", () => {
+    const topicLesson = {...lesson, id: "a1-13", level: "A1"};
+    const ids = visibleSectionDefs(topicLesson, false, false).map((d) => d.id);
+    expect(ids).toContain("oral-production");
+  });
 });

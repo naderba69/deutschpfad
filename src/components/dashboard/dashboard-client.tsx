@@ -157,7 +157,7 @@ export function DashboardClient() {
     <div className="space-y-8">
       {/* ① نبض اليوم — ماذا أفعل الآن؟ (الترابط مع المسار) */}
       <DashSection step="١" title="نبض اليوم" subtitle="خطوتك التالية في المسار — ماذا تفعل الآن؟">
-        <DailyDashboard />
+        <DailyDashboard level={nextLesson?.level} />
         {nextLesson && (
           <Card className="overflow-hidden border-primary/25 bg-gradient-to-l from-primary/[0.06] via-card to-gold/[0.05]">
             <CardContent className="flex flex-col gap-4 p-5 sm:flex-row sm:items-center">

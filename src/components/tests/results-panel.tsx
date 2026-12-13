@@ -33,15 +33,17 @@ interface ResultsPanelProps {
 export function ResultsPanel({ result, onRetry, onNext, nextLabel, onComplete }: ResultsPanelProps) {
   const [saveFailed, setSaveFailed] = React.useState(false);
   // حفظ النتيجة تلقائياً (لتغذية تحليل الأخطاء والتقرير الأسبوعي)
+  // أحدث onComplete دون أن تُعاد الحفظة عند تغيّر دالة الأب فقط
+  const onCompleteRef = React.useRef(onComplete);
+  onCompleteRef.current = onComplete;
   React.useEffect(() => {
     let mounted = true;
     setSaveFailed(false);
     void saveTestResult(result).then((saved) => {
       if (mounted) setSaveFailed(!saved);
     });
-    onComplete?.(result);
+    onCompleteRef.current?.(result);
     return () => { mounted = false; };
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [result]);
 
   return (

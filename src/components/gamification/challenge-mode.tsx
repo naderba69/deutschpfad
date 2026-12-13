@@ -99,8 +99,7 @@ export function ChallengeMode() {
       }
       return i + 1;
     });
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [questions.length, phase]);
+  }, [questions.length]);
 
   const start = () => {
     setQuestions(sample(CHALLENGE_BANK, QUESTIONS));

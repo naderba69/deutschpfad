@@ -5,7 +5,7 @@
  * اختر نوع التحويل → حوّل الجملة → تصحيح فوري مع الإجابة النموذجية.
  */
 import * as React from "react";
-import {ArrowLeftRight, CheckCircle2, ChevronRight, Eye, XCircle} from "lucide-react";
+import {ArrowLeftRight, CheckCircle2, ChevronLeft, Eye, XCircle} from "lucide-react";
 
 import {SpeakButton} from "@/components/shared/speak-button";
 import {Badge} from "@/components/ui/badge";
@@ -181,7 +181,7 @@ export function UmschreibungenClient() {
               ) : (
                 <Button onClick={next} variant="outline" className="gap-1">
                   {idx + 1 >= exercises.length ? "إنهاء هذا النوع" : "التالي"}
-                  <ChevronRight className="h-4 w-4" aria-hidden="true" />
+                  <ChevronLeft className="h-4 w-4" aria-hidden="true" />
                 </Button>
               )}
             </div>

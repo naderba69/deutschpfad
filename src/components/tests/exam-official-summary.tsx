@@ -15,6 +15,7 @@
  * ═══════════════════════════════════════════════════════════
  */
 import { percent } from "@/lib/tests/exam-scoring";
+import { a1WrittenStatus, type A1WrittenStatus } from "@/lib/tests/verdict";
 import {
   HONESTY_NOTE_AR,
   OFFICIAL_MODELS,
@@ -45,6 +46,18 @@ export function ExamOfficialSummary({
   const measured = conversions.filter((c) => c.conversion);
   const pointsSum = Math.round(measured.reduce((n, c) => n + (c.conversion?.points ?? 0), 0) * 10) / 10;
   const maxSum = measured.reduce((n, c) => n + (c.conversion?.max ?? 0), 0);
+  // قاعدة الكتابي 35/75 في A1: الكتابة تُقيَّم ذاتياً ولا رقم لها ⇒ الحالة «يحتاج تقييم الكتابة» أو «غير ممكن»
+  const hPts = conversions.find((c) => c.key === "hoeren")?.conversion?.points;
+  const lPts = conversions.find((c) => c.key === "lesen")?.conversion?.points;
+  const writtenStatus: A1WrittenStatus | null =
+    level === "A1" && hPts !== undefined && lPts !== undefined ? a1WrittenStatus(hPts, lPts, null) : null;
+  const WRITTEN_AR: Record<A1WrittenStatus, string> = {
+    unreachable:
+      "الكتابي: بالاستماع والقراءة كما هما لا يمكن أن يبلغ 35 من 75 حتى بأعلى درجة في الكتابة — لذلك لا يُنصح بالتحدث.",
+    "needs-schreiben": "الكتابي: شرط 35 من 75 يتوقف على تقييم الكتابة بمعاييرها (تُقيَّم ذاتياً هنا، ولا تُحسب آلياً).",
+    below: "الكتابي دون 35 من 75 — لا يُنصح بالتحدث.",
+    reached: "الكتابي بلغ 35 من 75 على الأقل.",
+  };
 
   return (
     <div className="space-y-3" data-testid="official-summary">
@@ -77,6 +90,7 @@ export function ExamOfficialSummary({
             ))}
           </ul>
         ) : null}
+        {writtenStatus ? <p className="mt-1.5 text-xs" data-testid="a1-written-status">{WRITTEN_AR[writtenStatus]}</p> : null}
         {!model.modular && measured.length > 0 ? (
           <p className="mt-1.5 text-xs">
             المقيس عندنا (استماع + قراءة): <b className="font-extrabold">{pointsSum} من {maxSum}</b> نقطة — والكتابة

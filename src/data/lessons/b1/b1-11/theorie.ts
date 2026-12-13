@@ -38,7 +38,7 @@ export const theory: NonNullable<Lesson["theory"]> = [
       eselsbruecke:
         "في أمثلة هذا الدرس، يأتي الفعل المصرف في نهاية الجمل التابعة بعد weil و obwohl و dass و damit وبعد الضمير الموصول. أما um … zu فتتضمن مصدراً، لا فعلاً مصرفاً.",
       relatedRuleComparison: {
-        title: "التي تستدعي التركيب: الجملة النسبية أم Genitiv؟",
+        title: "أيّهما تستدعي الحال: الجملة النسبية أم Genitiv؟",
         content: "قد يعبّر المضاف إليه والجملة الموصولة عن علاقتين متقاربتين في سياق محدد، لكنهما ليسا بديلين متطابقين دائماً: die Meinung des Experten تسمّي رأي الخبير، أما die Meinung, die der Experte vor Jahren geäußert hat فتضيف فعلاً وزمناً. اختَر الصيغة وفق المعنى الذي تريد قوله والوضوح؛ لا توجد قاعدة عامة تجعل الأسماء المجرّدة تتطلب Genitiv.",
       },
       commonMistakes: [

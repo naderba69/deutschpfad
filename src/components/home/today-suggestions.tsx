@@ -20,7 +20,7 @@ import type { LearnerProfile } from "@/lib/storage/learner";
  * ═══════════════════════════════════════════════════════════
  */
 export function TodaySuggestions({ profile }: { profile: LearnerProfile }) {
-  const { completedLessonsSet } = useProgress();
+  const { completedLessonsSet, isHydrated } = useProgress();
   const [mistakes, setMistakes] = React.useState<{ text: string; count: number }[]>([]);
   const [weekCount, setWeekCount] = React.useState(0);
   const [dueReview, setDueReview] = React.useState<typeof LESSON_META>([]);
@@ -47,6 +47,13 @@ export function TodaySuggestions({ profile }: { profile: LearnerProfile }) {
         setWeekCount(result.events.filter((e) => e.type === "lesson-completed" && e.ts >= weekAgo).length);
       }),
     );
+  }, []);
+
+  // المراجعة الذكية تنتظر اكتمال تحميل التقدّم: قبله تكون completedLessonsSet فارغة
+  const doneRef = React.useRef(completedLessonsSet);
+  doneRef.current = completedLessonsSet;
+  React.useEffect(() => {
+    if (!isHydrated) return;
     // المراجعة الذكية: من أحداث التمارين الخاطئة — أين تتكرر أخطاؤك؟
     void (async () => {
       try {
@@ -59,7 +66,7 @@ export function TodaySuggestions({ profile }: { profile: LearnerProfile }) {
         const wrong = result.events.filter((e) => e.type === "exercise-result" && !e.correct);
         if (wrong.length >= 3) {
           // اختر درسين من الدروس المكتملة (للمراجعة) — الأولوية للدروس الأخيرة
-          const doneIds = [...completedLessonsSet];
+          const doneIds = [...doneRef.current];
           const candidates = LESSON_META.filter((l) => doneIds.includes(l.id)).slice(-4);
           setSmartReview(candidates.slice(0, 2));
         }
@@ -67,8 +74,7 @@ export function TodaySuggestions({ profile }: { profile: LearnerProfile }) {
         /* تجاهل */
       }
     })();
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, []);
+  }, [isHydrated]);
 
 
   // مراجعة قبل النسيان: دروس أُتمّت قبل 1/3/7 أيام (من أحداث lesson-completed)

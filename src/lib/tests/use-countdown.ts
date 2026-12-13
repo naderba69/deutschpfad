@@ -24,6 +24,11 @@ export function countdownRemaining(state: CountdownState, total: number): number
   return state.total === total ? state.left : total;
 }
 
+/** الثواني المتبقية حتى موعد نهائي (ms بالساعة الحقيقية)، مقرّبة للأعلى، لا تقل عن 0. */
+export function countdownLeftAt(deadlineMs: number, nowMs: number): number {
+  return Math.max(0, Math.ceil((deadlineMs - nowMs) / 1000));
+}
+
 /** الحالة التالية بعد ثانية واحدة (مُحدِّث نقي). */
 export function countdownTick(state: CountdownState, total: number): CountdownState {
   const left = countdownRemaining(state, total);
@@ -49,6 +54,7 @@ export function useCountdown(
   const [state, setState] = React.useState<CountdownState>({total: totalSeconds, left: startLeft});
   const remaining = countdownRemaining(state, totalSeconds);
   const onExpireRef = React.useRef(onExpire);
+  const remainingRef = React.useRef(remaining);
   const firedForRef = React.useRef<number | null>(null);
 
   // تحديث المرجع عند كل تصيير (بلا إعادة تشغيل المؤقت)
@@ -56,14 +62,32 @@ export function useCountdown(
     onExpireRef.current = onExpire;
   }, [onExpire]);
 
+  // آخر قيمة متبقية مرئية (تُحدَّث بعد كل تصيير)، ليقرأها المؤقت عند بدئه
   React.useEffect(() => {
-    // لا نُصفّر القيمة عند الإيقاف المؤقت؛ نكتفي بعدم إنشاء عدّاد جديد.
+    remainingRef.current = remaining;
+  });
+
+  // العدّ بالساعة الحقيقية (deadline) لا بعدّ النبضات: تبويب الخلفية يُبطئ
+  // المؤقتات، فنحسب المتبقي من الوقت الفعلي عند كل نبضة وعند عودة التبويب.
+  React.useEffect(() => {
     if (paused || totalSeconds <= 0) return;
-    const timer = setInterval(() => {
-      // مُحدِّث نقي: لا استدعاءات جانبية هنا (قد يُعاد تشغيله في StrictMode)
-      setState((s) => countdownTick(s, totalSeconds));
-    }, 1000);
-    return () => clearInterval(timer);
+    const deadline = Date.now() + remainingRef.current * 1000;
+    const sync = () => {
+      const left = countdownLeftAt(deadline, Date.now());
+      setState({total: totalSeconds, left});
+    };
+    sync();
+    const timer = setInterval(sync, 1000);
+    const onVisible = () => {
+      if (typeof document !== "undefined" && document.visibilityState === "visible") sync();
+    };
+    if (typeof document !== "undefined") document.addEventListener("visibilitychange", onVisible);
+    return () => {
+      clearInterval(timer);
+      if (typeof document !== "undefined") document.removeEventListener("visibilitychange", onVisible);
+      // عند الإيقاف المؤقت نحفظ القيمة الفعلية لا آخر نبضة
+      setState({total: totalSeconds, left: countdownLeftAt(deadline, Date.now())});
+    };
   }, [totalSeconds, paused]);
 
   // الإطلاق خارج مُحدِّث الحالة، ومرة واحدة لكل مدة

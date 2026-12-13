@@ -7,7 +7,7 @@ import {LangDe} from "@/components/shared/lang-de";
 import {SpeakButton} from "@/components/shared/speak-button";
 import {Badge} from "@/components/ui/badge";
 import {Card, CardContent, CardHeader, CardTitle} from "@/components/ui/card";
-import {CULTURAL_FACTS, DAILY_MISTAKES, DID_YOU_KNOW} from "@/data/supplemental/content";
+import {CULTURAL_FACTS, DAILY_MISTAKES, DID_YOU_KNOW, dailyMistakePool, type DailyMistake} from "@/data/supplemental/content";
 import {VocabKindBadge} from "@/components/shared/vocab-kind";
 import {getA1VocabAll, type VocabEntry} from "@/data/vocabulary/a1";
 
@@ -23,7 +23,8 @@ function byDay<T>(arr: T[]): T {
  * «كبسولة اليوم» في لوحة التحكم (اقتراح المرحلة 14):
  * كلمة اليوم + خطأ اليوم + هل تعلم؟ + لقطة ثقافية
  */
-export function DailyDashboard() {
+/** `level`: مستوى الدرس التالي للمتعلم؛ بلا قيمة (زائر جديد) تُعرض أخطاء A1 */
+export function DailyDashboard({ level }: { level?: DailyMistake["level"] } = {}) {
   // الاختيار اليومي يعتمد على التاريخ المحلي، لذا يُحسب بعد الـ mount فقط
   // (تجنباً لعدم تطابق الخادم والمتصفح). القيم الأولية حتمية.
   const [picks, setPicks] = React.useState<{
@@ -41,11 +42,11 @@ export function DailyDashboard() {
   React.useEffect(() => {
     setPicks({
       word: byDay(getA1VocabAll()),
-      mistake: byDay(DAILY_MISTAKES),
+      mistake: byDay(dailyMistakePool(level)),
       fact: byDay(DID_YOU_KNOW),
       culture: byDay(CULTURAL_FACTS),
     });
-  }, []);
+  }, [level]);
 
   const { word, mistake, fact, culture } = picks;
 

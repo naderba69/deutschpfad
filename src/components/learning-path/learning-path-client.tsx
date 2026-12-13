@@ -12,7 +12,6 @@ import {Button} from "@/components/ui/button";
 import {Card, CardContent} from "@/components/ui/card";
 import {ConfirmDialog} from "@/components/ui/confirm-dialog";
 import {Progress} from "@/components/ui/progress";
-import {Skeleton} from "@/components/ui/skeleton";
 import {LEVELS, TOTAL_UNITS, getUnitsByLevel} from "@/lib/constants/curriculum";
 import {cn} from "@/lib/utils";
 import type { LevelCode } from "@/types/curriculum";
@@ -46,11 +45,26 @@ export function LearningPathClient() {
   };
 
   if (!isHydrated) {
+    // G16: قبل الترطيب (وبلا JavaScript) تظهر خريطة المستويات الثابتة بدل هياكل فارغة.
+    // لا تعتمد على التقدم المحفوظ محلياً؛ يبقى التقدم الشخصي مخفياً حتى الترطيب.
     return (
       <div className="space-y-6">
-        {[0, 1, 2, 3].map((i) => (
-          <Skeleton key={i} className="h-40 w-full rounded-2xl" />
-        ))}
+        <ul className="grid gap-4 sm:grid-cols-2" aria-label="مستويات المنهج">
+          {LEVELS.map((level) => (
+            <li key={level.code} className="rounded-2xl border bg-card p-5 shadow-soft">
+              <p className="text-xs font-bold text-muted-foreground">{level.titleAr}</p>
+              <p className="mt-1 text-xl font-extrabold">
+                <span className="font-de">{level.code}</span> · <span className="font-de">{level.titleDe}</span>
+              </p>
+              <p className="mt-2 text-sm text-muted-foreground">
+                {getUnitsByLevel(level.code).length} وحدة
+              </p>
+            </li>
+          ))}
+        </ul>
+        <p className="text-sm text-muted-foreground" role="status">
+          جارٍ تحميل تقدّمك المحفوظ على هذا الجهاز…
+        </p>
       </div>
     );
   }

@@ -48,21 +48,73 @@ export function maxPlaysFor(part: ExamHoerenTeil): number {
   return part.allowRepeat ? 2 : 1;
 }
 
+/**
+ * ملفات A1 الرئيسي بالبنية الرسمية (3 أجزاء، G4): ملف واحد لكل جزء.
+ * لا تُشارك خريطة المستويات الثلاثة لأن البنية هنا مختلفة (لا مجموعات a/b في الجزء 2).
+ */
+export const A1_MAIN_AUDIO_FILES: Record<number, string[]> = {
+  1: ["hoeren-a1-t1.mp3"],
+  2: ["hoeren-a1-t2.mp3"],
+  3: ["hoeren-a1-t3.mp3"],
+};
+
+/**
+ * ملفات A2 الرئيسي بالبنية الرسمية (4 أجزاء، G5 — §4.2): ملف لكل جزء في 1 و2 و4،
+ * والجزء 3 خمسة ملفات (محادثة لكل ملف)، بالترتيب نفسه لنصّ الجزء (`audioSegments`).
+ * الجزآن 2 و3 بصوتين (مقطع لكل دور). لا تُشارك جدول B1 لأن البنية مختلفة.
+ */
+export const A2_MAIN_AUDIO_FILES: Record<number, string[]> = {
+  1: ["hoeren-a2-t1.mp3"],
+  2: ["hoeren-a2-t2.mp3"],
+  3: ["hoeren-a2-t3-g1.mp3", "hoeren-a2-t3-g2.mp3", "hoeren-a2-t3-g3.mp3", "hoeren-a2-t3-g4.mp3", "hoeren-a2-t3-g5.mp3"],
+  4: ["hoeren-a2-t4.mp3"],
+};
+
 /** مقاطع استماع مستوى كامل — بالترتيب نفسه لبيانات الجزء */
-export function levelAudioTracks(level: ExamLevel, parts: ExamHoerenTeil[]): ExamAudioTrack[] {
+export function levelAudioTracks(
+  level: ExamLevel,
+  parts: ExamHoerenTeil[],
+  files: Record<number, string[]> = LEVEL_AUDIO_FILES,
+): ExamAudioTrack[] {
   return parts.map((part) => ({
     base: LEVEL_AUDIO_BASE[level],
-    files: LEVEL_AUDIO_FILES[part.teil] ?? [],
+    files: files[part.teil] ?? [],
+    // المقاطع المُعلَنة (إن وُجدت) تُمرَّر لتكون البديل الآلي لكل ملف، كما في النماذج 2 و3
+    texts: part.audioSegments,
     fallbackText: part.audioText,
     maxPlays: maxPlaysFor(part),
   }));
 }
 
+/**
+ * ملفات B1 الرئيسي بالبنية الرسمية (4 أجزاء، 30 عنصراً): مقطع لكل نص في الجزء 1
+ * (5 نصوص)، ومقطع لكل حوار في الجزء 2 (5 حوارات بصوتين)، وملف واحد للجزء 3 (مقابلة
+ * بصوتين) ومقطعان للجزء 4 (البنود 1–4 و5–8). بالترتيب نفسه لـ `audioSegments`.
+ */
+export const B1_MAIN_AUDIO_FILES: Record<number, string[]> = {
+  1: [
+    "hoeren-b1-t1-1.mp3",
+    "hoeren-b1-t1-2.mp3",
+    "hoeren-b1-t1-3.mp3",
+    "hoeren-b1-t1-4.mp3",
+    "hoeren-b1-t1-5.mp3",
+  ],
+  2: [
+    "hoeren-b1-t2-g1.mp3",
+    "hoeren-b1-t2-g2.mp3",
+    "hoeren-b1-t2-g3.mp3",
+    "hoeren-b1-t2-g4.mp3",
+    "hoeren-b1-t2-g5.mp3",
+  ],
+  3: ["hoeren-b1-t3.mp3"],
+  4: ["hoeren-b1-t4-a.mp3", "hoeren-b1-t4-b.mp3"],
+};
+
 /** مقاطع الاستماع الجاهزة للمستويات الثلاثة */
 export const LEVEL_AUDIO: Record<ExamLevel, ExamAudioTrack[]> = {
-  A1: levelAudioTracks("A1", A1_HOEREN),
-  A2: levelAudioTracks("A2", A2_HOEREN),
-  B1: levelAudioTracks("B1", B1_HOEREN),
+  A1: levelAudioTracks("A1", A1_HOEREN, A1_MAIN_AUDIO_FILES),
+  A2: levelAudioTracks("A2", A2_HOEREN, A2_MAIN_AUDIO_FILES),
+  B1: levelAudioTracks("B1", B1_HOEREN, B1_MAIN_AUDIO_FILES),
 };
 
 /** المستويات وبياناتها — للمكوّن والحارس */
@@ -114,44 +166,31 @@ export const MODEL2_FILE_PLAN: Record<ExamLevel, Record<number, string[]>> = {
     3: ["hoeren-t3.mp3"],
     4: ["hoeren-t4-a.mp3", "hoeren-t4-b.mp3", "hoeren-t4-c.mp3"],
   },
-  // 1 · 8 · 2 · 6 = 17 مقطعاً — الحوارات بطرفين، والجزء 3 (راديو + هاتف) بصوتين
+  // 1 · 1 · 5 · 1 = 8 مقاطع — ملف لكل جزء، والجزء 3 خمسة ملفات (محادثة لكل ملف، G5)
   A2: {
-    1: ["hoeren-t1.mp3"],
-    2: [
-      "hoeren-t2-g1-a.mp3",
-      "hoeren-t2-g1-b.mp3",
-      "hoeren-t2-g2-a.mp3",
-      "hoeren-t2-g2-b.mp3",
-      "hoeren-t2-g3-a.mp3",
-      "hoeren-t2-g3-b.mp3",
-      "hoeren-t2-g4-a.mp3",
-      "hoeren-t2-g4-b.mp3",
-    ],
-    3: ["hoeren-t3-a.mp3", "hoeren-t3-b.mp3"],
-    4: [
-      "hoeren-t4-a.mp3",
-      "hoeren-t4-b.mp3",
-      "hoeren-t4-c.mp3",
-      "hoeren-t4-d.mp3",
-      "hoeren-t4-e.mp3",
-      "hoeren-t4-f.mp3",
-    ],
+    1: ["hoeren-a2-t1.mp3"],
+    2: ["hoeren-a2-t2.mp3"],
+    3: ["hoeren-a2-t3-g1.mp3", "hoeren-a2-t3-g2.mp3", "hoeren-a2-t3-g3.mp3", "hoeren-a2-t3-g4.mp3", "hoeren-a2-t3-g5.mp3"],
+    4: ["hoeren-a2-t4.mp3"],
   },
-  // 1 · 8 · 1 · 5 = 15 مقطعاً — الحوارات بطرفين، وجلسة الاستشارة خمسة أدوار
+  // 5 · 5 · 1 · 2 = 13 مقطعاً — نموذج 2: إعلانات، 5 حوارات بطرفين، مقابلة بصوتين، إعلان مقسّم
   B1: {
-    1: ["hoeren-t1.mp3"],
-    2: [
-      "hoeren-t2-g1-a.mp3",
-      "hoeren-t2-g1-b.mp3",
-      "hoeren-t2-g2-a.mp3",
-      "hoeren-t2-g2-b.mp3",
-      "hoeren-t2-g3-a.mp3",
-      "hoeren-t2-g3-b.mp3",
-      "hoeren-t2-g4-a.mp3",
-      "hoeren-t2-g4-b.mp3",
+    1: [
+      "hoeren-b1-t1-1.mp3",
+      "hoeren-b1-t1-2.mp3",
+      "hoeren-b1-t1-3.mp3",
+      "hoeren-b1-t1-4.mp3",
+      "hoeren-b1-t1-5.mp3",
     ],
-    3: ["hoeren-t3.mp3"],
-    4: ["hoeren-t4-a.mp3", "hoeren-t4-b.mp3", "hoeren-t4-c.mp3", "hoeren-t4-d.mp3", "hoeren-t4-e.mp3"],
+    2: [
+      "hoeren-b1-t2-g1.mp3",
+      "hoeren-b1-t2-g2.mp3",
+      "hoeren-b1-t2-g3.mp3",
+      "hoeren-b1-t2-g4.mp3",
+      "hoeren-b1-t2-g5.mp3",
+    ],
+    3: ["hoeren-b1-t3.mp3"],
+    4: ["hoeren-b1-t4-a.mp3", "hoeren-b1-t4-b.mp3"],
   },
 };
 
@@ -230,44 +269,31 @@ export const MODEL3_FILE_PLAN: Record<ExamLevel, Record<number, string[]>> = {
     3: ["hoeren-t3.mp3"],
     4: ["hoeren-t4-a.mp3", "hoeren-t4-b.mp3", "hoeren-t4-c.mp3"],
   },
-  // 1 · 8 · 2 · 4 = 15 مقطعاً — T3 راديو وهاتف بصوتين، و T4 حوار + إعلان
+  // 1 · 1 · 5 · 1 = 8 مقاطع — ملف لكل جزء، والجزء 3 خمسة ملفات (محادثة لكل ملف، G5)
   A2: {
-    1: ["hoeren-t1.mp3"],
-    2: [
-      "hoeren-t2-g1-a.mp3",
-      "hoeren-t2-g1-b.mp3",
-      "hoeren-t2-g2-a.mp3",
-      "hoeren-t2-g2-b.mp3",
-      "hoeren-t2-g3-a.mp3",
-      "hoeren-t2-g3-b.mp3",
-      "hoeren-t2-g4-a.mp3",
-      "hoeren-t2-g4-b.mp3",
-    ],
-    3: ["hoeren-t3-a.mp3", "hoeren-t3-b.mp3"],
-    4: ["hoeren-t4-a.mp3", "hoeren-t4-b.mp3", "hoeren-t4-c.mp3", "hoeren-t4-d.mp3"],
+    1: ["hoeren-a2-t1.mp3"],
+    2: ["hoeren-a2-t2.mp3"],
+    3: ["hoeren-a2-t3-g1.mp3", "hoeren-a2-t3-g2.mp3", "hoeren-a2-t3-g3.mp3", "hoeren-a2-t3-g4.mp3", "hoeren-a2-t3-g5.mp3"],
+    4: ["hoeren-a2-t4.mp3"],
   },
-  // 1 · 8 · 4 · 6 = 19 مقطعاً — T3 تقرير إذاعي بأربعة أدوار، و T4 مشاورة بستة
+  // 5 · 5 · 1 · 2 = 13 مقطعاً — نموذج 3: إعلانات، 5 حوارات بطرفين، برنامج إذاعي بصوت واحد، إعلان مقسّم
   B1: {
-    1: ["hoeren-t1.mp3"],
+    1: [
+      "hoeren-b1-t1-1.mp3",
+      "hoeren-b1-t1-2.mp3",
+      "hoeren-b1-t1-3.mp3",
+      "hoeren-b1-t1-4.mp3",
+      "hoeren-b1-t1-5.mp3",
+    ],
     2: [
-      "hoeren-t2-g1-a.mp3",
-      "hoeren-t2-g1-b.mp3",
-      "hoeren-t2-g2-a.mp3",
-      "hoeren-t2-g2-b.mp3",
-      "hoeren-t2-g3-a.mp3",
-      "hoeren-t2-g3-b.mp3",
-      "hoeren-t2-g4-a.mp3",
-      "hoeren-t2-g4-b.mp3",
+      "hoeren-b1-t2-g1.mp3",
+      "hoeren-b1-t2-g2.mp3",
+      "hoeren-b1-t2-g3.mp3",
+      "hoeren-b1-t2-g4.mp3",
+      "hoeren-b1-t2-g5.mp3",
     ],
-    3: ["hoeren-t3-a.mp3", "hoeren-t3-b.mp3", "hoeren-t3-c.mp3", "hoeren-t3-d.mp3"],
-    4: [
-      "hoeren-t4-a.mp3",
-      "hoeren-t4-b.mp3",
-      "hoeren-t4-c.mp3",
-      "hoeren-t4-d.mp3",
-      "hoeren-t4-e.mp3",
-      "hoeren-t4-f.mp3",
-    ],
+    3: ["hoeren-b1-t3.mp3"],
+    4: ["hoeren-b1-t4-a.mp3", "hoeren-b1-t4-b.mp3"],
   },
 };
 

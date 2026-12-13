@@ -1,5 +1,5 @@
 import {describe, expect, it} from "vitest";
-import {canOpenSection, lastOpenIndex, lockMessageFor} from "./gate-nav";
+import {advanceBlockedMessage, canOpenSection, lastOpenIndex, lockMessageFor} from "./gate-nav";
 
 const AVAILABLE = ["lernziele", "einfuehrung", "theorie", "verben", "uebungen", "minitest"];
 
@@ -42,5 +42,17 @@ describe("أقرب قسم مفتوح", () => {
   });
   it("القسم المفتوح يبقى كما هو", () => {
     expect(lastOpenIndex(["lernziele", "einfuehrung"], new Set(), 0)).toBe(0);
+  });
+});
+
+describe("رسالة الرفض عند النقر على «التالي»", () => {
+  it("تعطي سبب القفل حين تكون المرحلة التالية مقفلة", () => {
+    const msg = advanceBlockedMessage(AVAILABLE, new Set(["lernziele"]), "theorie");
+    expect(msg).toBe(lockMessageFor(AVAILABLE, new Set(["lernziele"]), "theorie"));
+    expect(msg).toContain("أكمل");
+  });
+  it("تعطي تنبيهاً عاماً ولا تكون فارغة إن لم يوجد سبب قفل محدد", () => {
+    const msg = advanceBlockedMessage(AVAILABLE, new Set(), "no-such-section");
+    expect(msg.length).toBeGreaterThan(5);
   });
 });

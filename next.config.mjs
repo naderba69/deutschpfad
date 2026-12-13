@@ -20,6 +20,10 @@ const withPWA = withPWAInit({
   // (انظر قاعدة audio-files في runtimeCaching). الإبقاء على الافتراضي + الصوت.
   publicExcludes: ["!noprecache/**/*", "!audio/**/*"],
   disable: process.env.NODE_ENV === "development",
+  // صفحة بديلة للتنقل دون اتصال: إن لم تتوفر الصفحة في الكاش تُعرض /offline
+  fallbacks: {
+    document: "/offline",
+  },
   workboxOptions: {
     disableDevLogs: true,
     // حدّ الـ precache: مقطع المحتوى الدروسي ~2.65 MB ويجب أن يعمل دون إنترنت (PWA)،
@@ -125,26 +129,7 @@ const nextConfig = {
       { key: "Permissions-Policy", value: "camera=(), microphone=(self), geolocation=(), payment=(), usb=()" },
       // منع التضمين في iframes خارجية (clickjacking)
       { key: "X-Frame-Options", value: "SAMEORIGIN" },
-      {
-        key: "Content-Security-Policy",
-        value: [
-          "default-src 'self'",
-          // 'unsafe-inline' في script-src مطلوب لسكربت JSON-LD المضمّن في layout
-          // (Next.js لا يوفّر nonce له تلقائياً) — أُزيل GTM غير المستخدم.
-          // التطوير فقط: بيئة React/Next الحية تحتاج 'unsafe-eval'، وإلا تبقى الصفحات
-          // على هياكل التحميل ولا تُهيَّأ. الإنتاج لا يتغير.
-          `script-src 'self' 'unsafe-inline'${isDev ? " 'unsafe-eval'" : ""}`,
-          // 'unsafe-inline' في style-src مطلوب لأساليب Next.js المُحقونة وقت التشغيل.
-          "style-src 'self' 'unsafe-inline'",
-          "img-src 'self' data: blob: https:",
-          "font-src 'self' data:",
-          // أُزيل google-analytics (لا يوجد كود تتبع في المشروع).
-          `connect-src 'self' https://generativelanguage.googleapis.com https://api.groq.com https://openrouter.ai${isDev ? " ws: wss:" : ""}`,
-          "frame-ancestors 'self'",
-          "base-uri 'self'",
-          "form-action 'self'",
-        ].join("; "),
-      },
+      // CSP: تُبنى لكل طلب في proxy.ts بـ nonce (لا unsafe-inline للسكربتات).
     ];
 
     return [

@@ -119,7 +119,7 @@ export const theory: NonNullable<Lesson["theory"]> = [
         {de: "Was kostet ein Kilo Äpfel?", ar: "كم ثمن كيلوغرام من التفاح؟"},
         {de: "Wie viel kostet das Brot?", ar: "كم ثمن الخبز؟"},
         {de: "Was kosten die Tomaten?", ar: "كم ثمن الطماطم؟"},
-        {de: "Das kostet zwei Euro vierzig.", ar: "هذا ثمنه يورو وأربعون سنتاً."},
+        {de: "Das kostet zwei Euro vierzig.", ar: "هذا ثمنه يوروان وأربعون سنتاً."},
         {de: "Ich hätte gern ein Kilo Äpfel, bitte.", ar: "أودّ كيلوغراماً من التفاح، من فضلك."},
         {de: "Ich nehme eine Flasche Wasser.", ar: "سآخذ قارورة ماء."},
         {de: "Der Preis ist 3,50 €.", ar: "السعر 3,50 يورو."},

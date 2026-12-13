@@ -23,7 +23,7 @@ export const listening: Lesson["listening"] = {
         lines: [
           { speaker: "Richterin", de: "Der Zeuge, mit dem wir sprechen, hat die Situation gesehen.", ar: "الشاهد الذي نتحدث معه رأى الموقف." },
           { speaker: "Karim", de: "Alles, was er sagt, ist wichtig?", ar: "كل ما يقوله مهم؟" },
-          { speaker: "Richterin", de: "Ja. Das Gericht, vor dem wir stehen, ist für diese Sache zuständig.", ar: "نعم. المحكمة التي نقف أمامها تستمع بدقة." },
+          { speaker: "Richterin", de: "Ja. Das Gericht, vor dem wir stehen, ist für diese Sache zuständig.", ar: "نعم. المحكمة التي نقف أمامها مختصّة بهذه القضية." },
         ],
       },
       {
@@ -86,7 +86,7 @@ export const listening: Lesson["listening"] = {
         questionAr: "أمام أي محكمة يقفون؟",
         options: ["dem Gericht", "dem Parlament", "dem Rathaus", "dem Verein"],
         correctIndex: 0,
-        explanation: "قالت: Das Gericht, vor dem wir stehen, hört genau zu.",
+        explanation: "قالت: Das Gericht, vor dem wir stehen, ist für diese Sache zuständig.",
         errorType: "vocabulary",
         optionExplanations: [
           undefined,

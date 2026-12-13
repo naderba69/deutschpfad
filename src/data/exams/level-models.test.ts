@@ -35,11 +35,19 @@ describe("النماذج التدريبية — البنية", () => {
     for (const level of LEVELS) {
       for (const model of LEVEL_MODELS[level]) {
         const tag = `${model.id}`;
-        expect(model.hoeren.map((t) => t.teil), `${tag} استماع`).toEqual([1, 2, 3, 4]);
-        expect(model.hoeren.reduce((s, t) => s + t.points, 0), `${tag} نقاط الاستماع`).toBe(100);
-        expect(model.lesen.map((t) => t.teil), `${tag} قراءة`).toEqual([1, 2, 3, 4]);
-        expect(model.lesen.reduce((s, t) => s + t.points, 0), `${tag} نقاط القراءة`).toBe(100);
-        expect(model.schreiben.map((t) => t.teil), `${tag} كتابة`).toEqual([1, 2]);
+        // A1 الرئيسي بالبنية الرسمية (G4): استماع 3 أجزاء و15 نقطة؛ بقية النماذج والمستويات بالبنية القديمة (4 أجزاء، 100)
+        const mainA1 = level === "A1" && model.id === LEVEL_MODELS.A1[0].id;
+        expect(model.hoeren.map((t) => t.teil), `${tag} استماع`).toEqual(mainA1 ? [1, 2, 3] : [1, 2, 3, 4]);
+        expect(model.hoeren.reduce((s, t) => s + t.points, 0), `${tag} نقاط الاستماع`).toBe(mainA1 ? 15 : 100);
+        // A1 بالبنية الرسمية كلها (3 أجزاء، 15 نقطة)؛ B1 بخمسة أجزاء (البنية الرسمية، 100 نقطة)؛ A2 بأربعة أجزاء (100 نقطة) حتى تحويله
+        const official = level === "A1";
+        const lesenParts = level === "B1" ? [1, 2, 3, 4, 5] : official ? [1, 2, 3] : [1, 2, 3, 4];
+        expect(model.lesen.map((t) => t.teil), `${tag} قراءة`).toEqual(lesenParts);
+        expect(model.lesen.reduce((s, t) => s + t.points, 0), `${tag} نقاط القراءة`).toBe(official ? 15 : 100);
+        expect(model.schreiben.map((t) => t.teil), `${tag} كتابة`).toEqual(level === "B1" ? [1, 2, 3] : [1, 2]);
+        if (level === "B1") {
+          expect(model.schreiben.map((t) => t.points), `${tag} نقاط الكتابة`).toEqual([33, 33, 34]);
+        }
         expect(model.sprechen.map((t) => t.teil), `${tag} تحدث`).toEqual([1, 2, 3]);
       }
     }
@@ -47,11 +55,12 @@ describe("النماذج التدريبية — البنية", () => {
 
   /**
    * الأعداد المقيسة فعلاً (وليست تقديراً): الاستماع 15 عنصراً في المستويات
-   * الثلاثة (rf 4 · mcq 4 · mcq 4 · mcq 3)، والقراءة 12 في A1 (جزؤه الرابع
-   * سؤالان) و14 في A2/B1 (جزؤه الرابع rf بأربع عبارات) — وهي الأرقام المعلنة
+   * الثلاثة (rf 4 · mcq 4 · mcq 4 · mcq 3)، والقراءة 15 في A1 بالبنية الرسمية
+   * (5 + 5 + 5) و20 في A2 (5+5+5+5 بالبنية الرسمية، G5)، و14 في B1 (جزؤه الرابع rf بأربع عبارات) — وهي الأرقام المعلنة
    * في رأس كل ملف بيانات. أي نموذج جديد يخالف مستوىً يوقفه هذا الحارس.
    */
-  const LESEN_ITEMS: Record<ExamLevel, number> = { A1: 12, A2: 14, B1: 14 };
+  const HOEREN_ITEMS: Record<ExamLevel, number> = { A1: 15, A2: 20, B1: 30 };
+  const LESEN_ITEMS: Record<ExamLevel, number> = { A1: 15, A2: 20, B1: 30 };
 
   it("عدد العناصر القابلة للتصحيح مطابق للمعلن لكل مستوى", () => {
     for (const level of LEVELS) {
@@ -64,7 +73,7 @@ describe("النماذج التدريبية — البنية", () => {
           (s, t) => s + (t.statements?.length ?? 0) + (t.questions?.length ?? 0) + (t.items?.length ?? 0) + (t.gap?.gapOrder.length ?? 0),
           0,
         );
-        expect(hItems, `${model.id} استماع`).toBe(15);
+        expect(hItems, `${model.id} استماع`).toBe(HOEREN_ITEMS[level]);
         expect(lItems, `${model.id} قراءة`).toBe(LESEN_ITEMS[level]);
       }
     }

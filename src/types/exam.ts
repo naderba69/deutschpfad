@@ -19,6 +19,8 @@ export interface ExamZuordnungCategory {
   id: string;
   de: string;
   ar?: string;
+  /** صورة اختيارية تحلّ محل النص الألماني في العرض (الصورة لا تُعرض بدون نص `de` بديل) */
+  image?: string;
 }
 
 /** Richtig/Falsch (Hören Teil 1): حوار + عبارات */
@@ -36,6 +38,8 @@ export interface ExamMcq {
   q: string;
   qAr?: string;
   options: string[];
+  /** صور الخيارات اختيارية، بالترتيب نفسه لـ `options` (النص يبقى للمراجعة وقارئ الشاشة) */
+  optionImages?: string[];
   correct: number;
   whyAr?: string;
 }
@@ -104,7 +108,8 @@ export interface ExamHoerenTeil {
 /* ═══════════ الكتابة ═══════════ */
 
 export interface ExamSchreibaufgabe {
-  teil: 1 | 2;
+  /** B1 لها ثلاث مهام؛ A1/A2 مهمتان */
+  teil: 1 | 2 | 3;
   title: string;
   titleAr: string;
   minutes: number;

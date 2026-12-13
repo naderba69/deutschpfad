@@ -11,26 +11,29 @@
 import {test, expect, type Page} from "@playwright/test";
 
 /**
- * ملفات صوت كل جزء (14 لكل مستوى) — مطابقة لـ `LEVEL_AUDIO_FILES` في
- * `src/data/exams/level-audio.ts`، ويحرس التطابقَ حارسُ الوحدة
+ * ملفات الصوت الرئيسية لكل مستوى — مطابقة لـ `A1_MAIN_AUDIO_FILES` و`A2_MAIN_AUDIO_FILES`
+ * و`LEVEL_AUDIO_FILES` في `src/data/exams/level-audio.ts`، ويحرس التطابقَ حارسُ الوحدة
  * `level-audio.test.ts` (المكوّن نفسه لم يبقَ فيه جدول ملفات).
  */
-const AUDIO_FILES = [
-  "hoeren-t1.mp3",
-  "hoeren-t2-g1-a.mp3",
-  "hoeren-t2-g1-b.mp3",
-  "hoeren-t2-g2-a.mp3",
-  "hoeren-t2-g2-b.mp3",
-  "hoeren-t2-g3-a.mp3",
-  "hoeren-t2-g3-b.mp3",
-  "hoeren-t2-g4-a.mp3",
-  "hoeren-t2-g4-b.mp3",
-  "hoeren-t3.mp3",
-  "hoeren-t4-a.mp3",
-  "hoeren-t4-b.mp3",
-  "hoeren-t4-c.mp3",
-  "hoeren-t4-d.mp3",
-];
+const AUDIO_FILES: Record<string, string[]> = {
+  A1: ["hoeren-a1-t1.mp3", "hoeren-a1-t2.mp3", "hoeren-a1-t3.mp3"],
+  A2: ["hoeren-a2-t1.mp3", "hoeren-a2-t2.mp3", "hoeren-a2-t3-g1.mp3", "hoeren-a2-t3-g2.mp3", "hoeren-a2-t3-g3.mp3", "hoeren-a2-t3-g4.mp3", "hoeren-a2-t3-g5.mp3", "hoeren-a2-t4.mp3"],
+  B1: [
+    "hoeren-b1-t1-1.mp3",
+    "hoeren-b1-t1-2.mp3",
+    "hoeren-b1-t1-3.mp3",
+    "hoeren-b1-t1-4.mp3",
+    "hoeren-b1-t1-5.mp3",
+    "hoeren-b1-t2-g1.mp3",
+    "hoeren-b1-t2-g2.mp3",
+    "hoeren-b1-t2-g3.mp3",
+    "hoeren-b1-t2-g4.mp3",
+    "hoeren-b1-t2-g5.mp3",
+    "hoeren-b1-t3.mp3",
+    "hoeren-b1-t4-a.mp3",
+    "hoeren-b1-t4-b.mp3",
+  ],
+};
 
 const EXAM_LEVELS = [
   {level: "A1", path: "/tests/a1-exam", dir: "exam-a1"},
@@ -72,7 +75,7 @@ const isMp3 = (body: Buffer) =>
 
 for (const {level, path, dir} of EXAM_LEVELS) {
   test(`${level}: كل ملفات صوت الاستماع موجودة و MP3 صالح`, async ({request}) => {
-    for (const file of AUDIO_FILES) {
+    for (const file of AUDIO_FILES[level]) {
       const res = await request.get(`/audio/${dir}/${file}`);
       expect(res.status(), `${dir}/${file}`).toBe(200);
       expect(isMp3(await res.body()), `${dir}/${file} ليس MP3 صالحاً`).toBe(true);
@@ -166,13 +169,14 @@ test("A1: المسار الكامل حتى شاشة النتيجة ثم إعاد
   await expect(page.getByText(/القراءة \(Lesen\): \d+ من \d+/)).toBeVisible();
 
   // صدق الشاشة: النقاط الرسمية · قيمة السؤال الدقيقة · حدّ النجاح صريحاً ·
-  // وتحويل تناسبي معلَن لقراءتنا (12 سؤالاً مقابل 15 رسمياً)
+  // (صدق الشاشة) سقف النقاط وحدّ النجاح معلنان؛ عدد الأسئلة مطابق للرسمي فلا تحويل
   const official = page.getByTestId("official-summary");
   await expect(official).toBeVisible();
   await expect(official).toContainText(/النقاط الرسمية: \d+ من 25/);
   await expect(official).toContainText("≈ 1.67");
   await expect(official).toContainText("النجاح الرسمي: 60 من 100");
-  await expect(official).toContainText("مقابل 15 في النموذج الرسمي");
+  // A1 بالبنية الرسمية (15 سؤالاً لكل جزء): لا تحويل تناسبي، فلا تظهر ملاحظة «عدد أسئلتنا … مقابل»
+  await expect(official).not.toContainText(/عدد أسئلتنا \d+ مقابل/);
   await expect(official).toContainText("محاكاة تدريبية لا امتحان رسمي");
 
   // مراجعة الأدلة (الدفعة 117): كل سؤالٍ يعرض جوابَه والصحيح وشاهدَه الألماني —
@@ -212,42 +216,30 @@ test("النموذج الثالث: النماذج الثلاثة مسجّلة ب
   // 206 نجاح النطاق أيضاً (المتصفح يطلب أجزاء من الملف)
   expect(m3Reqs.every((r) => r.status === 200 || r.status === 206), "طلب صوت فاشل").toBe(true);
 
-  // ── A2-3: مسجّل بالكامل — الإعلان يذكر 15 مقطعاً والجزء 2 يطلب ملفاته ──
+  // ── A2-3: مسجّل بالكامل — الإعلان يذكر 4 مقاطع (ملف لكل جزء) والجزء 2 يطلب ملفه ──
   await page.goto("/tests/a2-exam");
   await page.getByRole("button", {name: "النموذج 3 (مسجّل بالكامل)"}).click();
-  await expect(page.getByText(/15 مقطعاً/)).toBeVisible();
+  await expect(page.getByText(/4 مقاطع/)).toBeVisible();
   const t2Before = m3Reqs.length;
   await page.getByRole("button", {name: "ابدأ الاستماع"}).click();
   await page.locator("[data-audio-mode]").nth(1).getByRole("button", {name: /استمع/}).first().click();
-  await expect.poll(() => m3Reqs.length, {timeout: 20_000}).toBe(t2Before + 8);
-  expect(m3Reqs.slice(-8).map((r) => r.file)).toEqual([
-    "hoeren-t2-g1-a.mp3",
-    "hoeren-t2-g1-b.mp3",
-    "hoeren-t2-g2-a.mp3",
-    "hoeren-t2-g2-b.mp3",
-    "hoeren-t2-g3-a.mp3",
-    "hoeren-t2-g3-b.mp3",
-    "hoeren-t2-g4-a.mp3",
-    "hoeren-t2-g4-b.mp3",
-  ]);
+  await expect.poll(() => m3Reqs.length, {timeout: 20_000}).toBe(t2Before + 1);
+  expect(m3Reqs.slice(-1).map((r) => r.file)).toEqual(["hoeren-a2-t2.mp3"]);
 
-  // ── B1-3: مسجّل بالكامل — 19 مقطعاً، والجزء 2 يطلب حواراته الثمانية ──
+  // ── B1-3: مسجّل بالكامل — 13 مقطعاً، والجزء 2 يطلب حواراته الخمسة (ملف لكل حوار) ──
   await page.goto("/tests/b1-exam");
   await page.getByRole("button", {name: "النموذج 3 (مسجّل بالكامل)"}).click();
-  await expect(page.getByText(/19 مقطعاً/)).toBeVisible();
+  await expect(page.getByText(/13 مقطعاً/)).toBeVisible();
   const b1T2Before = m3Reqs.length;
   await page.getByRole("button", {name: "ابدأ الاستماع"}).click();
   await page.locator("[data-audio-mode]").nth(1).getByRole("button", {name: /استمع/}).first().click();
-  await expect.poll(() => m3Reqs.length, {timeout: 20_000}).toBe(b1T2Before + 8);
-  expect(m3Reqs.slice(-8).map((r) => r.file)).toEqual([
-    "hoeren-t2-g1-a.mp3",
-    "hoeren-t2-g1-b.mp3",
-    "hoeren-t2-g2-a.mp3",
-    "hoeren-t2-g2-b.mp3",
-    "hoeren-t2-g3-a.mp3",
-    "hoeren-t2-g3-b.mp3",
-    "hoeren-t2-g4-a.mp3",
-    "hoeren-t2-g4-b.mp3",
+  await expect.poll(() => m3Reqs.length, {timeout: 20_000}).toBe(b1T2Before + 5);
+  expect(m3Reqs.slice(-5).map((r) => r.file)).toEqual([
+    "hoeren-b1-t2-g1.mp3",
+    "hoeren-b1-t2-g2.mp3",
+    "hoeren-b1-t2-g3.mp3",
+    "hoeren-b1-t2-g4.mp3",
+    "hoeren-b1-t2-g5.mp3",
   ]);
 });
 

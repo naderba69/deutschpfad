@@ -1,131 +1,287 @@
 /**
  * ═══════════════════════════════════════════════════════════
- *  نموذج تدريبي (2) — استماع B1
+ *  نموذج تدريبي (2) — استماع B1 (البنية الرسمية لـ Goethe-Zertifikat B1)
  *  ⚠️ نموذج تدريبي من إعداد المنصة، وليس نصاً رسمياً من Goethe-Institut.
- *  Hören: 4 أجزاء · 15 عنصراً · 100 نقطة (20/20/30/30) · الجزآن 1 و3 مرتين.
- *  المستوى: جمل مركّبة، Konjunktiv II، Passiv، روابط (obwohl · deshalb · damit).
- *  الصوت: 15 مقطعاً مسجّلاً في `public/audio/exam-b1/m2/`، ووالنطق الآلي في المتصفح احتياط معلَن عند غياب أي ملف.
+ *  Hören: 4 أجزاء · ~40 دقيقة · 30 عنصراً (10 + 5 + 7 + 8)
+ *  Teil 1: 5 إعلانات × عبارتان (Richtig/Falsch) — مقطع لكل إعلان، يُشغَّل مرتين
+ *  Teil 2: 5 حوارات (صوتان: امرأة ورجل، مقطع لكل حوار) — مرة واحدة
+ *  Teil 3: مقابلة مع صاحب ورشة دراجات (7 أسئلة) — مقطع واحد بصوتين — مرة واحدة
+ *  Teil 4: إعلان عن متحف (8 أسئلة) — مقطعان (البنود 1–4 و5–8)، يُشغَّل كل مقطع مرتين
+ *  الصوت: 13 مقطعاً مسجّلاً في `public/audio/exam-b1/m2/` (ملف لكل مقطع: `hoeren-b1-t1-1..5`، `t2-g1..g5`، `t3`، `t4-a/b`).
+ *  درجات الأجزاء (33 + 17 + 23 + 27 = 100) بحسب عدد العناصر.
  * ═══════════════════════════════════════════════════════════
  */
 import type { ExamHoerenTeil } from "@/types/exam";
 
+/* Teil 1 — إعلانات قصيرة، مقطع لكل إعلان */
+const T1_SEGMENTS = [
+  "Achtung am Gleis drei: Der Regionalexpress nach Hannover fährt heute zehn Minuten später ab.",
+  "Der Schalter für Fahrkarten im Bahnhof ist heute wegen Umbau geschlossen. Bitte kaufen Sie Ihr Ticket am Automaten.",
+  "Liebe Fahrgäste, der Bus 14 fährt wegen einer Baustelle nicht zum Hauptbahnhof, sondern hält am Marktplatz.",
+  "Der Zug nach München hat heute keinen Speisewagen. Bitte planen Sie Ihre Verpflegung selbst.",
+  "Im Fundbüro am Bahnhof können Sie verlorene Gegenstände bis Freitag abholen. Am Samstag ist das Fundbüro auch geöffnet.",
+];
+
+/* Teil 2 — Gespräche، مقطع لكل حوار (صوت المرأة ثم الرجل أو العكس) */
+const T2_SEGMENTS = [
+  "Hast du schon die neue Wohnung gesehen? Ja, sie hat zwei Balkone und liegt direkt am Park.",
+  "Wann fängt die Konferenz eigentlich an? Um halb neun, aber der Raum ist erst ab acht Uhr frei.",
+  "Wenn ich Zeit hätte, würde ich im Sommer ans Meer fahren. Dann solltest du jetzt schon die Reise buchen, die Preise steigen bald.",
+  "Ich habe meine Brille im Zug vergessen. Ruf doch am besten beim Fundbüro an, bevor du hinfährst.",
+  "Du siehst müde aus. Hast du nicht geschlafen? Doch, aber der Nachbar hat bis drei Uhr laut Musik gehört, und ich war wach.",
+];
+
+/* Teil 3 — Interview mit einem Werkstattbesitzer (مقطع واحد يضم الأدوار الثمانية) */
+const T3_SEGMENT =
+  "Herr Berger, Sie haben vor zwei Jahren eine Fahrradwerkstatt eröffnet. Warum? " +
+  "Ich habe lange als Ingenieur gearbeitet, aber ich habe das Fahrradfahren immer geliebt. Also habe ich gekündigt. " +
+  "Und wie läuft das Geschäft? " +
+  "Die ersten Monate waren schwer. Heute kommen viele Kunden, besonders Studenten, weil ich Reparaturen am gleichen Tag mache. " +
+  "Was bieten Sie außer Reparaturen noch an? " +
+  "Am Samstag gibt es einen Kurs, in dem man lernt, das eigene Rad selbst zu warten. Er ist aber nur für Erwachsene. " +
+  "Gibt es auch Pläne für die Zukunft? " +
+  "Ja, ich möchte im Frühjahr eine Filiale in der Altstadt eröffnen. Die Miete ist dort allerdings hoch, deshalb warte ich noch auf ein gutes Angebot.";
+
+/* Teil 4 — Ansage des Museums، مقطعان */
+const T4_SEGMENTS = [
+  "Liebe Gäste, das Stadtmuseum ist ab Dienstag wieder geöffnet, nachdem es zwei Monate renoviert wurde. " +
+    "Die neue Ausstellung über Stadtgeschichte zeigt alte Fotos aus dem Jahr 1900. Der Eintritt für Studierende kostet nur fünf Euro. " +
+    "Am Mittwoch gibt es eine Führung auf Englisch um zehn Uhr.",
+  "Kinder bis zwölf Jahren haben freien Eintritt, aber nur in Begleitung eines Erwachsenen. " +
+    "Das Café im Erdgeschoss ist ab nächster Woche geschlossen, weil die Küche erneuert wird. " +
+    "Fotos sind erlaubt, aber ohne Blitz. Für Gruppen ab zehn Personen bitte vorher telefonisch anmelden.",
+];
+
 export const B1_MODEL2_HOEREN: ExamHoerenTeil[] = [
-  /* ═══════════ Teil 1 — Ansagen im Betrieb: richtig / falsch ═══════════ */
+  /* ═══════════ Teil 1 — Durchsagen am Bahnhof: richtig / falsch (5 × 2) ═══════════ */
   {
     teil: 1,
-    title: "Teil 1 — Ansagen",
-    titleAr: "الجزء 1 — إعلانات",
+    title: "Teil 1 — Durchsagen am Bahnhof",
+    titleAr: "الجزء 1 — إعلانات في المحطة",
     minutes: 6,
-    points: 20,
+    points: 33,
     kind: "rf",
-    introAr: "تسمع 4 إعلانات. لكل إعلان عبارة واحدة: حدّد Richtig أو Falsch. الجزء يُشغَّل مرتين.",
+    introAr: "تسمع 5 إعلانات في المحطة. لكل إعلان عبارتان: حدّد Richtig أو Falsch. يُشغَّل كل إعلان مرتين.",
     allowRepeat: true,
-    audioText:
-      "Ansage 1: Die Weiterbildung „Präsentieren auf Deutsch“ findet ab November jeden zweiten Donnerstag statt. " +
-      "Ansage 2: Weil die Kantine renoviert wird, gibt es ab Montag nur kalte Speisen im Foyer. " +
-      "Ansage 3: Die Bewerbungsfrist für das Praktikum wurde bis zum 15. März verlängert. " +
-      "Ansage 4: Der Fahrradkeller wird am Wochenende gereinigt; bitte stellen Sie Ihre Fahrräder bis Freitagabend ins Erdgeschoss.",
-    audioSegments: [
-      "Ansage 1: Die Weiterbildung „Präsentieren auf Deutsch“ findet ab November jeden zweiten Donnerstag statt. " +
-        "Ansage 2: Weil die Kantine renoviert wird, gibt es ab Montag nur kalte Speisen im Foyer. " +
-        "Ansage 3: Die Bewerbungsfrist für das Praktikum wurde bis zum 15. März verlängert. " +
-        "Ansage 4: Der Fahrradkeller wird am Wochenende gereinigt; bitte stellen Sie Ihre Fahrräder bis Freitagabend ins Erdgeschoss.",
-    ],
+    audioText: T1_SEGMENTS.join(" "),
+    audioSegments: T1_SEGMENTS,
     statements: [
-      { id: "m2c1-s1", de: "Die Weiterbildung findet jede Woche statt.", ar: "الدورة التدريبية تُقام كل أسبوع.", isTrue: false, whyAr: "قيل: jeden zweiten Donnerstag، أي كل أسبوعين." },
-      { id: "m2c1-s2", de: "Die Kantine ist ab Montag geschlossen.", ar: "المقصف مغلق من الاثنين.", isTrue: false, whyAr: "قيل: Weil die Kantine renoviert wird، لا تقدّم إلا أطباقاً باردة في الرواق." },
-      { id: "m2c1-s3", de: "Man kann sich länger um das Praktikum bewerben.", ar: "يمكن التقدم للتدريب لمدة أطول.", isTrue: true, whyAr: "قيل: wurde bis zum 15. März verlängert — مُدّد الموعد." },
-      { id: "m2c1-s4", de: "Die Fahrräder sollen bis Freitagabend weggebracht werden.", ar: "يجب نقل الدراجات قبل مساء الجمعة.", isTrue: true, whyAr: "قيل: bitte stellen Sie Ihre Fahrräder bis Freitagabend ins Erdgeschoss." },
+      { id: "m2b1h1-s1", de: "Der Zug nach Hannover hat Verspätung.", ar: "قطار هانوفر متأخر.", isTrue: true, whyAr: "قيل: fährt heute zehn Minuten später ab." },
+      { id: "m2b1h1-s2", de: "Der Zug fährt von Gleis fünf ab.", ar: "القطار يغادر من الرصيف الخامس.", isTrue: false, whyAr: "قيل: Achtung am Gleis drei." },
+      { id: "m2b1h1-s3", de: "Der Fahrkartenschalter ist geschlossen.", ar: "شباك التذاكر مغلق.", isTrue: true, whyAr: "قيل: ist heute wegen Umbau geschlossen." },
+      { id: "m2b1h1-s4", de: "Man kann Tickets nur am Schalter kaufen.", ar: "التذاكر تُشترى من الشباك فقط.", isTrue: false, whyAr: "قيل: Bitte kaufen Sie Ihr Ticket am Automaten." },
+      { id: "m2b1h1-s5", de: "Der Bus 14 hält am Hauptbahnhof.", ar: "الحافلة 14 تتوقف في المحطة الرئيسية.", isTrue: false, whyAr: "قيل: sondern hält am Marktplatz." },
+      { id: "m2b1h1-s6", de: "Wegen einer Baustelle ändert der Bus 14 seine Haltestelle.", ar: "بسبب ورشة البناء تغيّر الحافلة 14 موقفها.", isTrue: true, whyAr: "قيل: wegen einer Baustelle ... am Marktplatz." },
+      { id: "m2b1h1-s7", de: "Im Zug nach München gibt es heute ein Restaurant.", ar: "في قطار ميونيخ يوجد مطعم اليوم.", isTrue: false, whyAr: "قيل: keinen Speisewagen." },
+      { id: "m2b1h1-s8", de: "Die Fahrgäste sollen Essen mitbringen.", ar: "يُطلب من الركاب إحضار الطعام.", isTrue: true, whyAr: "قيل: Bitte planen Sie Ihre Verpflegung selbst." },
+      { id: "m2b1h1-s9", de: "Das Fundbüro ist am Samstag offen.", ar: "مكتب المفقودات مفتوح يوم السبت.", isTrue: true, whyAr: "قيل: Am Samstag ist das Fundbüro auch geöffnet." },
+      { id: "m2b1h1-s10", de: "Verlorene Sachen kann man bis Mittwoch abholen.", ar: "يمكن استلام الأشياء المفقودة حتى الأربعاء.", isTrue: false, whyAr: "قيل: bis Freitag abholen." },
     ],
   },
 
-  /* ═══════════ Teil 2 — Gespräche am Arbeitsplatz: Auswahl ═══════════ */
+  /* ═══════════ Teil 2 — Kurze Gespräche: Auswahl (5) ═══════════ */
   {
     teil: 2,
-    title: "Teil 2 — Gespräche",
-    titleAr: "الجزء 2 — حوارات",
+    title: "Teil 2 — Kurze Gespräche",
+    titleAr: "الجزء 2 — حوارات قصيرة",
     minutes: 8,
-    points: 20,
+    points: 17,
     kind: "mcq",
-    introAr: "تسمع 4 حوارات. لكل سؤال اختر الإجابة الصحيحة من بين 3 خيارات. يُشغَّل الجزء مرة واحدة.",
-    audioText:
-      "Gespräch 1. Frau: Nimmst du an der Fortbildung teil? Mann: Eigentlich schon, aber ich müsste dafür zwei Kunden verschieben. " +
-      "Gespräch 2. Mann: Warum hat Frau Klein gekündigt? Frau: Sie hat eine Stelle bekommen, die näher an ihrem Wohnort liegt. " +
-      "Gespräch 3. Frau: Können wir die Präsentation auf Donnerstag legen? Mann: Donnerstag ist schlecht, da ist die Geschäftsleitung außer Haus. " +
-      "Gespräch 4. Mann: Musst du wirklich am Samstag arbeiten? Frau: Nur bis zwölf, und ich bekomme dafür einen freien Tag.",
-    audioSegments: [
-      "Nimmst du an der Fortbildung teil?",
-      "Eigentlich schon, aber ich müsste dafür zwei Kunden verschieben.",
-      "Warum hat Frau Klein gekündigt?",
-      "Sie hat eine Stelle bekommen, die näher an ihrem Wohnort liegt.",
-      "Können wir die Präsentation auf Donnerstag legen?",
-      "Donnerstag ist schlecht, da ist die Geschäftsleitung außer Haus.",
-      "Musst du wirklich am Samstag arbeiten?",
-      "Nur bis zwölf, und ich bekomme dafür einen freien Tag.",
-    ],
+    introAr: "تسمع 5 حوارات قصيرة. لكل سؤال اختر الإجابة الصحيحة من بين 3 خيارات. يُشغَّل الجزء مرة واحدة.",
+    audioText: T2_SEGMENTS.join(" "),
+    audioSegments: T2_SEGMENTS,
     questions: [
-      { id: "m2c2-q1", q: "Was ist das Problem des Mannes?", qAr: "ما مشكلة الرجل؟", options: ["Er müsste Kunden verschieben", "Er hat kein Interesse", "Die Fortbildung ist zu teuer"], correct: 0, whyAr: "قال: müsste ich dafür zwei Kunden verschieben." },
-      { id: "m2c2-q2", q: "Warum hat Frau Klein gekündigt?", qAr: "لماذا استقالت السيدة كلاين؟", options: ["Wegen der Arbeitszeit", "Weil die neue Stelle näher ist", "Weil sie mehr Geld bekommt"], correct: 1, whyAr: "قيل: eine Stelle … die näher an ihrem Wohnort liegt." },
-      { id: "m2c2-q3", q: "Warum passt Donnerstag nicht?", qAr: "لماذا لا يناسب الخميس؟", options: ["Die Geschäftsleitung ist außer Haus", "Der Raum ist heute besetzt", "Ein Kollege fehlt krankheitshalber"], correct: 0, whyAr: "قال: da ist die Geschäftsleitung außer Haus، أي إن الإدارة خارج مقر العمل يوم الخميس." },
-      { id: "m2c2-q4", q: "Was bekommt die Frau für die Samstagsarbeit?", qAr: "ماذا تحصل عليه المرأة مقابل عمل السبت؟", options: ["Einen freien Tag", "Mehr Urlaubstage", "Eine Prämie"], correct: 0, whyAr: "قالت: und ich bekomme dafür einen freien Tag." },
+      {
+        id: "m2b1h2-q1",
+        q: "Was gefällt dem Mann an der Wohnung?",
+        qAr: "ما الذي يعجب الرجل في الشقة؟",
+        options: ["Die Lage am Park", "Der große Garten", "Die niedrige Miete"],
+        correct: 0,
+        whyAr: "قيل: sie liegt direkt am Park.",
+      },
+      {
+        id: "m2b1h2-q2",
+        q: "Wann beginnt die Konferenz?",
+        qAr: "متى يبدأ المؤتمر؟",
+        options: ["Um acht Uhr", "Um halb neun", "Um neun Uhr"],
+        correct: 1,
+        whyAr: "قيل: Um halb neun، أما القاعة فمتاحة من الثامنة.",
+      },
+      {
+        id: "m2b1h2-q3",
+        q: "Was rät der Mann der Frau?",
+        qAr: "ماذا ينصح الرجل المرأة؟",
+        options: ["Die Reise sofort buchen", "Im Winter verreisen", "Zu Hause bleiben"],
+        correct: 0,
+        whyAr: "قال: solltest du jetzt schon die Reise buchen.",
+      },
+      {
+        id: "m2b1h2-q4",
+        q: "Was soll der Mann tun?",
+        qAr: "ماذا ينبغي أن يفعل الرجل؟",
+        options: ["Beim Fundbüro anrufen", "Einen neuen Zug nehmen", "Die Brille beim Chef abgeben"],
+        correct: 0,
+        whyAr: "قالت: Ruf doch am besten beim Fundbüro an.",
+      },
+      {
+        id: "m2b1h2-q5",
+        q: "Warum ist der Mann müde?",
+        qAr: "لماذا الرجل متعب؟",
+        options: ["Der Nachbar war laut", "Er hat zu viel gearbeitet", "Er ist krank"],
+        correct: 0,
+        whyAr: "قال: der Nachbar hat bis drei Uhr laut Musik gehört.",
+      },
     ],
   },
 
-  /* ═══════════ Teil 3 — Radiobeitrag: Auswahl ═══════════ */
+  /* ═══════════ Teil 3 — Interview mit einem Werkstattbesitzer (7) ═══════════ */
   {
     teil: 3,
-    title: "Teil 3 — Radiobeitrag",
-    titleAr: "الجزء 3 — تقرير إذاعي",
+    title: "Teil 3 — Interview mit einem Werkstattbesitzer",
+    titleAr: "الجزء 3 — مقابلة مع صاحب ورشة",
     minutes: 8,
-    points: 30,
+    points: 23,
     kind: "mcq",
-    introAr: "تسمع تقريراً إذاعياً. أجب عن 4 أسئلة. الجزء يُشغَّل مرتين.",
-    allowRepeat: true,
-    audioText:
-      "Immer mehr Städte wollen Innenstädte autofrei machen. In Freiburg wurde ein Versuch durchgeführt: An drei Samstagen durften nur Busse, Fahrräder " +
-      "und Taxis in die Altstadt fahren. Die Geschäfte hatten zunächst Angst vor Umsatzverlusten, doch die Bilanz war überraschend positiv — " +
-      "viele Besucher blieben länger und gaben mehr Geld aus als früher. Kritiker wenden ein, dass ältere Menschen und Menschen mit Behinderung " +
-      "auf das Auto angewiesen sind. Die Stadt will deshalb künftig mehr Shuttlebusse anbieten und Parkplätze am Stadtrand ausbauen.",
-    audioSegments: [
-      "Immer mehr Städte wollen Innenstädte autofrei machen. In Freiburg wurde ein Versuch durchgeführt: An drei Samstagen durften nur Busse, Fahrräder " +
-        "und Taxis in die Altstadt fahren. Die Geschäfte hatten zunächst Angst vor Umsatzverlusten, doch die Bilanz war überraschend positiv — " +
-        "viele Besucher blieben länger und gaben mehr Geld aus als früher. Kritiker wenden ein, dass ältere Menschen und Menschen mit Behinderung " +
-        "auf das Auto angewiesen sind. Die Stadt will deshalb künftig mehr Shuttlebusse anbieten und Parkplätze am Stadtrand ausbauen.",
-    ],
+    introAr: "تسمع مقابلة مع صاحب ورشة دراجات. لكل سؤال اختر الإجابة الصحيحة من بين 3 خيارات. يُشغَّل الجزء مرة واحدة.",
+    audioText: T3_SEGMENT,
+    audioSegments: [T3_SEGMENT],
     questions: [
-      { id: "m2c3-q1", q: "Was wurde in Freiburg getestet?", qAr: "ماذا اختُبر في فرايبورغ؟", options: ["Autofreie Altstadt an Samstagen", "Neue Buslinien am Sonntag", "Höhere Parkgebühren"], correct: 0, whyAr: "قيل: An drei Samstagen durften nur Busse, Fahrräder und Taxis in die Altstadt fahren." },
-      { id: "m2c3-q2", q: "Wie war das Ergebnis für die Geschäfte?", qAr: "كيف كانت النتيجة على المتاجر؟", options: ["Besser als erwartet", "Wie erwartet schlecht", "Ohne Veränderung"], correct: 0, whyAr: "قيل: die Bilanz war überraschend positiv." },
-      { id: "m2c3-q3", q: "Was kritisieren Gegner?", qAr: "ما الذي ينتقده المعارضون؟", options: ["Ältere Menschen sind auf das Auto angewiesen", "Die Busse sind für viele zu teuer geworden", "Die Innenstadt ist viel zu laut und voll"], correct: 0, whyAr: "قيل: ältere Menschen … sind auf das Auto angewiesen." },
-      { id: "m2c3-q4", q: "Wie will die Stadt reagieren?", qAr: "كيف سترد المدينة؟", options: ["Mehr Shuttlebusse und Parkplätze am Rand", "Den Versuch sofort beenden und zurückbauen", "Die Altstadt für alle Autos sperren"], correct: 0, whyAr: "قيل: mehr Shuttlebusse anbieten und Parkplätze am Stadtrand ausbauen." },
+      {
+        id: "m2b1h3-q1",
+        q: "Warum hat Herr Berger die Werkstatt eröffnet?",
+        qAr: "لماذا فتح السيد برغر الورشة؟",
+        options: ["Er liebt das Fahrradfahren.", "Er ist arbeitslos geworden.", "Er wollte Ingenieur bleiben."],
+        correct: 0,
+        whyAr: "قال: ich habe das Fahrradfahren immer geliebt.",
+      },
+      {
+        id: "m2b1h3-q2",
+        q: "Wie waren die ersten Monate?",
+        qAr: "كيف كانت الشهور الأولى؟",
+        options: ["Sie waren leicht.", "Sie waren schwer.", "Sie waren sehr gut."],
+        correct: 1,
+        whyAr: "قال: Die ersten Monate waren schwer.",
+      },
+      {
+        id: "m2b1h3-q3",
+        q: "Wer kommt besonders oft in die Werkstatt?",
+        qAr: "من يأتي إلى الورشة بكثرة بوجه خاص؟",
+        options: ["Studenten", "Rentner", "Lehrer"],
+        correct: 0,
+        whyAr: "قال: besonders Studenten.",
+      },
+      {
+        id: "m2b1h3-q4",
+        q: "Warum sind die Reparaturen beliebt?",
+        qAr: "لماذا الإصلاحات محبوبة؟",
+        options: ["Sie sind besonders billig.", "Sie sind am gleichen Tag fertig.", "Sie werden zu Hause gemacht."],
+        correct: 1,
+        whyAr: "قال: Reparaturen am gleichen Tag.",
+      },
+      {
+        id: "m2b1h3-q5",
+        q: "Was wird am Samstag angeboten?",
+        qAr: "ماذا يُقدَّم يوم السبت؟",
+        options: ["Einen Kurs zur Radpflege", "Eine Fahrradparty", "Einen Verkauf von Ersatzteilen"],
+        correct: 0,
+        whyAr: "قال: Am Samstag gibt es einen Kurs ... das eigene Rad selbst zu warten.",
+      },
+      {
+        id: "m2b1h3-q6",
+        q: "Für wen ist der Kurs?",
+        qAr: "لمن هذه الدورة؟",
+        options: ["Nur für Erwachsene", "Nur für Kinder", "Für Familien"],
+        correct: 0,
+        whyAr: "قال: Er ist aber nur für Erwachsene.",
+      },
+      {
+        id: "m2b1h3-q7",
+        q: "Was plant Herr Berger im Frühjahr?",
+        qAr: "ماذا يخطط السيد برغر للربيع؟",
+        options: ["Eine Filiale in der Altstadt", "Einen Umzug in eine andere Stadt", "Eine neue Werkstatt am Strand"],
+        correct: 0,
+        whyAr: "قال: eine Filiale in der Altstadt eröffnen.",
+      },
     ],
   },
 
-  /* ═══════════ Teil 4 — Beratungsgespräch: Auswahl ═══════════ */
+  /* ═══════════ Teil 4 — Ansage des Museums (8) ═══════════ */
   {
     teil: 4,
-    title: "Teil 4 — Beratung",
-    titleAr: "الجزء 4 — استشارة",
-    minutes: 6,
-    points: 30,
+    title: "Teil 4 — Ansage des Museums",
+    titleAr: "الجزء 4 — إعلان المتحف",
+    minutes: 10,
+    points: 27,
     kind: "mcq",
-    introAr: "تسمع حواراً في مركز استشارات. أجب عن 3 أسئلة. يُشغَّل الجزء مرة واحدة.",
-    audioText:
-      "Beraterin: Sie interessieren sich für eine Umschulung zur Pflegekraft. Welchen Abschluss haben Sie? " +
-      "Teilnehmer: Ich habe eine Ausbildung als Koch, aber ich arbeite seit zwei Jahren im Lager. " +
-      "Beraterin: Dann könnten Sie mit einer Teilzeitausbildung beginnen — das dauert drei Jahre statt zwei. " +
-      "Teilnehmer: Bekomme ich in dieser Zeit finanzielle Unterstützung? Beraterin: Ja, wenn Ihr Einkommen niedrig genug ist. " +
-      "Bitte bringen Sie zum nächsten Termin Ihre Zeugnisse und die letzten drei Gehaltsabrechnungen mit.",
-    audioSegments: [
-      "Sie interessieren sich für eine Umschulung zur Pflegekraft. Welchen Abschluss haben Sie?",
-      "Ich habe eine Ausbildung als Koch, aber ich arbeite seit zwei Jahren im Lager.",
-      "Dann könnten Sie mit einer Teilzeitausbildung beginnen — das dauert drei Jahre statt zwei.",
-      "Bekomme ich in dieser Zeit finanzielle Unterstützung?",
-      "Ja, wenn Ihr Einkommen niedrig genug ist. Bitte bringen Sie zum nächsten Termin Ihre Zeugnisse und die letzten drei Gehaltsabrechnungen mit.",
-    ],
+    introAr: "تسمع إعلاناً من المتحف المدينة. لكل سؤال اختر الإجابة الصحيحة من بين 3 خيارات. يُشغَّل كل مقطع مرتين.",
+    allowRepeat: true,
+    audioText: T4_SEGMENTS.join(" "),
+    audioSegments: T4_SEGMENTS,
     questions: [
-      { id: "m2c4-q1", q: "Welche Ausbildung hat der Teilnehmer?", qAr: "ما مؤهل المشارك؟", options: ["Ein gelernter Koch", "Eine Pflegekraft", "Ein Lagerleiter"], correct: 0, whyAr: "قال: Ich habe eine Ausbildung als Koch." },
-      { id: "m2c4-q2", q: "Was schlägt die Beraterin vor?", qAr: "ماذا تقترح المستشارة؟", options: ["Eine Teilzeitausbildung", "Einen Sprachkurs", "Eine Vollzeitstelle"], correct: 0, whyAr: "قالت: könnten Sie mit einer Teilzeitausbildung beginnen." },
-      { id: "m2c4-q3", q: "Was soll er zum nächsten Termin mitbringen?", qAr: "ماذا يجب أن يُحضر في الموعد القادم؟", options: ["Zeugnisse und Gehaltsabrechnungen", "Einen Arbeitsvertrag und ein Foto", "Nur den Ausweis"], correct: 0, whyAr: "قالت: Ihre Zeugnisse und die letzten drei Gehaltsabrechnungen." },
+      {
+        id: "m2b1h4-q1",
+        q: "Seit wann ist das Museum wieder geöffnet?",
+        qAr: "منذ متى أعيد فتح المتحف؟",
+        options: ["Seit Dienstag", "Seit Montag", "Seit zwei Wochen"],
+        correct: 0,
+        whyAr: "قيل: ab Dienstag wieder geöffnet.",
+      },
+      {
+        id: "m2b1h4-q2",
+        q: "Was zeigt die neue Ausstellung?",
+        qAr: "ماذا يعرض المعرض الجديد؟",
+        options: ["Alte Fotos aus dem Jahr 1900", "Moderne Kunst aus Berlin", "Autos aus den Achtzigern"],
+        correct: 0,
+        whyAr: "قيل: zeigt alte Fotos aus dem Jahr 1900.",
+      },
+      {
+        id: "m2b1h4-q3",
+        q: "Wie viel kostet der Eintritt für Studierende?",
+        qAr: "كم يكلّف الدخول للطلاب؟",
+        options: ["Fünf Euro", "Zehn Euro", "Kostenlos"],
+        correct: 0,
+        whyAr: "قيل: der Eintritt für Studierende kostet nur fünf Euro.",
+      },
+      {
+        id: "m2b1h4-q4",
+        q: "Wann ist die Führung auf Englisch?",
+        qAr: "متى تكون الجولة بالإنجليزية؟",
+        options: ["Am Mittwoch um zehn Uhr", "Am Dienstag um zehn Uhr", "Am Mittwoch um zwölf Uhr"],
+        correct: 0,
+        whyAr: "قيل: Am Mittwoch gibt es eine Führung auf Englisch um zehn Uhr.",
+      },
+      {
+        id: "m2b1h4-q5",
+        q: "Wer hat freien Eintritt?",
+        qAr: "من يدخل مجاناً؟",
+        options: ["Kinder bis zwölf Jahren in Begleitung", "Alle Rentner mit einem Ausweis", "Gruppen ab zehn Personen"],
+        correct: 0,
+        whyAr: "قيل: Kinder bis zwölf Jahren haben freien Eintritt، بمرافقة شخص بالغ.",
+      },
+      {
+        id: "m2b1h4-q6",
+        q: "Warum ist das Café geschlossen?",
+        qAr: "لماذا الكافيتيريا مغلقة؟",
+        options: ["Die Küche wird erneuert.", "Es gibt keine Gäste mehr.", "Der Chef ist im Urlaub."],
+        correct: 0,
+        whyAr: "قيل: weil die Küche erneuert wird.",
+      },
+      {
+        id: "m2b1h4-q7",
+        q: "Was ist beim Fotografieren nicht erlaubt?",
+        qAr: "ماذا لا يُسمح به عند التصوير؟",
+        options: ["Der Blitz", "Die Fotos", "Die Ausstellung"],
+        correct: 0,
+        whyAr: "قيل: Fotos sind erlaubt، aber ohne Blitz.",
+      },
+      {
+        id: "m2b1h4-q8",
+        q: "Was muss eine Gruppe ab zehn Personen tun?",
+        qAr: "ماذا يجب أن تفعل مجموعة من عشرة أشخاص فأكثر؟",
+        options: ["Vorher telefonisch anmelden", "Eine Führung per E-Mail buchen", "Am Eingang Eintritt bezahlen"],
+        correct: 0,
+        whyAr: "قيل: bitte vorher telefonisch anmelden.",
+      },
     ],
   },
 ];

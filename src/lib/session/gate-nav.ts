@@ -40,6 +40,21 @@ export function lockMessageFor(
 }
 
 /**
+ * رسالة تُعرض حين يُرفض «التالي» بالنقر. الرفض الصامت (لا شيء يحدث عند النقر)
+ * كان يربك المتعلم: رسالة القفل وحدها تبقى ثابتة وقد تكون مخفية على الجوال خلف «لماذا؟».
+ */
+export function advanceBlockedMessage(
+  availableIds: readonly string[],
+  completed: ReadonlySet<string>,
+  nextSectionId: string,
+): string {
+  return (
+    lockMessageFor(availableIds, completed, nextSectionId) ??
+    "لم يُسجَّل إنجاز هذا القسم بعد؛ أنهِ تمرينه أولاً، ثم تنتقل."
+  );
+}
+
+/**
  * أقرب فهرس مفتوح يرجع إليه المتعلم من فهرس مقفول (آخر قسم مفتوح قبله).
  * يُستعمل حين يتبيّن بعد تحميل الإنجازات أن الفهرس المحفوظ أو المقصود مقفول.
  */
