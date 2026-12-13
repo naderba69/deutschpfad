@@ -1,15 +1,13 @@
 /**
- * كفايات CEFR + مؤشر الإتقان النحوي 📊
- * — يحسب مستوى كل مهارة (استماع/قراءة/كتابة/تحدث/قواعد/مفردات)
- *   من نتائج التمارين والأحداث المخزنة، ويعرض «أنت هنا» مقابل مستويات CEFR —
- * — ويحسب إتقان كل مفهوم نحوي (أجناس، ترتيب، إملاء…) من نتائج التمارين —
+ * مؤشرات نشاط وتغذية راجعة داخلية من أحداث التمارين والمراجعة.
+ * النسب هنا معدلات صحة ضمن عينة الأحداث المسجلة، ولا تحدد مستوى CEFR أو الإتقان.
  */
 
 import type { AnalyticsEvent } from "@/types/analytics";
 import type { ErrorTypeCode, ExerciseType } from "@/types/lesson";
 
 /** ربط نوع التمرين بالمهارة */
-export const EXERCISE_TO_SKILL: Record<string, string> = {
+const EXERCISE_TO_SKILL: Record<string, string> = {
   "multiple-choice": "القواعد",
   "word-ordering": "القواعد",
   "fill-blank": "القواعد",
@@ -31,64 +29,194 @@ export const SKILLS = [
   { key: "المفردات", emoji: "💬", color: "#14b8a6" },
 ];
 
-/** نطاقات CEFR حسب النسبة */
-export function cefrFromPct(pct: number): { label: string; level: number } {
-  if (pct >= 85) return { label: "B2", level: 3 };
-  if (pct >= 65) return { label: "B1", level: 2 };
-  if (pct >= 40) return { label: "A2", level: 1 };
-  return { label: "A1", level: 0 };
-}
-
 export interface SkillStat {
   key: string;
   total: number;
   correct: number;
   pct: number;
-  cefr: string;
 }
 
-/** حساب إحصاءات المهارات من الأحداث */
-export async function computeSkillStats(): Promise<SkillStat[]> {
-  const { getRecentEvents } = await import("@/lib/analytics/events");
-  const events = await getRecentEvents(1500);
-  const counts: Record<string, { total: number; correct: number }> = {};
-  const init = () => {
-    for (const s of SKILLS) counts[s.key] = { total: 0, correct: 0 };
-  };
-  init();
+/** تجميع نسب الإجابة من أحداث التمارين المصححة فقط؛ لا نحوّل المراجعة أو النطق إلى «إجابة صحيحة». */
+export function aggregateSkillStats(events: AnalyticsEvent[]): SkillStat[] {
+  const counts: Record<string, { total: number; correct: number }> = Object.fromEntries(
+    SKILLS.map((skill) => [skill.key, {total: 0, correct: 0}]),
+  );
 
-  for (const e of events) {
-    if (e.type === "exercise-result") {
-      const skill = EXERCISE_TO_SKILL[e.exerciseType] ?? "القواعد";
-      if (!counts[skill]) counts[skill] = { total: 0, correct: 0 };
-      counts[skill].total += 1;
-      if (e.correct) counts[skill].correct += 1;
-    } else if (e.type === "pronunciation-score") {
-      counts["التحدث"].total += 1;
-      counts["التحدث"].correct += e.score >= 75 ? 1 : 0;
-    } else if (e.type === "review") {
-      counts["المفردات"].total += 1;
-      counts["المفردات"].correct += e.quality >= 3 ? 1 : 0;
-    } else if (e.type === "skill-result") {
-      // أحداث صريحة من أسئلة الفهم (الاستماع/القراءة) في القصص والبودكاست والاستماع
-      const skill = e.skill && counts[e.skill] ? e.skill : "القواعد";
-      if (!counts[skill]) counts[skill] = { total: 0, correct: 0 };
-      counts[skill].total += 1;
-      if (e.correct) counts[skill].correct += 1;
+  for (const event of events) {
+    let skill: string | undefined;
+    let isCorrect: boolean;
+    if (event.type === "exercise-result") {
+      skill = EXERCISE_TO_SKILL[event.exerciseType] ?? "القواعد";
+      isCorrect = event.correct;
+    } else if (event.type === "skill-result") {
+      // نقبل المهارات المعروفة فقط؛ لا نصنف قيمة مجهولة على أنها قواعد.
+      skill = SKILLS.some((item) => item.key === event.skill) ? event.skill : undefined;
+      isCorrect = event.correct;
+    } else {
+      // المراجعات والتقييمات الصوتية ليست إجابات من النوع نفسه.
+      continue;
+    }
+    if (!skill || !counts[skill]) continue;
+    counts[skill].total += 1;
+    if (isCorrect) counts[skill].correct += 1;
+  }
+
+  return SKILLS.map(({key}) => {
+    const count = counts[key];
+    return {
+      key,
+      total: count.total,
+      correct: count.correct,
+      pct: count.total > 0 ? Math.round((count.correct / count.total) * 100) : 0,
+    };
+  });
+}
+
+/** المستوى المستخرج من معرّف الدرس (مثل `a1-02` ← A1)؛ غير معروف ← undefined. */
+export function levelOfLesson(lessonId: string | undefined): string | undefined {
+  if (!lessonId) return undefined;
+  const match = /^(a1|a2|b1|b2)-/i.exec(lessonId);
+  return match ? match[1].toUpperCase() : undefined;
+}
+
+/** مفتاح الحدث الذي لا يمكن ربطه بمستوى (مثل أحداث القصص والاستماع). */
+export const UNLEVELLED_KEY = "غير محدد";
+
+/**
+ * إحصاء تراكمي حسب المستوى والمهارة.
+ * يُرجع مفتاح المستوى (A1…B2) أو UNLEVELLED_KEY، ولكل مفتاح قائمة مهارات كاملة.
+ */
+export function aggregateSkillStatsByLevel(events: AnalyticsEvent[]): Record<string, SkillStat[]> {
+  const buckets: Record<string, AnalyticsEvent[]> = {};
+  for (const event of events) {
+    const level =
+      event.type === "exercise-result" ? levelOfLesson(event.lessonId) : undefined;
+    const key = level ?? UNLEVELLED_KEY;
+    (buckets[key] ??= []).push(event);
+  }
+  return Object.fromEntries(
+    Object.entries(buckets).map(([key, list]) => [key, aggregateSkillStats(list)]),
+  );
+}
+
+/* ═══════════════ خريطة المهارة × الدرس (G-05) ═══════════════ */
+
+export interface SkillLessonRow {
+  lessonId: string;
+  level: string | undefined;
+  total: number;
+  correct: number;
+  pct: number;
+}
+
+export interface SkillLessonMap {
+  key: string;
+  /** المجموع الكلي للمهارة = مجموع صفوف الدروس + الإجابات غير المرتبطة بدرس */
+  total: number;
+  correct: number;
+  pct: number;
+  /** الدروس التي مورست فيها المهارة، مرتبة حسب المعرّف */
+  lessons: SkillLessonRow[];
+  /** إجابات مسجلة لهذه المهارة بلا معرّف درس (مثل أحداث المهارات القديمة) */
+  unlinked: {total: number; correct: number; pct: number};
+}
+
+function pctOf(correct: number, total: number): number {
+  return total > 0 ? Math.round((correct / total) * 100) : 0;
+}
+
+/**
+ * خريطة تراكمية: لكل مهارة، تفصيل حسب الدرس، مع مجموع يطابق إحصاء المهارة العام.
+ * يعتمد على أحداث التمارين المصححة وأحداث المهارات المعروفة فقط؛ لا يحسب المراجعة أو النطق.
+ */
+export function aggregateSkillLessonMap(events: AnalyticsEvent[]): SkillLessonMap[] {
+  type Acc = {total: number; correct: number; lessons: Map<string, {total: number; correct: number}>; unlinked: {total: number; correct: number}};
+  const acc: Record<string, Acc> = Object.fromEntries(
+    SKILLS.map((skill) => [skill.key, {total: 0, correct: 0, lessons: new Map(), unlinked: {total: 0, correct: 0}}]),
+  );
+
+  for (const event of events) {
+    let skill: string | undefined;
+    let isCorrect: boolean;
+    let lessonId: string | undefined;
+    if (event.type === "exercise-result") {
+      skill = EXERCISE_TO_SKILL[event.exerciseType] ?? "القواعد";
+      isCorrect = event.correct;
+      lessonId = event.lessonId || undefined;
+    } else if (event.type === "skill-result") {
+      skill = SKILLS.some((item) => item.key === event.skill) ? event.skill : undefined;
+      isCorrect = event.correct;
+    } else {
+      continue;
+    }
+    if (!skill || !acc[skill]) continue;
+    const a = acc[skill];
+    a.total += 1;
+    if (isCorrect) a.correct += 1;
+    if (lessonId) {
+      const row = a.lessons.get(lessonId) ?? {total: 0, correct: 0};
+      row.total += 1;
+      if (isCorrect) row.correct += 1;
+      a.lessons.set(lessonId, row);
+    } else {
+      a.unlinked.total += 1;
+      if (isCorrect) a.unlinked.correct += 1;
     }
   }
 
-  return SKILLS.map((s) => {
-    const c = counts[s.key];
-    const pct = c.total > 0 ? Math.round((c.correct / c.total) * 100) : 0;
-    return { key: s.key, total: c.total, correct: c.correct, pct, cefr: cefrFromPct(pct).label };
+  return SKILLS.map(({key}) => {
+    const a = acc[key];
+    const lessons: SkillLessonRow[] = [...a.lessons.entries()]
+      .map(([lessonId, row]) => ({
+        lessonId,
+        level: levelOfLesson(lessonId),
+        total: row.total,
+        correct: row.correct,
+        pct: pctOf(row.correct, row.total),
+      }))
+      .sort((x, y) => x.lessonId.localeCompare(y.lessonId, "en", {numeric: true}));
+    return {
+      key,
+      total: a.total,
+      correct: a.correct,
+      pct: pctOf(a.correct, a.total),
+      lessons,
+      unlinked: {total: a.unlinked.total, correct: a.unlinked.correct, pct: pctOf(a.unlinked.correct, a.unlinked.total)},
+    };
   });
+}
+
+/** قراءة الخريطة من كل الأحداث المحفوظة على الجهاز (بلا حد زمني ولا خادم). */
+export async function computeSkillLessonMap(): Promise<SkillLessonMap[]> {
+  const { getRecentEventsResult } = await import("@/lib/analytics/events");
+  const result = await getRecentEventsResult(Number.MAX_SAFE_INTEGER);
+  if (!result.ok) throw new Error("تعذرت قراءة أحداث خريطة المهارات");
+  return aggregateSkillLessonMap(result.events);
+}
+
+/**
+ * حساب إحصاءات المهارات من كل الأحداث المحفوظة على الجهاز (تراكمي).
+ * لا يُقطع السجل بحد؛ القراءة تحمّل الكل أصلاً في `getRecentEventsResult`.
+ */
+export async function computeSkillStats(): Promise<SkillStat[]> {
+  const { getRecentEventsResult } = await import("@/lib/analytics/events");
+  const result = await getRecentEventsResult(Number.MAX_SAFE_INTEGER);
+  if (!result.ok) throw new Error("تعذرت قراءة أحداث المهارات");
+  return aggregateSkillStats(result.events);
+}
+
+/** النسخة المفصّلة حسب المستوى (تراكمية كالسابقة). */
+export async function computeSkillStatsByLevel(): Promise<Record<string, SkillStat[]>> {
+  const { getRecentEventsResult } = await import("@/lib/analytics/events");
+  const result = await getRecentEventsResult(Number.MAX_SAFE_INTEGER);
+  if (!result.ok) throw new Error("تعذرت قراءة أحداث المهارات");
+  return aggregateSkillStatsByLevel(result.events);
 }
 
 /* ═══════════════ الإتقان النحوي ═══════════════ */
 
 /** تصنيف نوع الخطأ ← مفهوم نحوي (بالعربية) */
-export const ERROR_TYPE_TO_CONCEPT: Record<string, string> = {
+const ERROR_TYPE_TO_CONCEPT: Record<string, string> = {
   gender: "الجنس النحوي",
   article: "أدوات التعريف",
   spelling: "الإملاء",
@@ -99,6 +227,9 @@ export const ERROR_TYPE_TO_CONCEPT: Record<string, string> = {
   preposition: "حروف الجر",
   negation: "النفي",
   pronoun: "الضمائر",
+  plural: "صياغة الجمع",
+  punctuation: "علامات الترقيم",
+  comprehension: "الفهم القرائي/السمعي",
   grammar: "القواعد العامة",
 };
 
@@ -107,40 +238,47 @@ export interface ConceptMastery {
   attempts: number;
   correct: number;
   pct: number;
-  mastered: boolean;
+  aboveInternalThreshold: boolean;
 }
 
-/** حساب إتقان المفاهيم النحوية من نتائج التمارين (بتصنيف نوع الخطأ) */
-export async function computeConceptMastery(): Promise<ConceptMastery[]> {
-  const { getRecentEvents } = await import("@/lib/analytics/events");
-  const events = await getRecentEvents(2000);
+/** حساب معدل الإجابات الصحيحة في عينات التمارين المصنفة حسب نوع الخطأ */
+export function aggregateConceptMastery(events: AnalyticsEvent[]): ConceptMastery[] {
   const counts = new Map<string, { total: number; correct: number }>();
 
-  for (const e of events) {
-    if (e.type !== "exercise-result") continue;
-    const key = e.errorType ?? ("grammar" as const);
-    const concept = ERROR_TYPE_TO_CONCEPT[key] ?? "القواعد العامة";
-    const c = counts.get(concept) ?? { total: 0, correct: 0 };
-    c.total += 1;
-    if (e.correct) c.correct += 1;
-    counts.set(concept, c);
+  for (const event of events) {
+    if (event.type !== "exercise-result" || !event.errorType) continue;
+    const concept = ERROR_TYPE_TO_CONCEPT[event.errorType];
+    // لا نخمن المفهوم من غياب/جهالة الوسم؛ التخمين كان يضخم «القواعد العامة».
+    if (!concept) continue;
+    const count = counts.get(concept) ?? {total: 0, correct: 0};
+    count.total += 1;
+    if (event.correct) count.correct += 1;
+    counts.set(concept, count);
   }
 
   return [...counts.entries()]
-    .map(([concept, c]) => ({
+    .map(([concept, count]) => ({
       concept,
-      attempts: c.total,
-      correct: c.correct,
-      pct: Math.round((c.correct / c.total) * 100),
-      mastered: c.correct / c.total >= 0.8,
+      attempts: count.total,
+      correct: count.correct,
+      pct: Math.round((count.correct / count.total) * 100),
+      aboveInternalThreshold: count.correct / count.total >= 0.8,
     }))
     .sort((a, b) => a.pct - b.pct);
+}
+
+/** حساب معدلات التصنيفات من بيانات الأخطاء الصريحة فقط */
+export async function computeConceptMastery(): Promise<ConceptMastery[]> {
+  const { getRecentEventsResult } = await import("@/lib/analytics/events");
+  const result = await getRecentEventsResult(2000);
+  if (!result.ok) throw new Error("تعذرت قراءة أحداث المفاهيم");
+  return aggregateConceptMastery(result.events);
 }
 
 /** المفاهيم النحوية الأساسية لكل مستوى (لعرضها حتى بلا بيانات) */
 export const CONCEPTS_BY_LEVEL: Record<string, string[]> = {
   A1: ["الجنس النحوي", "أدوات التعريف", "تصريف الأفعال", "ترتيب الكلمات"],
-  A2: ["الماضي المركب", "حالة الجر", "المقارنة", "الجمل الثانوية"],
+  A2: ["الماضي المركّب", "حالة الجر", "المقارنة", "الجمل الثانوية"],
   B1: ["الجمل النسبية", "المبني للمجهول", "Konjunktiv II", "الروابط المزدوجة"],
   B2: ["نقل الكلام", "الاشتقاق الاسمي", "حروف الجر مع Genitiv", "الروابط المتقدمة"],
 };
@@ -151,7 +289,7 @@ export const CONCEPT_TO_LESSON: Record<string, string> = {
   "أدوات التعريف": "a1-03",
   "تصريف الأفعال": "a1-01",
   "ترتيب الكلمات": "a1-01",
-  "الماضي المركب": "a2-01",
+  "الماضي المركّب": "a2-01",
   "حالة الجر": "a2-09",
   "المقارنة": "a2-08",
   "الجمل الثانوية": "a2-10",

@@ -7,6 +7,7 @@ import {CalendarClock, DatabaseBackup, Layers, PlusCircle, Shuffle} from "lucide
 import {AddCardForm} from "@/components/flashcards/add-card-form";
 import {CardList} from "@/components/flashcards/card-list";
 import {ReviewSession} from "@/components/flashcards/review-session";
+import {VocabIOPanel} from "@/components/flashcards/vocab-io-panel";
 import {Button} from "@/components/ui/button";
 import {Card, CardContent, CardHeader, CardTitle} from "@/components/ui/card";
 import {getCardStats, computeForgettingCoefficient, getAllCards} from "@/lib/srs/flashcard-service";
@@ -74,7 +75,10 @@ export function FlashcardsClient() {
           <CardTitle className="flex items-center gap-2 text-lg">
             <CalendarClock className="h-5 w-5 text-primary" aria-hidden="true" />
             مراجعة اليوم — خوارزمية SM-2
-            <span className="font-de ms-auto rounded-full bg-primary/10 px-3 py-0.5 text-xs font-bold text-primary">
+            <span
+              className="font-de ms-auto rounded-full bg-primary/10 px-3 py-0.5 text-xs font-bold text-primary"
+              role="status"
+            >
               {stats.due} بطاقة
             </span>
           </CardTitle>
@@ -120,6 +124,9 @@ export function FlashcardsClient() {
           <AddCardForm onAdded={bump} />
         </CardContent>
       </Card>
+
+      {/* ملف المفردات: تصدير / استيراد / البنك الأساسي */}
+      <VocabIOPanel onChanged={bump} />
 
       {/* رابط البيانات */}
       <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border bg-muted/20 p-4">

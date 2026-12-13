@@ -1,7 +1,7 @@
 "use client";
 
 import * as React from "react";
-import {ArrowLeft, CheckCircle2, ChevronLeft, Headphones, Star, XCircle} from "lucide-react";
+import {ArrowLeft, CheckCircle2, ChevronRight, Headphones, Star, XCircle} from "lucide-react";
 
 import {Button} from "@/components/ui/button";
 import {Progress} from "@/components/ui/progress";
@@ -32,6 +32,7 @@ export function InteractiveStoryPlayer({ story, onExit }: { story: InteractiveSt
   const [answeredCount, setAnsweredCount] = React.useState(0);
   const [finished, setFinished] = React.useState(false);
   const [gemsEarned, setGemsEarned] = React.useState(0);
+  const [progressSaveFailed, setProgressSaveFailed] = React.useState(false);
 
   const seg = story.segments[segmentIdx];
   const progress = (segmentIdx / story.segments.length) * 100;
@@ -66,7 +67,7 @@ export function InteractiveStoryPlayer({ story, onExit }: { story: InteractiveSt
     } else {
       setFinished(true);
       // مكافأة إتمام القصة + تسجيلها كمنجزة
-      markStoryCompleted(story.id);
+      setProgressSaveFailed(!markStoryCompleted(story.id));
       const g = addGems(GEM_REWARDS.LESSON_COMPLETED);
       setGemsEarned(g);
       playCorrect();
@@ -77,14 +78,13 @@ export function InteractiveStoryPlayer({ story, onExit }: { story: InteractiveSt
   if (finished) {
     return (
       <div className="mx-auto max-w-xl space-y-4 text-center">
-        <span className="mx-auto inline-flex h-16 w-16 items-center justify-center rounded-2xl bg-success/15 text-3xl" aria-hidden="true">📚</span>
         <h2 className="text-xl font-extrabold">أتممت القصة!</h2>
         <p className="text-sm text-muted-foreground">
           {story.titleAr} — أجببت عن {correctCount} من {answeredCount} أسئلة فهماً.
         </p>
         <div className="mx-auto grid max-w-xs grid-cols-2 gap-2">
           <div className="rounded-xl border border-gold/30 bg-gold/10 px-3 py-2">
-            <p className="font-de text-lg font-extrabold text-gold-strong">💎 {gemsEarned}</p>
+            <p className="font-de text-lg font-extrabold text-gold-strong">{gemsEarned}</p>
             <p className="text-[11px] font-bold text-muted-foreground">جواهرك الآن</p>
           </div>
           <div className="rounded-xl border border-success/30 bg-success/10 px-3 py-2">
@@ -94,11 +94,16 @@ export function InteractiveStoryPlayer({ story, onExit }: { story: InteractiveSt
         </div>
         {correctCount < answeredCount && (
           <p className="rounded-lg bg-primary/5 px-3 py-2 text-xs font-bold text-primary">
-            💡 أعد قراءة الأجزاء التي أخطأت فيها — الفهم يتكرس بالقراءة المتدرجة.
+أعد قراءة الأجزاء التي أخطأت فيها — الفهم يتكرس بالقراءة المتدرجة.
+          </p>
+        )}
+        {progressSaveFailed && (
+          <p role="alert" className="rounded-xl border border-amber-500/40 bg-amber-500/5 p-3 text-sm">
+            تعذر حفظ إكمال القصة؛ قد لا يظهر تقدمها في المكتبة بعد العودة.
           </p>
         )}
         <Button onClick={onExit} className="gap-2">
-          <ChevronLeft className="h-4 w-4" aria-hidden="true" />
+          <ChevronRight className="h-4 w-4" aria-hidden="true" />
           العودة لمكتبة القصص
         </Button>
       </div>
@@ -116,7 +121,7 @@ export function InteractiveStoryPlayer({ story, onExit }: { story: InteractiveSt
         >
           خروج
         </button>
-        <p className="truncate text-xs font-extrabold text-primary">{story.emoji} {story.title}</p>
+        <p className="truncate text-xs font-extrabold text-primary" dir="ltr" lang="de">{story.emoji} {story.title}</p>
         <span className="font-de shrink-0 text-[11px] font-bold text-muted-foreground">
           {segmentIdx + 1}/{story.segments.length}
         </span>
@@ -143,6 +148,10 @@ export function InteractiveStoryPlayer({ story, onExit }: { story: InteractiveSt
             {showTranslation ? "إخفاء الترجمة" : "أظهر الترجمة"}
           </Button>
         </div>
+        <p className="mt-2 text-xs text-muted-foreground">
+          النطق عبر TTS المدمج في المتصفح، لا عبر تسجيل بشري؛ وقد يختلف باختلاف الجهاز والمتصفح.
+          لم يُتحقق من وضوح النطق أو مطابقته للنص.
+        </p>
       </div>
 
       {/* سؤال الفهم (إن وُجد) */}
@@ -198,7 +207,7 @@ export function InteractiveStoryPlayer({ story, onExit }: { story: InteractiveSt
       {/* اختيارات المسار (إن وُجدت) */}
       {seg.choices && (
         <div className="rounded-2xl border border-gold/30 bg-gold/5 p-4">
-          <p className="mb-3 text-xs font-extrabold text-gold-strong">✨ اختر كيف تستمر القصة:</p>
+          <p className="mb-3 text-xs font-extrabold text-gold-strong">اختر كيف تستمر القصة:</p>
           <div className="grid gap-2">
             {seg.choices.map((c) => (
               <button

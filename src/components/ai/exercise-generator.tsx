@@ -6,6 +6,7 @@ import {Dumbbell} from "lucide-react";
 import {AiToolShell} from "@/components/ai/ai-tool-shell";
 import {useLLM} from "@/components/providers/llm-provider";
 import {exerciseGeneratorPrompt} from "@/lib/llm/prompts";
+import {useRadioGroupNav} from "@/lib/use-radio-group-nav";
 
 const LEVELS = ["A1", "A2", "B1", "B2"];
 const TYPES = [
@@ -19,7 +20,7 @@ const TOPICS = [
   "الأفعال sein/haben/werden",
   "أدوات التعريف والنصب",
   "حروف الجر المكانية",
-  "الماضي التام Perfekt",
+  "الماضي المركّب Perfekt",
   "الجمل الثانوية weil/dass",
   "Konjunktiv II",
   "المبني للمجهول Passiv",
@@ -36,6 +37,8 @@ export function AiExerciseGenerator() {
   const [level, setLevel] = React.useState("A2");
   const [topic, setTopic] = React.useState(TOPICS[1]);
   const [type, setType] = React.useState(TYPES[0].id);
+  const navLevel = useRadioGroupNav();
+  const navType = useRadioGroupNav();
   const [result, setResult] = React.useState("");
 
   const generate = async () => {
@@ -65,12 +68,13 @@ export function AiExerciseGenerator() {
     >
       {(run) => (
         <div className="space-y-3">
-          <div className="flex flex-wrap gap-1.5" role="radiogroup" aria-label="المستوى">
+          <div className="flex flex-wrap gap-1.5" role="radiogroup" aria-label="المستوى" {...navLevel}>
             {LEVELS.map((l) => (
               <button
                 key={l}
                 type="button"
                 onClick={() => setLevel(l)}
+                aria-pressed={level === l}
                 className={
                   level === l
                     ? "font-de rounded-lg bg-primary px-3 py-1 text-xs font-bold text-primary-foreground"
@@ -93,12 +97,13 @@ export function AiExerciseGenerator() {
               </option>
             ))}
           </select>
-          <div className="flex flex-wrap gap-1.5" role="radiogroup" aria-label="نوع التمرين">
+          <div className="flex flex-wrap gap-1.5" role="radiogroup" aria-label="نوع التمرين" {...navType}>
             {TYPES.map((t) => (
               <button
                 key={t.id}
                 type="button"
                 onClick={() => setType(t.id)}
+                aria-pressed={type === t.id}
                 className={
                   type === t.id
                     ? "rounded-lg bg-primary px-3 py-1 text-xs font-bold text-primary-foreground"
@@ -114,7 +119,7 @@ export function AiExerciseGenerator() {
             onClick={() => void run()}
             className="rounded-lg bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground transition-colors hover:bg-primary/90"
           >
-            🎲 ولّد تمريناً جديداً
+ولّد تمريناً جديداً
           </button>
         </div>
       )}

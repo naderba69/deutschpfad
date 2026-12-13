@@ -3,7 +3,7 @@ import path from "node:path";
 
 import {describe, expect, it} from "vitest";
 
-import {siteConfig} from "@/lib/site-config";
+import {resolveSiteUrl, siteConfig} from "@/lib/site-config";
 
 /**
  * سلامة روابط الفوتر.
@@ -16,6 +16,23 @@ import {siteConfig} from "@/lib/site-config";
 
 const links: [string, readonly {readonly title: string; readonly href: string}[]][] =
   Object.entries(siteConfig.footerLinks);
+
+describe("البيانات العامة وروابط التنقل", () => {
+  it("لا تنسب المنصة إلى منهج Goethe أو اعتماد CEFR ولا تسوّق محاكاة رسمية", () => {
+    expect(siteConfig.description).toMatch(/دون ادعاء.*مطابقة رسمية/);
+    expect(siteConfig.description).not.toMatch(/وفق منهجية معهد غوته|معايير.*CEFR/);
+    const titles = [
+      ...siteConfig.navItems.map((item) => item.title),
+      ...siteConfig.navGroups.flatMap((group) => group.items.map((item) => item.title)),
+      ...Object.values(siteConfig.footerLinks).flatMap((group) => group.map((item) => item.title)),
+    ];
+    expect(titles).not.toContain("محاكاة Goethe");
+    expect(titles).not.toContain("محاكاة B2 الكاملة");
+    expect(titles).not.toContain("كفاياتك CEFR 📊");
+    expect(titles).not.toContain("مقيّم الكتابة بمعايير غوته");
+    expect(titles.join(" | ")).not.toMatch(/محاكاة.*(?:كاملة|Goethe|الامتحان الشفهي)|كفاياتك CEFR|مقيّم الكتابة بمعايير غوته/);
+  });
+});
 
 describe("روابط الفوتر", () => {
   it("لا وجهة مكررة داخل أي مجموعة (مفتاح React = href)", () => {
@@ -55,5 +72,36 @@ describe("روابط الفوتر", () => {
       }
     }
     expect(dead, `روابط بلا صفحة: ${dead.join("، ")}`).toEqual([]);
+  });
+});
+
+describe("عنوان الموقع العام لخريطة الموقع", () => {
+  it("المتغيّر الصريح يغلب على كل شيء", () => {
+    expect(
+      resolveSiteUrl({NEXT_PUBLIC_APP_URL: "https://example.com/", VERCEL_PROJECT_PRODUCTION_URL: "x.vercel.app"}),
+    ).toBe("https://example.com");
+  });
+
+  it("على Vercel يُستعمل نطاق الإنتاج العام لا عنوان النشر المحمي", () => {
+    expect(
+      resolveSiteUrl({
+        VERCEL_PROJECT_PRODUCTION_URL: "deutschpfad-kappa.vercel.app",
+        VERCEL_URL: "deutschpfad-abc123-team.vercel.app",
+      }),
+    ).toBe("https://deutschpfad-kappa.vercel.app");
+  });
+
+  it("بلا نطاق إنتاج يعود إلى عنوان النشر الحالي", () => {
+    expect(resolveSiteUrl({VERCEL_URL: "preview-x.vercel.app"})).toBe("https://preview-x.vercel.app");
+  });
+
+  it("التطوير المحلي فقط يستعمل localhost، والإنتاج بلا متغيرات لا يستعمله أبداً", () => {
+    expect(resolveSiteUrl({NODE_ENV: "development"})).toBe("http://localhost:3000");
+    expect(resolveSiteUrl({NODE_ENV: "production"})).toBe("https://deutschpfad.vercel.app");
+    expect(resolveSiteUrl({})).not.toMatch(/localhost/);
+  });
+
+  it("المسار الافتراضي للموقع مُحدَّد (لا فارغ)", () => {
+    expect(siteConfig.url).toMatch(/^https:\/\//);
   });
 });

@@ -43,9 +43,11 @@ export function SatzbauGame() {
   };
 
   React.useEffect(() => {
-    if (current) loadPuzzle(current, false);
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [idx, level, round]);
+    if (!current) return;
+    setBank(shuffle(current.words));
+    setPicked([]);
+    setFeedback(null);
+  }, [current]);
 
   const pick = (w: string, bankIdx: number) => {
     if (feedback) return;
@@ -91,6 +93,7 @@ export function SatzbauGame() {
           <button
             key={l}
             type="button"
+            aria-pressed={level === l}
             onClick={() => loadLevel(l)}
             className={cn(
               "font-de rounded-lg border px-3 py-1.5 text-xs font-bold transition-colors",
@@ -116,7 +119,7 @@ export function SatzbauGame() {
 
             {/* الترجمة (تلميح) */}
             <p className="rounded-xl border bg-muted/20 p-3 text-sm text-muted-foreground">
-              💬 المعنى: {current.ar}
+المعنى: {current.ar}
             </p>
 
             {/* الجملة المبنية */}
@@ -183,7 +186,7 @@ export function SatzbauGame() {
                 )}
                 <div>
                   {feedback === "correct" ? (
-                    <p className="font-bold text-success">تركيب صحيح! 🎉</p>
+                    <p className="font-bold text-success">تركيب صحيح!</p>
                   ) : (
                     <>
                       <p className="font-bold text-destructive">الترتيب الصحيح:</p>

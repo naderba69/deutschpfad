@@ -10,17 +10,40 @@ import withPWAInit from "@ducanh2912/next-pwa";
  *   وملفات JS/CSS من المبنى CacheFirst (لها بصمات فريدة)،
  *   وباقي التنقلات NetworkFirst (الافتراضي) لضمان الحداثة.
  */
+const isDev = process.env.NODE_ENV !== "production";
+
 const withPWA = withPWAInit({
   dest: "public",
   register: true,
   skipWaiting: true,
+  // الصوت (~38 MB، 966 ملف) لا يُخزَّن مسبقاً: يُحمَّل عند أول استماع ويُحفظ
+  // (انظر قاعدة audio-files في runtimeCaching). الإبقاء على الافتراضي + الصوت.
+  publicExcludes: ["!noprecache/**/*", "!audio/**/*"],
   disable: process.env.NODE_ENV === "development",
+  // صفحة بديلة للتنقل دون اتصال: إن لم تتوفر الصفحة في الكاش تُعرض /offline
+  fallbacks: {
+    document: "/offline",
+  },
   workboxOptions: {
     disableDevLogs: true,
     // حدّ الـ precache: مقطع المحتوى الدروسي ~2.65 MB ويجب أن يعمل دون إنترنت (PWA)،
     // فنرفع الحد إلى 4 MB بدل استبعاده من التخزين المسبق
     maximumFileSizeToCacheInBytes: 4 * 1024 * 1024,
     runtimeCaching: [
+      {
+        // صفحات التنقل: الشبكة أولاً مع نسخة احتياطية من الصفحة التي زارها المستخدم مسبقاً دون اتصال
+        urlPattern: ({ request }) => request.mode === "navigate",
+        handler: "NetworkFirst",
+        options: {
+          cacheName: "navigation-pages",
+          networkTimeoutSeconds: 3,
+          expiration: {
+            maxEntries: 100,
+            maxAgeSeconds: 7 * 24 * 60 * 60,
+          },
+          cacheableResponse: { statuses: [200] },
+        },
+      },
       {
         // الأصول الثابتة: أيقونات التطبيق وشعارات وصور عامة — تُخزَّن محلياً شهراً
         urlPattern: ({ url }) =>
@@ -32,6 +55,20 @@ const withPWA = withPWAInit({
           expiration: {
             maxEntries: 64,
             maxAgeSeconds: 30 * 24 * 60 * 60, // 30 يوماً
+          },
+          cacheableResponse: { statuses: [0, 200] },
+        },
+      },
+      {
+        // ملفات الصوت: تُخزَّن عند أول استماع ثم تعمل دون اتصال (CacheFirst).
+        // سقف 1200 ملف ≈ حجم المجموعة كاملة مع هامش، وتنتهي صلاحيتها بعد 60 يوماً.
+        urlPattern: ({ url }) => /^\/audio\/.+\.mp3$/i.test(url.pathname),
+        handler: "CacheFirst",
+        options: {
+          cacheName: "audio-files",
+          expiration: {
+            maxEntries: 1200,
+            maxAgeSeconds: 60 * 24 * 60 * 60,
           },
           cacheableResponse: { statuses: [0, 200] },
         },
@@ -56,6 +93,8 @@ const withPWA = withPWAInit({
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   reactStrictMode: true,
+  // صورة Docker فقط: إخراج مستقل (server.js + الاعتماديات الضرورية) — بناء Vercel لا يتغير
+  ...(process.env.DOCKER_BUILD === "1" ? { output: "standalone" } : {}),
   // ضغط الاستجابات (gzip/brotli) عبر خادم Next المدمج عند الاستضافة الذاتية
   compress: true,
   // إخفاء ترويسة X-Powered-By (أمان + نظافة)
@@ -90,20 +129,7 @@ const nextConfig = {
       { key: "Permissions-Policy", value: "camera=(), microphone=(self), geolocation=(), payment=(), usb=()" },
       // منع التضمين في iframes خارجية (clickjacking)
       { key: "X-Frame-Options", value: "SAMEORIGIN" },
-      {
-        key: "Content-Security-Policy",
-        value: [
-          "default-src 'self'",
-          "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://www.googletagmanager.com",
-          "style-src 'self' 'unsafe-inline'",
-          "img-src 'self' data: blob: https:",
-          "font-src 'self' data:",
-          "connect-src 'self' https://generativelanguage.googleapis.com https://api.groq.com https://openrouter.ai https://www.google-analytics.com",
-          "frame-ancestors 'self'",
-          "base-uri 'self'",
-          "form-action 'self'",
-        ].join("; "),
-      },
+      // CSP: تُبنى لكل طلب في proxy.ts بـ nonce (لا unsafe-inline للسكربتات).
     ];
 
     return [
