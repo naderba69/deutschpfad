@@ -45,13 +45,13 @@ type Teil = Pick<ExamHoerenTeil, "teil" | "questions"> | Pick<ExamLesenTeil, "te
 
 /** أزواج (أصلي ← مُوازَن) لكل مكوّن امتحاني */
 const PAIRS: { name: string; raw: Teil[]; balanced: Teil[]; listeningParts?: number }[] = [
-  { name: "A1-1", raw: [...A1_HOEREN, ...A1_LESEN] as Teil[], balanced: [...LEVEL_MODELS.A1[0].hoeren, ...LEVEL_MODELS.A1[0].lesen] as Teil[] },
+  { name: "A1-1", raw: [...A1_HOEREN, ...A1_LESEN] as Teil[], balanced: [...LEVEL_MODELS.A1[0].hoeren, ...LEVEL_MODELS.A1[0].lesen] as Teil[], listeningParts: A1_HOEREN.length },
   { name: "A2-1", raw: [...A2_HOEREN, ...A2_LESEN] as Teil[], balanced: [...LEVEL_MODELS.A2[0].hoeren, ...LEVEL_MODELS.A2[0].lesen] as Teil[] },
   { name: "B1-1", raw: [...B1_HOEREN, ...B1_LESEN] as Teil[], balanced: [...LEVEL_MODELS.B1[0].hoeren, ...LEVEL_MODELS.B1[0].lesen] as Teil[] },
-  { name: "A1-2", raw: [...A1_MODEL2_HOEREN, ...A1_MODEL2_LESEN] as Teil[], balanced: [...LEVEL_MODELS.A1[1].hoeren, ...LEVEL_MODELS.A1[1].lesen] as Teil[] },
+  { name: "A1-2", raw: [...A1_MODEL2_HOEREN, ...A1_MODEL2_LESEN] as Teil[], balanced: [...LEVEL_MODELS.A1[1].hoeren, ...LEVEL_MODELS.A1[1].lesen] as Teil[], listeningParts: A1_MODEL2_HOEREN.length },
   { name: "A2-2", raw: [...A2_MODEL2_HOEREN, ...A2_MODEL2_LESEN] as Teil[], balanced: [...LEVEL_MODELS.A2[1].hoeren, ...LEVEL_MODELS.A2[1].lesen] as Teil[] },
   { name: "B1-2", raw: [...B1_MODEL2_HOEREN, ...B1_MODEL2_LESEN] as Teil[], balanced: [...LEVEL_MODELS.B1[1].hoeren, ...LEVEL_MODELS.B1[1].lesen] as Teil[] },
-  { name: "A1-3", raw: [...A1_MODEL3_HOEREN, ...A1_MODEL3_LESEN] as Teil[], balanced: [...LEVEL_MODELS.A1[2].hoeren, ...LEVEL_MODELS.A1[2].lesen] as Teil[] },
+  { name: "A1-3", raw: [...A1_MODEL3_HOEREN, ...A1_MODEL3_LESEN] as Teil[], balanced: [...LEVEL_MODELS.A1[2].hoeren, ...LEVEL_MODELS.A1[2].lesen] as Teil[], listeningParts: A1_MODEL3_HOEREN.length },
   { name: "A2-3", raw: [...A2_MODEL3_HOEREN, ...A2_MODEL3_LESEN] as Teil[], balanced: [...LEVEL_MODELS.A2[2].hoeren, ...LEVEL_MODELS.A2[2].lesen] as Teil[] },
   { name: "B1-3", raw: [...B1_MODEL3_HOEREN, ...B1_MODEL3_LESEN] as Teil[], balanced: [...LEVEL_MODELS.B1[2].hoeren, ...LEVEL_MODELS.B1[2].lesen] as Teil[] },
   { name: "B2-a", raw: [...B2_HOEREN, ...B2_LESEN] as Teil[], balanced: [...B2_HOEREN_SETS[0], ...B2_LESEN_SETS[0]] as Teil[], listeningParts: B2_HOEREN_SETS[0].length },
@@ -181,9 +181,11 @@ describe("موازنة موضع الإجابة — توازن التوزيع", (
     expect(balancedRows.length).toBe(282);
   });
 
+  // 51 = بعد تحويل استماع A1-2 وA1-3 إلى 6·4·5 (3 أجزاء لكل منهما)، وتصحيح listeningParts لـ A1-1 وA1-2 وA1-3 إلى 3
+  // كي لا يُنسب جزء القراءة الأول إلى «استماع» (كان يدمج صفوفه مع مجموعة استماع الجزء 1).
   // 54 = 53 + 1 (B1 قراءة: جزء 5 بأربعة فجوات اختيار من 3 — مجموعة جديدة) — 53 = 56 − 3: استماع A2 صار جزآن فقط للاختيار في كل نموذج (الجزآن 1 و3)؛ الجزآن 2 و4 بالبنية الرسمية ليسا اختياراً من متعدد (G5)
   // 56 = 53 + 3 (قبل تحويل استماع A2): قراءة A2 صار فيها جزء 2 اختيار (دليل الطوابق) في كل نموذج من النماذج الثلاثة (G5) (3 أسئلة) في النموذج الرئيسي A1 حُذف بالبنية الرسمية (G4)، وصار الجزآن 1 و3 (6 و5 أسئلة)
-  it("كل جزء استماع/قراءة يوازن مواضع الخيارات في كل مجموعة مؤهلة (53 مجموعة)", () => {
+  it("كل جزء استماع/قراءة يوازن مواضع الخيارات في كل مجموعة مؤهلة (51 مجموعة)", () => {
     const byPart = new Map<string, Map<number, number[]>>();
     for (const row of balancedRows) {
       const byArity = byPart.get(row.scope) ?? new Map<number, number[]>();
@@ -200,7 +202,7 @@ describe("موازنة موضع الإجابة — توازن التوزيع", (
         if (total >= Math.max(3, arity)) groups.push({ scope, arity, counts, total });
       }
     }
-    expect(groups).toHaveLength(53);
+    expect(groups).toHaveLength(51);
     for (const { scope, arity, counts } of groups) {
       expect(counts.every((count) => count > 0), `${scope}: ${counts.join("/")}`).toBe(true);
       // عندما لا يقبل العدد القسمة بالتساوي (مثلاً 6 أسئلة/4 خيارات)، فإن
@@ -219,7 +221,7 @@ describe("موازنة موضع الإجابة — توازن التوزيع", (
     // نماذج A1–B1 ثلاثية الخيارات، إلا جزء A/B في كل نموذج A1 (ثنائي بحكم البنية الرسمية)، ونماذج B2 رباعية.
     expect(Object.fromEntries(byArity)).toEqual({
       2: [6, 9],
-      3: [64, 68, 66],
+      3: [66, 66, 66],
       4: [15, 21, 18, 15],
     });
     for (const [arity, counts] of byArity) {
