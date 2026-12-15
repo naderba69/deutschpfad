@@ -21,6 +21,17 @@
 
 التحقق: `tsc --noEmit` ✅ · ESLint للملفات المعدّلة ✅ · `vitest run` كامل: **359 ملفاً تمر** ✅ · `npm run build` ✅ (`BUILD_RC=0`).
 
+## 0.3 إغلاق بنود بعد التحقق بالكود (جولة تدريب المسار)
+
+| البند | الدليل في الكود الآن | الحالة |
+|---|---|---|
+| س26 مؤقت الاختبار | `src/lib/tests/use-countdown.ts` يحسب من `Date.now()` عبر `countdownLeftAt`، ويُحدّث عند `visibilitychange` | أُغلق |
+| س5 صفحة عدم الاتصال | `next.config.mjs:24-25` فيه `fallbacks.document = "/offline"`، و`public/sw.js` يحوي `"/offline"` | أُغلق |
+| س6 Node في CI | `.github/workflows/ci.yml:28,52` يحددان `node-version: 22` | أُغلق |
+| س7 README و Node | `README.md:11` يذكر 22.6 و`package.json` `engines.node` = `>=22.6.0` | أُغلق |
+| W1-3 «خطأ اليوم» | `src/data/supplemental/content.ts:208` فيه «Ich bin Hunger.» ← «Ich habe Hunger.»، ولا يوجد «Ich bin kalt.» في المحتوى | أُغلق (قرار الاستبدال) |
+| س11 نطاق الاحتياط | **مفتوح.** سلسلة الأولوية في `resolveSiteUrl` صحيحة، لكن آخر خيار احتياطي ما زال `https://deutschpfad.vercel.app` (`site-config.ts`). يُغلق عند ضبط `NEXT_PUBLIC_APP_URL` في Vercel من المالك | مفتوح (ينتظر المالك) |
+
 ## 0.2 بنود جديدة من التقارير التي قرأتها الآن
 
 | المعرّف | المصدر | البند | الملف | الحالة بعد التحقق | الأولوية | قرارك |
@@ -155,10 +166,10 @@
 |---|---|---|---|---|---|---|---|
 | س3 | مبرمج | تقليم اللقطات يحذف الأحدث ويبقي الأقدم منطق معكوس | src/lib/storage/export-import.ts:348-356 | P1 | تحقّق ثم أغلق | مُنفّذ في الكود: `snapshotsToPrune` يحذف ما بعد `keep` في قائمة مرتبة من الأحدث (`export-import.ts:346–356`)؛ الاختبار غير متحقق | ⬜ |
 | س4 | مبرمج | 253-269 + 380-385 — استعادة لقطة تمسح كل اللقطات نفسها لا تراجع بعد الاستعادة | src/lib/storage/export-import.ts:40 | P1 | تحقّق ثم أغلق | مُنفّذ (commit `128d660`): اللقطات وعداد LLM لا تُمسح عند الاستعادة (`PRESERVED_ON_REPLACE`) | ⬜ |
-| س5 | مبرمج | المولّد + next.config.mjs:25-68 + * — لا مسار احتياطي offline للتنقل: صفحة /offline يتيمة لا يخدمها الـ SW أبداً | public/sw.js | P1 | إصلاح الآن | مُنفّذ (جولة 2026-12-08): أُضيف `fallbacks.document = "/offline"` في `next.config.mjs`؛ تحقق: `public/sw.js` المولّد يحوي `"/offline"` | ⬜ |
-| س6 | مبرمج | و52 مقابل package.json:103 و.nvmrc:1 وDockerfile:9 — الـ CI يعمل على Node 20 بينما المشروع يعلن ويشترط Node 22.6+ | .github/workflows/ci.yml:28 | P1 | إصلاح الآن | مُنفّذ (جولة 2026-12-08): `ci.yml` صار Node 22 في السطرين 28 و52 | ⬜ |
-| س7 | مبرمج | README يخالف package.json في الحد الأدنى لنسخة Node | README.md:11 | P1 | إصلاح الآن | مُنفّذ (جولة 2026-12-08): README يذكر 22.6 حسب `package.json` | ⬜ |
-| س26 | مبرمج | مؤقت الاختبارات يعدّ النبضات لا الزمن الحقيقي — انحراف وتوقف في الخلفية | src/lib/tests/use-countdown.ts:40-51 | P1 | إصلاح الآن | مُنفّذ (جولة 2026-12-08): العدّ بالساعة الحقيقية `countdownLeftAt` + تحديث عند عودة التبويب؛ اختبارات `use-countdown.test.ts` تمر | ⬜ |
+| س5 | مبرمج | المولّد + next.config.mjs:25-68 + * — لا مسار احتياطي offline للتنقل: صفحة /offline يتيمة لا يخدمها الـ SW أبداً | public/sw.js | P1 | إصلاح الآن | مُنفّذ (جولة 2026-12-08): أُضيف `fallbacks.document = "/offline"` في `next.config.mjs`؛ تحقق: `public/sw.js` المولّد يحوي `"/offline"` | ✅ أُغلق (تحقّق بالكود) |
+| س6 | مبرمج | و52 مقابل package.json:103 و.nvmrc:1 وDockerfile:9 — الـ CI يعمل على Node 20 بينما المشروع يعلن ويشترط Node 22.6+ | .github/workflows/ci.yml:28 | P1 | إصلاح الآن | مُنفّذ (جولة 2026-12-08): `ci.yml` صار Node 22 في السطرين 28 و52 | ✅ أُغلق (تحقّق بالكود) |
+| س7 | مبرمج | README يخالف package.json في الحد الأدنى لنسخة Node | README.md:11 | P1 | إصلاح الآن | مُنفّذ (جولة 2026-12-08): README يذكر 22.6 حسب `package.json` | ✅ أُغلق (تحقّق بالكود) |
+| س26 | مبرمج | مؤقت الاختبارات يعدّ النبضات لا الزمن الحقيقي — انحراف وتوقف في الخلفية | src/lib/tests/use-countdown.ts:40-51 | P1 | إصلاح الآن | مُنفّذ (جولة 2026-12-08): العدّ بالساعة الحقيقية `countdownLeftAt` + تحديث عند عودة التبويب؛ اختبارات `use-countdown.test.ts` تمر | ✅ أُغلق (تحقّق بالكود) |
 | س27 | مبرمج | onExpire داخل محدّث الحالة + إمكانية إطلاقه مرتين ⇒ تسليم اختبار مزدوج | src/lib/tests/use-countdown.ts:41-49 | P1 | تحقّق ثم أغلق | مُنفّذ: `onExpire` يُستدعى في `useEffect` مع حارس `firedForRef`، خارج محدّث الحالة | ⬜ |
 | س28 | مبرمج | لا حفظ لأي حالة اختبار عند مغادرة الصفحة — فقدان كل الإجابات | src/components/tests/test-runner.tsx:46-60 | P1 | إصلاح الآن | جزئي: الحفظ للاختبارات ≥ 20 دقيقة فقط (`LONG_TEST_MINUTES`). الأسئلة ما زالت لا تُحفظ في الاختبارات القصيرة | ⬜ |
 | س42 | خبير | و skills.ts:103 — ترجمة رقم خاطئة | src/data/lessons/a1/a1-07/theorie.ts:122 | P1 | دفعة تصويب بمراجع | مفتوح (غير متحقق من الكود) | ⬜ |
