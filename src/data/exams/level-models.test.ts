@@ -36,7 +36,7 @@ describe("النماذج التدريبية — البنية", () => {
       for (const model of LEVEL_MODELS[level]) {
         const tag = `${model.id}`;
         // A1 الرئيسي وA1-2 بالبنية الرسمية (G4): استماع 3 أجزاء و15 نقطة؛ A1-3 وبقية المستويات بالبنية القديمة (4 أجزاء، 100)
-        const mainA1 = level === "A1" && (model.id === LEVEL_MODELS.A1[0].id || model.id === "A1-2");
+        const mainA1 = level === "A1" && (model.id === LEVEL_MODELS.A1[0].id || model.id === "A1-2" || model.id === "A1-3");
         expect(model.hoeren.map((t) => t.teil), `${tag} استماع`).toEqual(mainA1 ? [1, 2, 3] : [1, 2, 3, 4]);
         expect(model.hoeren.reduce((s, t) => s + t.points, 0), `${tag} نقاط الاستماع`).toBe(mainA1 ? 15 : 100);
         // A1 بالبنية الرسمية كلها (3 أجزاء، 15 نقطة)؛ B1 بخمسة أجزاء (البنية الرسمية، 100 نقطة)؛ A2 بأربعة أجزاء (100 نقطة) حتى تحويله

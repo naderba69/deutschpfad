@@ -130,9 +130,9 @@ describe("صوت A1/A2/B1 — البيانات والقرص على اتفاق", 
     }
   });
 
-  it("13 ملفاً لنموذج A1 الثالث لها ترويسة MP3 قابلة للتشغيل", () => {
+  it("18 ملفاً لنموذج A1 الثالث (12 · 1 · 5، البنية الرسمية 6/4/5) لها ترويسة MP3 قابلة للتشغيل", () => {
     const files = Object.values(MODEL3_FILE_PLAN.A1).flat();
-    expect(files).toHaveLength(13);
+    expect(files).toHaveLength(18);
     for (const file of files) {
       const full = path.join(PUBLIC_DIR, MODEL3_AUDIO_BASE.A1, file);
       expect(fs.existsSync(full), full).toBe(true);

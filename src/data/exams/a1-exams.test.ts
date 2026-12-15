@@ -11,17 +11,12 @@ import type { ExamModel } from "./level-models";
 const MODELS: ExamModel[] = LEVEL_MODELS.A1;
 
 describe("نماذج A1 التدريبية — الاستماع", () => {
-  // النموذج الرئيسي وA1-2 بالبنية الرسمية (3 أجزاء، 15 نقطة — G4)؛ A1-3 ما زال بالبنية القديمة (4 أجزاء، 100) حتى يُحوَّل
-  it("النموذجان الرئيسي وA1-2: 3 أجزاء و15 نقطة؛ A1-3: 4 أجزاء و100 نقطة (انتقالي)", () => {
-    MODELS.forEach((model, index) => {
-      if (index === 0 || model.id === "A1-2") {
-        expect(model.hoeren.map((t) => t.teil), model.id).toEqual([1, 2, 3]);
-        expect(model.hoeren.reduce((s, t) => s + t.points, 0), model.id).toBe(15);
-      } else {
-        expect(model.hoeren.map((t) => t.teil), model.id).toEqual([1, 2, 3, 4]);
-        expect(model.hoeren.reduce((s, t) => s + t.points, 0), model.id).toBe(100);
-      }
-    });
+  // الاستماع في النماذج الثلاثة كلها بالبنية الرسمية (3 أجزاء، 15 نقطة — G4)
+  it("كل نماذج A1: 3 أجزاء و15 نقطة للاستماع", () => {
+    for (const model of MODELS) {
+      expect(model.hoeren.map((t) => t.teil), model.id).toEqual([1, 2, 3]);
+      expect(model.hoeren.reduce((s, t) => s + t.points, 0), model.id).toBe(15);
+    }
   });
 
   it("كل جزء يحمل نصاً صوتياً وعناصر صحيحة", () => {

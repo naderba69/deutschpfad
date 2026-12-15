@@ -205,14 +205,20 @@ test("النموذج الثالث: النماذج الثلاثة مسجّلة ب
   });
   await fastAudio(page);
 
-  // ── A1-3: مسجّل بالكامل — الإعلان يذكر 13 مقطعاً، والجزء 4 يطلب مقاطعه الثلاثة ──
+  // ── A1-3: مسجّل بالكامل — الإعلان يذكر 18 مقطعاً، والجزء 3 (الرسائل الهاتفية) يطلب مقاطعه الخمسة ──
   await page.goto("/tests/a1-exam");
   await page.getByRole("button", {name: "النموذج 3 (مسجّل بالكامل)"}).click();
-  await expect(page.getByText(/13 مقطعاً/)).toBeVisible();
+  await expect(page.getByText(/18 مقطعاً/)).toBeVisible();
   await page.getByRole("button", {name: "ابدأ الاستماع"}).click();
-  await page.locator("[data-audio-mode]").nth(3).getByRole("button", {name: /استمع/}).first().click();
-  await expect.poll(() => m3Reqs.length, {timeout: 20_000}).toBe(3);
-  expect(m3Reqs.map((r) => r.file)).toEqual(["hoeren-t4-a.mp3", "hoeren-t4-b.mp3", "hoeren-t4-c.mp3"]);
+  await page.locator("[data-audio-mode]").nth(2).getByRole("button", {name: /استمع/}).first().click();
+  await expect.poll(() => m3Reqs.length, {timeout: 20_000}).toBe(5);
+  expect(m3Reqs.map((r) => r.file)).toEqual([
+    "hoeren-t3.mp3",
+    "hoeren-t3-n1.mp3",
+    "hoeren-t3-n2.mp3",
+    "hoeren-t3-n3.mp3",
+    "hoeren-t3-n4.mp3",
+  ]);
   // 206 نجاح النطاق أيضاً (المتصفح يطلب أجزاء من الملف)
   expect(m3Reqs.every((r) => r.status === 200 || r.status === 206), "طلب صوت فاشل").toBe(true);
 
