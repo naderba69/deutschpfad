@@ -2,6 +2,8 @@
  * ═══════════════════════════════════════════════════════════
  *  عميل الخدمة الصوتية الخاصة (خادم فقط — لا يُستورد من الواجهة)
  *  · الإعداد من متغيرات البيئة عند كل طلب: AUDIO_SERVICE_URL + AUDIO_SERVICE_TOKEN
+ *  · AUDIO_SERVICE_HF_TOKEN اختياري: لازم فقط إن كانت الخدمة على Hugging Face Space خاص
+ *    (يُرسل Authorization: Bearer، والرمز المشترك يبقى في X-Service-Token)
  *  · بلا الإعداد: null، فيعود المستدعي إلى صوت المتصفح (لا خطأ للمتعلم)
  *  · redirect: "error" حتى لا يتسرب الرمز عبر إعادة توجيه
  *  · الأخطاء تُترجم إلى رموز آمنة؛ لا تُعاد تفاصيل الخادم الداخلية للمتصفح
@@ -13,6 +15,8 @@ export type AudioServicePath = "/v1/tts" | "/v1/asr" | "/v1/assess";
 export interface AudioServiceConfig {
   baseUrl: string;
   token: string;
+  /** رمز وصول Hugging Face للـ Space الخاص؛ غائب إن لم يكن الـ Space خاصاً */
+  hfToken?: string;
 }
 
 export type AudioServiceEnv = Record<string, string | undefined>;
@@ -22,7 +26,8 @@ export function readAudioServiceConfig(env: AudioServiceEnv = process.env): Audi
   const token = env.AUDIO_SERVICE_TOKEN?.trim() ?? "";
   if (!baseUrl || !token) return null;
   if (!/^https?:\/\/[^\s/]+/.test(baseUrl)) return null;
-  return { baseUrl, token };
+  const hfToken = env.AUDIO_SERVICE_HF_TOKEN?.trim() ?? "";
+  return hfToken ? { baseUrl, token, hfToken } : { baseUrl, token };
 }
 
 export type AudioServiceResult =
@@ -48,6 +53,7 @@ export async function callAudioService(
 ): Promise<AudioServiceResult> {
   const { contentType, timeoutMs = 20_000, fetchImpl = fetch } = options;
   const headers: Record<string, string> = { "X-Service-Token": config.token };
+  if (config.hfToken) headers.Authorization = `Bearer ${config.hfToken}`;
   if (contentType) headers["Content-Type"] = contentType;
 
   let res: Response;

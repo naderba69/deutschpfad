@@ -11,9 +11,11 @@ COPY pyproject.toml README.md ./
 COPY app ./app
 RUN pip install --no-cache-dir ".[engines]"
 
-# المستخدم غير الجذري؛ النماذج تُربط من الخارج عبر volume على /models
+# المستخدم غير الجذري. النماذج: volume على /models (تشغيل الخادم)، أو تُنسخ داخل الصورة عبر scripts/build-hf-space.sh
 RUN useradd --system --uid 10001 --no-create-home audio \
-    && mkdir -p /models && chown audio:audio /models
+    && mkdir -p /models /var/cache/pronunciada && chown audio:audio /models /var/cache/pronunciada
+# لا منزل للمستخدم غير الجذري؛ Pronunciada تنزّل نموذجها إلى هذا المسار الموثوق عند أول تشغيل
+ENV PRONUNCIADA_CACHE=/var/cache/pronunciada
 USER audio
 
 EXPOSE 8081
