@@ -1,0 +1,23 @@
+# خدمة الصوت الخاصة — مسودة غير مُختبرة بالبناء (لم يُبنَ هذا الملف في بيئة التطوير)
+FROM python:3.11-slim
+
+ENV PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONUNBUFFERED=1
+
+WORKDIR /srv/audio-service
+
+# الحزم الأساسية والمحركات الاختيارية (Piper وVosk وPronunciada)
+COPY pyproject.toml README.md ./
+COPY app ./app
+RUN pip install --no-cache-dir ".[engines]"
+
+# المستخدم غير الجذري؛ النماذج تُربط من الخارج عبر volume على /models
+RUN useradd --system --uid 10001 --no-create-home audio \
+    && mkdir -p /models && chown audio:audio /models
+USER audio
+
+EXPOSE 8081
+HEALTHCHECK --interval=30s --timeout=5s --retries=3 \
+  CMD python -c "import urllib.request,sys; sys.exit(0 if urllib.request.urlopen('http://127.0.0.1:8081/health', timeout=4).status==200 else 1)"
+
+CMD ["uvicorn", "app.main:create_app", "--factory", "--host", "0.0.0.0", "--port", "8081"]
