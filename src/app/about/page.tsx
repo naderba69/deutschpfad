@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 
 import {BookOpen, Heart, Lock, Sparkles, Target, Users} from "lucide-react";
 
@@ -57,6 +58,10 @@ export default function AboutPage() {
           DeutschPfad — موارد تدريبية قابلة للتطوير والمراجعة.
         </p>
       </div>
+
+      <p className="mt-6 text-center text-sm">
+        <Link href="/about/licenses" className="font-bold text-primary underline">التراخيص وذكر المصادر</Link>
+      </p>
     </div>
   );
 }

@@ -1,7 +1,11 @@
 /**
- * الصوت الذكي (اختياري): يطلب جملة من /api/tts ويعيد رابط WAV للتشغيل.
+ * الصوت الذكي (اختياري): يطلب جملة ويعيد رابط WAV للتشغيل.
+ * ترتيب المصادر: الخدمة الصوتية الخاصة (/api/speech/tts) ← Gemini (/api/tts) ← null.
  * الافتراضي مغلق؛ أي فشل يعيد null فتستخدم الواجهة صوت المتصفح كما هو.
  */
+
+/** المسارات بالترتيب؛ الخاصة أولاً، والمزوّد الخارجي احتياطاً */
+export const AI_SPEECH_ENDPOINTS = ["/api/speech/tts", "/api/tts"] as const;
 
 const AI_VOICE_KEY = "dp:ai-voice-enabled";
 const CACHE_LIMIT = 40;
@@ -32,15 +36,9 @@ export async function fetchAiSpeechUrl(text: string): Promise<string | null> {
   const cached = cache.get(key);
   if (cached) return cached;
   try {
-    const res = await fetch("/api/tts", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ text: key }),
-    });
-    if (!res.ok) return null;
-    const type = res.headers.get("content-type") ?? "";
-    if (!type.startsWith("audio/")) return null;
-    const url = URL.createObjectURL(await res.blob());
+    const blob = await requestWavFromEndpoints(key);
+    if (!blob) return null;
+    const url = URL.createObjectURL(blob);
     if (cache.size >= CACHE_LIMIT) {
       const oldest = cache.keys().next().value;
       if (oldest !== undefined) {
@@ -54,4 +52,24 @@ export async function fetchAiSpeechUrl(text: string): Promise<string | null> {
   } catch {
     return null;
   }
+}
+
+/** يجرّب كل مسار بالترتيب ويعيد أول WAV صالح؛ أي رفض أو خطأ يذهب إلى المسار التالي */
+async function requestWavFromEndpoints(text: string): Promise<Blob | null> {
+  for (const endpoint of AI_SPEECH_ENDPOINTS) {
+    try {
+      const res = await fetch(endpoint, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ text }),
+      });
+      if (!res.ok) continue;
+      const type = res.headers.get("content-type") ?? "";
+      if (!type.startsWith("audio/")) continue;
+      return await res.blob();
+    } catch {
+      /* ننتقل إلى المسار التالي */
+    }
+  }
+  return null;
 }

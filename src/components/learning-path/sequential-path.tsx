@@ -11,13 +11,16 @@ import {LESSON_META} from "@/data/lessons/meta";
 import {LEVELS} from "@/lib/constants/curriculum";
 import {cn} from "@/lib/utils";
 import {LEVEL_BADGE_CLASSES, LEVEL_NUMBER_CLASSES} from "@/components/learning-path/level-colors";
+import {TrainingStop} from "@/components/learning-path/training-stop";
+import type {TrainingItem} from "@/lib/learning-path/adaptive-training";
+import {lessonHref} from "@/lib/learning-path/training-links";
 
 /**
  * المسار المتسلسل الكامل — كل الدروس بالترتيب من a1-00 حتى b2-10
  * يعرض الرحلة كاملة درساً بدرس: رقم عالمي + مستوى + عنوان + مدة + زر فتح.
  * هذا هو «المسار والمنهجية» الذي يتبعه المتعلم من أول درس A1 حتى آخر B2.
  */
-export function SequentialPath() {
+export function SequentialPath({training = []}: {training?: TrainingItem[]}) {
   // LESSON_META مُرتَّب مسبقاً (a1-00 → b2-10) — نستخدم ترتيبه كخريطة
   const lessons = LESSON_META;
   const { completedLessonsSet, isHydrated } = useProgress();
@@ -94,7 +97,7 @@ export function SequentialPath() {
                     return (
                       <Link
                         key={lesson.id}
-                        href={`/lesson/${lesson.id}`}
+                        href={lessonHref(lesson.id)}
                         className={cn(
                           "group flex min-w-0 items-center gap-3 rounded-xl border bg-card px-3.5 py-3 transition-colors hover:border-primary/40 hover:bg-primary/[0.03]",
                           isDone ? "border-success/30 bg-success/[0.04]" : "border-muted",
@@ -131,6 +134,9 @@ export function SequentialPath() {
                     );
                   })}
                 </div>
+
+                {/* محطات التدريب الموصى بها لهذا المستوى (تظهر حيث يحتاجها المتعلم) */}
+                <TrainingStop items={training} level={level.code} />
               </div>
             );
           })}

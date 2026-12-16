@@ -1,5 +1,6 @@
 import type { LevelCode } from "@/types/curriculum";
 import { localDayKey } from "@/lib/time/local-day";
+import type { TrainingItem } from "@/lib/learning-path/adaptive-training";
 
 /**
  * ═══════════════════════════════════════════════════════════
@@ -12,7 +13,7 @@ import { localDayKey } from "@/lib/time/local-day";
  */
 
 export interface PlanActivity {
-  kind: "lesson" | "review" | "story" | "podcast" | "reading" | "practice" | "test" | "mistakes";
+  kind: "lesson" | "review" | "story" | "podcast" | "reading" | "practice" | "test" | "mistakes" | "training";
   title: string;
   sub: string;
   href: string;
@@ -52,12 +53,62 @@ function teacherIntro(weekday: string, pattern: number): string {
   return intros[pattern % 4];
 }
 
-/** بناء خطة اليوم من الحالة */
+/** أقصى عدد محطات تدريب موصى بها تُضاف إلى خطة اليوم */
+export const MAX_PLAN_TRAINING = 2;
+
+const TRAINING_MINUTES: Record<TrainingItem["kind"], number> = {
+  unit: 20,
+  exam: 25,
+  skill: 10,
+  mistake: 8,
+  lesson: 25,
+  review: 8,
+};
+
+const TRAINING_EMOJI: Record<TrainingItem["kind"], string> = {
+  unit: "🏁",
+  exam: "🎯",
+  skill: "💪",
+  mistake: "🩹",
+  lesson: "📘",
+  review: "📕",
+};
+
+/**
+ * يحوّل محطات التدريب الموصى بها إلى أنشطة خطة. يتجاهل ما وُضع بروابط مكررة
+ * (الدرس التالي، أو مراجعة الأخطاء التي تقترحها أنماط الخطة نفسها).
+ */
+export function targetedActivities(
+  items: readonly TrainingItem[],
+  takenHrefs: readonly string[],
+  max = MAX_PLAN_TRAINING,
+): PlanActivity[] {
+  const taken = new Set(takenHrefs);
+  const out: PlanActivity[] = [];
+  for (const item of items) {
+    if (out.length >= max) break;
+    if (taken.has(item.href)) continue;
+    taken.add(item.href);
+    out.push({
+      kind: "training",
+      title: item.title,
+      sub: item.reason,
+      href: item.href,
+      minutes: TRAINING_MINUTES[item.kind],
+      emoji: TRAINING_EMOJI[item.kind],
+    });
+  }
+  return out;
+}
+
+/** بناء خطة اليوم من الحالة. محطات التدريب (إن وُجدت) تحل محل النشاط الإضافي العام. */
 export async function buildDailyPlan(input: {
   level: LevelCode;
   completedLessons: number;
   nextLesson?: { id: string; titleDe: string; titleAr: string };
   dueCards: number;
+  /** محطات التدريب الموصى بها من المسار (تُحسب محلياً) */
+  training?: readonly TrainingItem[];
 }): Promise<DailyPlan> {
   const pattern = input.completedLessons % 4;
   const weekday = WEEKDAYS_AR[new Date().getDay()];
@@ -77,6 +128,13 @@ export async function buildDailyPlan(input: {
       emoji: "📘",
     });
   }
+
+  // محطات التدريب الموصى بها (حسب تقدم المتعلم وأخطائه)
+  const targeted = targetedActivities(
+    input.training ?? [],
+    activities.map((a) => a.href),
+  );
+  activities.push(...targeted);
 
   // النشاط 2: حسب النمط
   if (pattern === 0 || pattern === 2) {
@@ -111,8 +169,10 @@ export async function buildDailyPlan(input: {
     });
   }
 
-  // النشاط 3: حسب النمط أيضاً (تنويع)
-  if (pattern === 0) {
+  // النشاط 3: حسب النمط أيضاً (تنويع) — يُستبدل بمحطات التدريب حين تتوفر
+  if (targeted.length > 0) {
+    // لا نضيف نشاطاً عاماً: المحطات الموجّهة أنفع للمتعلم
+  } else if (pattern === 0) {
     activities.push({
       kind: "story",
       title: "قصة تفاعلية",

@@ -4,7 +4,8 @@ import Link from "next/link";
 import {BookOpen, CheckCircle2, ClipboardCheck, Lock, PlayCircle} from "lucide-react";
 
 import {getFirstLessonMetaForUnit} from "@/data/lessons/meta";
-import {getUnitLessonCount} from "@/lib/constants/curriculum";
+import {getUnitLessonCount} from "@/lib/constants/curriculum";import {lessonHref, unitTestHref} from "@/lib/learning-path/training-links";
+
 import {LangDe} from "@/components/shared/lang-de";
 import {Button} from "@/components/ui/button";
 import {Tooltip, TooltipContent, TooltipProvider, TooltipTrigger} from "@/components/ui/tooltip";
@@ -90,7 +91,7 @@ export function UnitRow({ unit, status }: UnitRowProps) {
             className="hidden text-primary sm:inline-flex"
             aria-label={`اختبار الوحدة ${unit.titleAr}`}
           >
-            <Link href={`/tests/unit/${unit.id}`}>
+            <Link href={unitTestHref(unit.id)}>
               <ClipboardCheck className="h-3.5 w-3.5" aria-hidden="true" />
               اختبار الوحدة
             </Link>
@@ -103,7 +104,7 @@ export function UnitRow({ unit, status }: UnitRowProps) {
               className={isCompleted ? "text-success hover:text-success" : ""}
               aria-label={`${isCompleted ? "افتح الدرس" : "ابدأ الدرس"}: ${lesson.titleAr}`}
             >
-              <Link href={`/lesson/${lesson.id}`}>
+              <Link href={lessonHref(lesson.id)}>
                 <PlayCircle className="h-3.5 w-3.5" aria-hidden="true" />
                 <span className="hidden sm:inline">ابدأ الدرس</span>
               </Link>

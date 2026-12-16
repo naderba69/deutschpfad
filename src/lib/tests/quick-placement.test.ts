@@ -5,6 +5,9 @@ import {getQuickPlacementSuggestion} from "@/lib/tests/quick-placement";
 describe("getQuickPlacementSuggestion", () => {
   it("returns a revisable starting-point suggestion for each score band", () => {
     expect(getQuickPlacementSuggestion(12, 15).level).toBe("B1");
+    expect(getQuickPlacementSuggestion(15, 15).level).toBe("B2");
+    expect(getQuickPlacementSuggestion(14, 15).level).toBe("B2");
+    expect(getQuickPlacementSuggestion(13, 15).level).toBe("B1");
     expect(getQuickPlacementSuggestion(9, 15).level).toBe("A2");
     expect(getQuickPlacementSuggestion(5, 15).level).toBe("A1");
     expect(getQuickPlacementSuggestion(0, 15).label).toContain("الأبجدية");

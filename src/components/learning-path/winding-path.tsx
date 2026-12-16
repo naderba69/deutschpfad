@@ -8,6 +8,7 @@ import {LESSON_META} from "@/data/lessons/meta";
 import type { LevelCode } from "@/types/curriculum";
 import {cn} from "@/lib/utils";
 import {ScrollRegion} from "@/components/ui/scroll-region";
+import {lessonHref} from "@/lib/learning-path/training-links";
 
 /**
  * ═══════════════════════════════════════════════════════════
@@ -120,7 +121,7 @@ export function WindingPath({
                 />
               )}
               <Link
-                href={locked ? "#" : `/lesson/${lesson.id}`}
+                href={locked ? "#" : lessonHref(lesson.id)}
                 onClick={locked ? (e) => e.preventDefault() : undefined}
                 aria-disabled={locked}
                 aria-label={locked ? `${lesson.titleAr} (مقفلة — أكمل الدرس السابق لفتحها)` : lesson.titleAr}

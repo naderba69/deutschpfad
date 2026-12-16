@@ -9,7 +9,8 @@ import {LangDe} from "@/components/shared/lang-de";
 import {Badge} from "@/components/ui/badge";
 import {Card, CardContent} from "@/components/ui/card";
 import {Progress} from "@/components/ui/progress";
-import {canTakeSealExam, getUnitStatus, isLevelSealed} from "@/lib/progress-selectors";
+import {canTakeSealExam, getUnitStatus, isLevelSealed} from "@/lib/progress-selectors";import {sealExamHref} from "@/lib/learning-path/training-links";
+
 import type { LevelCode, LevelCompletion, LevelMeta, Unit } from "@/types/curriculum";
 import {cn} from "@/lib/utils";
 
@@ -128,7 +129,7 @@ export function LevelSection({
                 اكتملت وحدات {level.code}. أُتيح الانتقال للمستخدمين القدامى بالتوافق، لكن إكمال الوحدات لا يعني اجتياز اختبار أو إثبات المستوى.
               </p>
               <a
-                href={`/tests/seal/${level.code.toLowerCase()}`}
+                href={sealExamHref(level.code)}
                 className="inline-flex items-center gap-1.5 rounded-lg border px-4 py-2 text-sm font-bold transition-colors hover:bg-muted"
               >
                 خض اختبار التقدم الداخلي
@@ -141,7 +142,7 @@ export function LevelSection({
                 إجراء اختبار بوابة التقدم الداخلي لفتح المستوى التالي.
               </p>
               <a
-                href={`/tests/seal/${level.code.toLowerCase()}`}
+                href={sealExamHref(level.code)}
                 className="inline-flex items-center gap-1.5 rounded-lg bg-gold px-4 py-2 text-sm font-bold text-gold-foreground transition-colors hover:bg-gold/90"
               >
                 امتحان ختم {level.code}

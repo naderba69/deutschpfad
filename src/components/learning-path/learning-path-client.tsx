@@ -6,6 +6,8 @@ import {Eraser, Flag, Info, Sparkles} from "lucide-react";
 import {LevelSection} from "@/components/learning-path/level-section";
 import {PathTools} from "@/components/learning-path/path-tools";
 import {SequentialPath} from "@/components/learning-path/sequential-path";
+import {TrainingPanel} from "@/components/learning-path/training-stop";
+import {useAdaptiveTraining} from "@/components/learning-path/use-adaptive-training";
 import {WindingPath} from "@/components/learning-path/winding-path";
 import {useProgress} from "@/components/providers/progress-provider";
 import {Button} from "@/components/ui/button";
@@ -35,6 +37,8 @@ export function LearningPathClient() {
   }, [isHydrated, activeLevel]);
 
   const [resetDialogOpen, setResetDialogOpen] = React.useState(false);
+  // التدريب الموصى به يُحسب من تقدم المتعلم محلياً (لا يُرسل شيئاً خارج الجهاز)
+  const training = useAdaptiveTraining();
 
   const confirmReset = () => {
     resetProgress();
@@ -141,8 +145,11 @@ export function LearningPathClient() {
         <WindingPath level={mapLevel} completedLessons={completedLessonsSet} />
       </div>
 
+      {/* تدريبك الآن: محطات مُستخرجة من تقدمك وأخطائك وآخر اختبار */}
+      <TrainingPanel items={training.items} ready={training.ready} />
+
       {/* ═══ المسار الكامل درساً بدرس (المنهجية المرتبة) ═══ */}
-      <SequentialPath />
+      <SequentialPath training={training.items} />
 
       {/* أدوات المنصة مدمجة في المسار (مصدر واحد: lib/learning-path-tools) */}
       <PathTools />

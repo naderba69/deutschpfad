@@ -69,6 +69,19 @@ function watchPage(page: Page) {
   return {pageErrors, failedAudio};
 }
 
+/**
+ * أول زر إجابة داخل الجزء الأول من الاستماع — يعمل مع كل أنواع الأسئلة
+ * (اختيار من متعدد في A1/A2، وRichtig/Falsch في B1)، ويستبعد أزرار الصوت نفسها.
+ */
+function firstPartAnswer(page: Page) {
+  return page
+    .locator("div.rounded-2xl")
+    .filter({has: page.locator("[data-audio-mode]")})
+    .first()
+    .locator("button:not([data-testid])")
+    .first();
+}
+
 const isMp3 = (body: Buffer) =>
   body.length > 2000 &&
   (body.subarray(0, 3).toString("latin1") === "ID3" || (body[0] === 0xff && (body[1] & 0xe0) === 0xe0));
@@ -93,9 +106,9 @@ for (const {level, path, dir} of EXAM_LEVELS) {
     // الجزء 1 ظاهر (عناوين الأجزاء تختلف بين المستويات)
     await expect(page.getByRole("heading", {name: /الجزء 1 —/})).toBeVisible();
 
-    // قبل الاستماع: أزرار Richtig/Falsch معطّلة (لا يمكن الغش قبل السماع)
-    const firstRichtig = page.getByRole("button", {name: /Richtig/}).first();
-    await expect(firstRichtig).toBeDisabled();
+    // قبل الاستماع: أزرار الإجابة معطّلة (لا يمكن الغش قبل السماع)
+    const firstAns = firstPartAnswer(page);
+    await expect(firstAns).toBeDisabled();
 
     // تشغيل الجزء 1 (يُسمح بمرتين) — ينتهي بتشغيل ملف واحد
     const playBtn = page.getByRole("button", {name: "▶ استمع"}).first();
@@ -103,8 +116,8 @@ for (const {level, path, dir} of EXAM_LEVELS) {
     await expect(page.getByText(/المتبقي من التشغيل: 1 من 2/).first()).toBeVisible({timeout: 10_000});
 
     // بعد انتهاء التشغيل تُفعَّل الأسئلة
-    await expect(firstRichtig).toBeEnabled({timeout: 20_000});
-    await firstRichtig.click();
+    await expect(firstAns).toBeEnabled({timeout: 20_000});
+    await firstAns.click();
 
     // الانتقال للقراءة ثم الكتابة
     await page.getByRole("button", {name: "إلى القراءة"}).click();
@@ -125,7 +138,7 @@ test("A1: المسار الكامل حتى شاشة النتيجة ثم إعاد
 
   // استماع: شغّل الجزء 1 وانتظر تفعيل أسئلته، ثم أجب
   await page.getByRole("button", {name: "▶ استمع"}).first().click();
-  const r1 = page.getByRole("button", {name: /Richtig/}).first();
+  const r1 = firstPartAnswer(page);
   await expect(r1).toBeEnabled({timeout: 20_000});
   await r1.click();
   await page.getByRole("button", {name: "إلى القراءة"}).click();
@@ -201,9 +214,12 @@ test("A1: المسار الكامل حتى شاشة النتيجة ثم إعاد
 test("النموذج الثالث: النماذج الثلاثة مسجّلة بالكامل من مجلّد m3", async ({page}) => {
   const m3Reqs: {file: string; status: number}[] = [];
   page.on("response", (r) => {
-    if (r.url().includes("/m3/")) m3Reqs.push({file: r.url().split("/").pop() ?? "", status: r.status()});
+    // ملفات الصوت فقط (الصفحة تحمّل صوراً من المجلّد نفسه)
+    if (r.url().includes("/m3/") && /\.mp3(\?|$)/.test(r.url())) m3Reqs.push({file: r.url().split("/").pop() ?? "", status: r.status()});
   });
   await fastAudio(page);
+  // المتصفح يطلب الملف الواحد على دفعات (Range) فنعدّ الملفات المتميّزة لا الاستجابات
+  const distinctFiles = () => [...new Set(m3Reqs.map((r) => r.file))];
 
   // ── A1-3: مسجّل بالكامل — الإعلان يذكر 18 مقطعاً، والجزء 3 (الرسائل الهاتفية) يطلب مقاطعه الخمسة ──
   await page.goto("/tests/a1-exam");
@@ -211,8 +227,8 @@ test("النموذج الثالث: النماذج الثلاثة مسجّلة ب
   await expect(page.getByText(/18 مقطعاً/)).toBeVisible();
   await page.getByRole("button", {name: "ابدأ الاستماع"}).click();
   await page.locator("[data-audio-mode]").nth(2).getByRole("button", {name: /استمع/}).first().click();
-  await expect.poll(() => m3Reqs.length, {timeout: 20_000}).toBe(5);
-  expect(m3Reqs.map((r) => r.file)).toEqual([
+  await expect.poll(() => distinctFiles().length, {timeout: 20_000}).toBe(5);
+  expect(distinctFiles()).toEqual([
     "hoeren-t3.mp3",
     "hoeren-t3-n1.mp3",
     "hoeren-t3-n2.mp3",
@@ -222,25 +238,25 @@ test("النموذج الثالث: النماذج الثلاثة مسجّلة ب
   // 206 نجاح النطاق أيضاً (المتصفح يطلب أجزاء من الملف)
   expect(m3Reqs.every((r) => r.status === 200 || r.status === 206), "طلب صوت فاشل").toBe(true);
 
-  // ── A2-3: مسجّل بالكامل — الإعلان يذكر 4 مقاطع (ملف لكل جزء) والجزء 2 يطلب ملفه ──
+  // ── A2-3: مسجّل بالكامل — الإعلان يذكر 8 مقاطع (ملف لكل مقطع) والجزء 2 يطلب ملفه ──
   await page.goto("/tests/a2-exam");
   await page.getByRole("button", {name: "النموذج 3 (مسجّل بالكامل)"}).click();
-  await expect(page.getByText(/4 مقاطع/)).toBeVisible();
-  const t2Before = m3Reqs.length;
+  await expect(page.getByText(/8 مقاطع/)).toBeVisible();
+  const t2Before = distinctFiles().length;
   await page.getByRole("button", {name: "ابدأ الاستماع"}).click();
   await page.locator("[data-audio-mode]").nth(1).getByRole("button", {name: /استمع/}).first().click();
-  await expect.poll(() => m3Reqs.length, {timeout: 20_000}).toBe(t2Before + 1);
-  expect(m3Reqs.slice(-1).map((r) => r.file)).toEqual(["hoeren-a2-t2.mp3"]);
+  await expect.poll(() => distinctFiles().length, {timeout: 20_000}).toBe(t2Before + 1);
+  expect(distinctFiles().slice(-1)).toEqual(["hoeren-a2-t2.mp3"]);
 
   // ── B1-3: مسجّل بالكامل — 13 مقطعاً، والجزء 2 يطلب حواراته الخمسة (ملف لكل حوار) ──
   await page.goto("/tests/b1-exam");
   await page.getByRole("button", {name: "النموذج 3 (مسجّل بالكامل)"}).click();
   await expect(page.getByText(/13 مقطعاً/)).toBeVisible();
-  const b1T2Before = m3Reqs.length;
+  const b1T2Before = distinctFiles().length;
   await page.getByRole("button", {name: "ابدأ الاستماع"}).click();
   await page.locator("[data-audio-mode]").nth(1).getByRole("button", {name: /استمع/}).first().click();
-  await expect.poll(() => m3Reqs.length, {timeout: 20_000}).toBe(b1T2Before + 5);
-  expect(m3Reqs.slice(-5).map((r) => r.file)).toEqual([
+  await expect.poll(() => distinctFiles().length, {timeout: 20_000}).toBe(b1T2Before + 5);
+  expect(distinctFiles().slice(-5)).toEqual([
     "hoeren-b1-t2-g1.mp3",
     "hoeren-b1-t2-g2.mp3",
     "hoeren-b1-t2-g3.mp3",
