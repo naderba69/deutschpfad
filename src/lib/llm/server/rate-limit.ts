@@ -17,13 +17,17 @@ const MAX_TRACKED_KEYS = 10_000;
 /** استخراج IP العميل من الترويسات — لا يُقبل إلا إن كان الوكيل موثوقاً */
 export function clientIp(headers: {get(name: string): string | null}, trustProxy: boolean): string {
   if (!trustProxy) return "unknown";
+  // x-real-ip يضبطه الوكيل الموثوق نفسه، فلا يُلحَق بقيمة يرسلها العميل
+  const real = headers.get("x-real-ip")?.trim();
+  if (real) return real;
+  // x-forwarded-for: الوكيل يُلحق عنوان العميل في آخر القائمة؛ أولها يمكن للعميل انتحاله
   const fwd = headers.get("x-forwarded-for");
   if (fwd) {
-    const first = fwd.split(",")[0]?.trim();
-    if (first) return first;
+    const parts = fwd.split(",").map((p) => p.trim()).filter(Boolean);
+    const last = parts[parts.length - 1];
+    if (last) return last;
   }
-  const real = headers.get("x-real-ip")?.trim();
-  return real || "unknown";
+  return "unknown";
 }
 
 export interface RateVerdict {

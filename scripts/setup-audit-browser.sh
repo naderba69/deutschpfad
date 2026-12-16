@@ -17,7 +17,7 @@
 # ═══════════════════════════════════════════════════════════════════════════
 set -euo pipefail
 
-WORK="${AUDIT_BROWSER_DIR:-/tmp/vb}"
+WORK="${AUDIT_BROWSER_DIR:-$HOME/.cache/deutschpfad-audit}"
 STUBS="${AUDIT_STUB_DIR:-/tmp/stublibs}"
 CHROME="${AUDIT_CHROMIUM_PATH:-/tmp/chromium}"
 

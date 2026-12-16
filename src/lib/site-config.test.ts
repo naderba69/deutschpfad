@@ -105,3 +105,11 @@ describe("عنوان الموقع العام لخريطة الموقع", () => {
     expect(siteConfig.url).toMatch(/^https:\/\//);
   });
 });
+
+describe("الاحتياط لا يُحمّل الإعدادات قبل تهيئته", () => {
+  it("استيراد الوحدة بلا متغيرات نشر لا يرمي خطأ (TDZ) ويعطي الاحتياط", async () => {
+    const mod = await import("@/lib/site-config");
+    expect(mod.siteConfig.url).toMatch(/^https:\/\//);
+    expect(mod.PRODUCTION_FALLBACK_URL).toBe("https://deutschpfad.vercel.app");
+  });
+});

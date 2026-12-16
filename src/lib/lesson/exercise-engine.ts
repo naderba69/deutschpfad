@@ -165,6 +165,8 @@ export function evaluateFillBlank(exercise: FillBlankExercise, answers: string[]
 export function evaluateMatching(
   exercise: MatchingExercise,
   selectedPairs: { left: string; right: string }[],
+  /** عدد النقرات الخاطئة أثناء المحاولة — كل نقرة خاطئة تُحسب خطأً فلا يكون الدرجة 100% */
+  wrongAttempts = 0,
 ): FeedbackResult {
   const correctPairs = new Set(
     exercise.pairs.map((p) => `${normalizeText(p.left)}|${normalizeText(p.right)}`),
@@ -173,14 +175,17 @@ export function evaluateMatching(
     correctPairs.has(`${normalizeText(p.left)}|${normalizeText(p.right)}`),
   ).length;
   const allCorrect = matched === exercise.pairs.length;
+  const clean = allCorrect && wrongAttempts === 0;
 
   return {
-    isCorrect: allCorrect,
-    partial: !allCorrect && matched > 0,
-    pointsEarned: allCorrect ? exercisePoints(exercise) : 0,
-    explanation: allCorrect
+    isCorrect: clean,
+    partial: !clean && matched > 0,
+    pointsEarned: clean ? exercisePoints(exercise) : 0,
+    explanation: clean
       ? exercise.explanation
-      : `وصلت ${matched} من ${exercise.pairs.length} بشكل صحيح. ${exercise.explanation}`,
+      : allCorrect
+        ? `وصلت إلى الأزواج كلها، لكنك أخطأت ${wrongAttempts} مرة في الطريق. ${exercise.explanation}`
+        : `وصلت ${matched} من ${exercise.pairs.length} بشكل صحيح. ${exercise.explanation}`,
     errorType: exercise.errorType,
     correctAnswer: exercise.pairs.map((p) => `${p.left} = ${p.right}`).join("؛ "),
   };

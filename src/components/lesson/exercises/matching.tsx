@@ -27,6 +27,7 @@ export function MatchingExerciseView({
   const [rightOrder] = React.useState(() => seededShuffle(exercise.pairs, `${exercise.id}:R`));
   const [selectedLeft, setSelectedLeft] = React.useState<string | null>(null);
   const [matched, setMatched] = React.useState<{ left: string; right: string }[]>([]);
+  const [wrongAttempts, setWrongAttempts] = React.useState(0);
   const state = useExerciseState(exercise);
 
   const locked = state.result?.isCorrect === true || state.revealedSolution;
@@ -46,7 +47,8 @@ export function MatchingExerciseView({
       setMatched((prev) => [...prev, { left: selectedLeft, right }]);
       setSelectedLeft(null);
     } else {
-      // خطأ: وميض ثم إعادة الاختيار
+      // خطأ: يُسجَّل ثم إعادة الاختيار
+      setWrongAttempts((w) => w + 1);
       setSelectedLeft(null);
     }
   };
@@ -55,13 +57,14 @@ export function MatchingExerciseView({
   const isRightMatched = (right: string) => matched.some((m) => m.right === right);
 
   const handleCheck = () => {
-    const feedback = evaluateMatching(exercise, matched);
+    const feedback = evaluateMatching(exercise, matched, wrongAttempts);
     state.submit(feedback);
     onResult?.(feedback);
   };
 
   const handleRetry = () => {
     setMatched([]);
+    setWrongAttempts(0);
     setSelectedLeft(null);
     state.retry();
   };

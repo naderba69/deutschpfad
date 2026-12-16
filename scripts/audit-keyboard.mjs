@@ -19,7 +19,7 @@ import { createRequire } from "node:module";
 
 const require = createRequire(import.meta.url);
 // الحزم خارج اعتماديات المشروع؛ تُشغَّل الأداة بـ
-// NODE_PATH=/tmp/vb/node_modules LD_LIBRARY_PATH=/tmp/stublibs
+// يُجهَّز بـ: bash scripts/setup-audit-browser.sh (المكتبات خارج dependencies عمداً)
 const chromium = require("@sparticuz/chromium").default;
 const puppeteer = require("puppeteer-core");
 

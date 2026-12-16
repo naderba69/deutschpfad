@@ -8,8 +8,11 @@ describe("IP العميل", () => {
   it("بلا وكيل موثوق لا نقرأ الترويسات (قابلة للانتحال)", () => {
     expect(clientIp(headers({"x-forwarded-for": "1.2.3.4"}), false)).toBe("unknown");
   });
-  it("مع الوكيل الموثوق نأخذ أول عنوان من x-forwarded-for", () => {
-    expect(clientIp(headers({"x-forwarded-for": "1.2.3.4, 10.0.0.1"}), true)).toBe("1.2.3.4");
+  it("مع الوكيل الموثوق نأخذ آخر عنوان من x-forwarded-for لا أوّله (المنتحَل)", () => {
+    expect(clientIp(headers({"x-forwarded-for": "6.6.6.6, 1.2.3.4"}), true)).toBe("1.2.3.4");
+  });
+  it("x-real-ip يسبق x-forwarded-for", () => {
+    expect(clientIp(headers({"x-real-ip": "5.6.7.8", "x-forwarded-for": "6.6.6.6, 1.2.3.4"}), true)).toBe("5.6.7.8");
   });
   it("يعود إلى x-real-ip ثم unknown", () => {
     expect(clientIp(headers({"x-real-ip": "5.6.7.8"}), true)).toBe("5.6.7.8");

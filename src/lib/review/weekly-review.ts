@@ -82,7 +82,8 @@ export async function computeWeekSummary(): Promise<WeekSummary> {
     lessonsCompleted: [...lessons],
     exercisesAnswered,
     exercisesCorrect,
-    mistakesLogged: 0,
+    // الأخطاء المسجَّلة هذا الأسبوع = التمارين المجابة بخطأ (تُحسب من البيانات نفسها لا ثابت 0)
+    mistakesLogged: exercisesAnswered - exercisesCorrect,
     minutesStudied: minutes,
     daysActive: [...days],
     pronunciationAvg: pronCount > 0 ? Math.round(pronSum / pronCount) : null,
@@ -205,7 +206,8 @@ export async function computeMonthSummary(): Promise<WeekSummary> {
     lessonsCompleted: [...lessons],
     exercisesAnswered,
     exercisesCorrect,
-    mistakesLogged: 0,
+    // الأخطاء المسجَّلة هذا الأسبوع = التمارين المجابة بخطأ (تُحسب من البيانات نفسها لا ثابت 0)
+    mistakesLogged: exercisesAnswered - exercisesCorrect,
     minutesStudied: minutes,
     daysActive: [...days],
     pronunciationAvg: pronCount > 0 ? Math.round(pronSum / pronCount) : null,

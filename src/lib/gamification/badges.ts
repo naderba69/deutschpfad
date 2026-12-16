@@ -1,4 +1,5 @@
 import {getEventStatsResult} from "@/lib/analytics/events";
+import {computeLevelFromXp} from "@/lib/gamification/xp";
 import {getCardStats} from "@/lib/srs/flashcard-service";
 import {getRecentTestResults} from "@/lib/storage/test-results-store";
 import {getRecord, putRecord} from "@/lib/storage/db";
@@ -163,7 +164,7 @@ export async function refreshBadges(extraChecks?: Record<string, boolean>): Prom
   if (xpStats.ok) {
     for (const lb of LEVEL_BADGES) {
       if (unlocked.has(lb.id)) continue;
-      const level = Math.max(1, Math.floor(xpStats.stats.xp / 100) + 1);
+      const level = computeLevelFromXp(xpStats.stats.xp).level;
       if (level >= lb.level) {
         unlocked.add(lb.id);
         newly.push(lb.id);

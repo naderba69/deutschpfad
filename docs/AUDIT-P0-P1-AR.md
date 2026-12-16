@@ -8,17 +8,17 @@
 
 | الأولوية | مُغلق بالكود | جزئي | مفتوح | ملاحظة عامة | لم يُتحقق بعد | المجموع |
 |---|---|---|---|---|---|---|
-| P0 | 12 | 2 | 2 | 1 | 11 | 28 |
-| P1 | 3 | 0 | 5 | 0 | 75 | 83 |
+| P0 | 16 | 2 | 9 | 1 | 0 | 28 |
+| P1 | 14 | 1 | 0 | 0 | 68 | 83 |
 
 ## الجدول
 
 | المعرّف | الأولوية | الحالة | الدليل أو الملاحظة | نص البند من الحزمة (مختصر) |
 |---|---|---|---|---|
-| 1 | P0 | لم يُتحقق بعد | — | src/lib/storage/export-import.ts:191 + src/lib/srs/flashcard-service.t — بطاقات «الخطأ» تُفشل الاستيراد/الاستعادة/المزامنة كلها بعد أول خطأ في تمرين |
+| 1 | P0 | مُغلق بالكود — بانتظار قبولك | export-import.ts:202 يقبل مصدر "error"؛ اختبار export-import.test.ts:30 يغطي الحالة | src/lib/storage/export-import.ts:191 + src/lib/srs/flashcard-service.t — بطاقات «الخطأ» تُفشل الاستيراد/الاستعادة/المزامنة كلها بعد أول خطأ في تمرين |
 | 2 | P0 | مُغلق بالكود — بانتظار قبولك | next.config.mjs: publicExcludes يستبعد الصوت من precache | next.config.mjs:24 (workbox precache) — تحقق من public/sw.js المولّد — الـ Service Worker ينزّل ~35MB عند أول زيارة (966 ملف MP3 في precache) |
 | 3 | P0 | مُغلق بالكود — بانتظار قبولك | export-import.ts: snapshotsToPrune يحذف الأقدم ويُبقي `keep` الأحدث | src/lib/storage/export-import.ts:348-356 — تقليم اللقطات يحذف الأحدث ويبقي الأقدم (منطق معكوس) |
-| 4 | P0 | لم يُتحقق بعد | — | src/lib/storage/export-import.ts:40 + 253-269 + 380-385 — استعادة لقطة تمسح كل اللقطات نفسها (لا تراجع بعد الاستعادة) |
+| 4 | P0 | مُغلق بالكود — بانتظار قبولك | export-import.ts:46 PRESERVED_ON_REPLACE يستثني snapshots وllm-usage من المسح؛ اختبار export-import-storage.test.ts. (llm-cache ما زال يُمسح، وهذا مقبول كذاكرة) | src/lib/storage/export-import.ts:40 + 253-269 + 380-385 — استعادة لقطة تمسح كل اللقطات نفسها (لا تراجع بعد الاستعادة) |
 | 5 | P0 | مُغلق بالكود — بانتظار قبولك | next.config.mjs: fallbacks.document=/offline + src/app/offline موجود | public/sw.js المولّد + next.config.mjs:25-68 + src/app/offline/ — لا مسار احتياطي offline للتنقل: صفحة /offline يتيمة لا يخدمها الـ SW أبداً |
 | 6 | P0 | مُغلق بالكود — بانتظار قبولك | .github/workflows/ci.yml: node-version 22 | .github/workflows/ci.yml:28 و52 مقابل package.json:103 و.nvmrc:1 وDock — الـ CI يعمل على Node 20 بينما المشروع يعلن ويشترط Node 22.6+ |
 | 7 | P0 | مُغلق بالكود — بانتظار قبولك | README.md: 22.6 متوافق مع package.json | README.md:11 — README يخالف package.json في الحد الأدنى لنسخة Node |
@@ -26,42 +26,42 @@
 | 27 | P0 | مُغلق بالكود — بانتظار قبولك | use-countdown.ts: shouldFireExpiry بعلامة firedFor (مرة واحدة) | src/lib/tests/use-countdown.ts:41-49 — onExpire داخل محدّث الحالة + إمكانية إطلاقه مرتين ⇒ تسليم اختبار مزدوج |
 | 28 | P0 | جزئي | الحفظ موجود للاختبارات ≥20 دقيقة (test-run-persistence)؛ عتبة س28 تنتظر قرارك | src/components/tests/test-runner.tsx:46-60 — لا حفظ لأي حالة اختبار عند مغادرة الصفحة |
 | 41 | P0 | مُغلق بالكود — بانتظار قبولك | supplemental/content.ts: النص الحالي بلا علامة استفهام | src/data/supplemental/content.ts:202 — DAILY_MISTAKES: - النص المعني حرفياً: wrong: "Ich weiß die Antwort nicht? |
-| 42 | P0 | لم يُتحقق بعد | — | src/data/lessons/a1/a1-07/theorie.ts:122 — B-01 [عالية] (جديد) — src/data/lessons/a1/a1-07/theorie.ts:122 وskills.ts:103 — ترجمة رقم خاطئة: - النص ا… |
-| 43 | P0 | لم يُتحقق بعد | — | src/data/vocabulary/a2.ts:119 — مقابل src/data/lessons/a2/a2-05/theorie.ts:134-138: - النص المعني حرفياً: بنك المفردات: ex: "Mit freundlichen Grüßen… |
-| 61 | P0 | لم يُتحقق بعد | — | src/data/reading/library.ts — الأدلة (محسوبة آلياً): 45/51 سؤالاً إجابتها الصحيحة في الموضع 0 (88%) |
+| 42 | P0 | مفتوح — نص تعليمي ينتظر مراجعة خارجية (لم يُعدَّل دون موافقة المالك) | ترجمة رقم في درس a1-07 — نص تعليمي؛ يحتاج مراجعة خارجية قبل أي تعديل | src/data/lessons/a1/a1-07/theorie.ts:122 — B-01 [عالية] (جديد) — src/data/lessons/a1/a1-07/theorie.ts:122 وskills.ts:103 — ترجمة رقم خاطئة: - النص ا… |
+| 43 | P0 | مفتوح — نص تعليمي ينتظر مراجعة خارجية (لم يُعدَّل دون موافقة المالك) | مفردات a2 — نص تعليمي؛ يحتاج مراجعة خارجية | src/data/vocabulary/a2.ts:119 — مقابل src/data/lessons/a2/a2-05/theorie.ts:134-138: - النص المعني حرفياً: بنك المفردات: ex: "Mit freundlichen Grüßen… |
+| 61 | P0 | مُغلق بالكود — بانتظار قبولك | التوزيع مُوازَن الآن: src/data/reading/answer-position.test.ts يحرس سقف 40% وموضع 3 ≥ 15% | src/data/reading/library.ts — الأدلة (محسوبة آلياً): 45/51 سؤالاً إجابتها الصحيحة في الموضع 0 (88%) |
 | 81 | P0 | مُغلق بالكود — بانتظار قبولك | العبارة «dem Bruder» غير موجودة في a2-03 | a2-03/practice.ts:396 — مرجع «dem Bruder» معلق ومناقض للمصدر. - النص حرفياً: Herr Haddad sitzt im Gasthaus. Der Kellner fragt: „Hat es Ihnen geschme… |
-| 130 | P0 | لم يُتحقق بعد | — | b1-12/reading.ts:105 — rq4 optionExplanations — تغذية راجعة تؤكد خياراً خاطئاً |
-| 166 | P0 | لم يُتحقق بعد | — |  — a1-11/skills.ts:26 |
-| 183 | P0 | لم يُتحقق بعد | — |  — إصلاح فوري: ترجمة «التاسعة إلا خمس دقائق» في a1-11/skills.ts:26 (البند [عالية] الوحيد في هذه الدفعة). 2. إصلاح فوري: تعريب شرح e23 في a1-14 (البن… |
+| 130 | P0 | مفتوح — نص تعليمي ينتظر مراجعة خارجية (لم يُعدَّل دون موافقة المالك) | تغذية راجعة لخيار خاطئ في b1-12 — نص تعليمي؛ يحتاج مراجعة خارجية | b1-12/reading.ts:105 — rq4 optionExplanations — تغذية راجعة تؤكد خياراً خاطئاً |
+| 166 | P0 | مفتوح — نص تعليمي ينتظر مراجعة خارجية (لم يُعدَّل دون موافقة المالك) | a1-11 — نص تعليمي؛ يحتاج مراجعة خارجية |  — a1-11/skills.ts:26 |
+| 183 | P0 | مفتوح — نص تعليمي ينتظر مراجعة خارجية (لم يُعدَّل دون موافقة المالك) | ترجمة/شرح في a1-11 وa1-14 — نص تعليمي؛ يحتاج مراجعة خارجية |  — إصلاح فوري: ترجمة «التاسعة إلا خمس دقائق» في a1-11/skills.ts:26 (البند [عالية] الوحيد في هذه الدفعة). 2. إصلاح فوري: تعريب شرح e23 في a1-14 (البن… |
 | 184 | P0 | مُغلق بالكود — بانتظار قبولك | b2-03/skills.ts: الترجمة الحالية صحيحة المعنى | b2-03/skills.ts:26 — الاستماع l2، السطر الثالث للقاضية — ترجمة معكوسة المعنى + شرح سؤال يستشهد بجملة لم تعد موجودة - النص الألماني: «Das Gericht, vo… |
-| 197 | P0 | لم يُتحقق بعد | — | b2-05/skills.ts:36 — الاستماع l3، السطر الثاني الموسوم باسم Jonas — اسم متحدث مدمج داخل نص الدور الخطأ |
+| 197 | P0 | مُغلق بالكود — بانتظار قبولك | Jonas صار حقل speaker في الحوار (b2-05/skills.ts:36)، لا نصاً مدمجاً في الدور | b2-05/skills.ts:36 — الاستماع l3، السطر الثاني الموسوم باسم Jonas — اسم متحدث مدمج داخل نص الدور الخطأ |
 | 214 | P0 | ملاحظة عامة (ليست بنداً) | خلاصة عامة للمحتوى |  — خلاصة عامة: الدروس الخمسة في حالة محتوى جيدة جداً بعد جولات الإصلاح الموثقة. العيوب الحقيقية الباقية محدودة ومحددة: سطر حوار واحد مشطور البنية في… |
 | 215 | P0 | مُغلق بالكود — بانتظار قبولك | b2-09/reading.ts:18: «Sara zog das Angebot in Betracht» موجودة |  — b2-09/reading.ts:18 (الفقرات/paragraphs[3]) مقابل theorie.ts:81 |
-| 235 | P0 | لم يُتحقق بعد | — |  — theorie.ts:56 و75 + reading.ts:22 و122 |
+| 235 | P0 | مفتوح — نص تعليمي ينتظر مراجعة خارجية (لم يُعدَّل دون موافقة المالك) | theorie.ts وreading.ts في درس — نص تعليمي؛ يحتاج مراجعة خارجية |  — theorie.ts:56 و75 + reading.ts:22 و122 |
 | 259 | P0 | مُغلق بالكود — بانتظار قبولك | نفس بند 215 (الجملة مُصلحة) |  — إصلاح فوري (عالية): b2-09/reading.ts:18 → Sara zog das Angebot in Betracht |
 | 260 | P0 | جزئي | ملفات b2-05 اليتيمة حُذفت؛ ملفات b2-07 ما زالت مستخدمة (بيانات واختبار) فالوصف غير دقيق | public/audio/dialogues-b2: b2-05-pass-verloren-3/4/5.mp3، b2-07-bewerb — ستة ملفات صوتية يتيمة قديمة بلا مشغّل. هي الإصدارات القديمة للأدوار التي اس… |
 | 261 | P0 | مفتوح | قياس جهارة يحتاج معالجة صوت، وليس إصلاح كود | dialogues-a1/a2/b1 وlessons — 57 ملفاً تحت -34dB — تفاوت جهارة واسع داخل المناطق. النطاق داخل dialogues-b2 وحدها من -41.4 إلى -17.9dB (23dB)، وdialo… |
-| 262 | P0 | لم يُتحقق بعد | — | dialogues-a1/a1-16-bahnhof-5.mp3 — مقطع مسرع مشتبه به. «Danke. Wo ist mein Platz؟» في 0.98 ثانية فقط (5.1 كلمة/ث |
+| 262 | P0 | مفتوح — صوت يحتاج مراجعة سمعية/إعادة تسجيل | مقطع dialogues-a1/a1-16-bahnhof-5.mp3 مسرّع؛ ليس إصلاح كود | dialogues-a1/a1-16-bahnhof-5.mp3 — مقطع مسرع مشتبه به. «Danke. Wo ist mein Platz؟» في 0.98 ثانية فقط (5.1 كلمة/ث |
 | 276 | P0 | مفتوح | سقف B1 مقصود حسب التعليق في quick-placement.ts؛ يحتاج قرارك | src/lib/tests/quick-placement.ts:12-17 + src/components/placement/plac — سقف اختبار التحديد عند B1 |
 | 8 | P1 | مُغلق بالكود — بانتظار قبولك | أُصلح في هذه الجولة: global-error.tsx يحوي html/body، وerror.tsx بلا html | src/app/error.tsx:30-31 — error.tsx الجذري يعرض <html><body> داخل تخطيط الجذر: DOM غير صالح + لا يوجد global-error.tsx |
-| 9 | P1 | مفتوح | rate-limit.ts: ما زال يقرأ أول قيمة في x-forwarded-for | src/lib/llm/server/rate-limit.ts:18-27 — قراءة أول قيمة في x-forwarded-for قابلة للانتحال |
+| 9 | P1 | مُغلق بالكود — بانتظار قبولك | أُصلح في هذه الجولة (غير مُلتزم بعد): clientIp يأخذ x-real-ip ثم آخر عنوان في x-forwarded-for؛ اختبار rate-limit.test.ts | src/lib/llm/server/rate-limit.ts:18-27 — قراءة أول قيمة في x-forwarded-for قابلة للانتحال |
 | 10 | P1 | لم يُتحقق بعد | — | src/lib/analytics/events.ts:24-26 + 48-73 + src/lib/sto — مخزن الأحداث ينمو بلا حدود ويُقرأ كاملاً في كل مرة |
-| 11 | P1 | مفتوح | site-config.ts:160: ينتظر ضبط NEXT_PUBLIC_APP_URL في Vercel (س11) | src/lib/site-config.ts:160 — نطاق إنتاج ثابت في fallback يعمّم روابط خاطئة على أي نشر آخر |
-| 12 | P1 | مفتوح | السكربتات تحتاج puppeteer-core و@sparticuz/chromium غير الموجودين في package.json؛ يحتاج قرارك | package.json:31-46 — سكربتات تدقيق تشير إلى NODE_PATH=/tmp/vb/node_modules |
-| 13 | P1 | مفتوح | manifest #0066ff يخالف viewport (#f6f9fd/#0b1220) | src/app/manifest.ts:17 مقابل src/app/layout.tsx:51-54 — تعارض theme_color بين بيان الـ PWA وviewport |
+| 11 | P1 | جزئي | NODE_PATH لا علاقة له. الاحتياط صار ثابتاً مسمّى PRODUCTION_FALLBACK_URL مع تحذير في التعليق، واختبار للاستيراد بلا TDZ. الإغلاق الكامل يحتاج ضبط NEXT_PUBLIC_APP_URL على Vercel (س11، بيد المالك) | src/lib/site-config.ts:160 — نطاق إنتاج ثابت في fallback يعمّم روابط خاطئة على أي نشر آخر |
+| 12 | P1 | مُغلق بالكود — بانتظار قبولك | أُصلح في هذه الجولة (غير مُلتزم بعد): scripts/package.json تستعمل ${AUDIT_BROWSER_DIR:-$HOME/.cache/deutschpfad-audit}؛ setup-audit-browser.sh يطابق الافتراضي. لم تعد أي إشارة إلى /tmp، ولم تُضَف المكتبات إلى dependencies عمداً | package.json:31-46 — سكربتات تدقيق تشير إلى NODE_PATH=/tmp/vb/node_modules |
+| 13 | P1 | مُغلق بالكود — بانتظار قبولك | أُصلح في هذه الجولة (غير مُلتزم بعد): manifest theme_color = #f6f9fd يطابق viewport الفاتح | src/app/manifest.ts:17 مقابل src/app/layout.tsx:51-54 — تعارض theme_color بين بيان الـ PWA وviewport |
 | 14 | P1 | لم يُتحقق بعد | — | src/app/api/llm/status/route.ts:15-34 — نقطة الحالة بلا حد معدل وتضرب عداد Redis المشترك عند كل استدعاء |
 | 15 | P1 | لم يُتحقق بعد | — | src/lib/storage/preferences.ts:34-41 + src/lib/storage/ — قيم settings المستوردة بلا تحقق دلالي تتدفق إلى واجهات خرائط مفاتيح ثابتة |
-| 29 | P1 | لم يُتحقق بعد | — | src/lib/speech/speech-recognition.ts:136-141 — onend لمحرك تعرف مُجهَض يمسح مؤشر المحرك النشط الأحدث |
-| 30 | P1 | مفتوح | sentence-service.ts:45: كل الجمل مُسمّاة A1 | src/lib/srs/sentence-service.ts:45 — جمل SRS كلها بمستوى A1 مهما كان مستوى الدرس |
-| 31 | P1 | لم يُتحقق بعد | — | src/lib/gamification/badges.ts:166 — حساب مستوى الشارات لا يطابق حساب المستوى الفعلي |
+| 29 | P1 | مُغلق بالكود — بانتظار قبولك | أُصلح في هذه الجولة (غير مُلتزم بعد): onend يمسح activeEngine فقط إن كان engineObj هو النشط (speech-recognition.ts) | src/lib/speech/speech-recognition.ts:136-141 — onend لمحرك تعرف مُجهَض يمسح مؤشر المحرك النشط الأحدث |
+| 30 | P1 | مُغلق بالكود — بانتظار قبولك | أُصلح في هذه الجولة (غير مُلتزم بعد): lessonCefrLevel يستخرج المستوى من معرّف الدرس؛ اختبار sentence-level.test.ts | src/lib/srs/sentence-service.ts:45 — جمل SRS كلها بمستوى A1 مهما كان مستوى الدرس |
+| 31 | P1 | مُغلق بالكود — بانتظار قبولك | أُصلح في هذه الجولة (غير مُلتزم بعد): badges.ts يستعمل computeLevelFromXp. لا يوجد اختبار مخصص للشارات بعد | src/lib/gamification/badges.ts:166 — حساب مستوى الشارات لا يطابق حساب المستوى الفعلي |
 | 32 | P1 | مُغلق بالكود — بانتظار قبولك | أُصلح في هذه الجولة: setLessonStars يحفظ الأعلى ولا يُنقص النجوم + اختبارات | src/lib/gamification/mastery.ts:53-67 — نجوم الإتقان تُنقص رغم تعليق «لا تنقص أبداً» |
 | 33 | P1 | لم يُتحقق بعد | — | src/lib/speech/scoring.ts:23-29 — فجوات تطبيع في مقارنة النطق النصية |
-| 34 | P1 | لم يُتحقق بعد | — | src/components/lesson/exercises/matching.tsx:42-52 — تمرين الوصل مضمون النجاح 100% ولا يسجل أي خطأ |
+| 34 | P1 | مُغلق بالكود — بانتظار قبولك | أُصلح في هذه الجولة (غير مُلتزم بعد): النقرات الخاطئة تُعدّ، فلا تعطي الدرجة الكاملة؛ زر التحقق معطّل حتى يكتمل الوصل فلا يُرسل مجموعة ناقصة؛ اختبار matching-attempts.test.ts | src/components/lesson/exercises/matching.tsx:42-52 — تمرين الوصل مضمون النجاح 100% ولا يسجل أي خطأ |
 | 35 | P1 | مُغلق بالكود — بانتظار قبولك | daily-plan.ts: todayKey بالتوقيت المحلي | src/lib/planner/daily-plan.ts:39-41 — مفتاح يوم الخطة بتوقيت UTC لا المحلي |
-| 36 | P1 | لم يُتحقق بعد | — | src/components/flashcards/flashcards-client.tsx:67 — واجهة تدّعي أن «معامل النسيان يضبط» الجدولة وهو غير مستخدم فيها |
-| 37 | P1 | لم يُتحقق بعد | — | src/lib/srs/ebbinghaus.ts:202 — تضخيم متوسط الجودة بالتقريب |
-| 38 | P1 | لم يُتحقق بعد | — | mistakesLogged — مُثبَّت على صفر دائماً |
-| 39 | P1 | لم يُتحقق بعد | — | src/components/lesson/exercises/sentence-gap.tsx:36 — أرقام شاردة تُعرض داخل نص Lückentext |
+| 36 | P1 | مُغلق بالكود — بانتظار قبولك | أُصلح في هذه الجولة (غير مُلتزم بعد): النص يقول إن المعامل للاطلاع فقط. تحققتُ أن applyReview غير مستدعى من الواجهة، فالجدولة لا تتأثر بالمعامل | src/components/flashcards/flashcards-client.tsx:67 — واجهة تدّعي أن «معامل النسيان يضبط» الجدولة وهو غير مستخدم فيها |
+| 37 | P1 | مُغلق بالكود — بانتظار قبولك | أُصلح في هذه الجولة (غير مُلتزم بعد): qualitySum يجمع q5 كما هي؛ اختبار ebbinghaus-quality.test.ts | src/lib/srs/ebbinghaus.ts:202 — تضخيم متوسط الجودة بالتقريب |
+| 38 | P1 | مُغلق بالكود — بانتظار قبولك | أُصلح في هذه الجولة (غير مُلتزم بعد): mistakesLogged = التمارين الخاطئة من البيانات نفسها؛ اختبار weekly-review.test.ts | mistakesLogged — مُثبَّت على صفر دائماً |
+| 39 | P1 | مُغلق بالكود — بانتظار قبولك | أُصلح في هذه الجولة (غير مُلتزم بعد): split بمجموعة واحدة فلا تتسرب أرقام الفراغات كنص. لا يوجد اختبار واجهة مخصص بعد | src/components/lesson/exercises/sentence-gap.tsx:36 — أرقام شاردة تُعرض داخل نص Lückentext |
 | 44 | P1 | لم يُتحقق بعد | — | — علامة الاستفهام العربية «؟» داخل جمل ألمانية مقتبسة في الشروح |
 | 45 | P1 | لم يُتحقق بعد | — | src/data/dialogues/a2/part1.ts — دوران متتاليان لنفس المتكلم: - النص المعني حرفياً: الطبيب: "Machen Sie den Mund auf. Ja, der Hals ist rot." يليه مباش… |
 | 46 | P1 | لم يُتحقق بعد | — | src/data/dialogues/a2/part2.ts:24 — لغة «ما وراء التمرين» داخل الحوار: - النص المعني حرفياً: الموظفة: "Im Übungsbeispiel kostet der Versand 20 Euro. B… |

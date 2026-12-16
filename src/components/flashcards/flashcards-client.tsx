@@ -64,8 +64,8 @@ export function FlashcardsClient() {
           <span className="font-bold">معامل النسيان الشخصي: </span>
           <span className="font-de font-bold text-primary">{coefficient.toFixed(2)}</span>
           {" — "}
-          {forgettingCoefficientLabel(coefficient)}. يُحسب من متوسط جودة تقييماتك ويضبط
-          تلقائياً فترات المراجعة لكل بطاقة.
+          {forgettingCoefficientLabel(coefficient)}. يُحسب من متوسط جودة تقييماتك، وهو مؤشر
+          للاطلاع فقط ولا يغيّر فترات المراجعة الحالية.
         </p>
       </div>
 
