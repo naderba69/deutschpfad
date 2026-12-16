@@ -13,7 +13,8 @@ import type { LevelMeta } from "@/types/curriculum";
 import {getLessonStars, getLevelMasteryPct} from "@/lib/gamification/mastery";
 import {MasteryCertificate} from "@/components/level/mastery-certificate";
 import {LevelTools} from "@/components/learning-path/level-tools";
-import type {PathLevel} from "@/lib/learning-path-tools";
+import type {PathLevel} from "@/lib/learning-path-tools";import {lessonHref, mockExamHref, sealExamHref} from "@/lib/learning-path/training-links";
+
 
 /**
  * ═══════════════════════════════════════════════════════════
@@ -104,14 +105,14 @@ export function LevelHub({ level, lessons }: { level: LevelMeta; lessons: Lesson
           {/* زر الاستئناف */}
           <div className="mt-4 flex flex-wrap gap-2">
             <Link
-              href={`/lesson/${nextLesson.id}`}
+              href={lessonHref(nextLesson.id)}
               className="inline-flex items-center gap-1.5 rounded-xl bg-white px-4 py-2 text-sm font-extrabold text-slate-900 shadow-soft transition-transform hover:scale-[1.02]"
             >
               <PlayCircle className="h-4 w-4" aria-hidden="true" />
               {doneCount > 0 ? "استأنف" : "ابدأ"} الدرس: {nextLesson.titleAr}
             </Link>
             <Link
-              href={`/tests/mock?level=${level.code.toLowerCase()}`}
+              href={mockExamHref(level.code)}
               className="inline-flex items-center gap-1.5 rounded-xl bg-black/20 px-4 py-2 text-sm font-bold text-white backdrop-blur-sm transition-colors hover:bg-black/30"
             >
               <Trophy className="h-4 w-4" aria-hidden="true" />
@@ -123,8 +124,8 @@ export function LevelHub({ level, lessons }: { level: LevelMeta; lessons: Lesson
 
       {/* ═══ أزرار سريعة ═══ */}
       <div className="mt-6 grid grid-cols-2 gap-2 sm:grid-cols-4">
-        <QuickLink href={`/tests/mock?level=${level.code.toLowerCase()}`} icon={<Target className="h-4 w-4" aria-hidden="true" />} label="تدريب المستوى" />
-        <QuickLink href={`/tests/seal/${level.code.toLowerCase()}`} icon={<Award className="h-4 w-4" aria-hidden="true" />} label="اختبار التقدم الداخلي" />
+        <QuickLink href={mockExamHref(level.code)} icon={<Target className="h-4 w-4" aria-hidden="true" />} label="تدريب المستوى" />
+        <QuickLink href={sealExamHref(level.code)} icon={<Award className="h-4 w-4" aria-hidden="true" />} label="اختبار التقدم الداخلي" />
         <QuickLink href="/glossar" icon={<BookOpen className="h-4 w-4" aria-hidden="true" />} label="المفردات" />
         <QuickLink href="/sound-check" icon={<Mic className="h-4 w-4" aria-hidden="true" />} label="فحص الصوت" />
       </div>
@@ -231,7 +232,7 @@ export function LevelHub({ level, lessons }: { level: LevelMeta; lessons: Lesson
                 {cardContent}
               </div>
             ) : (
-              <Link key={lesson.id} href={`/lesson/${lesson.id}`} className={cardClass}>
+              <Link key={lesson.id} href={lessonHref(lesson.id)} className={cardClass}>
                 {cardContent}
               </Link>
             );
@@ -246,7 +247,7 @@ export function LevelHub({ level, lessons }: { level: LevelMeta; lessons: Lesson
               أصبحت مؤهلاً لاختبار بوابة التقدم الداخلي — اجتزه لفتح المستوى التالي.
             </p>
             <Link
-              href={`/tests/seal/${level.code.toLowerCase()}`}
+              href={sealExamHref(level.code)}
               className="btn-glow mt-3 inline-flex items-center gap-1.5 rounded-xl bg-gold px-5 py-2.5 text-sm font-extrabold text-gold-foreground transition-transform hover:scale-[1.02]"
             >
               <Trophy className="h-4 w-4" aria-hidden="true" />

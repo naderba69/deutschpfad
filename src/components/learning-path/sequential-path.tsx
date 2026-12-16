@@ -13,6 +13,7 @@ import {cn} from "@/lib/utils";
 import {LEVEL_BADGE_CLASSES, LEVEL_NUMBER_CLASSES} from "@/components/learning-path/level-colors";
 import {TrainingStop} from "@/components/learning-path/training-stop";
 import type {TrainingItem} from "@/lib/learning-path/adaptive-training";
+import {lessonHref} from "@/lib/learning-path/training-links";
 
 /**
  * المسار المتسلسل الكامل — كل الدروس بالترتيب من a1-00 حتى b2-10
@@ -96,7 +97,7 @@ export function SequentialPath({training = []}: {training?: TrainingItem[]}) {
                     return (
                       <Link
                         key={lesson.id}
-                        href={`/lesson/${lesson.id}`}
+                        href={lessonHref(lesson.id)}
                         className={cn(
                           "group flex min-w-0 items-center gap-3 rounded-xl border bg-card px-3.5 py-3 transition-colors hover:border-primary/40 hover:bg-primary/[0.03]",
                           isDone ? "border-success/30 bg-success/[0.04]" : "border-muted",

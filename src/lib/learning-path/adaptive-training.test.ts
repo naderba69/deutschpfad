@@ -8,6 +8,8 @@ import {getUnitsByLevel} from "@/lib/constants/curriculum";
 import {
   MAX_TRAINING_ITEMS,
   SKILL_WEAK_PCT,
+  SRS_DUE_MIN,
+  WEEK_MIN_ANSWERS,
   buildAdaptiveTraining,
   topTraining,
   trainingForLevel,
@@ -193,3 +195,25 @@ describe("التدريب الموصى به داخل المسار", () => {
     expect(dead).toEqual([]);
   });
 });
+
+describe("إشارات SRS والأسبوع", () => {
+  it("بطاقات مستحقة كثيرة في المستوى النشط تقترح المراجعة، والقليلة لا تُقترح", () => {
+    const many = buildAdaptiveTraining({...base, srsDue: SRS_DUE_MIN});
+    expect(many.some((i) => i.id === "srs-due" && i.href === "/flashcards")).toBe(true);
+    const few = buildAdaptiveTraining({...base, srsDue: SRS_DUE_MIN - 1});
+    expect(few.some((i) => i.id === "srs-due")).toBe(false);
+  });
+
+  it("دقة أسبوعية منخفضة على عينة كافية تقترح مراجعة الأسبوع", () => {
+    const weak = buildAdaptiveTraining({...base, week: {answered: WEEK_MIN_ANSWERS, correct: 3}});
+    expect(weak.some((i) => i.id === "week-accuracy" && i.href === "/review/weekly")).toBe(true);
+  });
+
+  it("عينة صغيرة أو دقة جيدة لا تقترح مراجعة الأسبوع", () => {
+    const small = buildAdaptiveTraining({...base, week: {answered: WEEK_MIN_ANSWERS - 1, correct: 0}});
+    expect(small.some((i) => i.id === "week-accuracy")).toBe(false);
+    const good = buildAdaptiveTraining({...base, week: {answered: WEEK_MIN_ANSWERS, correct: WEEK_MIN_ANSWERS}});
+    expect(good.some((i) => i.id === "week-accuracy")).toBe(false);
+  });
+});
+

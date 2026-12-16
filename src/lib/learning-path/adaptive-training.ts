@@ -4,6 +4,7 @@ import {getUnitsByLevel} from "@/lib/constants/curriculum";
 import type {ErrorTypeCode} from "@/types/lesson";
 import type {LevelCode} from "@/types/curriculum";
 import type {SkillResult, TestSkill} from "@/types/test";
+import {lessonHref, mockExamHref, sealExamHref, unitTestHref} from "@/lib/learning-path/training-links";
 
 /**
  * ═══════════════════════════════════════════════════════════
@@ -21,6 +22,10 @@ export const SKILL_WEAK_PCT = 60;
 export const MISTAKE_REPEAT_MIN = 2;
 /** أقصى عدد محطات تُعرض في القائمة العامة (لا يقيّد محطات كل مستوى) */
 export const MAX_TRAINING_ITEMS = 6;
+/** بطاقات SRS المستحقة في المستوى النشط قبل اقتراح المراجعة */
+export const SRS_DUE_MIN = 5;
+/** أقل عدد تمارين أسبوعية لاعتبار الدقة إشارة */
+export const WEEK_MIN_ANSWERS = 10;
 
 export type TrainingKind = "skill" | "mistake" | "lesson" | "unit" | "exam" | "review";
 
@@ -55,6 +60,10 @@ export interface AdaptiveTrainingInput {
   /** نتائج مهارات آخر اختبار — تُستخدم فقط إذا كان للمستوى النشط */
   lastTest?: {level: LevelCode; skillResults: SkillResult[]; reinforcement: ReinforcementHint[]} | null;
   mistakes?: MistakeCount[];
+  /** عدد البطاقات المستحقة للمراجعة في المستوى النشط (بعد استبعاد المتقنة) */
+  srsDue?: number;
+  /** دقة الأسبوع الجاري في التمارين */
+  week?: {answered: number; correct: number} | null;
 }
 
 /** أين يتدرّب المتعلم على كل مهارة (صفحات موجودة فعلاً ويُختبر وجودها) */
@@ -130,7 +139,7 @@ export function buildAdaptiveTraining(input: AdaptiveTrainingInput): TrainingIte
       kind: "unit",
       level: unit.level,
       title: `اختبار الوحدة: ${unit.titleAr}`,
-      href: `/tests/unit/${unit.id}`,
+      href: unitTestHref(unit.id),
       reason: "أكملت دروس هذه الوحدة؛ اختبارها يفتح الخطوة التالية في المسار.",
       priority: 0,
     });
@@ -144,7 +153,7 @@ export function buildAdaptiveTraining(input: AdaptiveTrainingInput): TrainingIte
       kind: "exam",
       level: activeLevel,
       title: `اختبار التقدم الداخلي ${activeLevel}`,
-      href: `/tests/seal/${activeLevel.toLowerCase()}`,
+      href: sealExamHref(activeLevel),
       reason: `أكملت ${activeCompletion.pct}% من وحدات ${activeLevel}، وهذا الاختبار متاح الآن.`,
       priority: 1,
     });
@@ -157,7 +166,7 @@ export function buildAdaptiveTraining(input: AdaptiveTrainingInput): TrainingIte
       kind: "exam",
       level: activeLevel,
       title: `نموذج تدريبي ${activeLevel}`,
-      href: `/tests/mock?level=${activeLevel.toLowerCase()}`,
+      href: mockExamHref(activeLevel),
       reason: `وصلت إلى ${activeCompletion.pct}% من ${activeLevel}؛ جرّب شكل الامتحان لترى ما يحتاج تقوية.`,
       priority: 2,
     });
@@ -188,7 +197,7 @@ export function buildAdaptiveTraining(input: AdaptiveTrainingInput): TrainingIte
         kind: "lesson",
         level: lesson.level,
         title: `درس التقوية: ${lesson.titleDe}`,
-        href: `/lesson/${lesson.id}`,
+        href: lessonHref(lesson.id),
         reason: r.reason,
         priority: 2,
       });
@@ -222,10 +231,40 @@ export function buildAdaptiveTraining(input: AdaptiveTrainingInput): TrainingIte
       kind: "lesson",
       level: next.level,
       title: `الدرس التالي: ${next.titleDe}`,
-      href: `/lesson/${next.id}`,
+      href: lessonHref(next.id),
       reason: "هذه خطوتك التالية في المسار الكامل.",
       priority: 2,
     });
+  }
+
+  // 8) بطاقات SRS مستحقة بكثرة في المستوى النشط
+  if ((input.srsDue ?? 0) >= SRS_DUE_MIN) {
+    items.push({
+      id: "srs-due",
+      kind: "review",
+      level: activeLevel,
+      title: "مراجعة البطاقات المستحقة",
+      href: "/flashcards",
+      reason: `لديك ${input.srsDue} بطاقة مستحقة للمراجعة في ${activeLevel}؛ مراجعتها الآن تثبّت ما تعلمته.`,
+      priority: 1,
+    });
+  }
+
+  // 9) دقة أسبوعية منخفضة على عينة كافية
+  const week = input.week;
+  if (week && week.answered >= WEEK_MIN_ANSWERS) {
+    const pct = Math.round((week.correct / week.answered) * 100);
+    if (pct < SKILL_WEAK_PCT) {
+      items.push({
+        id: "week-accuracy",
+        kind: "review",
+        level: activeLevel,
+        title: "مراجعة الأسبوع",
+        href: "/review/weekly",
+        reason: `دقتك هذا الأسبوع ${pct}% في ${week.answered} تمريناً، دون ${SKILL_WEAK_PCT}%.`,
+        priority: 2,
+      });
+    }
   }
 
   // 7) مراجعة الأخطاء عند وجودها ولم تُغطَّ بعد
