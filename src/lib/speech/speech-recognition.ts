@@ -135,7 +135,8 @@ export function createRecognitionEngine(callbacks: RecognitionCallbacks): Recogn
 
   recognition.onend = () => {
     listening = false;
-    if (activeEngine) {
+    // لا نمسح المؤشر إلا إن كان هذا المحرك هو النشط: محرك مُجهَض متأخراً لا يلغي الأحدث
+    if (activeEngine === engineObj) {
       activeEngine = null;
     }
     callbacks.onEnd?.();

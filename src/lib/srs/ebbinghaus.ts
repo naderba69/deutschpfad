@@ -199,7 +199,7 @@ export function applyEbbinghausReview(
     ...card,
     ease,
     lastReview: now,
-    qualitySum: card.qualitySum + Math.round(q5),
+    qualitySum: card.qualitySum + q5,
     qualityCount: card.qualityCount + 1,
   };
 

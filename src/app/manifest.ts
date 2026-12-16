@@ -14,7 +14,7 @@ export default function manifest(): MetadataRoute.Manifest {
     display: "standalone",
     display_override: ["standalone", "minimal-ui"],
     background_color: "#f6f9fd",
-    theme_color: "#0066ff",
+    theme_color: "#f6f9fd", // يطابق viewport الفاتح في layout.tsx
     orientation: "portrait-primary",
     lang: "ar",
     dir: "rtl",

@@ -2,6 +2,9 @@
  * الإعدادات العامة للموقع
  * — اسم المنتج وروابط التنقل والبيانات الوصفية —
  */
+/** نطاق الإنتاج المعروف، ويُستعمل احتياطاً فقط حين لا تتوفر أي متغيرات نشر. */
+export const PRODUCTION_FALLBACK_URL = "https://deutschpfad-kappa.vercel.app";
+
 export const siteConfig = {
   name: "درب الألمانية",
   nameLatin: "DeutschPfad",
@@ -134,6 +137,7 @@ export const siteConfig = {
 
 export type SiteConfig = typeof siteConfig;
 
+
 /** حلّ رابط الموقع الموثوق (P1-06) */
 /**
  * عنوان الموقع العام (للخريطة والروابط المطلقة). دالة نقية تستقبل البيئة للاختبار.
@@ -157,5 +161,7 @@ export function resolveSiteUrl(env: Partial<NodeJS.ProcessEnv> = process.env): s
 
   if (env.NODE_ENV === "development") return "http://localhost:3000";
 
-  return "https://deutschpfad.vercel.app";
+  // لا يوجد مصدر صريح للعنوان: الاحتياط نطاق الإنتاج المعروف. أي نشر آخر يجب أن يضبط
+  // NEXT_PUBLIC_APP_URL، وإلا تُنسخ هذه الروابط إليه بصمت (P1 [11]).
+  return PRODUCTION_FALLBACK_URL;
 }

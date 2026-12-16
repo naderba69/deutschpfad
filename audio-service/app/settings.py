@@ -20,6 +20,13 @@ def _int(env: Mapping[str, str], name: str, default: int) -> int:
     return value
 
 
+def _flag(env: Mapping[str, str], name: str, default: bool) -> bool:
+    raw = env.get(name, "").strip().lower()
+    if not raw:
+        return default
+    return raw not in {"0", "false", "no", "off"}
+
+
 def _opt(env: Mapping[str, str], name: str) -> str | None:
     value = env.get(name, "").strip()
     return value or None
@@ -39,6 +46,8 @@ class Settings:
     # حدود الحجم: تُطبَّق قبل أي معالجة
     max_upload_bytes: int
     max_tts_chars: int
+    # تفعيل Pronunciada. إيقافه يوفّر الذاكرة ووقت المعالج (الخطة المجانية)، ولا يحمّل نموذجه
+    pronunciada_enabled: bool = True
 
     @classmethod
     def from_env(cls, env: Mapping[str, str] | None = None) -> "Settings":
@@ -51,4 +60,5 @@ class Settings:
             pronunciada_lang=_opt(source, "PRONUNCIADA_LANG") or "de",
             max_upload_bytes=_int(source, "MAX_UPLOAD_BYTES", 2 * 1024 * 1024),
             max_tts_chars=_int(source, "MAX_TTS_CHARS", 300),
+            pronunciada_enabled=_flag(source, "PRONUNCIADA_ENABLED", default=True),
         )
