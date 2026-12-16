@@ -12,7 +12,8 @@ COPY app ./app
 RUN pip install --no-cache-dir ".[engines]"
 
 # المستخدم غير الجذري. النماذج: volume على /models (تشغيل الخادم)، أو تُنسخ داخل الصورة عبر scripts/build-hf-space.sh
-RUN useradd --system --uid 10001 --no-create-home audio \
+# uid 1000: تشغيل Hugging Face Spaces يتوقع هذا المعرّف (الوثائق الرسمية)
+RUN useradd --uid 1000 --no-create-home --shell /usr/sbin/nologin audio \
     && mkdir -p /models /var/cache/pronunciada && chown audio:audio /models /var/cache/pronunciada
 # لا منزل للمستخدم غير الجذري؛ Pronunciada تنزّل نموذجها إلى هذا المسار الموثوق عند أول تشغيل
 ENV PRONUNCIADA_CACHE=/var/cache/pronunciada
