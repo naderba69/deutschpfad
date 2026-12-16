@@ -97,7 +97,7 @@ describe("عنوان الموقع العام لخريطة الموقع", () => {
 
   it("التطوير المحلي فقط يستعمل localhost، والإنتاج بلا متغيرات لا يستعمله أبداً", () => {
     expect(resolveSiteUrl({NODE_ENV: "development"})).toBe("http://localhost:3000");
-    expect(resolveSiteUrl({NODE_ENV: "production"})).toBe("https://deutschpfad.vercel.app");
+    expect(resolveSiteUrl({NODE_ENV: "production"})).toBe("https://deutschpfad-kappa.vercel.app");
     expect(resolveSiteUrl({})).not.toMatch(/localhost/);
   });
 
@@ -110,6 +110,6 @@ describe("الاحتياط لا يُحمّل الإعدادات قبل تهيئ�
   it("استيراد الوحدة بلا متغيرات نشر لا يرمي خطأ (TDZ) ويعطي الاحتياط", async () => {
     const mod = await import("@/lib/site-config");
     expect(mod.siteConfig.url).toMatch(/^https:\/\//);
-    expect(mod.PRODUCTION_FALLBACK_URL).toBe("https://deutschpfad.vercel.app");
+    expect(mod.PRODUCTION_FALLBACK_URL).toBe("https://deutschpfad-kappa.vercel.app");
   });
 });

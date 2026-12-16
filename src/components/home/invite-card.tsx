@@ -19,7 +19,7 @@ export function InviteCard() {
   // الرابط يُقرأ من إعدادات النشر (يتبدل تلقائياً مع النطاق) — لا رابط ثابت
   const appUrl =
     (typeof process !== "undefined" && process.env.NEXT_PUBLIC_APP_URL?.trim()) ||
-    (typeof window !== "undefined" ? window.location.origin : "https://deutschpfad.vercel.app");
+    (typeof window !== "undefined" ? window.location.origin : "https://deutschpfad-kappa.vercel.app");
 
   const inviteText =
     `جرّب DeutschPfad معي: مواد عربية للتدرب على الألمانية ضمن نطاقات A1–B2، مع دروس وتمارين وقصص وأنشطة داخلية غير رسمية: ${appUrl}`;

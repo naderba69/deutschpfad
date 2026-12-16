@@ -3,7 +3,7 @@
  * — اسم المنتج وروابط التنقل والبيانات الوصفية —
  */
 /** نطاق الإنتاج المعروف، ويُستعمل احتياطاً فقط حين لا تتوفر أي متغيرات نشر. */
-export const PRODUCTION_FALLBACK_URL = "https://deutschpfad.vercel.app";
+export const PRODUCTION_FALLBACK_URL = "https://deutschpfad-kappa.vercel.app";
 
 export const siteConfig = {
   name: "درب الألمانية",
