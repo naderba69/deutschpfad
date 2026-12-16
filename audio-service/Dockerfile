@@ -23,4 +23,5 @@ EXPOSE 8081
 HEALTHCHECK --interval=30s --timeout=5s --retries=3 \
   CMD python -c "import urllib.request,sys; sys.exit(0 if urllib.request.urlopen('http://127.0.0.1:8081/health', timeout=4).status==200 else 1)"
 
-CMD ["uvicorn", "app.main:create_app", "--factory", "--host", "0.0.0.0", "--port", "8081"]
+# المنفذ: PORT إن ضبطته المنصة (Render/Uppcoder)، وإلا 8081 (Hugging Face يستعمل app_port)
+CMD ["sh", "-c", "exec uvicorn app.main:create_app --factory --host 0.0.0.0 --port ${PORT:-8081}"]

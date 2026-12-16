@@ -180,5 +180,8 @@ def load_engines(settings: Settings) -> Engines:
         problems["asr"] = "model-missing"
     else:
         asr = _try("asr", problems, lambda: VoskAsr(settings.vosk_model_dir))
-    assess = _try("pronunciation", problems, lambda: PronunciadaAssess(settings.pronunciada_lang))
+    if settings.pronunciada_enabled:
+        assess = _try("pronunciation", problems, lambda: PronunciadaAssess(settings.pronunciada_lang))
+    else:
+        problems["pronunciation"] = "not-configured"
     return Engines(tts=tts, asr=asr, assess=assess, problems=problems)
