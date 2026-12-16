@@ -1,7 +1,7 @@
 "use client";
 
 import * as React from "react";
-import {CheckCircle2, ChevronLeft, Headphones, Mic, Play, Sparkles, User, XCircle} from "lucide-react";
+import {CheckCircle2, ChevronLeft, ChevronRight, Headphones, Mic, Play, Sparkles, User, XCircle} from "lucide-react";
 
 import {Button} from "@/components/ui/button";
 import {Progress} from "@/components/ui/progress";
@@ -9,6 +9,7 @@ import {SpeakButton} from "@/components/shared/speak-button";
 import {recordEvent} from "@/lib/analytics/events";
 import {playCorrect, playWrong} from "@/lib/audio/sfx";
 import {cn} from "@/lib/utils";
+import {dialogueTurnAudioSrc} from "@/data/dialogues/audio";
 import type { DailyDialogue } from "@/data/dialogues";
 
 /**
@@ -22,12 +23,8 @@ import type { DailyDialogue } from "@/data/dialogues";
  *  4) مفردات الحوار مظللة
  * ═══════════════════════════════════════════════════════════
  */
-/** المستويات التي سُجّلت حوارتها بصوت بشري (ملف لكل سطر: <id>-<رقم السطر>.mp3) */
-const NATIVE_AUDIO_LEVELS = new Set(["A1", "A2", "B1", "B2"]);
-
 function clipSrc(dialogue: DailyDialogue, step: number): string | undefined {
-  if (!NATIVE_AUDIO_LEVELS.has(dialogue.level)) return undefined;
-  return `/audio/dialogues-${dialogue.level.toLowerCase()}/${dialogue.id}-${step}.mp3`;
+  return dialogueTurnAudioSrc(dialogue, step);
 }
 
 export function DailyDialoguePlayer({ dialogue, onBack }: { dialogue: DailyDialogue; onBack: () => void }) {
@@ -85,7 +82,7 @@ export function DailyDialoguePlayer({ dialogue, onBack }: { dialogue: DailyDialo
         </div>
 
         <div className="rounded-2xl border bg-card p-5">
-          <p className="text-sm font-extrabold">📋 أسئلة الفهم — ما فهمت من الحوار؟</p>
+          <p className="text-sm font-extrabold">أسئلة الفهم — ما فهمت من الحوار؟</p>
           <div className="mt-3 space-y-3">
             {dialogue.questions.map((q, qIdx) => {
               const answered = answers[qIdx];
@@ -128,7 +125,7 @@ export function DailyDialoguePlayer({ dialogue, onBack }: { dialogue: DailyDialo
 
         {/* المفردات */}
         <div className="rounded-2xl border bg-card p-4">
-          <p className="text-xs font-extrabold text-primary">💎 مفردات الحوار</p>
+          <p className="text-xs font-extrabold text-primary">مفردات الحوار</p>
           <div className="mt-2 flex flex-wrap gap-1.5">
             {dialogue.keyVocab.map((v) => (
               <span key={v.de} className="font-de rounded-full bg-muted px-2.5 py-1 text-[11px] font-bold" dir="ltr">
@@ -144,10 +141,10 @@ export function DailyDialoguePlayer({ dialogue, onBack }: { dialogue: DailyDialo
               {correctCount}/{dialogue.questions.length} إجابات صحيحة
             </p>
             <p className="mt-1 text-xs text-muted-foreground">
-              {correctCount === dialogue.questions.length ? "فهمت الحوار بالكامل — ممتاز! 🎉" : "راجع الجولات التي أخطأت فيها ثم أعد المحاولة."}
+              {correctCount === dialogue.questions.length ? "فهمت الحوار بالكامل — ممتاز!" : "راجع الجولات التي أخطأت فيها ثم أعد المحاولة."}
             </p>
             <Button onClick={onBack} className="mt-3 gap-1.5">
-              <ChevronLeft className="h-4 w-4" aria-hidden="true" />
+              <ChevronRight className="h-4 w-4" aria-hidden="true" />
               العودة للمكتبة
             </Button>
           </div>
@@ -172,8 +169,13 @@ export function DailyDialoguePlayer({ dialogue, onBack }: { dialogue: DailyDialo
           <p className="font-de mt-1 text-sm text-muted-foreground" dir="ltr">{dialogue.titleDe}</p>
           <p className="mt-3 rounded-xl bg-muted/30 px-4 py-2.5 text-sm">{dialogue.situation}</p>
           <p className="mt-2 text-xs text-muted-foreground">
-            {total} جولة حوار · نطق صوتي · ترجمة · أسئلة فهم · وضع «دورك» 🎭
+            {total} جولة حوار · نطق صوتي · ترجمة · أسئلة فهم · وضع «دورك»
           </p>
+          {dialogue.audioNoteAr && (
+            <p data-testid="dialogue-audio-disclosure" className="mt-2 rounded-lg border border-primary/20 bg-primary/5 px-3 py-2 text-xs font-semibold text-primary">
+{dialogue.audioNoteAr}
+            </p>
+          )}
           <Button onClick={next} className="btn-glow mt-5 gap-2">
             <Play className="h-4 w-4" aria-hidden="true" />
             ابدأ الحوار
@@ -243,7 +245,7 @@ export function DailyDialoguePlayer({ dialogue, onBack }: { dialogue: DailyDialo
             {turn.speaker} — جولة {step} من {total}
           </p>
           {isMyTurn && (
-            <span className="rounded-full bg-gold/15 px-2 py-0.5 text-[11px] font-extrabold text-gold-strong">🎭 دورك</span>
+            <span className="rounded-full bg-gold/15 px-2 py-0.5 text-[11px] font-extrabold text-gold-strong">دورك</span>
           )}
         </div>
 
@@ -267,16 +269,25 @@ export function DailyDialoguePlayer({ dialogue, onBack }: { dialogue: DailyDialo
               </p>
               <SpeakButton text={turn.de} audioSrc={clipSrc(dialogue, step)} rate={0.8} size="sm" />
             </div>
-            {showAr && (
-              <p className="rounded-lg bg-primary/5 px-3 py-2 text-sm text-muted-foreground">{turn.ar}</p>
-            )}
+            <p
+              id="dialogue-translation"
+              className={`rounded-lg bg-primary/5 px-3 py-2 text-sm text-muted-foreground ${showAr ? "" : "hidden"}`}
+            >
+              {turn.ar}
+            </p>
           </div>
         )}
       </div>
 
       {/* أزرار التحكم */}
       <div className="flex items-center justify-between gap-3">
-        <Button variant="outline" size="sm" onClick={() => setShowAr((s) => !s)}>
+        <Button
+          variant="outline"
+          size="sm"
+          aria-expanded={showAr}
+          aria-controls="dialogue-translation"
+          onClick={() => setShowAr((s) => !s)}
+        >
           <Headphones className="h-4 w-4" aria-hidden="true" />
           {showAr ? "إخفاء الترجمة" : "أظهر الترجمة"}
         </Button>

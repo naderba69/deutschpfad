@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * ═══════════════════════════════════════════════════════════════════════
- *  lessons-inventory.mjs — الجرد التفصيلي لكل درس (45 درساً)
+ *  lessons-inventory.mjs — جرد تفصيلي لكل درس مُصدَّر من ملفات المنهج
  *  يحمّل ملفات الدروس كمترجم TypeScript، ويطبع لكل درس: مكوناته العشرة،
  *  عدد الكتل النظرية، المشاهد، التمارين (بأنواعها)، البطاقات، إلخ —
  *  مع أعلام الجودة (نقص مكوّن، ثراء نظري ضعيف، حجم منخفض).
@@ -10,9 +10,8 @@
  *  — دليل مرجعي دائم: أي نقص مستقبلي في أي درس يظهر فوراً.
  * ═══════════════════════════════════════════════════════════════════════
  */
-import { readFileSync, readdirSync, writeFileSync, mkdtempSync } from "node:fs";
-import { tmpdir } from "node:os";
-import { join, dirname } from "node:path";
+import { readFileSync, readdirSync, existsSync, statSync } from "node:fs";
+import { join, dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import ts from "typescript";
 import { createRequire } from "node:module";
@@ -37,30 +36,54 @@ function estimateMinutes(L) {
     (L.flashcards?.length ?? 0) * 0.25;
   return Math.round(sum / 5) * 5;
 }
-const require = createRequire(import.meta.url);
-const TMP = mkdtempSync(join(tmpdir(), "linv-"));
+const nodeRequire = createRequire(import.meta.url);
+const SRC = join(ROOT, "src");
+const moduleCache = new Map();
+
+/**
+ * محمّل وحدات مضمَّن: يترجم كل ملف TypeScript في الذاكرة، ويحل الاستيرادات
+ * النسبية (`./x`) وalias `@/` إلى شجرة src الفعلية، فتعمل ملفات الدرس المقسّمة
+ * (مثل a1-00.ts الذي يستورد ./a1-00/intro) دون نسخ أو تعديل ملفات مؤقتة.
+ */
+function loadTsModule(file) {
+  if (moduleCache.has(file)) return moduleCache.get(file).exports;
+  const out = ts.transpileModule(readFileSync(file, "utf8"), {
+    compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2020, esModuleInterop: true },
+  }).outputText;
+  const mod = { exports: {} };
+  moduleCache.set(file, mod);
+  const req = (spec) => resolveSpecifier(spec, dirname(file));
+  new Function("require", "module", "exports", out)(req, mod, mod.exports);
+  return mod.exports;
+}
+
+function resolveSpecifier(spec, fromDir) {
+  if (spec.startsWith("node:") || (!spec.startsWith(".") && !spec.startsWith("@/"))) return nodeRequire(spec);
+  const base = spec.startsWith("@/") ? join(SRC, spec.slice(2)) : resolve(fromDir, spec);
+  for (const candidate of [base, `${base}.ts`, join(base, "index.ts")]) {
+    if (existsSync(candidate) && statSync(candidate).isFile()) {
+      return candidate.endsWith(".ts") ? loadTsModule(candidate) : nodeRequire(candidate);
+    }
+  }
+  throw new Error(`تعذّر حل الاستيراد '${spec}' من ${fromDir}`);
+}
 
 /* ── تحميل كل الدروس ككائنات حقيقية ── */
-function loadLesson(path) {
-  const src = readFileSync(path, "utf8");
-  const js = ts
-    .transpileModule(src, {
-      compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2020 },
-    })
-    .outputText.replace(/^import .*$/gm, "");
-  const tmp = join(TMP, path.split("/").pop().replace(".ts", ".cjs"));
-  writeFileSync(tmp, js);
-  const mod = require(tmp);
-  return Object.values(mod).find((v) => v && typeof v === "object" && v.id && v.lernziele);
+function loadLessons(path) {
+  const mod = loadTsModule(path);
+  return Object.values(mod).filter((value) => value && typeof value === "object" && value.id && value.lernziele);
 }
 
 const LESSONS = [];
 for (const level of ["a1", "a2", "b1", "b2"]) {
   for (const f of readdirSync(join(ROOT, "src/data/lessons", level))) {
     if (!f.endsWith(".ts") || f.endsWith(".test.ts")) continue;
-    const L = loadLesson(join(ROOT, "src/data/lessons", level, f));
-    if (L) LESSONS.push(L);
+    LESSONS.push(...loadLessons(join(ROOT, "src/data/lessons", level, f)));
   }
+}
+const lessonIds = LESSONS.map((lesson) => lesson.id);
+if (new Set(lessonIds).size !== lessonIds.length) {
+  throw new Error("تكرار معرّف درس في الملفات المُصدَّرة؛ أوقف الجرد بدلاً من إسقاط ملف بصمت.");
 }
 LESSONS.sort((a, b) => a.id.localeCompare(b.id));
 
@@ -78,7 +101,7 @@ function flags(L) {
 }
 
 console.log("════════════════════════════════════════════════════════════════");
-console.log("  جرد الدروس التفصيلي — DeutschPfad (A1→B2) — 45 درساً");
+console.log(`  جرد الدروس التفصيلي — DeutschPfad (A1→B2) — ${LESSONS.length} درساً`);
 console.log("════════════════════════════════════════════════════════════════\n");
 for (const level of ["a1", "a2", "b1", "b2"]) {
   const list = LESSONS.filter((l) => l.level.toLowerCase() === level);

@@ -1,5 +1,6 @@
 import { evaluateWriting } from "@/lib/writing/goethe-local";
-import type { LevelTestConfig, SkillResult, TestLevel, TestQuestion, TestResult, TestSkill } from "@/types/test";
+import type { LevelTestConfig, SkillResult, TestLevel, TestQuestion, TestResult, TestReviewItem, TestSkill } from "@/types/test";
+import {capToExamLevel, examPassed} from "./verdict";
 
 /**
  * محرك الاختبارات — التصحيح والتقييم والمستوى المقدر والاقتراحات التكيفية
@@ -41,6 +42,7 @@ export async function scoreSkill(
 ): Promise<SkillResult> {
   let total = 0;
   let correct = 0;
+  let answered = 0;
   for (const q of questions) {
     if (q.skill !== skill) continue;
 
@@ -53,6 +55,7 @@ export async function scoreSkill(
       for (let i = 0; i < subs.length; i++) {
         total++;
         const ans = answers.get(`${q.id}:${i}`);
+        if (typeof ans === "number") answered++;
         if (typeof ans === "number" && ans === subs[i].correct) correct++;
       }
       continue;
@@ -60,6 +63,7 @@ export async function scoreSkill(
 
     total++;
     const ans = answers.get(q.id);
+    if (typeof ans === "number" || (typeof ans === "string" && ans.trim() !== "")) answered++;
     if (q.kind === "mcq") {
       if (isMcqCorrect(q, typeof ans === "number" ? ans : null)) correct++;
     } else if (q.kind === "writing") {
@@ -69,7 +73,7 @@ export async function scoreSkill(
     }
   }
   const pct = total === 0 ? 0 : Math.round((correct / total) * 100);
-  return { skill, total, correct: Math.round(correct), pct, level: levelFromPct(pct) };
+  return { skill, total, correct: Math.round(correct), pct, level: levelFromPct(pct), answered };
 }
 
 /** مستوى CEFR من نسبة مئوية (تدرج تكيفي) */
@@ -110,6 +114,51 @@ export async function buildTestResult(input: {
 
   const reinforcement = recommendReinforcement(skillResults, input.level);
 
+  // مراجعة الأدلة (الدفعة 122): كل سؤالٍ بجواب المتعلّم وشاهده —
+  // كانت الشروح المكتوبة في البنك لا تُعرض في أي شاشة نتيجة.
+  const review: TestReviewItem[] = [];
+  for (const q of input.questions) {
+    if (q.kind === "reading" || q.kind === "listening") {
+      const subs = q.questions ?? [];
+      for (let i = 0; i < subs.length; i++) {
+        const ans = input.answers.get(`${q.id}:${i}`);
+        review.push({
+          id: `${q.id}:${i}`,
+          questionDe: subs[i].q,
+          questionAr: subs[i].qAr,
+          options: subs[i].options,
+          correct: subs[i].correct,
+          chosen: typeof ans === "number" ? ans : null,
+          explanation: subs[i].explanation,
+        });
+      }
+      continue;
+    }
+    const ans = input.answers.get(q.id);
+    if (q.kind === "writing") {
+      review.push({
+        id: q.id,
+        questionDe: q.questionDe ?? "",
+        questionAr: q.questionAr,
+        options: [],
+        correct: -1,
+        chosen: null,
+        answerText: typeof ans === "string" ? ans : undefined,
+        sampleAnswer: q.sampleAnswer,
+      });
+      continue;
+    }
+    review.push({
+      id: q.id,
+      questionDe: q.questionDe ?? "",
+      questionAr: q.questionAr,
+      options: q.options ?? [],
+      correct: q.correctIndex ?? 0,
+      chosen: typeof ans === "number" ? ans : null,
+      explanation: q.explanation,
+    });
+  }
+
   return {
     kind: input.kind,
     level: input.level,
@@ -118,9 +167,11 @@ export async function buildTestResult(input: {
     secondsUsed: Math.round((input.finishedAt - input.startedAt) / 1000),
     skillResults,
     overallPct,
-    estimatedLevel,
+    // السقف: لا يتجاوز مستوى الامتحان (منع A1 ← B2)، والنجاح منفرداً لكل وحدة في B1/B2
+    estimatedLevel: capToExamLevel(estimatedLevel, input.level),
     reinforcement,
-    passed: overallPct >= 60,
+    review,
+    passed: examPassed(input.level, skillResults),
   };
 }
 

@@ -5,18 +5,22 @@ import {Header} from "@/components/layout/header";
 import {MobileBottomNav} from "@/components/layout/mobile-bottom-nav";
 import {LLMProvider} from "@/components/providers/llm-provider";
 import {ProgressProvider} from "@/components/providers/progress-provider";
+import {ChunkRecovery} from "@/components/providers/chunk-recovery";
+import {GermanLang} from "@/components/providers/german-lang";
 import {ServiceWorkerRegister} from "@/components/providers/service-worker-register";
 import {ThemeProvider} from "@/components/providers/theme-provider";
+import {headers} from "next/headers";
 import {VoiceWarmup} from "@/components/providers/voice-warmup";
 import {fontInter, fontTajawal} from "@/lib/fonts";
 import {siteConfig} from "@/lib/site-config";
+import {serializeJsonLd} from "@/lib/security/json-ld";
 
 import "./globals.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   title: {
-    default: `${siteConfig.name} — تعلّم الألمانية من الصفر حتى الاحتراف (A1 → B2)`,
+    default: `${siteConfig.name} — تعلّم الألمانية من الصفر حتى B2`,
     template: `%s | ${siteConfig.name}`,
   },
   description: siteConfig.description,
@@ -54,11 +58,19 @@ export const viewport: Viewport = {
   viewportFit: "cover",
 };
 
-export default function RootLayout({
+/**
+ * كل الصفحات تُعرض عند الطلب: CSP بـ nonce لكل طلب (src/proxy.ts) لا يمكن تخزينه في HTML ثابت.
+ * التصريح هنا يمنع Next من محاولة توليد المسارات مسبقاً (صفحة الوحدة فشلت 500 بغيره).
+ */
+export const dynamic = "force-dynamic";
+
+export default async function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  // nonce الطلب (من proxy.ts) يُمرَّر لسكربت الثيم كي ينفَّذ تحت CSP دون unsafe-inline
+  const nonce = (await headers()).get("x-nonce") ?? undefined;
   return (
     <html
       lang="ar"
@@ -71,7 +83,7 @@ export default function RootLayout({
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
+            __html: serializeJsonLd({
               "@context": "https://schema.org",
               "@type": "Course",
               name: "درب الألمانية — تعلم الألمانية من A1 إلى B2",
@@ -90,7 +102,13 @@ export default function RootLayout({
             }),
           }}
         />
-        <ThemeProvider attribute="class" defaultTheme="system" enableSystem disableTransitionOnChange>
+        <ThemeProvider
+          attribute="class"
+          defaultTheme="system"
+          enableSystem
+          disableTransitionOnChange
+          nonce={nonce}
+        >
           <ProgressProvider>
             <LLMProvider>
               {/* overflow-x-clip يقصّ الفائض الأفقي دون أن يكسر position:sticky
@@ -101,7 +119,7 @@ export default function RootLayout({
                 {/* رابط تخطي التنقل — يظهر عند التركيز بلوحة المفاتيح فقط */}
                 <a
                   href="#main-content"
-                  className="sr-only z-[100] rounded-lg bg-primary px-4 py-2 font-semibold text-primary-foreground focus:not-sr-only focus:fixed focus:right-4 focus:top-4 focus:shadow-lg"
+                  className="sr-only z-[100] rounded-lg bg-primary px-4 py-2 font-semibold leading-6 text-primary-foreground focus:not-sr-only focus:fixed focus:right-4 focus:top-4 focus:shadow-lg"
                 >
                   تخطَّ إلى المحتوى الرئيسي
                 </a>
@@ -114,6 +132,8 @@ export default function RootLayout({
                 <MobileBottomNav />
               </div>
               <ServiceWorkerRegister />
+              <ChunkRecovery />
+              <GermanLang />
               <VoiceWarmup />
             </LLMProvider>
           </ProgressProvider>

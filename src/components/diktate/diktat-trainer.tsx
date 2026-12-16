@@ -14,6 +14,8 @@ import {Progress} from "@/components/ui/progress";
 import {speakGerman, stopSpeaking} from "@/lib/speech/voices";
 import {DIKTAT_LEVELS, getDiktateByLevel, type Diktat} from "@/data/diktate";
 import {cn} from "@/lib/utils";
+import {FilterChip} from "@/components/ui/filter-chip";
+import {multisetMatch} from "@/lib/dictation/multiset";
 
 /** تسوية للمقارنة: تجاهل علامات ونهايات */
 function norm(s: string): string {
@@ -29,8 +31,8 @@ function similar(a: string, b: string): boolean {
   const aw = norm(a).split(" ").filter(Boolean);
   const bw = norm(b).split(" ").filter(Boolean);
   if (aw.length === 0 || bw.length === 0) return false;
-  const hits = aw.filter((w) => bw.includes(w)).length;
-  return hits / Math.max(aw.length, bw.length) >= 0.85;
+  // عدّاد تكرار لا وجود: «der der Mann» لا تُقبل بـ«der Mann»
+  return multisetMatch(bw, aw).ratio >= 0.85;
 }
 
 export function DiktatTrainer() {
@@ -86,17 +88,13 @@ export function DiktatTrainer() {
       {/* اختيار المستوى */}
       <div className="flex flex-wrap gap-1.5">
         {DIKTAT_LEVELS.map((l) => (
-          <button
+          <FilterChip
             key={l}
-            type="button"
             onClick={() => selectLevel(l)}
-            className={cn(
-              "font-de rounded-lg border px-3 py-1.5 text-xs font-bold transition-colors",
-              level === l ? "border-primary bg-primary text-primary-foreground" : "bg-muted/40 text-muted-foreground hover:border-primary/40",
-            )}
+            active={level === l}
           >
             {l}
-          </button>
+          </FilterChip>
         ))}
       </div>
 
@@ -116,7 +114,7 @@ export function DiktatTrainer() {
 
             {/* التشغيل */}
             <div className="rounded-xl border bg-muted/20 p-4 text-center">
-              <p className="text-sm text-muted-foreground">🎧 استمع ثم اكتب ما سمعت:</p>
+              <p className="text-sm text-muted-foreground">استمع ثم اكتب ما سمعت:</p>
               <div className="mt-3 flex flex-wrap items-center justify-center gap-2">
                 <Button onClick={() => play(0.8)} className="gap-1.5">
                   <Ear className="h-4 w-4" aria-hidden="true" />
@@ -128,15 +126,22 @@ export function DiktatTrainer() {
               {!feedback && (
                 <button
                   type="button"
+                  aria-expanded={revealed}
+                  aria-controls="diktat-text"
                   onClick={() => setRevealed((v) => !v)}
-                  className="mt-2 inline-flex items-center gap-1 text-xs font-bold text-muted-foreground hover:text-primary"
+                  className="tap-target mt-2 gap-1 text-xs font-bold text-muted-foreground hover:text-primary"
                 >
                   <Eye className="h-3.5 w-3.5" aria-hidden="true" />
                   {revealed ? "إخفاء النص" : "عرض النص (استسلام)"}
                 </button>
               )}
-              {revealed && !feedback && (
-                <p className="font-de mt-2 rounded-lg border border-gold/40 bg-gold/10 p-3 text-sm" dir="ltr" lang="de">
+              {!feedback && (
+                <p
+                  id="diktat-text"
+                  className={`font-de mt-2 rounded-lg border border-gold/40 bg-gold/10 p-3 text-sm ${revealed ? "" : "hidden"}`}
+                  dir="ltr"
+                  lang="de"
+                >
                   {current.text}
                 </p>
               )}
@@ -152,6 +157,7 @@ export function DiktatTrainer() {
                   else next();
                 }}
                 placeholder="اكتب الجملة هنا…"
+                aria-label="اكتب الجملة الألمانية التي سمعتها"
                 dir="ltr"
                 lang="de"
                 disabled={!!feedback}
@@ -180,7 +186,7 @@ export function DiktatTrainer() {
                 )}
                 <div>
                   {feedback === "correct" ? (
-                    <p className="font-bold text-success">إملاء صحيح! 🎉</p>
+                    <p className="font-bold text-success">إملاء صحيح!</p>
                   ) : (
                     <>
                       <p className="font-bold text-destructive">ليس مطابقاً تماماً — النص الصحيح:</p>
@@ -195,7 +201,7 @@ export function DiktatTrainer() {
             {/* التلميحات */}
             {feedback && (
               <div className="rounded-xl border border-gold/40 bg-gold/10 p-3 text-sm">
-                <p className="font-bold text-gold-foreground">🔤 كلمات التركيز: {current.focusWords.join("، ")}</p>
+                <p className="font-bold text-gold-foreground">كلمات التركيز: {current.focusWords.join("، ")}</p>
                 <p className="mt-1 text-muted-foreground">{current.note}</p>
               </div>
             )}
@@ -212,7 +218,7 @@ export function DiktatTrainer() {
             </p>
             <p className="mt-1 font-bold">
               {score.correct / score.total >= 0.8
-                ? "ممتاز في الإملاء! 🏆"
+                ? "ممتاز في الإملاء!"
                 : "جيد — أعد الجولة لتحسين الدقة"}
             </p>
             <Button className="mt-4" onClick={next} variant="outline">

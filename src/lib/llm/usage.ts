@@ -1,4 +1,5 @@
 import {getRecord, putRecord} from "@/lib/storage/db";
+import { localDayKey } from "@/lib/time/local-day";
 
 /**
  * العدّاد اليومي لطلبات LLM (جهة العميل)
@@ -16,7 +17,7 @@ interface UsageRecord {
 }
 
 function todayKey(): string {
-  return new Date().toISOString().slice(0, 10);
+  return localDayKey();
 }
 
 /** القراءة الافتراضية من البيئة */
@@ -83,10 +84,4 @@ export async function resetUsageToday(): Promise<void> {
   } catch {
     /* تجاهل */
   }
-}
-
-/** الطلبات المتبقية اليوم (للعدّاد المرئي) */
-export async function getRemainingCount(): Promise<number> {
-  const [limit, usage] = await Promise.all([getDailyLimit(), getTodayUsage()]);
-  return Math.max(0, limit - usage.count);
 }

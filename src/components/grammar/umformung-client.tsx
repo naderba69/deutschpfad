@@ -4,6 +4,7 @@ import * as React from "react";
 import {CheckCircle2, Dices, Lightbulb, Send, XCircle} from "lucide-react";
 
 import {AutoGrowTextarea} from "@/components/shared/auto-grow-textarea";
+import {LangDe} from "@/components/shared/lang-de";
 import {Button} from "@/components/ui/button";
 import {Progress} from "@/components/ui/progress";
 import {playCorrect, playWrong} from "@/lib/audio/sfx";
@@ -172,8 +173,8 @@ export function UmformungClient() {
   return (
     <div className="mx-auto w-full max-w-2xl px-4 py-8 sm:px-6">
       <div className="mb-6 space-y-3">
-        <h1 className="text-balance text-3xl font-extrabold tracking-tight sm:text-4xl">
-          🔄 تحويل الأزمنة (Umformung)
+        <h1 className="text-balance text-3xl font-extrabold sm:text-4xl">
+تحويل الأزمنة (Umformung)
         </h1>
         <p className="max-w-2xl text-sm leading-relaxed text-muted-foreground">
           مهارة جوهرية في Goethe B1/B2: حوّل الجملة إلى الزمن المطلوب. يقبل التصحيح الصيغ
@@ -185,7 +186,7 @@ export function UmformungClient() {
         <div className="py-10 text-center text-sm text-muted-foreground">جارٍ تحضير التمارين…</div>
       ) : finished ? (
         <div className="rounded-2xl border border-success/40 bg-success/10 p-6 text-center">
-          <p className="text-3xl" aria-hidden="true">🏆</p>
+          <p className="text-3xl" aria-hidden="true"></p>
           <h2 className="mt-2 text-lg font-extrabold">أتممت جلسة التحويل!</h2>
           <p className="mt-1 text-sm text-muted-foreground">
             أجبت صحيحاً عن <span className="font-de font-extrabold">{score}/{shuffled.length}</span> — بمحاولات {attempts}
@@ -209,7 +210,11 @@ export function UmformungClient() {
       ) : (
         <div className="space-y-4">
           <div className="flex items-center gap-3">
-            <Progress value={progress} className="h-2 flex-1" />
+            <Progress
+              value={progress}
+              aria-label={`التقدم في تمرين التحويل: أُنجز ${idx} من ${shuffled.length}`}
+              className="h-2 flex-1"
+            />
             <span className="font-de shrink-0 text-xs font-bold text-primary">{idx + 1}/{shuffled.length}</span>
           </div>
 
@@ -219,7 +224,7 @@ export function UmformungClient() {
                 {task.level}
               </span>
               <span className="rounded-full bg-gold/10 px-2.5 py-0.5 text-[11px] font-extrabold text-gold-strong">
-                ← {task.to}
+                ← <LangDe>{task.to}</LangDe>
               </span>
             </div>
             <p className="font-de mt-3 text-xl font-extrabold" dir="ltr" lang="de">
@@ -267,7 +272,7 @@ export function UmformungClient() {
               <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-success" aria-hidden="true" />
               <div>
                 <p className="font-bold text-success">أحسنت! الصياغة صحيحة.</p>
-                <p className="font-de mt-1 text-muted-foreground" dir="ltr">✅ {task.answers[0]}</p>
+                <p className="font-de mt-1 text-muted-foreground" dir="ltr">{task.answers[0]}</p>
               </div>
             </div>
           )}

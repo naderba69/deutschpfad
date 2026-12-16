@@ -1,0 +1,17 @@
+# وحدة systemd لتشغيل الخدمة الصوتية على خادم Linux (مثل Oracle Always Free).
+# التثبيت: انسخ المجلد إلى /opt/deutschpfad/audio-service، وأنشئ .venv، ثم ضع الإعدادات في /etc/deutschpfad-audio.env
+[Unit]
+Description=DeutschPfad audio service
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=audio
+WorkingDirectory=/opt/deutschpfad/audio-service
+EnvironmentFile=/etc/deutschpfad-audio.env
+ExecStart=/opt/deutschpfad/audio-service/.venv/bin/uvicorn app.main:create_app --factory --host 0.0.0.0 --port 8081
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

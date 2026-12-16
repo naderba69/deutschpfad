@@ -40,6 +40,7 @@ export function ReadingLibraryClient() {
             <button
               key={l}
               type="button"
+              aria-pressed={level === l}
               onClick={() => {
                 setLevel(l);
                 setActive(null);
@@ -71,7 +72,7 @@ export function ReadingLibraryClient() {
                 </Badge>
                 <span className="text-xs text-muted-foreground">{r.category}</span>
                 {r.examType && (
-                  <Badge variant="secondary" className="text-[9px]">
+                  <Badge variant="secondary" className="text-[11px]">
                     {r.examType}
                   </Badge>
                 )}
@@ -114,7 +115,14 @@ export function ReadingLibraryClient() {
                   <Headphones className="h-4 w-4" aria-hidden="true" />
                   استمع للنص مرتين
                 </Button>
-                <Button variant="outline" size="sm" onClick={() => setShowAr((v) => !v)} className="gap-1.5">
+                <Button
+                  variant="outline"
+                  size="sm"
+                  aria-expanded={showAr}
+                  aria-controls="reading-translation"
+                  onClick={() => setShowAr((v) => !v)}
+                  className="gap-1.5"
+                >
                   <Languages className="h-4 w-4" aria-hidden="true" />
                   {showAr ? "إخفاء الترجمة" : "الترجمة العربية"}
                 </Button>
@@ -124,18 +132,20 @@ export function ReadingLibraryClient() {
               <p className="font-de text-base leading-relaxed" dir="ltr" lang="de">
                 {current.text}
               </p>
-              {showAr && (
-                <p className="rounded-lg border border-primary/20 bg-primary/5 p-3 text-sm leading-relaxed text-muted-foreground">
-                  {current.textAr}
-                </p>
-              )}
+              <p
+                id="reading-translation"
+                hidden={!showAr}
+                className="rounded-lg border border-primary/20 bg-primary/5 p-3 text-sm leading-relaxed text-muted-foreground"
+              >
+                {current.textAr}
+              </p>
             </CardContent>
           </Card>
 
           {/* أسئلة الفهم */}
           <Card>
             <CardHeader className="border-b bg-muted/20">
-              <CardTitle className="text-lg">أسئلة الفهم 🎯</CardTitle>
+              <CardTitle className="text-lg">أسئلة الفهم</CardTitle>
             </CardHeader>
             <CardContent className="space-y-4 p-5">
               {(current.questions ?? []).map((q, qi) => {
@@ -173,7 +183,7 @@ export function ReadingLibraryClient() {
                     </div>
                     {selected !== undefined && q.explanation && (
                       <p className="mt-2 rounded-lg bg-muted/40 p-2 text-xs text-muted-foreground">
-                        💡 {q.explanation}
+{q.explanation}
                       </p>
                     )}
                   </div>
