@@ -8,6 +8,7 @@ import {Badge} from "@/components/ui/badge";
 import {Button} from "@/components/ui/button";
 import {Card, CardContent, CardHeader, CardTitle} from "@/components/ui/card";
 import {READING_LIBRARY, type ReadingText} from "@/data/reading/library";
+import {prepareReadingQuestions} from "@/lib/reading/prepare-questions";
 import {speakSequence} from "@/lib/speech/voices";
 import {cn} from "@/lib/utils";
 
@@ -24,6 +25,11 @@ export function ReadingLibraryClient() {
 
   const filtered = READING_LIBRARY.filter((r) => level === "all" || r.level === level);
   const current = active ?? filtered[0];
+  // خلط الخيارات مرة لكل نص معروض، حتى لا تكون الإجابة الصحيحة دائماً الخيار الأول
+  const questions = React.useMemo(
+    () => prepareReadingQuestions(current?.questions ?? []),
+    [current],
+  );
 
   const selectText = (r: ReadingText) => {
     setActive(r);
@@ -148,7 +154,7 @@ export function ReadingLibraryClient() {
               <CardTitle className="text-lg">أسئلة الفهم</CardTitle>
             </CardHeader>
             <CardContent className="space-y-4 p-5">
-              {(current.questions ?? []).map((q, qi) => {
+              {questions.map((q, qi) => {
                 const selected = answers[q.q];
                 return (
                   <div key={qi} className="rounded-xl border bg-card p-3">

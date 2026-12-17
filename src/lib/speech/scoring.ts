@@ -60,6 +60,19 @@ export function wordSimilarity(a: string, b: string): number {
   return 1 - dist / maxLen;
 }
 
+/**
+ * طيّ الكتابة الألمانية البديلة للمقارنة فقط: ß=ss، وä/ö/ü=ae/oe/ue.
+ * المتعلم يُنطق «heiße» ويعيدها التعرف أحياناً «heisse»، وكلاهما نطق صحيح.
+ * لا يُعرض الطيّ للمتعلم: الكلمات الناقصة تبقى بكتابتها الأصلية.
+ */
+export function foldGermanSpelling(word: string): string {
+  return word
+    .replace(/ß/g, "ss")
+    .replace(/ä/g, "ae")
+    .replace(/ö/g, "oe")
+    .replace(/ü/g, "ue");
+}
+
 /** عتبة اعتبار تهجئة الكلمة مطابقة تقريبياً */
 const MATCH_THRESHOLD = 0.66;
 
@@ -93,7 +106,7 @@ export function scorePronunciation(target: string, recognized: string): Pronunci
     let bestSim = 0;
     for (let j = 0; j < recognizedWords.length; j++) {
       if (usedRecognized.has(j)) continue;
-      const sim = wordSimilarity(targetWord, recognizedWords[j]);
+      const sim = wordSimilarity(foldGermanSpelling(targetWord), foldGermanSpelling(recognizedWords[j]));
       if (sim > bestSim) {
         bestSim = sim;
         bestIdx = j;
