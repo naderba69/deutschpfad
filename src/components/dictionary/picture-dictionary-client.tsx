@@ -4,9 +4,24 @@ import * as React from "react";
 import {Search} from "lucide-react";
 
 import {SpeakButton} from "@/components/shared/speak-button";
+import {VocabKindBadge} from "@/components/shared/vocab-kind";
 import {cn} from "@/lib/utils";
 import {getLevelVocab} from "@/data/vocabulary";
 import type { VocabEntry } from "@/data/vocabulary/a1";
+import {FilterChip} from "@/components/ui/filter-chip";
+import {Button} from "@/components/ui/button";
+
+/** عدد البطاقات دفعة واحدة (كان 200 بطاقة معاً) */
+const PAGE_SIZE = 60;
+
+/** رمز «بلا صورة» داخلياً: يبقى للتصفية، ويُعرض بحرف الكلمة الأول بدل مربع أزرق */
+const NO_PICTURE = "🟦";
+
+/** الحرف الأول من الكلمة بلا أداة التعريف (der/die/das) */
+function initialOf(de: string): string {
+  const bare = de.replace(/^(der|die|das)\s+/i, "");
+  return bare.charAt(0).toUpperCase();
+}
 
 /**
  * ═══════════════════════════════════════════════════════════
@@ -84,22 +99,15 @@ function emojiFor(word: string): string {
   const key = word.toLowerCase().replace(/[^a-zäöüß]/g, "");
   if (EMOJI[key]) return EMOJI[key];
   if (EMOJI[word.toLowerCase()]) return EMOJI[word.toLowerCase()];
-  return "🟦";
+  return NO_PICTURE;
 }
 
 /** دمج مفردات A1/A2 مع الإيموجي التلقائي */
-function buildVisual(): { de: string; ar: string; emoji: string; level: string }[] {
-  const out: { de: string; ar: string; emoji: string; level: string }[] = [];
+function buildVisual(): { de: string; ar: string; g?: string; ex?: string; emoji: string; level: string }[] {
+  const out: { de: string; ar: string; g?: string; ex?: string; emoji: string; level: string }[] = [];
   for (const lvl of ["A1", "A2"] as const) {
-    try {
-      const vocab = getLevelVocab(lvl);
-      for (const unit of Object.values(vocab) as unknown as VocabEntry[][]) {
-        for (const entry of unit) {
-          out.push({ de: entry.de, ar: entry.ar, emoji: emojiFor(entry.de), level: lvl });
-        }
-      }
-    } catch {
-      /* تجاهل */
+    for (const entry of getLevelVocab(lvl) as VocabEntry[]) {
+      out.push({ de: entry.de, ar: entry.ar, g: entry.g, ex: entry.ex, emoji: emojiFor(entry.de), level: lvl });
     }
   }
   // أضف البنك البصري اليدوي (لا يكرر الموجود)
@@ -125,6 +133,7 @@ export function PictureDictionaryClient() {
   const [query, setQuery] = React.useState("");
   const [level, setLevel] = React.useState<"all" | "A1" | "A2">("all");
   const [emojiFilter, setEmojiFilter] = React.useState<string>("all");
+  const [shown, setShown] = React.useState(PAGE_SIZE);
 
   const filtered = all.filter((v) => {
     if (level !== "all" && v.level !== level) return false;
@@ -139,8 +148,8 @@ export function PictureDictionaryClient() {
   return (
     <div className="mx-auto w-full max-w-4xl px-4 py-8 sm:px-6">
       <div className="mb-6 space-y-3">
-        <h1 className="text-balance text-3xl font-extrabold tracking-tight sm:text-4xl">
-          🖼️ المعجم المصوّر
+        <h1 className="text-balance text-3xl font-extrabold sm:text-4xl">
+          المعجم المصوّر
         </h1>
         <p className="max-w-2xl text-sm leading-relaxed text-muted-foreground">
           كلمات A1–A2 بربط بصري (إيموجي دلالي) + نطق — الصورة تثبّت الكلمة في الذاكرة أسرع
@@ -150,70 +159,77 @@ export function PictureDictionaryClient() {
           <div className="relative flex-1">
             <Search className="absolute start-3 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" aria-hidden="true" />
             <input
+              aria-label="ابحث في القاموس المصوّر"
               value={query}
-              onChange={(e) => setQuery(e.target.value)}
+              onChange={(e) => { setQuery(e.target.value); setShown(PAGE_SIZE); }}
               placeholder="ابحث بالكلمة أو بالعربية…"
               className="h-10 w-full rounded-xl border border-input bg-background ps-9 pe-3 text-sm outline-none focus:border-primary focus:ring-2 focus:ring-ring"
             />
           </div>
           <div className="flex gap-1.5" role="group" aria-label="المستوى">
             {(["all", "A1", "A2"] as const).map((l) => (
-              <button
+              <FilterChip
                 key={l}
-                type="button"
-                onClick={() => setLevel(l)}
-                className={cn(
-                  "rounded-lg border px-3 py-1.5 text-xs font-bold transition-colors",
-                  level === l ? "border-primary bg-primary text-primary-foreground" : "bg-background hover:border-primary/50",
-                )}
+                onClick={() => { setLevel(l); setShown(PAGE_SIZE); }}
+                active={level === l}
               >
                 {l === "all" ? "الكل" : l}
-              </button>
+              </FilterChip>
             ))}
           </div>
         </div>
-        <div className="flex flex-wrap gap-1.5">
+        <div className="flex flex-wrap gap-1.5" role="group" aria-label="تصفية بالفئة الدلالية">
           {CATEGORIES.map((c) => (
-            <button
+            <FilterChip
               key={c.id}
-              type="button"
-              onClick={() => setEmojiFilter(c.id)}
-              className={cn(
-                "rounded-full border px-3 py-1 text-xs font-bold transition-colors",
-                emojiFilter === c.id ? "border-primary bg-primary/10 text-primary" : "bg-background hover:border-primary/40",
-              )}
+              onClick={() => { setEmojiFilter(c.id); setShown(PAGE_SIZE); }}
+              active={emojiFilter === c.id}
             >
-              {c.id === "all" ? "🗂️ الكل" : `${c.id} ${c.label}`}
-            </button>
+              {c.label}
+            </FilterChip>
           ))}
         </div>
       </div>
 
-      <p className="mb-3 text-xs font-bold text-muted-foreground">
+      <p className="mb-3 text-xs font-bold text-muted-foreground" role="status">
         {filtered.length} كلمة مرئية
       </p>
 
-      <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-4">
-        {filtered.slice(0, 200).map((v) => (
-          <div
+      <ul className="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-4">
+        {filtered.slice(0, shown).map((v) => (
+          <li
             key={`${v.de}-${v.ar}`}
             className="flex items-center gap-2.5 rounded-xl border bg-card p-3 transition-shadow hover:shadow-soft"
           >
             <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-muted text-xl" aria-hidden="true">
-              {v.emoji}
+              {v.emoji === NO_PICTURE ? <span className="font-de text-base font-extrabold text-primary">{initialOf(v.de)}</span> : v.emoji}
             </span>
             <div className="min-w-0 flex-1">
               <div className="flex items-center gap-1">
                 <span className="font-de truncate text-sm font-bold" dir="ltr" lang="de">
                   {v.de}
                 </span>
-                <SpeakButton text={v.de} size="icon" className="h-6 w-6" />
+                <VocabKindBadge g={v.g} />
+                <SpeakButton text={v.de} size="icon" className="h-8 w-8" />
               </div>
               <p className="truncate text-xs text-muted-foreground">{v.ar}</p>
+              {v.ex && (
+                <p className="font-de truncate text-[11px] text-muted-foreground" dir="ltr" lang="de">
+                  {v.ex}
+                </p>
+              )}
             </div>
-          </div>
+          </li>
         ))}
-      </div>
+      </ul>
+      {filtered.length > shown ? (
+        <div className="flex flex-col items-center gap-2 pt-4">
+          <p className="text-xs text-muted-foreground">تُعرض {shown} من {filtered.length} كلمة</p>
+          <Button variant="outline" onClick={() => setShown((n) => n + PAGE_SIZE)}>
+            عرض {Math.min(PAGE_SIZE, filtered.length - shown)} كلمة أخرى
+          </Button>
+        </div>
+      ) : null}
       {filtered.length === 0 && (
         <p className="py-10 text-center text-sm text-muted-foreground">لا نتائج — جرّب كلمة أخرى.</p>
       )}
