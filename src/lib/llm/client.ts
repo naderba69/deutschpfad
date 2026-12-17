@@ -2,6 +2,7 @@ import {getCachedLLM, setCachedLLM} from "@/lib/llm/cache";
 import {hashLLMRequest} from "@/lib/llm/hash";
 import {getDailyLimit, getTodayUsage, incrementUsage} from "@/lib/llm/usage";
 import type { LLMCallInput, LLMMessage, LLMProviderName, LLMResult, LLMStatus } from "@/types/llm";
+import { getUserKey, hasUserKey } from "./user-key-store";
 
 /**
  * دالة الاستدعاء الموحّدة (جهة العميل):
@@ -52,14 +53,8 @@ export async function callLLM(input: LLMCallInput): Promise<LLMResult> {
 
   // ═══ P0-02: مسار BYOK — مفتاح المستخدم الخاص (Gemini) يعمل من المتصفح
   // مباشرة دون المرور بخادمنا (لا تكلفة على صاحب المنصة، ولا يُرسل المفتاح
-  // لأي خادم تابع للمشروع). يُخزَّن محلياً فقط ويُستثنى من النسخة الاحتياطية. ═══
-  const userKey = (() => {
-    try {
-      return typeof window !== "undefined" ? window.localStorage.getItem("dp:llm:user-key") ?? "" : "";
-    } catch {
-      return "";
-    }
-  })();
+  // لأي خادم تابع للمشروع). يُخزَّن في الجلسة فقط (sessionStorage) ويُستثنى من النسخة الاحتياطية. ═══
+  const userKey = getUserKey();
   if (userKey && !input.forceServer) {
     try {
       const content = await callGeminiDirect(userKey, input.messages, {
@@ -115,11 +110,7 @@ export async function callLLM(input: LLMCallInput): Promise<LLMResult> {
 
 /** هل مفتاح BYOK محفوظ محلياً؟ */
 function hasUserLLMKey(): boolean {
-  try {
-    return typeof window !== "undefined" && !!window.localStorage.getItem("dp:llm:user-key");
-  } catch {
-    return false;
-  }
+  return hasUserKey();
 }
 
 /** جلب حالة الخدمة (لإخفاء الميزات عند غياب المفاتيح) */

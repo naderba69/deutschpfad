@@ -16,16 +16,9 @@
 import type { Lesson } from "@/types/lesson";
 import { balanceChoiceTree } from "@/lib/tests/balance-options";
 import { applyDialogueIpa } from "./dialogue-ipa";
+import { GLOBAL_ORDER } from "./lessons-order.config";
 
-/** ترتيب معرّفات RAW_LESSONS حرفياً (يحرسه level-loaders.test.ts) */
-export const GLOBAL_ORDER: readonly string[] = [
-  "a1-00", "a1-01", "a1-01b", "a1-02", "a1-03", "a1-04", "a1-05", "a1-06", "a1-07", "a1-08",
-  "a1-09", "a1-10", "a1-11", "a1-12", "a1-14", "a1-13", "a2-01", "a2-02", "a2-03", "a2-04",
-  "a2-05", "a2-06", "a2-07", "a2-08", "a2-09", "a2-10", "a2-11", "a2-12", "a2-13", "b1-01",
-  "b1-02", "b1-03", "b1-04", "b1-05", "b1-06", "b1-07", "b1-08", "b1-09", "b1-10", "b1-12",
-  "b1-11", "b2-01", "b2-02", "b2-03", "b2-04", "b2-11", "b2-05", "b2-06", "b2-07", "b2-08",
-  "b2-09", "b2-10", "b2-12", "b2-13",
-];
+export { GLOBAL_ORDER } from "./lessons-order.config";
 
 const LOADERS: Record<string, () => Promise<{ RAW: Lesson[] }>> = {
   A1: () => import("./a1-level").then((m) => ({ RAW: m.A1_RAW_LESSONS })),
