@@ -11,7 +11,7 @@ function memStore() {
   };
 }
 
-describe("مخزن مفتاح BYOK", () => {
+describe("مخزن مفتاح BYOK في المتصفح", () => {
   let local: ReturnType<typeof memStore>;
   let session: ReturnType<typeof memStore>;
 
@@ -21,31 +21,35 @@ describe("مخزن مفتاح BYOK", () => {
     (globalThis as any).window = {localStorage: local, sessionStorage: session};
   });
 
-  it("يحفظ في sessionStorage ولا يكتب في localStorage أبداً", () => {
+  it("يحفظ في localStorage ويبقى بعد إعادة القراءة", () => {
     setUserKey("AIza-test-1234");
-    expect(session._m.get(USER_KEY_STORAGE_KEY)).toBe("AIza-test-1234");
-    expect(local._m.has(USER_KEY_STORAGE_KEY)).toBe(false);
+    expect(local._m.get(USER_KEY_STORAGE_KEY)).toBe("AIza-test-1234");
     expect(getUserKey()).toBe("AIza-test-1234");
     expect(hasUserKey()).toBe(true);
   });
 
-  it("يحذف نسخة قديمة من localStorage عند أول استعمال", () => {
-    local._m.set(USER_KEY_STORAGE_KEY, "old-key-9999");
-    expect(getUserKey()).toBe("");
-    expect(local._m.has(USER_KEY_STORAGE_KEY)).toBe(false);
+  it("لا يكتب في sessionStorage أبداً", () => {
+    setUserKey("abc");
+    expect(session._m.has(USER_KEY_STORAGE_KEY)).toBe(false);
   });
 
-  it("clearUserKey يحذف المفتاح من الجلسة", () => {
+  it("يحذف بقايا sessionStorage من الإصدار السابق عند أول استعمال", () => {
+    session._m.set(USER_KEY_STORAGE_KEY, "old-session-key");
+    expect(getUserKey()).toBe("");
+    expect(session._m.has(USER_KEY_STORAGE_KEY)).toBe(false);
+  });
+
+  it("clearUserKey يحذف المفتاح من المتصفح", () => {
     setUserKey("abc");
     clearUserKey();
     expect(getUserKey()).toBe("");
     expect(hasUserKey()).toBe(false);
   });
 
-  it("بدون sessionStorage يرمي خطأ عند الحفظ ولا يتسرب إلى localStorage", () => {
-    (globalThis as any).window = {localStorage: local};
+  it("بدون localStorage يرمي خطأ عند الحفظ", () => {
+    (globalThis as any).window = {sessionStorage: session};
     expect(() => setUserKey("x")).toThrow();
-    expect(local._m.has(USER_KEY_STORAGE_KEY)).toBe(false);
+    expect(session._m.has(USER_KEY_STORAGE_KEY)).toBe(false);
   });
 
   it("بدون window (الخادم) يرجع قيمة فارغة", () => {

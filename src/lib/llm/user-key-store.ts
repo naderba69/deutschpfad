@@ -1,12 +1,20 @@
 /**
- * تخزين مفتاح الذكاء الاصطناعي الخاص بالمستخدم (BYOK).
+ * تخزين مفتاح الذكاء الاصطناعي الخاص بالمستخدم (BYOK) في المتصفح.
  *
- * يُحفظ في sessionStorage فقط: يبقى ما دامت نافذة المتصفح مفتوحة، ويختفي عند إغلاقها.
- * لا يُكتب في localStorage أبداً. وعند أول استعمال نحذف أي نسخة قديمة بقيت في localStorage
- * من الإصدار السابق، حتى لا يبقى المفتاح على الجهاز بعد الإغلاق.
+ * يُحفظ في localStorage ويبقى في هذا المتصفح حتى يحذفه المستخدم.
+ * لا يُرسل إلى أي خادم، ويُستثنى من النسخة الاحتياطية.
+ * عند أول استعمال نحذف أي نسخة كانت في sessionStorage من إصدار سابق.
  */
 
 export const USER_KEY_STORAGE_KEY = "dp:llm:user-key";
+
+function local(): Storage | null {
+  try {
+    return typeof window !== "undefined" ? window.localStorage : null;
+  } catch {
+    return null;
+  }
+}
 
 function session(): Storage | null {
   try {
@@ -16,27 +24,19 @@ function session(): Storage | null {
   }
 }
 
-function legacyLocal(): Storage | null {
+/** يحذف النسخة من sessionStorage إن وُجدت (بقايا الإصدار السابق). */
+export function purgeSessionUserKey(): void {
   try {
-    return typeof window !== "undefined" ? window.localStorage : null;
-  } catch {
-    return null;
-  }
-}
-
-/** يحذف النسخة القديمة من localStorage إن وُجدت. */
-export function purgeLegacyUserKey(): void {
-  try {
-    legacyLocal()?.removeItem(USER_KEY_STORAGE_KEY);
+    session()?.removeItem(USER_KEY_STORAGE_KEY);
   } catch {
     /* تجاهل */
   }
 }
 
 export function getUserKey(): string {
-  purgeLegacyUserKey();
+  purgeSessionUserKey();
   try {
-    return session()?.getItem(USER_KEY_STORAGE_KEY) ?? "";
+    return local()?.getItem(USER_KEY_STORAGE_KEY) ?? "";
   } catch {
     return "";
   }
@@ -46,18 +46,18 @@ export function hasUserKey(): boolean {
   return getUserKey() !== "";
 }
 
-/** يحفظ المفتاح في الجلسة. يرمي خطأ إن تعذّر الحفظ. */
+/** يحفظ المفتاح في المتصفح. يرمي خطأ إن تعذّر الحفظ. */
 export function setUserKey(value: string): void {
-  purgeLegacyUserKey();
-  const store = session();
-  if (!store) throw new Error("sessionStorage unavailable");
+  purgeSessionUserKey();
+  const store = local();
+  if (!store) throw new Error("localStorage unavailable");
   store.setItem(USER_KEY_STORAGE_KEY, value);
 }
 
 export function clearUserKey(): void {
-  purgeLegacyUserKey();
+  purgeSessionUserKey();
   try {
-    session()?.removeItem(USER_KEY_STORAGE_KEY);
+    local()?.removeItem(USER_KEY_STORAGE_KEY);
   } catch {
     /* تجاهل */
   }

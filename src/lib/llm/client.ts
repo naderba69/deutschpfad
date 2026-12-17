@@ -53,7 +53,7 @@ export async function callLLM(input: LLMCallInput): Promise<LLMResult> {
 
   // ═══ P0-02: مسار BYOK — مفتاح المستخدم الخاص (Gemini) يعمل من المتصفح
   // مباشرة دون المرور بخادمنا (لا تكلفة على صاحب المنصة، ولا يُرسل المفتاح
-  // لأي خادم تابع للمشروع). يُخزَّن في الجلسة فقط (sessionStorage) ويُستثنى من النسخة الاحتياطية. ═══
+  // لأي خادم تابع للمشروع). يُخزَّن محلياً في هذا المتصفح فقط (localStorage) ويُستثنى من النسخة الاحتياطية. ═══
   const userKey = getUserKey();
   if (userKey && !input.forceServer) {
     try {

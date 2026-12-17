@@ -9,7 +9,7 @@ import { getUserKey, setUserKey, clearUserKey } from "@/lib/llm/user-key-store";
 /**
  * ═══════════════════════════════════════════════════════════
  *  مفتاحك الخاص للذكاء الاصطناعي (BYOK) — إصلاح P0-02
- *  · يُحفظ محلياً فقط على جهازك (sessionStorage: يُمسح عند إغلاق المتصفح)
+ *  · يُحفظ محلياً فقط على جهازك (localStorage: يبقى في هذا المتصفح حتى تحذفه)
  *  · يُستدعى المزود (Gemini) مباشرة من متصفحك — لا يمر بخادم المنصة
  *  · لا يُصدَّر في النسخة الاحتياطية أبداً
  *  · بدون مفتاح: الميزات الذكية مخفية — صاحب المنصة لا يدفع شيئاً
@@ -39,7 +39,7 @@ export function ByokCard() {
       setUserKey(value);
       setSaved(true);
       setKey("••••••••" + value.slice(-4));
-      setStatus("✓ حُفظ مفتاحك في هذه الجلسة — يُمسح عند إغلاق المتصفح");
+      setStatus("✓ حُفظ مفتاحك محلياً في هذا المتصفح — الميزات الذكية مفعّلة الآن");
       window.dispatchEvent(new Event("llm-key-changed"));
     } catch {
       setStatus("⚠️ تعذّر الحفظ");
