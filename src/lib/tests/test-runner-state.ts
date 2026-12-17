@@ -21,3 +21,21 @@ export function isQuestionAnswered(answers: Map<string, unknown>, questionId: st
 export function canJumpToSection(currentIdx: number, targetIdx: number): boolean {
   return targetIdx > currentIdx;
 }
+
+/**
+ * بوابة تسليم لمرة واحدة: `claim()` تُعيد true مرة واحدة فقط.
+ * تمنع التسليم المزدوج عند الضغط المتكرر على «تسليم» أو تزامنه مع انتهاء الوقت.
+ */
+export function createSubmitGate(): {claim: () => boolean; reset: () => void} {
+  let claimed = false;
+  return {
+    claim: () => {
+      if (claimed) return false;
+      claimed = true;
+      return true;
+    },
+    reset: () => {
+      claimed = false;
+    },
+  };
+}

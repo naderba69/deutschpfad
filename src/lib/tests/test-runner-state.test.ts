@@ -24,3 +24,20 @@ describe("حالة مشغّل الاختبار", () => {
     expect(canJumpToSection(1, 3)).toBe(true);
   });
 });
+
+describe("بوابة التسليم لمرة واحدة", () => {
+  it("تسمح بالتسليم مرة واحدة فقط", async () => {
+    const {createSubmitGate} = await import("./test-runner-state");
+    const gate = createSubmitGate();
+    expect(gate.claim()).toBe(true);
+    expect(gate.claim()).toBe(false);
+    expect(gate.claim()).toBe(false);
+  });
+  it("تُعاد فتحها بعد reset فقط", async () => {
+    const {createSubmitGate} = await import("./test-runner-state");
+    const gate = createSubmitGate();
+    gate.claim();
+    gate.reset();
+    expect(gate.claim()).toBe(true);
+  });
+});

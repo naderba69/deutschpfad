@@ -12,7 +12,7 @@ import {Progress} from "@/components/ui/progress";
 import {speakSequence} from "@/lib/speech/voices";
 import {buildTestResult, formatTime} from "@/lib/tests/test-engine";
 import {useCountdown} from "@/lib/tests/use-countdown";
-import {canJumpToSection, isQuestionAnswered} from "@/lib/tests/test-runner-state";
+import {canJumpToSection, createSubmitGate, isQuestionAnswered} from "@/lib/tests/test-runner-state";
 import {
   clearTestRun,
   readTestRun,
@@ -178,7 +178,10 @@ function TestRunnerSession({ kind, level, sections, questions, title, resetKey ,
 
   const current = sectionQuestions[questionIdx];
 
+  const submitGateRef = React.useRef(createSubmitGate());
   const submitTest = async () => {
+    // تسليم لمرة واحدة: ضغطة مكررة أو تزامن مع انتهاء الوقت لا يُنشئ نتيجة ثانية
+    if (!submitGateRef.current.claim()) return;
     const res = await buildTestResult({
       kind,
       level,
@@ -232,6 +235,7 @@ function TestRunnerSession({ kind, level, sections, questions, title, resetKey ,
   const restart = React.useCallback(() => {
     if (persistKey) clearTestRun(persistKey);
     setRunKey((k) => k + 1);
+    submitGateRef.current.reset(); // محاولة جديدة تحتاج تسليمها الخاص
     setSectionIdx(0);
     setQuestionIdx(0);
     setAnswers(new Map());
