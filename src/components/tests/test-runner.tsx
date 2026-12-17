@@ -12,6 +12,7 @@ import {Progress} from "@/components/ui/progress";
 import {speakSequence} from "@/lib/speech/voices";
 import {buildTestResult, formatTime} from "@/lib/tests/test-engine";
 import {useCountdown} from "@/lib/tests/use-countdown";
+import {canJumpToSection, isQuestionAnswered} from "@/lib/tests/test-runner-state";
 import {
   clearTestRun,
   readTestRun,
@@ -267,10 +268,7 @@ function TestRunnerSession({ kind, level, sections, questions, title, resetKey ,
     );
   }
 
-  const answeredCount = sectionQuestions.filter((q) => {
-    const a = answers.get(q.id);
-    return a !== undefined && a !== null && a !== "";
-  }).length;
+  const answeredCount = sectionQuestions.filter((q) => isQuestionAnswered(answers, q.id)).length;
 
   /* إعلان تغيّر القسم — وُجِد في التدقيق أنه كان يُعرَض داخل شريط الحالة وحده،
      والشريط يختفي في فرع «لا توجد أسئلة»، فتنتقل الشاشة بصمت. صار الشريط
@@ -342,9 +340,13 @@ function TestRunnerSession({ kind, level, sections, questions, title, resetKey ,
             key={s.skill}
             type="button"
             aria-pressed={i === sectionIdx}
+            disabled={!canJumpToSection(sectionIdx, i) && i !== sectionIdx}
             onClick={() => {
+              // لا رجوع إلى قسم سبق فتح مؤقته (كان يمنح وقتاً كاملاً مجدداً)
+              if (!canJumpToSection(sectionIdx, i)) return;
               setSectionIdx(i);
               setQuestionIdx(0);
+              setTimerStarted(false);
             }}
             className={cn(
               "rounded-lg border px-3 py-1.5 text-xs font-semibold transition-colors",

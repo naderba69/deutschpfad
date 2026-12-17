@@ -36,7 +36,7 @@ export const A2_VOCAB: Record<string, VocabEntry[]> = {
     { de: "das Auge", ar: "العين", g: "das", ex: "Meine Augen sind blau.", exAr: "عيناي زرقاوان." },
     { de: "das Ohr", ar: "الأذن", g: "das", ex: "Das Ohr hört die Musik.", exAr: "الأذن تسمع الموسيقى." },
     { de: "die Nase", ar: "الأنف", g: "die", ex: "Die Nase riecht den Kaffee.", exAr: "الأنف يشم رائحة القهوة." },
-    { de: "der Mund", ar: "الفم", g: "der", ex: "Öffnen Sie bitte den Mund.", exAr: "افتحي فمك من فضلك." },
+    { de: "der Mund", ar: "الفم", g: "der", ex: "Öffnen Sie bitte den Mund.", exAr: "من فضلك، افتح فمك." },
     { de: "der Hals", ar: "العنق/الحلق", g: "der", ex: "Mein Hals tut weh.", exAr: "حلقي يؤلمني." },
     { de: "der Rücken", ar: "الظهر", g: "der", ex: "Ich habe Rückenschmerzen.", exAr: "عندي آلام في الظهر." },
     { de: "der Bauch", ar: "البطن", g: "der", ex: "Mein Bauch tut weh.", exAr: "بطني تؤلمني." },

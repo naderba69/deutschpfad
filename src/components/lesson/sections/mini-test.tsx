@@ -108,14 +108,13 @@ export function MiniTestSection({
       completeUnit(unitId);
       // إنجاز قسم الاختبار المصغّر = اجتيازه (دليل فعلي للبوابة)
       if (lessonId) void markSectionCompleted(lessonId, "minitest");
-      if (lessonId && !lessonDone) {
-        void recordEvent({ type: "lesson-completed", lessonId, unitId });
-      }
+      // حدث «درس مكتمل» يُسجَّل مرة واحدة فقط عند تأكيد الإتمام (claimLessonCompletionReward)،
+      // لا هنا، حتى لا يُحتسب الدرس مرتين (XP وعداد) عند تأكيد المتعلم الإنهاء.
       if (flashcards && flashcards.length > 0 && !cardsAdded) {
         void addLessonFlashcards(flashcards).then(() => setCardsAdded(true));
       }
     }
-  }, [finished, passed, unitId, lessonId, flashcards, cardsAdded, lessonDone, completeUnit]);
+  }, [finished, passed, unitId, lessonId, flashcards, cardsAdded, completeUnit]);
 
   if (finished) {
     return (

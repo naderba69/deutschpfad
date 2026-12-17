@@ -143,7 +143,7 @@ export async function buildTestResult(input: {
         options: [],
         correct: -1,
         chosen: null,
-        answerText: typeof ans === "string" ? ans : undefined,
+        answerText: typeof ans === "string" ? ans : "",
         sampleAnswer: q.sampleAnswer,
       });
       continue;
@@ -168,21 +168,48 @@ export async function buildTestResult(input: {
     skillResults,
     overallPct,
     // السقف: لا يتجاوز مستوى الامتحان (منع A1 ← B2)، والنجاح منفرداً لكل وحدة في B1/B2
-    estimatedLevel: capToExamLevel(estimatedLevel, input.level),
+    // التشخيص لا يُسقَف بمستوى امتحان ثابت (كان يُمرَّر دائماً A1، فتصير كل النتائج A1).
+    estimatedLevel: input.kind === "diagnostic" ? estimatedLevel : capToExamLevel(estimatedLevel, input.level),
     reinforcement,
     review,
     passed: examPassed(input.level, skillResults),
   };
 }
 
-/** خريطة: مهارة ضعيفة ← درس تقوية */
-const REINFORCEMENT_MAP: Record<TestSkill, { lessonId: string; reason: string }[]> = {
-  grammatik: [{ lessonId: "a1-01", reason: "راجع قواعد الأساسيات: sein/heißen وترتيب الجملة" }],
-  wortschatz: [{ lessonId: "a1-03", reason: "وسّع مفرداتك اليومية (طعام، بيت، مدينة)" }],
-  lesen: [{ lessonId: "a1-00", reason: "قوِّ قراءتك: راجع الأبجدية والأصوات أولاً" }],
-  hören: [{ lessonId: "a1-01", reason: "درّب أذنك: استمع لحوارات التعارف وأجب عن أسئلة" }],
-  schreiben: [{ lessonId: "a1-01", reason: "تدرب على الكتابة: راجع تكوين الجمل الأساسية" }],
-  sprechen: [{ lessonId: "a1-01", reason: "درّب نطقك: استخدم محاكاة الامتحان الشفهي" }],
+/** خريطة: مستوى ← مهارة ← درس تقوية من المستوى نفسه (كانت كل المستويات تشير إلى دروس A1) */
+const REINFORCEMENT_MAP: Record<TestLevel, Partial<Record<TestSkill, { lessonId: string; reason: string }>>> = {
+  A1: {
+    grammatik: { lessonId: "a1-01", reason: "راجع قواعد الأساسيات: sein/heißen وترتيب الجملة" },
+    wortschatz: { lessonId: "a1-03", reason: "وسّع مفرداتك اليومية (طعام، بيت، مدينة)" },
+    lesen: { lessonId: "a1-00", reason: "قوِّ قراءتك: راجع الأبجدية والأصوات أولاً" },
+    hören: { lessonId: "a1-01", reason: "درّب أذنك: استمع لحوارات التعارف وأجب عن أسئلة" },
+    schreiben: { lessonId: "a1-01", reason: "تدرب على الكتابة: راجع تكوين الجمل الأساسية" },
+    sprechen: { lessonId: "a1-01", reason: "درّب نطقك: استخدم محاكاة الامتحان الشفهي" },
+  },
+  A2: {
+    grammatik: { lessonId: "a2-01", reason: "راجع الزمن الماضي وبنية الجملة في المستوى A2" },
+    wortschatz: { lessonId: "a2-01", reason: "وسّع مفرداتك في المواضيع اليومية لـA2" },
+    lesen: { lessonId: "a2-01", reason: "درّب فهم النصوص القصيرة في المستوى A2" },
+    hören: { lessonId: "a2-01", reason: "درّب أذنك على حوارات A2" },
+    schreiben: { lessonId: "a2-01", reason: "تدرب على كتابة رسائل قصيرة في A2" },
+    sprechen: { lessonId: "a2-01", reason: "درّب نطقك في مواقف A2" },
+  },
+  B1: {
+    grammatik: { lessonId: "b1-01", reason: "راجع الجمل الثانوية والأزمنة في المستوى B1" },
+    wortschatz: { lessonId: "b1-01", reason: "وسّع مفرداتك في مواضيع B1" },
+    lesen: { lessonId: "b1-01", reason: "درّب فهم نصوص B1" },
+    hören: { lessonId: "b1-01", reason: "درّب أذنك على حوارات B1" },
+    schreiben: { lessonId: "b1-01", reason: "تدرب على كتابة نصوص B1" },
+    sprechen: { lessonId: "b1-01", reason: "درّب نطقك في مواقف B1" },
+  },
+  B2: {
+    grammatik: { lessonId: "b2-01", reason: "راجع بنى B2 النحوية" },
+    wortschatz: { lessonId: "b2-01", reason: "وسّع مفرداتك الأكاديمية في B2" },
+    lesen: { lessonId: "b2-01", reason: "درّب فهم النصوص الطويلة في B2" },
+    hören: { lessonId: "b2-01", reason: "درّب أذنك على الحوارات الطويلة في B2" },
+    schreiben: { lessonId: "b2-01", reason: "تدرب على كتابة مقالات B2" },
+    sprechen: { lessonId: "b2-01", reason: "درّب نطقك في مواقف B2" },
+  },
 };
 
 /** اقتراحات تقوية تكيفية حسب المهارات الضعيفة */
@@ -190,8 +217,7 @@ export function recommendReinforcement(results: SkillResult[], testedLevel: Test
   const suggestions: { lessonId: string; reason: string }[] = [];
   for (const r of results) {
     if (r.pct < 60) {
-      const list = REINFORCEMENT_MAP[r.skill] ?? [];
-      const pick = list[Math.min(testedLevel === "A1" ? 0 : testedLevel === "A2" ? 0 : 0, list.length - 1)];
+      const pick = REINFORCEMENT_MAP[testedLevel]?.[r.skill];
       if (pick) suggestions.push({ ...pick, reason: `${r.skill} (${r.pct}%): ${pick.reason}` });
     }
   }

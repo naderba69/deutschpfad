@@ -4,6 +4,7 @@ import { getServerLimit, reserveSharedServerUsage } from "@/lib/llm/server/count
 import { hasAnyKey, serverModeEnabled, TRUST_PROXY } from "@/lib/llm/server/config";
 import { clientIp, llmLimiter } from "@/lib/llm/server/rate-limit";
 import { generateWithFallback } from "@/lib/llm/server/fallback";
+import { LLMProviderError } from "@/lib/llm/server/providers";
 import { isJsonObject, readRequestTextLimited } from "@/lib/llm/server/request-body";
 import type { LLMMessage } from "@/types/llm";
 
@@ -176,7 +177,8 @@ export async function POST(req: Request) {
       limit,
     });
   } catch (err) {
-    const message = err instanceof Error ? err.message : "خطأ غير معروف";
+    // نُعيد للمستخدم فقط رسائل المزوّد المُعدّة مسبقاً (LLMProviderError)، لا أي خطأ داخلي خام
+    const message = err instanceof LLMProviderError ? err.message : "تعذّر إكمال الطلب، حاول مرة أخرى";
     return NextResponse.json(
       { ok: false, status: "error", error: message, remaining: Math.max(0, limit - used), limit },
       { status: 502 },
