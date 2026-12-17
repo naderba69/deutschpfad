@@ -75,7 +75,7 @@ export function InteraktiveUebungenSection({bank, lessonId}: {bank: Exercise[]; 
           </Button>
         </div>
         <div className="mt-3 flex items-center gap-3">
-          <Progress value={(solvedCount / batch.length) * 100} aria-label="التقدم في الجلسة" />
+          <Progress value={batch.length ? (solvedCount / batch.length) * 100 : 0} aria-label="التقدم في الجلسة" />
           <span className="font-de shrink-0 text-sm font-bold text-primary">
             {solvedCount}/{batch.length}
           </span>

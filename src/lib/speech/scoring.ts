@@ -194,5 +194,7 @@ export function charDiff(target: string, recognized: string): CharDiffSegment[] 
   }
   // بقية الهدف (حروف لم تُنطق)
   if (i < la) segments.push({ text: a.slice(i), matched: false });
+  // كلام زائد بعد نهاية الهدف يظهر كجزء غير مطابق بدل أن يُهمَل
+  if (j < lb) segments.push({ text: b.slice(j), matched: false });
   return segments;
 }

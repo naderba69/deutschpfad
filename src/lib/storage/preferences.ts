@@ -31,10 +31,20 @@ export const PACE_LABELS: Record<StudyPace, { label: string; daily: string }> = 
 
 const DEFAULT: UserPreferences = { goal: "travel", pace: "medium" };
 
+/** قيم مسموحة فقط: أي قيمة أخرى (من استيراد تالف أو يدوي) تُستبدل بالافتراضي. */
+export function sanitizePreferences(raw: unknown): UserPreferences {
+  const r = (raw && typeof raw === "object" ? raw : {}) as Partial<UserPreferences>;
+  const goal = (Object.keys(GOAL_LABELS) as LearningGoal[]).includes(r.goal as LearningGoal)
+    ? (r.goal as LearningGoal) : DEFAULT.goal;
+  const pace = (Object.keys(PACE_LABELS) as StudyPace[]).includes(r.pace as StudyPace)
+    ? (r.pace as StudyPace) : DEFAULT.pace;
+  return { ...DEFAULT, goal, pace };
+}
+
 export async function getPreferences(): Promise<UserPreferences> {
   try {
-    const stored = await getRecord<Partial<UserPreferences>>("settings", SETTINGS_KEYS.preferences);
-    return { ...DEFAULT, ...stored };
+    const stored = await getRecord<unknown>("settings", SETTINGS_KEYS.preferences);
+    return sanitizePreferences(stored);
   } catch {
     return DEFAULT;
   }

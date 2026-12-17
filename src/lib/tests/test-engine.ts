@@ -98,10 +98,12 @@ export async function buildTestResult(input: {
     skills.map(async (s) => scoreSkill(s, input.questions, input.answers)),
   )).filter((r) => r.total > 0);
 
+  // موزون بعدد أسئلة كل مهارة: مهارة من سؤال واحد لا تعادل مهارة من عشرة
+  const totalQ = skillResults.reduce((sum, r) => sum + r.total, 0);
   const overallPct =
-    skillResults.length === 0
+    totalQ === 0
       ? 0
-      : Math.round(skillResults.reduce((sum, r) => sum + r.pct, 0) / skillResults.length);
+      : Math.round(skillResults.reduce((sum, r) => sum + r.pct * r.total, 0) / totalQ);
 
   // المستوى المقدر: متوسط مستويات المهارات (بالنقاط)
   const lvPoints: Record<TestLevel, number> = { A1: 1, A2: 2, B1: 3, B2: 4 };

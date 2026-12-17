@@ -208,7 +208,8 @@ export function applyEbbinghausReview(
     next.stability = newS;
     next.repetitions = 0;
     next.lapses = card.lapses + 1;
-    next.interval = 1;
+    // الفاصل بالأيام يطابق الموعد الفعلي (10 دقائق) لا يوماً كاملاً
+    next.interval = LAPSE_RESCHEDULE_MS / DAY_MS;
     next.due = now + LAPSE_RESCHEDULE_MS;
     return next;
   }

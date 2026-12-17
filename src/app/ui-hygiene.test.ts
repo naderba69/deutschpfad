@@ -25,3 +25,10 @@ describe("نظافة الواجهة والبناء", () => {
     expect(src).not.toMatch(/"https:\/\/deutschpfad\.app"/);
   });
 });
+
+describe("L8: شريط التقدم لا يُمرَّر NaN عند بنك فارغ", () => {
+  it("الحساب محمي بحارس للقسمة على صفر", () => {
+    const src = readFileSync(path.join(root, "src/components/lesson/sections/interaktive-uebungen.tsx"), "utf8");
+    expect(src).toMatch(/batch\.length \? \(solvedCount \/ batch\.length\) \* 100 : 0/);
+  });
+});

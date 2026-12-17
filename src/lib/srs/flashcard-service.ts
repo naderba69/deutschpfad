@@ -306,9 +306,15 @@ export async function getCardStats(): Promise<{
   mature: number;
 }> {
   const all = await getAllCards();
-  const now = Date.now();
+  return countCardStats(all, Date.now());
+}
+
+/** إحصاءات البطاقات (دالة نقية). «جديدة» = لم تُراجَع قط، فالبطاقة المتراجعة إلى الصفر ليست جديدة. */
+export function countCardStats(all: readonly Sm2CardData[], now: number): {
+  total: number; due: number; newCards: number; learning: number; mature: number;
+} {
   const due = all.filter((c) => c.due <= now).length;
-  const newCards = all.filter((c) => c.repetitions === 0).length;
+  const newCards = all.filter((c) => c.lastReview === null).length;
   const learning = all.filter((c) => c.repetitions > 0 && c.repetitions < 3).length;
   const mature = all.filter((c) => c.repetitions >= 3).length;
   return { total: all.length, due, newCards, learning, mature };
