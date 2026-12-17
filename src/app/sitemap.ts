@@ -3,6 +3,9 @@ import type { MetadataRoute } from "next";
 import { LESSON_META } from "@/data/lessons/meta";
 import { siteConfig } from "@/lib/site-config";
 
+/** تاريخ آخر تحديث للمحتوى (ثابت: لا يتغيّر مع كل بناء) */
+const CONTENT_LAST_MODIFIED = new Date("2026-10-13T00:00:00Z");
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const routes: { path: string; priority: number }[] = [
     { path: "", priority: 1 },
@@ -102,7 +105,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   return [...routes, ...lessonRoutes, ...unitRoutes].map(({ path, priority }) => ({
     url: `${siteConfig.url}${path}`,
-    lastModified: new Date(),
+    lastModified: CONTENT_LAST_MODIFIED,
     changeFrequency: path === "" ? "weekly" : "monthly",
     priority,
   }));

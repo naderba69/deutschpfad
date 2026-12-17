@@ -1,3 +1,4 @@
+import { resolveSiteUrl } from "@/lib/site-config";
 import type { LLMMessage } from "@/types/llm";
 import {GEMINI_API_KEY, GEMINI_MODEL, GROQ_API_KEY, GROQ_MODEL, OPENROUTER_API_KEY, OPENROUTER_MODEL} from "@/lib/llm/server/config";
 
@@ -160,7 +161,7 @@ export async function callOpenRouter(
     headers: {
       "Content-Type": "application/json",
       Authorization: `Bearer ${OPENROUTER_API_KEY}`,
-      "HTTP-Referer": "https://deutschpfad.app",
+      "HTTP-Referer": resolveSiteUrl(),
       "X-Title": "DeutschPfad",
     },
     body: JSON.stringify({
