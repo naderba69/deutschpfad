@@ -1,5 +1,5 @@
 import {AudioLines, Award, BarChart3, BookOpen, BrainCircuit, ClipboardCheck, GraduationCap, Mic, MousePointerClick, Repeat, Sparkles, Trophy, WifiOff, type LucideIcon} from "lucide-react";
-import {TOTAL_LESSONS, TOTAL_UNITS} from "@/lib/constants/curriculum";
+import {TOTAL_LESSONS, TOTAL_UNITS, TOTAL_WORDS} from "@/lib/constants/curriculum";
 
 /**
  * محتوى الصفحة الرئيسية (بيانات فقط — لا JSX)
@@ -100,7 +100,7 @@ export interface Stat {
 export const STATS: Stat[] = [
   { value: "4", label: "نطاقات تدريبية من A1 إلى B2" },
   { value: String(TOTAL_UNITS), label: "وحدة دراسية" },
-  { value: "3600+", label: "كلمة ومصطلح" },
+  { value: `${TOTAL_WORDS}+`, label: "كلمة ومصطلح" },
   { value: String(TOTAL_LESSONS), label: "درس تفاعلي" },
 ];
 
