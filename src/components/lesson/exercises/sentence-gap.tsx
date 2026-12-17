@@ -33,7 +33,8 @@ export function SentenceGapExerciseView({
   const allFilled = filled === gapCount;
 
   // تقسيم النص على الفتحات
-  const parts = exercise.textWithGaps.split(/(\{(\d+)\})/g);
+  // split بمجموعة واحدة: العناصر الزوجية نصّ، والفردية رقم الفراغ (بلا تكرار الرقم كنص)
+  const parts = exercise.textWithGaps.split(/\{(\d+)\}/);
 
   const submit = () => {
     let correct = 0;
@@ -97,7 +98,12 @@ export function SentenceGapExerciseView({
   return (
     <div className="space-y-4">
       {exercise.instructionAr && (
-        <p className="text-sm font-semibold text-muted-foreground">{exercise.instructionAr}</p>
+        <>
+          <p className="text-sm font-semibold text-muted-foreground">{exercise.instructionAr}</p>
+          {exercise.instructionDe && (
+            <p className="font-de text-xs text-muted-foreground" dir="ltr" lang="de" data-testid="exercise-instruction-de">{exercise.instructionDe}</p>
+          )}
+        </>
       )}
 
       {/* النص مع الفتحات */}
@@ -105,9 +111,8 @@ export function SentenceGapExerciseView({
         {exercise.title && <p className="mb-2 text-xs font-bold text-muted-foreground">{exercise.title}</p>}
         <p className="text-[15px] leading-loose" dir="ltr" lang="de">
           {parts.map((part, i) => {
-            if (part.startsWith("{") && part.endsWith("}")) {
-              const idx = Number(part.slice(1, -1));
-              return <React.Fragment key={i}>{renderGap(idx)}</React.Fragment>;
+            if (i % 2 === 1) {
+              return <React.Fragment key={i}>{renderGap(Number(part))}</React.Fragment>;
             }
             return <React.Fragment key={i}>{part}</React.Fragment>;
           })}

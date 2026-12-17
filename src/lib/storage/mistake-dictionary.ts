@@ -1,7 +1,5 @@
-import {getRecentEvents} from "@/lib/analytics/events";
+import {getRecentEventsResult} from "@/lib/analytics/events";
 import {errorTypeLabel} from "@/lib/lesson/error-types";
-import {getDb} from "@/lib/storage/db";
-import {createCard} from "@/lib/srs/sm2";
 import type { ErrorTypeCode } from "@/types/lesson";
 
 /**
@@ -18,9 +16,12 @@ export interface MistakeStat {
 }
 
 /** إحصاءات الأخطاء: تكرار كل نوع + أحدث 3 أمثلة لكل نوع */
-export async function getMistakeStats(): Promise<MistakeStat[]> {
-  const events = await getRecentEvents(800);
-  const wrong = events.filter((e) => e.type === "exercise-result" && !e.correct && e.errorType);
+export type MistakeStatsReadResult = {ok: true; stats: MistakeStat[]} | {ok: false};
+
+export async function getMistakeStatsResult(): Promise<MistakeStatsReadResult> {
+  const result = await getRecentEventsResult(800);
+  if (!result.ok) return {ok: false};
+  const wrong = result.events.filter((e) => e.type === "exercise-result" && !e.correct && e.errorType);
 
   const byType = new Map<ErrorTypeCode, MistakeStat>();
   for (const e of wrong) {
@@ -42,22 +43,11 @@ export async function getMistakeStats(): Promise<MistakeStat[]> {
     byType.set(e.errorType, stat);
   }
 
-  return [...byType.values()].sort((a, b) => b.count - a.count);
+  return {ok: true, stats: [...byType.values()].sort((a, b) => b.count - a.count)};
 }
 
-/** إضافة خطأ كبطاقة SM-2 للتدرب عليه */
-export async function addMistakeAsCard(mistake: MistakeStat): Promise<void> {
-  const db = await getDb();
-  const id = `mistake-${mistake.errorType}-${Date.now()}`;
-  await db.put(
-    "cards",
-    createCard({
-      id,
-      de: `⚠️ خطأ متكرر: ${mistake.label}`,
-      ar: `تذكر: هذا النوع من الأخطاء (${mistake.label}) تكرر ${mistake.count} مرة. راجعه حتى لا يقع مرة أخرى!`,
-      example: "→ تصحيح هذا الخطأ يحسّن دقتك مباشرة",
-      level: "A1",
-      source: "manual",
-    }),
-  );
+/** واجهة توافقية؛ استخدم نتيجة القراءة الصريحة في واجهات المستخدم. */
+export async function getMistakeStats(): Promise<MistakeStat[]> {
+  const result = await getMistakeStatsResult();
+  return result.ok ? result.stats : [];
 }

@@ -6,6 +6,7 @@ import {
   ArrowLeft,
   Award,
   BookOpen,
+  Compass,
   CheckCircle2,
   ChevronLeft,
   DatabaseBackup,
@@ -20,11 +21,13 @@ import {
   ShoppingBag,
   Sparkles,
   Target,
+  Trophy,
   Upload,
   UserPlus,
   Wand2,
   Zap,
 } from "lucide-react";
+import type {LucideIcon} from "lucide-react";
 
 import {useProgress} from "@/components/providers/progress-provider";
 import {TeacherMentor} from "@/components/home/teacher-mentor";
@@ -38,22 +41,22 @@ import {PredictivePath} from "@/components/home/predictive-path";
 import {DailyPlanCard} from "@/components/home/daily-plan";
 import {CertificatePath} from "@/components/home/certificate-path";
 import {JourneyPreferences} from "@/components/home/journey-preferences";
+import {BackupCard, JourneySection} from "@/components/home/learner-journey-sections";
+import {AdvancedJourneySections} from "@/components/home/learner-journey-advanced";
 import {LangDe} from "@/components/shared/lang-de";
 import {Button} from "@/components/ui/button";
 import {Card, CardContent} from "@/components/ui/card";
 import {Input} from "@/components/ui/input";
-import {Progress} from "@/components/ui/progress";
 import {LESSON_META} from "@/data/lessons/meta";
 import {
-  firstIncompleteLesson,
   getLessonLevelCompletion,
   getOverallProgress,
+  nextLessonToStudy,
 } from "@/lib/progress-selectors";
 import {getLearnerProfile, getLearnerProfileSync, saveLearnerProfile, type LearnerProfile} from "@/lib/storage/learner";
 import {LEVELS} from "@/lib/constants/curriculum";
-import {cn} from "@/lib/utils";
 
-const LEVEL_EMOJI: Record<string, string> = { A1: "🚀", A2: "🧭", B1: "🎓", B2: "🏆" };
+const LEVEL_ICON: Record<string, LucideIcon> = { A1: Rocket, A2: Compass, B1: GraduationCap, B2: Trophy };
 const LEVEL_AR: Record<string, string> = { A1: "المبتدئ", A2: "ما قبل المتوسط", B1: "المتوسط", B2: "المتقدم" };
 
 /**
@@ -66,38 +69,21 @@ const LEVEL_AR: Record<string, string> = { A1: "المبتدئ", A2: "ما قب�
  * ═══════════════════════════════════════════════════════════
  */
 
-/** عنوان قسم رقمي: يوجّه المتعلم في التسلسل */
-function JourneySection({
-  step,
-  title,
-  subtitle,
-  children,
-  className,
-}: {
-  step: string;
-  title: string;
-  subtitle?: string;
-  children: React.ReactNode;
-  className?: string;
-}) {
+/** أقسام «تطورك» و«أدواتك»: مطوية للزائر الجديد لتقليل الدعوات المتنافسة (G18) */
+function CollapsibleAdvanced({children}: {children: React.ReactNode}) {
   return (
-    <section className={cn("space-y-3", className)} aria-label={title}>
-      <div className="flex items-center gap-3">
-        <span className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-xl bg-primary/10 font-de text-sm font-extrabold text-primary">
-          {step}
-        </span>
-        <div className="min-w-0">
-          <h2 className="text-base font-extrabold sm:text-lg">{title}</h2>
-          {subtitle && <p className="truncate text-xs text-muted-foreground">{subtitle}</p>}
-        </div>
-        <div className="h-px flex-1 bg-gradient-to-l from-muted to-transparent" aria-hidden="true" />
-      </div>
-      {children}
-    </section>
+    <details className="group rounded-2xl border bg-card/60 p-4">
+      <summary className="cursor-pointer list-none text-sm font-extrabold text-primary">
+        أدوات متقدمة: تطورك، وأدواتك وتخصيصك ▾
+      </summary>
+      <div className="mt-6 space-y-10">{children}</div>
+    </details>
   );
 }
 
-export function LearnerJourney() {
+export function LearnerJourney({compact = false}: {compact?: boolean} = {}) {
+  // compact: الزائر الجديد على الصفحة الرئيسية؛ الأقسام المتقدمة تُطوى تحت <details>
+  const Advanced = compact ? CollapsibleAdvanced : React.Fragment;
   const { completedUnits, completedLessonsSet, sealedLevels, isHydrated } = useProgress();
   // قراءة المرآة فوراً — لا يظهر نموذج الاسم بعد الريفريش أبداً
   const [profile, setProfile] = React.useState<LearnerProfile | null>(() => getLearnerProfileSync());
@@ -166,25 +152,20 @@ export function LearnerJourney() {
   const overallPct = isHydrated ? getOverallProgress(completedUnits) : 0;
 
   /** أول درس لم يُكتمل في المسار الكامل (الاستئناف الحقيقي) */
-  const nextLesson = React.useMemo(() => {
-    if (!profile) return undefined;
-    const incomplete = firstIncompleteLesson([...completedLessonsSet]);
-    if (incomplete) {
-      return LESSON_META.find((l) => l.id === incomplete.id) ?? undefined;
-    }
-    // كل الدروس مكتملة → آخر درس
-    return LESSON_META[LESSON_META.length - 1];
-  }, [profile, completedLessonsSet]);
+  const nextLesson = React.useMemo(
+    () => (profile ? nextLessonToStudy(completedLessonsSet) : undefined),
+    [profile, completedLessonsSet],
+  );
 
   /** رسالة تشجيعية حسب السلسلة اليومية */
   const encouragement = React.useMemo(() => {
     if (dailyStreak === 0) return "ابدأ اليوم بدرس واحد — الخطوة الأولى أهم خطوة.";
     if (dailyStreak === 1) return "يوم أول في السلسلة — عظّمها بعادة ثانية غداً!";
-    if (dailyStreak === 2) return "يومان متتاليان — أنت تبني عادة حقيقية. 🔥";
+    if (dailyStreak === 2) return "يومان متتاليان — أنت تبني عادة حقيقية.";
     if (dailyStreak === 3) return "3 أيام! الأسبوع الأول في المتناول.";
-    if (dailyStreak === 7) return "أسبوع كامل متتالٍ — هذا إنجاز كبير! 🏆";
-    if (dailyStreak === 30) return "30 يوماً! أنت الآن في نادي الملتزمين. 🥇";
-    if (dailyStreak >= 100) return `${dailyStreak} يوماً متتالياً — أنت أسطورة هذا الطريق! 👑`;
+    if (dailyStreak === 7) return "أسبوع كامل متتالٍ — هذا إنجاز كبير!";
+    if (dailyStreak === 30) return "30 يوماً! أنت الآن في نادي الملتزمين.";
+    if (dailyStreak >= 100) return `${dailyStreak} يوماً متتالياً — أنت أسطورة هذا الطريق!`;
     return `${dailyStreak} أيام متتالية — استمر، العادة صارت أقوى منك.`;
   }, [dailyStreak]);
 
@@ -196,6 +177,13 @@ export function LearnerJourney() {
     if (!name) return;
     setSaving(true);
     const updated = await saveLearnerProfile({ name, onboarded: true });
+    setProfile(updated);
+    setSaving(false);
+  };
+
+  const handleSkipName = async () => {
+    setSaving(true);
+    const updated = await saveLearnerProfile({ onboarded: true });
     setProfile(updated);
     setSaving(false);
   };
@@ -225,12 +213,12 @@ export function LearnerJourney() {
                 <LangDe className="font-extrabold">B2</LangDe> تبدأ من هنا
               </h2>
               <p className="max-w-xl text-balance text-sm leading-relaxed text-muted-foreground sm:text-base">
-                {LESSON_META.length} درساً متسلسلاً بقواعدها وتريكاتها وتمارينها وحواراتها، بمنهجية معهد غوته.
+                {LESSON_META.length} درساً متسلسلاً يضم قواعد وتمارين وحوارات، في نطاقات تدريبية تستلهم موضوعات من CEFR وGoethe دون ادعاء مطابقة رسمية.
                 أدخل اسمك لنخصّص رحلتك ونحفظ تقدمك.
               </p>
               <p className="inline-flex items-center gap-2 rounded-lg bg-success/10 px-3 py-1.5 text-xs font-bold text-success">
                 <CheckCircle2 className="h-3.5 w-3.5" aria-hidden="true" />
-                مجانية 100% — مدى الحياة، بلا اشتراكات ولا مدفوعات أبداً
+                متاحة للاستخدام دون اشتراك أو دفع حالياً
               </p>
               <form onSubmit={handleSubmitName} className="flex max-w-md flex-col gap-3 sm:flex-row">
                 <div className="relative flex-1">
@@ -241,6 +229,7 @@ export function LearnerJourney() {
                     placeholder="اكتب اسمك الأول… (مثال: نادر)"
                     className="pe-10"
                     aria-label="اسمك الأول"
+                    autoComplete="given-name"
                   />
                 </div>
                 <Button type="submit" disabled={!nameInput.trim() || saving} className="gap-1.5">
@@ -248,9 +237,15 @@ export function LearnerJourney() {
                   <ArrowLeft className="h-4 w-4" aria-hidden="true" />
                 </Button>
               </form>
+              <div className="mt-2 flex flex-wrap items-center gap-2 text-xs text-muted-foreground">
+                <span>الاسم اختياري ويُحفظ محلياً على هذا الجهاز.</span>
+                <Button type="button" variant="ghost" size="sm" disabled={saving} onClick={handleSkipName}>
+                  المتابعة دون اسم
+                </Button>
+              </div>
             </div>
             <div className="hidden shrink-0 flex-col gap-2 sm:flex">
-              {[["01", "درس الأبجدية والنطق"], [String(LESSON_META.length).padStart(2, "0"), "درس حتى شهادة B2"], ["4", "مستويات معتمدة"]].map(([n, t]) => (
+              {[["01", "درس الأبجدية والنطق"], [String(LESSON_META.length).padStart(2, "0"), "درس ضمن نطاق B2"], ["4", "نطاقات تدريبية A1–B2"]].map(([n, t]) => (
                 <div key={n} className="flex items-center gap-3 rounded-xl bg-card/60 px-4 py-2.5">
                   <span className="font-de text-lg font-extrabold text-primary">{n}</span>
                   <span className="text-xs font-semibold text-muted-foreground">{t}</span>
@@ -274,7 +269,7 @@ export function LearnerJourney() {
           <CardContent className="p-6">
             <div className="mb-5 text-center">
               <h2 className="text-xl font-extrabold">
-                مرحباً <span className="text-primary">{firstName}</span> 👋 كيف تريد أن نبدأ؟
+                مرحباً <span className="text-primary">{firstName}</span> — كيف تريد أن نبدأ؟
               </h2>
               <p className="mt-1 text-sm text-muted-foreground">
                 اختر الطريقة الأنسب لك — كلاهما يقودك لنفس المسار المتكامل.
@@ -289,11 +284,11 @@ export function LearnerJourney() {
                 </span>
                 <h3 className="mt-3 text-center text-base font-extrabold">حدّد مستواك أولاً</h3>
                 <p className="mt-1 text-center text-sm text-muted-foreground">
-                  أجب عن 15 سؤالاً سريعاً — ونبدأ من أول درس يناسب مستواك الحقيقي.
+                  أجب عن 15 سؤالاً سريعاً للحصول على اقتراح استرشادي لنقطة البداية؛ لا يحدد مستوى CEFR رسمياً.
                 </p>
                 <div className="mt-2 flex justify-center gap-2 text-[11px] font-semibold text-muted-foreground">
-                  <span className="rounded-full bg-muted px-2 py-0.5">⏱ 5 دقائق</span>
-                  <span className="rounded-full bg-muted px-2 py-0.5">🎯 نقطة بداية دقيقة</span>
+                  <span className="rounded-full bg-muted px-2 py-0.5">5 دقائق</span>
+                  <span className="rounded-full bg-muted px-2 py-0.5">اقتراح استرشادي</span>
                 </div>
                 <Button asChild className="btn-glow mt-4 w-full gap-1.5">
                   <Link href="/tests/placement?mode=quick">
@@ -313,8 +308,8 @@ export function LearnerJourney() {
                   لا خبرة سابقة؟ نبدأ من الدرس الأول: الأبجدية والنطق — خطوة بخطوة.
                 </p>
                 <div className="mt-2 flex justify-center gap-2 text-[11px] font-semibold text-muted-foreground">
-                  <span className="rounded-full bg-muted px-2 py-0.5">🚀 من A1 تماماً</span>
-                  <span className="rounded-full bg-muted px-2 py-0.5">📚 المسار الكامل</span>
+                  <span className="rounded-full bg-muted px-2 py-0.5">من A1 تماماً</span>
+                  <span className="rounded-full bg-muted px-2 py-0.5">المسار الكامل</span>
                 </div>
                 <Button
                   asChild
@@ -344,7 +339,7 @@ export function LearnerJourney() {
       {/* أستاذك الخبير — يقود جلستك اليومية */}
       <TeacherMentor profile={profile} />
 
-      {/* ⭐ معلّمك الخاص: خطة جلسة اليوم (درس ← مراجعة ← قصة/بودكاست — تتناوب يومياً) */}
+      {/* معلّمك الخاص: خطة جلسة اليوم (درس ← مراجعة ← قصة/بودكاست — تتناوب يومياً) */}
       <DailyPlanCard />
 
       {/* ① وضعك الآن — إحصاءات فورية */}
@@ -353,7 +348,7 @@ export function LearnerJourney() {
           {/* المستوى الحالي */}
           <div className="flex items-center gap-3 rounded-2xl border bg-card p-4">
             <span className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-primary/10 text-xl" aria-hidden="true">
-              {LEVEL_EMOJI[level]}
+              {React.createElement(LEVEL_ICON[level] ?? Target, {className: "h-5 w-5", "aria-hidden": true})}
             </span>
             <div className="min-w-0">
               <p className="text-[11px] font-bold text-muted-foreground">مستواك</p>
@@ -381,7 +376,7 @@ export function LearnerJourney() {
             <div className="min-w-0 flex-1">
               <p className="text-[11px] font-bold text-muted-foreground">سلسلة أيامك</p>
               <p className="truncate text-sm font-extrabold text-gold-strong">
-                {dailyStreak} {dailyStreak === 1 ? "يوم" : "أيام"} 🔥
+                {dailyStreak} {dailyStreak === 1 ? "يوم" : "أيام"}
               </p>
               {/* تقدم الأسبوع: درست X من 5 أيام */}
               <div className="mt-1.5 flex items-center gap-1">
@@ -392,18 +387,18 @@ export function LearnerJourney() {
                     aria-hidden="true"
                   />
                 ))}
-                <span className="ms-1 text-[9px] font-bold text-muted-foreground">{weekDays}/5 أيام</span>
+                <span className="ms-1 text-[11px] font-bold text-muted-foreground">{weekDays}/5 أيام</span>
               </div>
             </div>
           </div>
           {/* النقاط */}
           <div className="flex items-center gap-3 rounded-2xl border bg-card p-4">
-            <span className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-blue-500/10 text-blue-600">
+            <span className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-blue-500/10 text-blue-600 dark:text-blue-300">
               <Zap className="h-5 w-5" aria-hidden="true" />
             </span>
             <div className="min-w-0">
               <p className="text-[11px] font-bold text-muted-foreground">نقاطك XP</p>
-              <p className="font-de truncate text-sm font-extrabold text-blue-600">⚡ {xp.toLocaleString("ar-EG")}</p>
+              <p className="font-de truncate text-sm font-extrabold text-blue-600 dark:text-blue-300">{xp.toLocaleString("ar-EG")}</p>
               <p className="text-[11px] text-muted-foreground">مستوى {levelNum}</p>
             </div>
           </div>
@@ -473,10 +468,10 @@ export function LearnerJourney() {
           </Card>
         ) : (
           <Card className="border-success/30 bg-success/5 p-6 text-center">
-            <span className="text-4xl" aria-hidden="true">🏆</span>
+            <Trophy className="mx-auto h-10 w-10 text-success" aria-hidden="true" />
             <h3 className="mt-2 text-lg font-extrabold text-success">أتممت المسار كاملاً!</h3>
             <p className="mt-1 text-sm text-muted-foreground">
-              أنت جاهز لاختبارات الختم ومحاكاة Goethe الكاملة.
+              يمكنك خوض اختبار الختم B2 لتقييم أدائك؛ إكمال المسار وحده لا يثبت الجاهزية.
             </p>
             <Button asChild className="mt-4 gap-2">
               <Link href="/tests/seal/b2">
@@ -503,7 +498,7 @@ export function LearnerJourney() {
                 <div className="flex items-start justify-between">
                   <span className="text-2xl" aria-hidden="true">{l.emoji}</span>
                   {sealed && (
-                    <span className="inline-flex items-center gap-1 rounded-full bg-success/15 px-2 py-0.5 text-[9px] font-extrabold text-success">
+                    <span className="inline-flex items-center gap-1 rounded-full bg-success/15 px-2 py-0.5 text-[11px] font-extrabold text-success">
                       <CheckCircle2 className="h-3 w-3" aria-hidden="true" />
                       ختم
                     </span>
@@ -536,160 +531,8 @@ export function LearnerJourney() {
         </div>
       </JourneySection>
 
-      {/* ⑤ تطورك — نمو مرئي */}
-      <JourneySection step="٥" title="تطورك" subtitle="رتبتك ونموك ومصفوفة إتقانك">
-        <div className="grid grid-cols-1 gap-3 lg:grid-cols-2">
-          <WeeklyLeague />
-          <PredictivePath />
-        </div>
-        <CertificatePath />
-        <GrowthDashboard />
-      </JourneySection>
-
-      {/* ⑥ أدواتك وتخصيصك */}
-      <JourneySection step="٦" title="أدواتك وتخصيصك" subtitle="خطط، خصّص، احفظ، وادعُ">
-        {/* روابط سريعة */}
-        <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
-          <Button asChild variant="outline" size="sm" className="justify-start">
-            <Link href="/learning-path">
-              <BookOpen className="h-4 w-4" aria-hidden="true" /> خارطة المسار
-            </Link>
-          </Button>
-          <Button asChild variant="outline" size="sm" className="justify-start">
-            <Link href="/tests/level/a1">
-              <Award className="h-4 w-4" aria-hidden="true" /> اختبر تقدمك
-            </Link>
-          </Button>
-          <Button asChild variant="outline" size="sm" className="justify-start">
-            <Link href="/sound-check">
-              <Mic className="h-4 w-4" aria-hidden="true" /> فحص الصوت
-            </Link>
-          </Button>
-          <Button asChild variant="outline" size="sm" className="justify-start">
-            <Link href="/dashboard/report">
-              <FileText className="h-4 w-4" aria-hidden="true" /> تقريرك (PDF)
-            </Link>
-          </Button>
-        </div>
-
-        {/* أدوات الإثراء الجديدة (Vercel مجاني 100% — بلا خادم) */}
-        <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
-          <Button asChild variant="outline" size="sm" className="justify-start">
-            <Link href="/picture-dictionary">
-              <Images className="h-4 w-4 text-primary" aria-hidden="true" /> المعجم المصوّر
-            </Link>
-          </Button>
-          <Button asChild variant="outline" size="sm" className="justify-start">
-            <Link href="/conversations">
-              <MessagesSquare className="h-4 w-4 text-primary" aria-hidden="true" /> حوار تفاعلي
-            </Link>
-          </Button>
-          <Button asChild variant="outline" size="sm" className="justify-start">
-            <Link href="/umformung">
-              <Wand2 className="h-4 w-4 text-primary" aria-hidden="true" /> تحويل الأزمنة
-            </Link>
-          </Button>
-          <Button asChild variant="outline" size="sm" className="justify-start">
-            <Link href="/shop">
-              <ShoppingBag className="h-4 w-4 text-gold-strong" aria-hidden="true" /> سوق الجواهر
-            </Link>
-          </Button>
-        </div>
-
-        <div className="grid grid-cols-1 gap-4 lg:grid-cols-2">
-          <StudyPlan profile={profile} onSaved={setProfile} />
-          <JourneyPreferences />
-          <BackupCard />
-          <InviteCard />
-        </div>
-      </JourneySection>
+      {/* ⑤⑥ متقدّم: مطوي للزائر الجديد (compact) ومفتوح للمتعلم العائد */}
+      <AdvancedJourneySections profile={profile} onProfileSaved={setProfile} Advanced={Advanced} />
     </div>
-  );
-}
-
-/**
- * ═══════════════════════════════════════════════════════════
- *  حفظ واستعادة مستواك — عند تغيير المتصفح أو الهاتف
- *  يصدّر ملف نسخة (يشمل: اسمك + مستواك + الدروس المكتملة +
- *  البطاقات + الإعدادات) ويستعيده في الجهاز الجديد.
- * ═══════════════════════════════════════════════════════════
- */
-function BackupCard() {
-  const fileRef = React.useRef<HTMLInputElement | null>(null);
-  const [status, setStatus] = React.useState("");
-
-  const exportBackup = async () => {
-    try {
-      const {buildBackupData, backupFilename, downloadJson} = await import("@/lib/storage/export-import");
-      const data = await buildBackupData();
-      downloadJson(data, backupFilename());
-      setStatus("✅ نُزّل ملف نسختك — احتفظ به (يتضمن اسمك ومستواك وتقدمك)");
-      setTimeout(() => setStatus(""), 5000);
-    } catch {
-      setStatus("⚠️ تعذّر إنشاء النسخة — جرّب من الإعدادات");
-    }
-  };
-
-  const importBackup = async (file: File) => {
-    try {
-      const {validateBackupData, writeBackupData} = await import("@/lib/storage/export-import");
-      const parsed = JSON.parse(await file.text());
-      if (!validateBackupData(parsed)) {
-        setStatus("⚠️ الملف غير صالح — تأكد أنه ملف نسخة DeutschPfad");
-        setTimeout(() => setStatus(""), 5000);
-        return;
-      }
-      const ok = window.confirm(
-        "استعادة النسخة؟\n«موافق» = دمج مع بياناتك الحالية\n«إلغاء» = استبدال كامل",
-      );
-      await writeBackupData(parsed, ok ? "merge" : "replace");
-      setStatus("✅ تمت الاستعادة — أعد تحميل الصفحة لترى مستواك");
-      setTimeout(() => window.location.reload(), 1200);
-    } catch {
-      setStatus("⚠️ فشلت الاستعادة — تأكد من الملف");
-    }
-  };
-
-  return (
-    <Card className="overflow-hidden border-muted">
-      <CardContent className="space-y-4 p-5">
-        <div className="flex items-center gap-3">
-          <span className="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-success/15 text-success">
-            <DatabaseBackup className="h-4.5 w-4.5" aria-hidden="true" />
-          </span>
-          <div>
-            <h3 className="text-sm font-extrabold">احفظ مستواك — وانتقل لأي جهاز</h3>
-            <p className="text-xs text-muted-foreground">
-              غيّرت المتصفح أو الهاتف؟ صدّر نسخة، واسترجعها في الجهاز الجديد بضغطة.
-            </p>
-          </div>
-        </div>
-
-        <div className="flex flex-col gap-2">
-          <Button variant="outline" size="sm" onClick={exportBackup} className="justify-start text-primary">
-            <DatabaseBackup className="h-4 w-4" aria-hidden="true" />
-            صدّر نسخة (اسمك + مستواك + تقدمك)
-          </Button>
-          <Button variant="ghost" size="sm" onClick={() => fileRef.current?.click()} className="justify-start text-muted-foreground">
-            <Upload className="h-4 w-4" aria-hidden="true" />
-            استرجع نسخة محفوظة…
-          </Button>
-          <input
-            ref={fileRef}
-            type="file"
-            accept="application/json"
-            className="hidden"
-            onChange={(e) => {
-              const f = e.target.files?.[0];
-              if (f) void importBackup(f);
-              e.target.value = "";
-            }}
-            aria-label="اختر ملف النسخة الاحتياطية"
-          />
-        </div>
-
-        {status && <p className="rounded-lg bg-muted/30 px-3 py-2 text-xs font-semibold text-foreground">{status}</p>}
-      </CardContent>
-    </Card>
   );
 }

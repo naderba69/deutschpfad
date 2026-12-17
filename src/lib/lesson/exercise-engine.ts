@@ -40,7 +40,7 @@ export function normalizeText(s: string): string {
  * `normalizeText` يمسح كل علامة ترقيم، فتصير «.» و«?» و«» كلها نصاً فارغاً
  * وتُقبل أي إجابة. هنا نُبقي العلامة ونُطبّع المسافات وحدها.
  */
-export function normalizePunctuation(s: string): string {
+function normalizePunctuation(s: string): string {
   return s.toLowerCase().replace(/\s+/g, " ").trim();
 }
 
@@ -74,7 +74,7 @@ function answersMatch(
 }
 
 /** مجموع نقاط تمرين */
-export function exercisePoints(exercise: Exercise): number {
+function exercisePoints(exercise: Exercise): number {
   return exercise.points ?? 10;
 }
 
@@ -165,6 +165,8 @@ export function evaluateFillBlank(exercise: FillBlankExercise, answers: string[]
 export function evaluateMatching(
   exercise: MatchingExercise,
   selectedPairs: { left: string; right: string }[],
+  /** عدد النقرات الخاطئة أثناء المحاولة — كل نقرة خاطئة تُحسب خطأً فلا يكون الدرجة 100% */
+  wrongAttempts = 0,
 ): FeedbackResult {
   const correctPairs = new Set(
     exercise.pairs.map((p) => `${normalizeText(p.left)}|${normalizeText(p.right)}`),
@@ -173,14 +175,17 @@ export function evaluateMatching(
     correctPairs.has(`${normalizeText(p.left)}|${normalizeText(p.right)}`),
   ).length;
   const allCorrect = matched === exercise.pairs.length;
+  const clean = allCorrect && wrongAttempts === 0;
 
   return {
-    isCorrect: allCorrect,
-    partial: !allCorrect && matched > 0,
-    pointsEarned: allCorrect ? exercisePoints(exercise) : 0,
-    explanation: allCorrect
+    isCorrect: clean,
+    partial: !clean && matched > 0,
+    pointsEarned: clean ? exercisePoints(exercise) : 0,
+    explanation: clean
       ? exercise.explanation
-      : `وصلت ${matched} من ${exercise.pairs.length} بشكل صحيح. ${exercise.explanation}`,
+      : allCorrect
+        ? `وصلت إلى الأزواج كلها، لكنك أخطأت ${wrongAttempts} مرة في الطريق. ${exercise.explanation}`
+        : `وصلت ${matched} من ${exercise.pairs.length} بشكل صحيح. ${exercise.explanation}`,
     errorType: exercise.errorType,
     correctAnswer: exercise.pairs.map((p) => `${p.left} = ${p.right}`).join("؛ "),
   };
@@ -252,7 +257,7 @@ export function evaluateDictation(exercise: DictationExercise, answer: string): 
 }
 
 /** Richtig/Falsch — كل عبارة تُصحح على حدة (نقطة مستقلة في الامتحان) */
-export function evaluateTrueFalse(exercise: TrueFalseExercise, answer: Record<string, boolean>): FeedbackResult {
+function evaluateTrueFalse(exercise: TrueFalseExercise, answer: Record<string, boolean>): FeedbackResult {
   let correct = 0;
   for (const s of exercise.statements) {
     if (answer[s.id] === s.isTrue) correct++;
@@ -271,7 +276,7 @@ export function evaluateTrueFalse(exercise: TrueFalseExercise, answer: Record<st
 }
 
 /** Lückentext بجمل — كل فتحة نقطة مستقلة */
-export function evaluateSentenceGap(exercise: SentenceGapExercise, answer: Record<number, string>): FeedbackResult {
+function evaluateSentenceGap(exercise: SentenceGapExercise, answer: Record<number, string>): FeedbackResult {
   let correct = 0;
   for (let i = 0; i < exercise.gapOrder.length; i++) {
     if (answer[i] === exercise.gapOrder[i]) correct++;
@@ -290,7 +295,7 @@ export function evaluateSentenceGap(exercise: SentenceGapExercise, answer: Recor
 }
 
 /** Zuordnung — كل مطابقة نقطة مستقلة */
-export function evaluateZuordnung(exercise: ZuordnungExercise, answer: Record<string, string>): FeedbackResult {
+function evaluateZuordnung(exercise: ZuordnungExercise, answer: Record<string, string>): FeedbackResult {
   let correct = 0;
   for (const it of exercise.items) {
     if (answer[it.id] === exercise.correctMap[it.id]) correct++;

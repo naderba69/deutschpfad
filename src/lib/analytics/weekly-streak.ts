@@ -1,4 +1,5 @@
 import {getActivityMap} from "@/lib/analytics/heatmap";
+import {dayKey} from "@/lib/mastery/mastery";
 
 /**
  * السلسلة الأسبوعية (Weekly Streak) — اقتراح المرحلة 14:
@@ -22,7 +23,8 @@ export async function computeWeeklyStreak(): Promise<number> {
     for (let i = 0; i < 7; i++) {
       const d = new Date(start);
       d.setDate(start.getDate() + i);
-      if (keys.has(d.toISOString().slice(0, 10))) return true;
+      // مفتاح اليوم المحلي نفسه الذي تُبنى به الخريطة (لا UTC: في تونس منتصف الليل = 23:00 UTC السابق)
+      if (keys.has(dayKey(d.getTime()))) return true;
     }
     return false;
   };

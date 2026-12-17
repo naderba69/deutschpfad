@@ -4,7 +4,7 @@
 import { test, expect } from "@playwright/test";
 
 test("كل درس يعرض المراجعة التراكمية (مولّدة من دروس سابقة)", async ({ page }) => {
-  // درس A1-02 (له دروس سابقة) — وضع الخطوات يعرض المراجعة كقسم ثالث
+  // درس A1-02 (له دروس سابقة) — وضع الخطوات يعرض المراجعة كقسم ثاني
   await page.goto("/lesson/a1-02");
   await page.evaluate(async () => {
     try {
@@ -25,8 +25,8 @@ test("كل درس يعرض المراجعة التراكمية (مولّدة م�
   });
   await page.reload();
   await page.waitForTimeout(1500);
-  // ننتقل خطوتين: الأهداف ← التمهيد ← المراجعة التراكمية
-  for (let i = 0; i < 2; i++) {
+  // ننتقل خطوة واحدة: الأهداف ← المراجعة التراكمية (الاسترجاع أولاً وفق تسلسل المراحل)
+  for (let i = 0; i < 1; i++) {
     const nextBtn = page.getByRole("button", { name: /^التالي:/ }).first();
     if (await nextBtn.isVisible().catch(() => false)) {
       await nextBtn.click().catch(() => {});
@@ -37,17 +37,21 @@ test("كل درس يعرض المراجعة التراكمية (مولّدة م�
   await expect(page.getByText("مراجعة تراكمية", { exact: false }).first()).toBeVisible({ timeout: 8000 });
 });
 
-test("مكتبة البودكاست تعرض 13 حلقة موزعة", async ({ page }) => {
-  await page.goto("/podcasts");
-  await expect(page.getByText("20 حلقات بودكاست").first()).toBeVisible();
+test("مكتبة البودكاست تعرض 21 حلقة موزعة", async ({ page }) => {
+  await page.goto("/podcasts", { waitUntil: "networkidle" });
+  await expect(page.getByText(/22 حلقات بودكاست/).first()).toBeVisible({ timeout: 10000 });
   await expect(page.getByText("عيد الميلاد").first()).toBeVisible();
 });
 
 test("الثقافة الألمانية: 16 بطاقة والجديدة ظاهرة", async ({ page }) => {
   await page.goto("/landeskunde");
-  await expect(page.getByText("16 بطاقة ثقافية").first()).toBeVisible();
-  await expect(page.getByText("الكرنفال").first()).toBeVisible();
+  await expect(page.getByText(/16 بطاقة ثقافية/).first()).toBeVisible();
+  // المستوى A1 افتراضياً
   await expect(page.getByText("الخبز الألماني").first()).toBeVisible();
+  // كل مستوى يعرض بطاقاته فقط: الكرنفال في B2
+  await page.getByRole("button", { name: /المستوى B2/ }).click();
+  await expect(page.getByText("الكرنفال").first()).toBeVisible();
+  await expect(page.getByText("الخبز الألماني")).toHaveCount(0);
 });
 
 test("القصص: كل قصة تفتح بسؤالين (شرح بعد الإجابة)", async ({ page }) => {

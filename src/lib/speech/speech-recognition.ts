@@ -76,7 +76,7 @@ function getRecognitionCtor(): SpeechRecognitionCtor | null {
 let activeEngine: { abort: () => void; destroy: () => void } | null = null;
 
 /** إيقاف أي جلسة نشطة حالياً (يُستدعى قبل بدء جلسة جديدة) */
-export function stopActiveRecognition(): void {
+function stopActiveRecognition(): void {
   if (activeEngine) {
     try {
       activeEngine.abort();
@@ -135,7 +135,8 @@ export function createRecognitionEngine(callbacks: RecognitionCallbacks): Recogn
 
   recognition.onend = () => {
     listening = false;
-    if (activeEngine) {
+    // لا نمسح المؤشر إلا إن كان هذا المحرك هو النشط: محرك مُجهَض متأخراً لا يلغي الأحدث
+    if (activeEngine === engineObj) {
       activeEngine = null;
     }
     callbacks.onEnd?.();
