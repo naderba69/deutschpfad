@@ -12,6 +12,9 @@ import type { LessonMeta } from "@/data/lessons/meta-types";
 import type { LevelMeta } from "@/types/curriculum";
 import {getLessonStars, getLevelMasteryPct} from "@/lib/gamification/mastery";
 import {MasteryCertificate} from "@/components/level/mastery-certificate";
+import {LevelTools} from "@/components/learning-path/level-tools";
+import type {PathLevel} from "@/lib/learning-path-tools";import {lessonHref, mockExamHref, sealExamHref} from "@/lib/learning-path/training-links";
+
 
 /**
  * ═══════════════════════════════════════════════════════════
@@ -61,9 +64,9 @@ export function LevelHub({ level, lessons }: { level: LevelMeta; lessons: Lesson
           <div className="flex flex-wrap items-center gap-3">
             <Badge variant="gold" className="text-xs">{level.code}</Badge>
             <span className="text-sm font-bold opacity-90">{level.titleAr}</span>
-            <span className="text-xs opacity-70" dir="ltr">{level.subtitleDe}</span>
+            <span className="text-xs" dir="ltr" lang="de">{level.subtitleDe}</span>
           </div>
-          <h1 className="mt-3 text-3xl font-extrabold tracking-tight sm:text-4xl">
+          <h1 className="mt-3 text-3xl font-extrabold sm:text-4xl">
             رحلة مستوى <LangDe className="font-extrabold">{level.code}</LangDe>
           </h1>
           <p className="mt-2 max-w-2xl text-sm leading-relaxed text-white/90">
@@ -77,7 +80,7 @@ export function LevelHub({ level, lessons }: { level: LevelMeta; lessons: Lesson
             </div>
             <span className="font-de shrink-0 text-lg font-extrabold">{pct}%</span>
           </div>
-          <p className="mt-1 text-xs font-bold text-white/80">
+          <p className="mt-1 text-xs font-bold text-white/90">
             {doneCount} من {lessons.length} دروس مكتملة · {level.units} وحدات
           </p>
 
@@ -95,25 +98,25 @@ export function LevelHub({ level, lessons }: { level: LevelMeta; lessons: Lesson
           {doneCount >= lessons.length && (
             <p className="mt-3 inline-flex items-center gap-2 rounded-xl bg-success/20 px-3 py-2 text-xs font-extrabold backdrop-blur-sm">
               <Award className="h-4 w-4" aria-hidden="true" />
-              أتممت كل دروس هذا المستوى — أنت جاهز لامتحان الختم!
+              أتممت دروس المستوى — يمكنك الآن إجراء اختبار بوابة التقدم الداخلي.
             </p>
           )}
 
           {/* زر الاستئناف */}
           <div className="mt-4 flex flex-wrap gap-2">
             <Link
-              href={`/lesson/${nextLesson.id}`}
-              className="inline-flex items-center gap-1.5 rounded-xl bg-white px-4 py-2 text-sm font-extrabold text-foreground shadow-soft transition-transform hover:scale-[1.02]"
+              href={lessonHref(nextLesson.id)}
+              className="inline-flex items-center gap-1.5 rounded-xl bg-white px-4 py-2 text-sm font-extrabold text-slate-900 shadow-soft transition-transform hover:scale-[1.02]"
             >
               <PlayCircle className="h-4 w-4" aria-hidden="true" />
               {doneCount > 0 ? "استأنف" : "ابدأ"} الدرس: {nextLesson.titleAr}
             </Link>
             <Link
-              href={`/tests/mock?level=${level.code.toLowerCase()}`}
+              href={mockExamHref(level.code)}
               className="inline-flex items-center gap-1.5 rounded-xl bg-black/20 px-4 py-2 text-sm font-bold text-white backdrop-blur-sm transition-colors hover:bg-black/30"
             >
               <Trophy className="h-4 w-4" aria-hidden="true" />
-              محاكاة امتحان {level.code}
+              اختبار تدريبي {level.code}
             </Link>
           </div>
         </div>
@@ -121,11 +124,14 @@ export function LevelHub({ level, lessons }: { level: LevelMeta; lessons: Lesson
 
       {/* ═══ أزرار سريعة ═══ */}
       <div className="mt-6 grid grid-cols-2 gap-2 sm:grid-cols-4">
-        <QuickLink href={`/tests/mock?level=${level.code.toLowerCase()}`} icon={<Target className="h-4 w-4" aria-hidden="true" />} label="امتحان المستوى" />
-        <QuickLink href={`/tests/seal/${level.code.toLowerCase()}`} icon={<Award className="h-4 w-4" aria-hidden="true" />} label="امتحان الختم" />
+        <QuickLink href={mockExamHref(level.code)} icon={<Target className="h-4 w-4" aria-hidden="true" />} label="تدريب المستوى" />
+        <QuickLink href={sealExamHref(level.code)} icon={<Award className="h-4 w-4" aria-hidden="true" />} label="اختبار التقدم الداخلي" />
         <QuickLink href="/glossar" icon={<BookOpen className="h-4 w-4" aria-hidden="true" />} label="المفردات" />
         <QuickLink href="/sound-check" icon={<Mic className="h-4 w-4" aria-hidden="true" />} label="فحص الصوت" />
       </div>
+
+      {/* ═══ أدوات مخصّصة لهذا المستوى ═══ */}
+      <LevelTools code={level.code as PathLevel} />
 
       {/* ═══ خريطة الدروس (مركز التعلم) ═══ */}
       <div className="mt-8 space-y-4">
@@ -139,7 +145,7 @@ export function LevelHub({ level, lessons }: { level: LevelMeta; lessons: Lesson
               {doneCount}/{lessons.length} مكتملة
             </span>
             <span className="rounded-full bg-gold/15 px-3 py-1 text-xs font-extrabold text-gold-strong">
-              ⭐ {getLevelMasteryPct(lessons.map((l) => l.id))}% إتقان
+              {getLevelMasteryPct(lessons.map((l) => l.id))}% إتقان
             </span>
           </span>
         </div>
@@ -150,13 +156,7 @@ export function LevelHub({ level, lessons }: { level: LevelMeta; lessons: Lesson
             const isDone = completedLessonsSet.has(lesson.id);
             const isNext = lesson.id === nextLesson.id;
             const locked = isLocked(i); // القفل التسلسلي
-            return (
-              <Link
-                key={lesson.id}
-                href={locked ? "#" : `/lesson/${lesson.id}`}
-                onClick={locked ? (e) => e.preventDefault() : undefined}
-                aria-disabled={locked}
-                className={`group relative flex min-w-0 items-center gap-3 rounded-2xl border p-4 transition-all ${
+            const cardClass = `group relative flex min-w-0 items-center gap-3 rounded-2xl border p-4 transition-all ${
                   isDone
                     ? "border-success/30 bg-success/[0.04]"
                     : isNext
@@ -164,8 +164,9 @@ export function LevelHub({ level, lessons }: { level: LevelMeta; lessons: Lesson
                       : locked
                         ? "cursor-not-allowed border-muted bg-muted/30 opacity-60"
                         : "border-muted bg-card hover:border-primary/30 hover:shadow-soft"
-                }`}
-              >
+                }`;
+            const cardContent = (
+              <>
                 {/* الرقم أو القفل */}
                 <span className={`inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl font-de text-sm font-extrabold ${
                   isDone
@@ -212,13 +213,27 @@ export function LevelHub({ level, lessons }: { level: LevelMeta; lessons: Lesson
                   </span>
                 )}
                 {!locked && (
-                  <span className="flex shrink-0 items-center gap-0.5 text-[11px]" aria-label={`إتقان الدرس ${getLessonStars(lesson.id)} من 3 نجوم`}>
+                  <span
+                    role="img"
+                    className="flex shrink-0 items-center gap-0.5 text-[11px]"
+                    aria-label={`إتقان الدرس ${getLessonStars(lesson.id)} من 3 نجوم`}
+                  >
                     {[0, 1, 2].map((si) => (
                       <span key={si} className={si < getLessonStars(lesson.id) ? "text-gold" : "opacity-20 grayscale"} aria-hidden="true">★</span>
                     ))}
                   </span>
                 )}
                 {!locked && <ChevronLeft className="h-4 w-4 shrink-0 text-muted-foreground transition-transform group-hover:-translate-x-1" aria-hidden="true" />}
+            </>
+            );
+            // المقفل: div غير تفاعلي (لا رابط وهمي في سجل التصفح)
+            return locked ? (
+              <div key={lesson.id} aria-disabled="true" className={cardClass}>
+                {cardContent}
+              </div>
+            ) : (
+              <Link key={lesson.id} href={lessonHref(lesson.id)} className={cardClass}>
+                {cardContent}
               </Link>
             );
           })}
@@ -227,12 +242,12 @@ export function LevelHub({ level, lessons }: { level: LevelMeta; lessons: Lesson
         {/* امتحان الختم — يظهر آلياً عند إتمام كل الدروس */}
         {doneCount === lessons.length && lessons.length > 0 && (
           <div className="rounded-2xl border-2 border-gold/40 bg-gold/10 p-5 text-center">
-            <p className="text-lg font-extrabold text-gold-strong">🏅 أتممت كل دروس {level.code}!</p>
+            <p className="text-lg font-extrabold text-gold-strong">أتممت كل دروس {level.code}!</p>
             <p className="mt-1 text-sm text-muted-foreground">
-              أنت جاهز لامتحان الختم — اجتزه لفتح المستوى التالي.
+              أصبحت مؤهلاً لاختبار بوابة التقدم الداخلي — اجتزه لفتح المستوى التالي.
             </p>
             <Link
-              href={`/tests/seal/${level.code.toLowerCase()}`}
+              href={sealExamHref(level.code)}
               className="btn-glow mt-3 inline-flex items-center gap-1.5 rounded-xl bg-gold px-5 py-2.5 text-sm font-extrabold text-gold-foreground transition-transform hover:scale-[1.02]"
             >
               <Trophy className="h-4 w-4" aria-hidden="true" />
@@ -241,18 +256,18 @@ export function LevelHub({ level, lessons }: { level: LevelMeta; lessons: Lesson
           </div>
         )}
 
-        {/* ═══ شهادة الإتقان — وظائف حقيقية (لغة مكتسبة) ═══ */}
+        {/* ═══ تقييم ذاتي لوظائف Can-Do — لا يثبت مستوى أو إتقاناً ═══ */}
         <div className="mt-8">
           <h2 className="mb-3 flex items-center gap-2 text-xl font-extrabold">
             <Award className="h-5 w-5 text-gold-strong" aria-hidden="true" />
-            شهادة إتقان {level.code} — هل تستطيع فعل هذا فعلاً؟
+            تقييم ذاتي لوظائف {level.code} — راجع قدراتك
           </h2>
           <MasteryCertificate level={level.code} />
         </div>
 
         {/* ملاحظة */}
         <p className="rounded-xl bg-muted/30 px-4 py-3 text-xs text-muted-foreground">
-          💡 كل درس يدمج: <b>قواعد</b> + <b>تريكات</b> + <b>حوارات</b> + <b>تمارين تفاعلية</b> + <b>نطق مقيّم</b> + <b>كتابة مقيّمة</b> + <b>اختبار</b> — بمنهجية خطوة بخطوة. الدروس تُفتح بالترتيب: أتمّ درساً لفتح التالي.
+          كل درس يدمج: <b>قواعد</b> + <b>تريكات</b> + <b>حوارات</b> + <b>تمارين تفاعلية</b> + <b>نطق مقيّم</b> + <b>كتابة مقيّمة</b> + <b>اختبار</b> — بمنهجية خطوة بخطوة. الدروس تُفتح بالترتيب: أتمّ درساً لفتح التالي.
         </p>
       </div>
     </div>

@@ -108,18 +108,22 @@ export function RecordAndCompare({
     } as never);
   };
 
+  // آخر رابط تسجيل معروف: دالة التنظيف عند الإلغاء تُنشأ مرة واحدة فتقرأ القيمة من ref
+  const recordedUrlRef = React.useRef<string | null>(null);
+  React.useEffect(() => {
+    recordedUrlRef.current = recordedUrl;
+  }, [recordedUrl]);
   React.useEffect(() => {
     return () => {
-      cleanupObjectUrl();
+      if (recordedUrlRef.current) URL.revokeObjectURL(recordedUrlRef.current);
       stopSpeaking();
     };
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   return (
     <div className={cn("rounded-xl border bg-background p-3", className)}>
       <p className="mb-2 text-xs font-bold text-muted-foreground">
-        🎤 قارن نطقك بنفسك — استمع للهدف ثم سجّل صوتك وقارن
+قارن نطقك بنفسك — استمع للهدف ثم سجّل صوتك وقارن
       </p>
 
       {/* الهدف */}
@@ -163,7 +167,7 @@ export function RecordAndCompare({
         )}
 
         {recording && (
-          <span className="inline-flex items-center gap-1.5 text-xs font-bold text-destructive">
+          <span role="status" className="inline-flex items-center gap-1.5 text-xs font-bold text-destructive">
             <span className="relative flex h-2.5 w-2.5">
               <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-destructive opacity-75" />
               <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-destructive" />
@@ -186,7 +190,11 @@ export function RecordAndCompare({
 
       {/* الخطأ */}
       {error && (
-        <p className="mt-2 rounded-lg border border-destructive/30 bg-destructive/5 px-2.5 py-1.5 text-xs font-medium text-destructive">
+        /* رفض إذن الميكروفون/تعذّر التشغيل حدث غير متوقع ⇒ يجب أن يُعلَن فوراً */
+        <p
+          role="alert"
+          className="mt-2 rounded-lg border border-destructive/30 bg-destructive/5 px-2.5 py-1.5 text-xs font-medium text-destructive"
+        >
           ⚠️ {error}
         </p>
       )}
@@ -230,7 +238,7 @@ export function RecordAndCompare({
           </button>
           {rated !== null && (
             <span className="text-[11px] font-bold text-muted-foreground">
-              {rated === 1 ? "رائع! 🎉" : rated === 0.5 ? "واصل التدريب — ستتحسن 💪" : "استمع للهدف مرة أخرى وكرر — الممارسة تصنع الفرق ✨"}
+              {rated === 1 ? "رائع! 🎉" : rated === 0.5 ? "واصل التدريب — ستتحسن" : "استمع للهدف مرة أخرى وكرر — الممارسة تصنع الفرق"}
             </span>
           )}
         </div>

@@ -8,6 +8,13 @@ import {applyReview, createCard, forgettingCoefficient} from "@/lib/srs/sm2";
 import {getDb} from "@/lib/storage/db";
 import {getAllCards, reviewCard} from "@/lib/srs/flashcard-service";
 import type { ReviewQuality, Sm2CardData } from "@/types/srs";
+import type { LevelCode } from "@/types/curriculum";
+
+/** مستوى بطاقة الجملة من معرّف الدرس (a1-01 → A1). الافتراضي A1 إن لم يُعرف المستوى. */
+export function lessonCefrLevel(lessonId: string): LevelCode {
+  const m = /^(a1|a2|b1|b2)-/i.exec(lessonId.trim());
+  return m ? (m[1].toUpperCase() as LevelCode) : "A1";
+}
 
 /** استخراج جمل من أمثلة بطاقات درس (فريدة) */
 export function extractSentencesFromCards(cards: { de: string; ar: string; example?: string; exampleAr?: string }[]): { de: string; ar: string }[] {
@@ -42,7 +49,7 @@ export async function addLessonSentences(
         de: s.de,
         ar: s.ar,
         source: "sentence",
-        level: "A1",
+        level: lessonCefrLevel(lessonId),
       }),
     );
     added++;

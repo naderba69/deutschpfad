@@ -10,7 +10,7 @@ export interface Sm2CardData {
   example?: string;
   exampleAr?: string;
   level: LevelCode;
-  source: "lesson" | "manual" | "sentence";
+  source: "lesson" | "manual" | "sentence" | "error";
   createdAt: number;
 
   /* ── حالة SM-2 ── */
@@ -29,6 +29,14 @@ export interface Sm2CardData {
   /** مجموع الجودات (لحساب معامل النسيان الشخصي) */
   qualitySum: number;
   qualityCount: number;
+
+  /* ── نموذج إبنغهاوس (اختيارية: البطاقات القديمة لا تحملها قبل الترحيل) ── */
+  /** نموذج الجدولة المستعمل لهذه البطاقة */
+  srsModel?: "ebbinghaus-v1";
+  /** الاستقرار S بالأيام: الاحتفاظ = 85% عند t = S */
+  stability?: number;
+  /** أيام النجاح (YYYY-MM-DD)، آخر 10 — للإتقان على يومين مختلفين */
+  successDays?: string[];
 }
 
 /** تقييم الجودة حسب SM-2 (0-5) */

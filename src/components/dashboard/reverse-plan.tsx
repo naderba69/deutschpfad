@@ -126,15 +126,15 @@ export function ReversePlanCard() {
               <Lightbulb className="mt-0.5 h-4 w-4 shrink-0 text-gold-strong" aria-hidden="true" />
               <p className="text-muted-foreground">
                 <span className="font-bold">إيقاعك الأسبوعي:</span> {plan.lessonsPerWeek} دروس +
-                اختبار ختم عند إكمال كل مستوى + {plan.weeklyTest} اختبار أسبوعي تجميعي +
-                محاكاة شفهي B2 مرة أسبوعياً. قبل الموعد بأسبوعين: محاكاة امتحان كاملة في
-                <span className="font-bold"> /tests/vollpruefung</span>.
+                اختبار تقدم داخلي عند إكمال المستوى + {plan.weeklyTest} اختباراً تدريبياً أسبوعياً +
+                تدريب شفهي B2 مرة أسبوعياً. قبل الموعد بأسبوعين: استخدم الامتحان التدريبي الكامل بالترتيب في
+                <span className="font-bold"> /tests/vollpruefung</span>، ولا تعتبره امتحاناً رسمياً أو تقديراً للجاهزية.
               </p>
             </div>
 
             {/* جدول المهام الأسبوعي اليومي */}
             <div className="rounded-xl border bg-card p-3">
-              <p className="mb-2 text-sm font-bold text-primary">🗓️ خطة أسبوعك القادم (يومياً):</p>
+              <p className="mb-2 text-sm font-bold text-primary">خطة أسبوعك القادم (يومياً):</p>
               <div className="space-y-1.5 text-xs">
                 {[
                   { day: "السبت", tasks: `درس جديد (${plan.lessonsPerWeek} دروس أسبوعياً) + 20 دقيقة مفردات` },

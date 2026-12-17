@@ -6,7 +6,7 @@ import {Ear, RefreshCw, Shuffle, Timer, Trophy, Zap} from "lucide-react";
 import {SpeakButton} from "@/components/shared/speak-button";
 import {Button} from "@/components/ui/button";
 import {Progress} from "@/components/ui/progress";
-import {shuffle} from "@/lib/lesson/shuffle";
+import {dailySeed, seededShuffle} from "@/lib/lesson/shuffle";
 import {cn} from "@/lib/utils";
 import type { MinimalPair, MinimalPairGroup } from "@/types/lesson";
 
@@ -32,7 +32,6 @@ interface Round {
  */
 export function MinimalPairsGame({ groups, compact }: MinimalPairsGameProps) {
   const [groupIndex, setGroupIndex] = React.useState(0);
-  const [rounds, setRounds] = React.useState<Round[]>([]);
   const [roundIdx, setRoundIdx] = React.useState(0);
   const [correctCount, setCorrectCount] = React.useState(0);
   const [lastCorrect, setLastCorrect] = React.useState<boolean | null>(null);
@@ -47,12 +46,24 @@ export function MinimalPairsGame({ groups, compact }: MinimalPairsGameProps) {
 
   const group = groups[groupIndex] ?? groups[0];
 
+  /* خلط حتمي ببذرة يومية: الجولة الأولى تُصيَّر من الخادم (كانت `rounds`
+     تبدأ فارغة فتُرسَل بطاقة فارغة ثم يظهر التمرين بعد الهيدرشن — CLS).
+     البذرة تُغيّر الترتيب كل يوم وتُبقي الخادم والعميل متطابقين. */
   const makeRounds = React.useCallback(
-    (g: MinimalPairGroup): Round[] =>
-      shuffle(g.pairs)
+    (g: MinimalPairGroup): Round[] => {
+      const seed = dailySeed(`minimal-pairs:${g.id}:${gameKey}`);
+      return seededShuffle(g.pairs, seed)
         .slice(0, ROUNDS_PER_GAME)
-        .map((pair) => ({ pair, spokenIsA: Math.random() < 0.5 })),
-    [],
+        .map((pair, i) => ({
+          pair,
+          spokenIsA: seededShuffle([true, false], `${seed}:${i}`)[0],
+        }));
+    },
+    [gameKey],
+  );
+
+  const [rounds, setRounds] = React.useState<Round[]>(() =>
+    groups.length > 0 ? makeRounds(groups[0]) : [],
   );
 
   // إعادة بناء الجولة عند تغيير المجموعة أو البدء
@@ -64,6 +75,7 @@ export function MinimalPairsGame({ groups, compact }: MinimalPairsGameProps) {
       setLastCorrect(null);
       setFinished(false);
     }
+    // استثناء مقصود: الجولة تُعاد بناؤها عند تغيّر المجموعة أو البدء فقط؛ إضافة group/groups تعيد البناء عند كل تحديث للحالة.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [groupIndex, gameKey]);
 
@@ -144,7 +156,7 @@ export function MinimalPairsGame({ groups, compact }: MinimalPairsGameProps) {
         <p className="font-de mt-3 text-4xl font-extrabold text-primary">{challengeScore}</p>
         <p className="mt-1 font-bold">
           {challengeScore >= 15
-            ? "أذن فولاذية! 🎉"
+            ? "أذن فولاذية!"
             : challengeScore >= 10
               ? "ممتاز — سرعة ودقة رائعة"
               : challengeScore >= 5
@@ -173,12 +185,12 @@ export function MinimalPairsGame({ groups, compact }: MinimalPairsGameProps) {
     return (
       <div className="rounded-xl border bg-muted/20 p-5 text-center">
         <span className="inline-flex h-14 w-14 items-center justify-center rounded-full bg-primary/10">
-          {pct >= 80 ? <Ear className="h-7 w-7 text-success" /> : <RefreshCw className="h-7 w-7 text-muted-foreground" />}
+          {pct >= 80 ? <Ear className="h-7 w-7 text-success" aria-hidden="true" /> : <RefreshCw className="h-7 w-7 text-muted-foreground" aria-hidden="true" />}
         </span>
         <p className="font-de mt-3 text-3xl font-extrabold text-primary">{pct}%</p>
         <p className="mt-1 font-bold">
           {pct >= 80
-            ? "أذن موسيقية ممتازة! 🎉"
+            ? "أذن موسيقية ممتازة!"
             : pct >= 60
               ? "جيد — تحتاج المزيد من التدريب على هذا الفرق"
               : "لا بأس! استمع للأزواج مرة أخرى بتركيز وكرر"}
@@ -210,12 +222,13 @@ export function MinimalPairsGame({ groups, compact }: MinimalPairsGameProps) {
               <button
                 key={g.id}
                 type="button"
+                aria-pressed={i === groupIndex}
                 onClick={() => {
                   setGroupIndex(i);
                   setGameKey((k) => k + 1);
                 }}
                 className={cn(
-                  "rounded-lg border px-2.5 py-1 text-xs font-semibold transition-colors",
+                  "min-h-8 rounded-lg border px-2.5 py-1 text-xs font-semibold transition-colors",
                   i === groupIndex
                     ? "border-primary bg-primary text-primary-foreground"
                     : "bg-muted/40 hover:border-primary/50",
@@ -254,7 +267,7 @@ export function MinimalPairsGame({ groups, compact }: MinimalPairsGameProps) {
             <span className="font-de shrink-0 text-sm font-extrabold text-destructive">
               ⏱ {timeLeft}s
             </span>
-            <span className="font-de shrink-0 text-sm font-bold text-success">⭐ {challengeScore}</span>
+            <span className="font-de shrink-0 text-sm font-bold text-success">{challengeScore}</span>
           </>
         ) : (
           <>
@@ -269,7 +282,7 @@ export function MinimalPairsGame({ groups, compact }: MinimalPairsGameProps) {
       {/* السؤال */}
       <div className="flex flex-col items-center gap-3 rounded-xl border bg-muted/20 p-5 text-center">
         <p className="text-sm font-semibold text-muted-foreground">استمع جيداً…</p>
-        <SpeakButton text={spokenText} rate={1} variant="gold" size="lg" label="🔊 استمع مرة أخرى" />
+        <SpeakButton text={spokenText} rate={1} variant="gold" size="lg" label="استمع مرة أخرى" />
         {lastCorrect !== null && (
           <p className={cn("font-bold", lastCorrect ? "text-success" : "text-destructive")}>
             {lastCorrect ? "إجابة صحيحة! ✓" : "لا، انتبه للفرق!"}
@@ -305,7 +318,7 @@ export function MinimalPairsGame({ groups, compact }: MinimalPairsGameProps) {
 
       {/* ملاحظة الزوج */}
       <p className="rounded-lg bg-muted/30 p-2.5 text-center text-xs text-muted-foreground">
-        💡 {current.pair.note}
+{current.pair.note}
       </p>
     </div>
   );

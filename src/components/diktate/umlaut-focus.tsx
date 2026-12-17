@@ -7,7 +7,8 @@ import {Button} from "@/components/ui/button";
 import {Progress} from "@/components/ui/progress";
 import {playCorrect, playWrong} from "@/lib/audio/sfx";
 import {speakGerman, stopSpeaking} from "@/lib/speech/voices";
-import {shuffled, UMLAUT_ITEMS} from "@/data/umlauts";
+import {UMLAUT_ITEMS} from "@/data/umlauts";
+import {dailySeed, seededShuffle} from "@/lib/lesson/shuffle";
 import {cn} from "@/lib/utils";
 
 /**
@@ -18,16 +19,24 @@ import {cn} from "@/lib/utils";
  * ═══════════════════════════════════════════════════════════
  */
 export function UmlautFocus() {
-  const [order, setOrder] = React.useState<number[]>([]);
+  /* ترتيب حتمي ببذرة يومية: `order` كان يبدأ فارغاً والمكوّن يعيد null،
+     فيظهر التمرين كاملاً بعد الهيدرشن ويدفع ما بعده (CLS في /diktate). */
+  const [round, setRound] = React.useState(0);
+  const newOrder = React.useCallback(
+    (r: number) => seededShuffle(UMLAUT_ITEMS.map((_, i) => i), dailySeed(`umlaut:${r}`)),
+    [],
+  );
+  const [order, setOrder] = React.useState<number[]>(() => newOrder(0));
+  const restart = () => {
+    const next = round + 1;
+    setRound(next);
+    setOrder(newOrder(next));
+  };
   const [idx, setIdx] = React.useState(0);
   const [correctCount, setCorrectCount] = React.useState(0);
   const [answered, setAnswered] = React.useState(false);
   const [picked, setPicked] = React.useState<number | null>(null);
   const [done, setDone] = React.useState(false);
-
-  React.useEffect(() => {
-    setOrder(shuffled(UMLAUT_ITEMS.map((_, i) => i)));
-  }, []);
 
   React.useEffect(() => {
     return () => stopSpeaking();
@@ -38,7 +47,6 @@ export function UmlautFocus() {
   if (done) {
     return (
       <div className="rounded-2xl border border-success/30 bg-success/5 p-6 text-center">
-        <span className="text-3xl" aria-hidden="true">🎉</span>
         <p className="mt-2 text-base font-extrabold">أتممت تمرين الهملات!</p>
         <p className="mt-1 text-sm text-muted-foreground">
           أجبت صحيحاً عن {correctCount} من {UMLAUT_ITEMS.length} كلمة.
@@ -46,7 +54,7 @@ export function UmlautFocus() {
         <Button
           className="mt-4"
           onClick={() => {
-            setOrder(shuffled(UMLAUT_ITEMS.map((_, i) => i)));
+            restart();
             setIdx(0);
             setCorrectCount(0);
             setAnswered(false);
@@ -93,7 +101,7 @@ export function UmlautFocus() {
   return (
     <div className="rounded-2xl border bg-card p-5">
       <div className="mb-3 flex items-center justify-between gap-2">
-        <p className="text-xs font-extrabold text-primary">🔤 الهملات الألمانية: ä ö ü ß</p>
+        <p className="text-xs font-extrabold text-primary">الهملات الألمانية: ä ö ü ß</p>
         <span className="font-de text-[11px] font-bold text-muted-foreground">
           {idx + 1}/{UMLAUT_ITEMS.length}
         </span>
@@ -127,6 +135,7 @@ export function UmlautFocus() {
                 answered && !isPicked && !isCorrect && "border-muted bg-muted/30 text-muted-foreground opacity-60",
               )}
               dir="ltr"
+              lang="de"
             >
               {opt}
             </button>

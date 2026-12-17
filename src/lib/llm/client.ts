@@ -2,6 +2,7 @@ import {getCachedLLM, setCachedLLM} from "@/lib/llm/cache";
 import {hashLLMRequest} from "@/lib/llm/hash";
 import {getDailyLimit, getTodayUsage, incrementUsage} from "@/lib/llm/usage";
 import type { LLMCallInput, LLMMessage, LLMProviderName, LLMResult, LLMStatus } from "@/types/llm";
+import { getUserKey, hasUserKey } from "./user-key-store";
 
 /**
  * دالة الاستدعاء الموحّدة (جهة العميل):
@@ -10,6 +11,16 @@ import type { LLMCallInput, LLMMessage, LLMProviderName, LLMResult, LLMStatus } 
  * 3) استدعاء /api/llm (الذي يدير المزودين والـ Fallback)
  * 4) زيادة العدّاد + حفظ الرد في التخزين المؤقت
  */
+
+/** الأغراض الحوارية: التفكير الداخلي يستهلك مخرجات قصيرة ويؤخر الرد — نعطّله فيها */
+const CONVERSATIONAL_PURPOSE = /^(ask-teacher|voice-teacher|chat)/;
+
+/** يفصل رسائل النظام (تُرسل كتعليمات نظام) عن محادثة المستخدم/المساعد */
+export function splitSystem(messages: LLMMessage[]): {system: string; convo: LLMMessage[]} {
+  const system = messages.filter((m) => m.role === "system").map((m) => m.content).join("\n\n");
+  const convo = messages.filter((m) => m.role !== "system");
+  return {system, convo};
+}
 
 export async function callLLM(input: LLMCallInput): Promise<LLMResult> {
   const purpose = input.purpose ?? "general";
@@ -42,19 +53,14 @@ export async function callLLM(input: LLMCallInput): Promise<LLMResult> {
 
   // ═══ P0-02: مسار BYOK — مفتاح المستخدم الخاص (Gemini) يعمل من المتصفح
   // مباشرة دون المرور بخادمنا (لا تكلفة على صاحب المنصة، ولا يُرسل المفتاح
-  // لأي خادم تابع للمشروع). يُخزَّن محلياً فقط ويُستثنى من النسخة الاحتياطية. ═══
-  const userKey = (() => {
-    try {
-      return typeof window !== "undefined" ? window.localStorage.getItem("dp:llm:user-key") ?? "" : "";
-    } catch {
-      return "";
-    }
-  })();
+  // لأي خادم تابع للمشروع). يُخزَّن محلياً في هذا المتصفح فقط (localStorage) ويُستثنى من النسخة الاحتياطية. ═══
+  const userKey = getUserKey();
   if (userKey && !input.forceServer) {
     try {
       const content = await callGeminiDirect(userKey, input.messages, {
         maxTokens: input.maxTokens,
         temperature: input.temperature,
+        thinkingBudget: CONVERSATIONAL_PURPOSE.test(purpose) ? 0 : undefined,
       });
       await incrementUsage();
       void setCachedLLM(cacheKey, content, purpose);
@@ -72,11 +78,14 @@ export async function callLLM(input: LLMCallInput): Promise<LLMResult> {
 
   // 3) الاستدعاء عبر الخادم (معطّل افتراضياً — لا يُستدعى بمفتاح المالك)
   try {
+    // رسائل النظام تُرسل في حقل مستقل: الخادم لا يقبل دور system داخل messages
+    const {system, convo} = splitSystem(input.messages);
     const res = await fetch("/api/llm", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
-        messages: input.messages,
+        messages: convo,
+        system: system || undefined,
         purpose,
         maxTokens: input.maxTokens,
         temperature: input.temperature,
@@ -100,12 +109,8 @@ export async function callLLM(input: LLMCallInput): Promise<LLMResult> {
 }
 
 /** هل مفتاح BYOK محفوظ محلياً؟ */
-export function hasUserLLMKey(): boolean {
-  try {
-    return typeof window !== "undefined" && !!window.localStorage.getItem("dp:llm:user-key");
-  } catch {
-    return false;
-  }
+function hasUserLLMKey(): boolean {
+  return hasUserKey();
 }
 
 /** جلب حالة الخدمة (لإخفاء الميزات عند غياب المفاتيح) */
@@ -128,29 +133,36 @@ export async function fetchLLMStatus(): Promise<LLMStatus | null> {
  * — لا يمر بخادمنا إطلاقاً: لا تكلفة على المنصة ولا تسريب للمفتاح —
  * Gemini Web API يسمح بذلك (CORS + مفتاح API). مدة 45 ثانية ثم خطأ.
  */
-async function callGeminiDirect(
+export async function callGeminiDirect(
   apiKey: string,
   messages: LLMMessage[],
-  opts: { maxTokens?: number; temperature?: number } = {},
+  opts: { maxTokens?: number; temperature?: number; thinkingBudget?: number } = {},
 ): Promise<string> {
   const model = "gemini-2.5-flash";
-  const url = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${encodeURIComponent(apiKey)}`;
+  // المفتاح في ترويسة الطلب لا في الرابط (لا يظهر في عناوين الصفحات أو السجلات)
+  const url = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`;
 
-  // نبني المحتوى: كل الرسائل بنصها
-  const contents = messages.map((m) => ({
+  // رسائل النظام تذهب إلى systemInstruction (لا تُرسل كدور مستخدم)
+  const {system, convo} = splitSystem(messages);
+  const contents = convo.map((m) => ({
     role: m.role === "assistant" ? "model" : "user",
     parts: [{ text: m.content }],
   }));
+  const generationConfig: Record<string, unknown> = {
+    maxOutputTokens: Math.min(2048, Math.max(1, Math.round(opts.maxTokens ?? 512))),
+    temperature: Math.min(2, Math.max(0, opts.temperature ?? 0.7)),
+  };
+  if (opts.thinkingBudget !== undefined) {
+    generationConfig.thinkingConfig = { thinkingBudget: opts.thinkingBudget };
+  }
 
   const res = await fetch(url, {
     method: "POST",
-    headers: { "Content-Type": "application/json" },
+    headers: { "Content-Type": "application/json", "x-goog-api-key": apiKey },
     body: JSON.stringify({
+      ...(system ? { systemInstruction: { parts: [{ text: system }] } } : {}),
       contents,
-      generationConfig: {
-        maxOutputTokens: Math.min(2048, Math.max(1, Math.round(opts.maxTokens ?? 512))),
-        temperature: Math.min(2, Math.max(0, opts.temperature ?? 0.7)),
-      },
+      generationConfig,
     }),
     signal: AbortSignal.timeout(45_000),
   });
@@ -164,6 +176,6 @@ async function callGeminiDirect(
     candidates?: { content?: { parts?: { text?: string }[] } }[];
   };
   const text = data.candidates?.[0]?.content?.parts?.map((p) => p.text ?? "").join("") ?? "";
-  if (!text) throw new Error("لا ردّ من المزود");
+  if (!text.trim()) throw new Error("أعاد المزود ردّاً فارغاً — حاول مرة أخرى");
   return text;
 }
