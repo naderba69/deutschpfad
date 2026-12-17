@@ -1,0 +1,323 @@
+# مقارنة مفردات A1 بقائمة Goethe-Zertifikat A1 الرسمية
+
+المصدر: قائمة Goethe-Zertifikat A1: Fit in Deutsch 1 (Wortliste، طبعة 2024): https://www.goethe.de/pro/relaunch/prf/de/Goethe-Zertifikat_A1_Fit1_Wortliste.pdf
+
+- مفردات الملف: 561 (من `a1.ts` و`a1-extra.ts` و`a1-extra2.ts`)
+- موجودة في قائمة Goethe: 309
+- غير موجودة فيها: 252
+
+
+**ملاحظة منهجية:** هذه المقارنة تفحص وجود الكلمة الألمانية ومطابقتها للصيغة الأساسية. لا تفحص الترجمة العربية، لأن قائمة Goethe لا تحتوي على ترجمات عربية، ولا يوجد مصدر عربي معتمد للمقارنة.
+
+
+## أ. كلمات غير موجودة في قائمة Goethe
+ليست أخطاء بالضرورة. كثير منها كلمات ألمانية صحيحة خارج القائمة الرسمية. لم نجد فيها خطأً إملائياً مؤكداً.
+
+- kommen aus
+- Guten Morgen
+- Guten Abend
+- arabisch
+- der Sohn
+- die Tochter
+- der Opa
+- die Oma
+- der Cousin
+- die Cousine
+- mein / meine
+- dein / deine
+- sein / seine
+- ihr / ihre
+- die Liebe
+- das Getränk
+- die Orange
+- die Tomate
+- der Reis
+- das Schlafzimmer
+- der Balkon
+- der Stuhl
+- das Sofa
+- der Schrank
+- die Wand
+- im / in der / auf dem
+- unter
+- neben
+- groß / klein
+- neu / alt
+- modern
+- sauber
+- die Miete
+- die Uhrzeit
+- halb
+- früh / spät
+- die Freizeit
+- singen
+- fotografieren
+- reisen
+- gern / gerne
+- der Imperativ
+- Komm!
+- der Preis
+- zahlen
+- das Bargeld
+- der Kassenbon
+- der Plural
+- ein / eine
+- die Kleidung
+- das Hemd
+- die Hose
+- der Schuh (Pl.: Schuhe)
+- die Socke (Pl.: Socken)
+- die Mütze
+- die Brille
+- anziehen
+- die Farbe
+- schön / hässlich
+- die Größe
+- die Umkleidekabine
+- der Termin
+- der Monat
+- der Juni / Juli
+- der November / Dezember
+- der Geburtstag
+- die Firma
+- der Student
+- der Verkäufer
+- der Koch
+- die Köchin
+- der Fahrer
+- der Kellner
+- der Polizist
+- der Beamte
+- das Büro
+- die Schule
+- das Gehalt
+- der Urlaub
+- kein / keine
+- fleißig
+- der Chef
+- die Bank
+- das Hotel
+- die Ampel
+- um die Ecke
+- nah
+- das Taxi
+- nach / zu / in
+- wohin?
+- das Wetter
+- die Sonne
+- der Schnee
+- der Wind
+- die Wolke
+- der Himmel
+- scheinen
+- schneien
+- wehen
+- heiß
+- kühl
+- sonnig
+- wolkig
+- windig
+- der Grad
+- der Schirm
+- der Regenschirm
+- schlecht / gut
+- die Zahl
+- rechnen
+- wie viel
+- wie viele
+- gratis
+- öffnen
+- schließen
+- der Schlüssel
+- die Universität
+- das Café
+- das Museum
+- das Mittagessen
+- das Abendessen
+- hungrig
+- durstig
+- lecker
+- salzig
+- voll
+- gesund
+- die Dame
+- der Hut
+- der Vogel
+- das Medikament
+- die Party
+- danke
+- ja / nein
+- natürlich
+- links / rechts
+- die Butter
+- der Zucker
+- das Salz
+- der Pfeffer
+- das Öl
+- der Essig
+- das Mehl
+- die Nudel (Pl.: Nudeln)
+- die Gurke
+- die Zwiebel
+- der Knoblauch
+- die Karotte
+- der Pilz
+- die Erdbeere
+- die Zitrone
+- die Traube
+- der Pfirsich
+- die Birne
+- das Hähnchen
+- das Rindfleisch
+- der Schinken
+- der Joghurt
+- der Honig
+- die Limonade
+- das Bier
+- der Wein
+- das Bonbon (Pl.: Bonbons)
+- der Keks
+- das Badezimmer
+- der Flur
+- die Garage
+- die Treppe
+- der Aufzug
+- der Sessel
+- das Regal
+- der Teppich
+- der Spiegel
+- das Bild
+- der Mülleimer
+- die Waschmaschine
+- der Herd
+- der Ofen
+- die Spüle
+- das Geschirr
+- der Teller
+- der Löffel
+- die Gabel
+- das Messer
+- der Rock
+- der Schal
+- der Handschuh (Pl.: Handschuhe)
+- der Gürtel
+- die Krawatte
+- die Unterwäsche
+- der Anzug
+- das Gesicht
+- das Ohr
+- die Nase
+- der Mund
+- die Schulter
+- die Hand
+- der Finger
+- der Rücken
+- das Bein
+- das Knie
+- das Herz
+- die Medizin
+- die Tablette
+- die Krankheit
+- die Sekunde
+- die Jahreszeit
+- der Nebel
+- das Gewitter
+- die Kirche
+- die Moschee
+- das Rathaus
+- die Brücke
+- der Bürgersteig
+- die Bushaltestelle
+- der Stift
+- das Papier
+- die Schultasche
+- das Lineal
+- die Schere
+- der Klebstoff
+- die Tafel
+- das Klassenzimmer
+- der Schüler
+- die Schülerin
+- putzen
+- bügeln
+- zeichnen
+- sitzen
+- stehen
+- liegen
+- schicken
+- sich erinnern an + Akk.
+- hoch
+- niedrig
+- breit
+- eng
+- tief
+- flach
+- rund
+- eckig
+- hart
+- weich
+- schmutzig
+- trocken
+- nass
+- leer
+- hell
+- dunkel
+- sauer
+- bitter
+- scharf
+
+## ب. كلمات قريبة الشكل من كلمة رسمية
+أغلبها أزواج مختلفة في المعنى (مثل Reis/Reise). راجعها يدوياً إن أردت.
+
+- die Liebe  ↔  lieber
+- der Reis  ↔  reise
+- unter  ↔  unser
+- neben  ↔  leben
+- modern  ↔  oder
+- sauber  ↔  aber
+- die Miete  ↔  meter
+- reisen  ↔  reise
+- der Preis  ↔  reise
+- zahlen  ↔  bezahlen
+- die Farbe  ↔  farben
+- der Koch  ↔  kochen
+- der Fahrer  ↔  fahren
+- die Ampel  ↔  lampe
+- nah  ↔  nach
+- wohin?  ↔  wohin
+- das Wetter  ↔  weiter
+- scheinen  ↔  schenken
+- schneien  ↔  schreiben
+- wehen  ↔  sehen
+- heiß  ↔  heißen
+- der Grad  ↔  rad
+- rechnen  ↔  sprechen
+- durstig  ↔  durst
+- danke  ↔  danken
+- die Butter  ↔  mutter
+- die Karotte  ↔  karte
+- der Schinken  ↔  schenken
+- der Wein  ↔  ein
+- der Spiegel  ↔  spiel
+- der Ofen  ↔  offen
+- das Messer  ↔  besser
+- das Gesicht  ↔  geschichte
+- der Mund  ↔  und
+- die Hand  ↔  handy
+- das Bein  ↔  ein
+- das Knie  ↔  nie
+- die Bushaltestelle  ↔  haltestelle
+- die Schere  ↔  sicher
+- die Tafel  ↔  apfel
+- stehen  ↔  sehen
+- liegen  ↔  fliegen
+- schicken  ↔  schmecken
+- flach  ↔  fach
+- rund  ↔  und
+- weich  ↔  welch
+- leer  ↔  lieber
+- bitter  ↔  bitte
+
+## ج. تعديلات
+لم تُجرَ تعديلات على الملفات، لأن المقارنة لم تكشف خطأً مؤكداً.
+

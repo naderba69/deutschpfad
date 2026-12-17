@@ -48,8 +48,9 @@ async function fetchJson(
       throw new LLMProviderError(`خطأ خادم المزوّد (${res.status})`, res.status, true);
     }
     if (!res.ok) {
-      const text = await res.text().catch(() => "");
-      throw new LLMProviderError(`HTTP ${res.status}: ${text.slice(0, 200)}`, res.status, true);
+      // لا نعيد نص رد المزوّد للمستخدم: قد يحوي تفاصيل حساب أو مفتاح أو طلباً داخلياً.
+      await res.text().catch(() => "");
+      throw new LLMProviderError(`خطأ من خدمة الذكاء الاصطناعي (${res.status})`, res.status, true);
     }
     return (await res.json()) as Record<string, unknown>;
   } catch (err) {

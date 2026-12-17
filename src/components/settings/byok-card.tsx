@@ -4,11 +4,12 @@ import * as React from "react";
 import {KeyRound, Trash2} from "lucide-react";
 
 import {Button} from "@/components/ui/button";
+import { getUserKey, setUserKey, clearUserKey } from "@/lib/llm/user-key-store";
 
 /**
  * ═══════════════════════════════════════════════════════════
  *  مفتاحك الخاص للذكاء الاصطناعي (BYOK) — إصلاح P0-02
- *  · يُحفظ محلياً فقط على جهازك (dp:llm:user-key)
+ *  · يُحفظ محلياً فقط على جهازك (sessionStorage: يُمسح عند إغلاق المتصفح)
  *  · يُستدعى المزود (Gemini) مباشرة من متصفحك — لا يمر بخادم المنصة
  *  · لا يُصدَّر في النسخة الاحتياطية أبداً
  *  · بدون مفتاح: الميزات الذكية مخفية — صاحب المنصة لا يدفع شيئاً
@@ -21,7 +22,7 @@ export function ByokCard() {
 
   React.useEffect(() => {
     try {
-      const stored = window.localStorage.getItem("dp:llm:user-key");
+      const stored = getUserKey();
       if (stored) {
         setKey("••••••••" + stored.slice(-4));
         setSaved(true);
@@ -35,10 +36,10 @@ export function ByokCard() {
     const value = key.trim();
     if (!value || value.startsWith("••")) return;
     try {
-      window.localStorage.setItem("dp:llm:user-key", value);
+      setUserKey(value);
       setSaved(true);
       setKey("••••••••" + value.slice(-4));
-      setStatus("✓ حُفظ مفتاحك محلياً — الميزات الذكية مفعّلة الآن");
+      setStatus("✓ حُفظ مفتاحك في هذه الجلسة — يُمسح عند إغلاق المتصفح");
       window.dispatchEvent(new Event("llm-key-changed"));
     } catch {
       setStatus("⚠️ تعذّر الحفظ");
@@ -47,7 +48,7 @@ export function ByokCard() {
 
   const remove = () => {
     try {
-      window.localStorage.removeItem("dp:llm:user-key");
+      clearUserKey();
       setKey("");
       setSaved(false);
       setStatus("حُذف المفتاح — الميزات الذكية ستُخفى");
