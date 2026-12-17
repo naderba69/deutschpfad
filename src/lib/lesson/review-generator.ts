@@ -94,7 +94,7 @@ export async function buildInterleavedReview(lesson: Lesson): Promise<Exercise[]
     );
 
     // خلط بسيط واختيار 3 (أو كل ما توفر)
-    const shuffled = [...mcqs].sort(() => Math.random() - 0.5);
+    const shuffled = shuffleUnbiased(mcqs);
     const picked = shuffled.slice(0, 3);
 
     if (picked.length === 0) return [];
@@ -108,4 +108,15 @@ export async function buildInterleavedReview(lesson: Lesson): Promise<Exercise[]
   } catch {
     return [];
   }
+}
+
+
+/** خلط غير منحاز (Fisher–Yates) على نسخة؛ الأصل لا يتغيّر. */
+export function shuffleUnbiased<T>(items: readonly T[], random: () => number = Math.random): T[] {
+  const out = [...items];
+  for (let i = out.length - 1; i > 0; i--) {
+    const j = Math.floor(random() * (i + 1));
+    [out[i], out[j]] = [out[j], out[i]];
+  }
+  return out;
 }

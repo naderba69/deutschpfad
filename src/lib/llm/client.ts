@@ -117,7 +117,7 @@ function hasUserLLMKey(): boolean {
 export async function fetchLLMStatus(): Promise<LLMStatus | null> {
   // ═══ P0-02: مفتاح BYOK المحلي يفعّل الميزات دون أي اعتماد على الخادم ═══
   if (hasUserLLMKey()) {
-    return { configured: true, providers: ["gemini"], dailyLimit: 100, usageToday: 0 };
+    return { configured: true, providers: ["gemini"], dailyLimit: await getDailyLimit(), usageToday: 0 };
   }
   try {
     const res = await fetch("/api/llm/status", { cache: "no-store" });
