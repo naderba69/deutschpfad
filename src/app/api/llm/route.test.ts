@@ -93,3 +93,16 @@ describe("POST /api/llm — حدود الحجم والمعدل (W1-8)", () => {
     expect(Number(blocked.headers.get("Retry-After"))).toBeGreaterThan(0);
   });
 });
+
+describe("POST /api/llm — لا تسريب لأخطاء داخلية", () => {
+  it("خطأ داخلي غير متوقع لا يُعاد نصه للمستخدم", async () => {
+    generate.mockImplementationOnce(async () => {
+      throw new Error("SECRET internal stack: db password=xyz");
+    });
+    const res = await post({messages: [{role: "user", content: "مرحبا"}]});
+    expect(res.status).toBe(502);
+    const body = await res.json();
+    expect(JSON.stringify(body)).not.toContain("SECRET");
+    expect(body.error).toBe("تعذّر إكمال الطلب، حاول مرة أخرى");
+  });
+});

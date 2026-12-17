@@ -22,28 +22,6 @@ export function TestHub() {
       </div>
 
       <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
-        {/* تدريب B2 مستوحى من بنية Goethe */}
-        <Card className="sm:col-span-2 border-2 border-success/50 bg-gradient-to-l from-success/10 to-transparent shadow-soft">
-          <CardHeader className="border-b bg-success/10">
-            <CardTitle className="flex items-center gap-2 text-lg">
-              <Award className="h-5 w-5 text-success" aria-hidden="true" />
-              تدريب B2 مستوحى من بنية Goethe
-            </CardTitle>
-          </CardHeader>
-          <CardContent className="p-5">
-            <p className="text-sm leading-relaxed text-muted-foreground">
-              تدريب تفاعلي يتناول القراءة والاستماع والكتابة والتحدث، ويستخدم بعض أنواع المهام والتوقيتات المستوحاة من بنية Goethe B2. المحتوى وعدد الأسئلة والتقييم لا يطابق الامتحان الرسمي؛ النتائج تقديرية للتدريب ولا تثبت الجاهزية أو النجاح.
-            </p>
-            <Link
-              href="/tests/b2"
-              className="mt-4 inline-flex items-center gap-1.5 rounded-lg bg-success px-4 py-2 text-sm font-semibold text-success-foreground transition-colors hover:bg-success/90"
-            >
-              <Award className="h-4 w-4" aria-hidden="true" />
-              ابدأ تدريب B2
-            </Link>
-          </CardContent>
-        </Card>
-
         {/* تدريبات الاثراء: قراءة B2 + قواعد B2 */}
         <Card className="transition-all hover:-translate-y-1 hover:shadow-soft">
           <CardHeader className="border-b bg-muted/20">

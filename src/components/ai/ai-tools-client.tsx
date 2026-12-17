@@ -25,9 +25,9 @@ export function AiToolsClient() {
         <ZapOff className="mx-auto h-12 w-12 text-muted-foreground" aria-hidden="true" />
         <h2 className="mt-4 text-xl font-extrabold">الأدوات الذكية غير مفعّلة بعد</h2>
         <p className="mx-auto mt-2 max-w-md text-sm leading-relaxed text-muted-foreground">
-          أضف مفتاحاً واحداً على الأقل (GEMINI_API_KEY أو GROQ_API_KEY أو OPENROUTER_API_KEY)
-          في <code dir="ltr" className="font-de">.env.local</code> وأعد تشغيل الخادم — وستظهر
-          كل الأدوات الذكية هنا فوراً. المنصة تعمل بالكامل بدونها.
+          أضف مفتاح Gemini الخاص بك من <a className="underline" href="/settings">صفحة الإعدادات</a>،
+          فيبقى محفوظاً في هذا المتصفح، وستظهر الأدوات الذكية هنا فوراً.
+          المنصة تعمل بالكامل بدونها.
         </p>
       </div>
     );

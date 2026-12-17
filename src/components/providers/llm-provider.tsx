@@ -39,6 +39,13 @@ export function LLMProvider({ children }: { children: React.ReactNode }) {
     void refresh();
   }, [refresh]);
 
+  // عند لصق مفتاح BYOK أو حذفه في الإعدادات: أعِد جلب الحالة فوراً (بلا إعادة تحميل الصفحة)
+  React.useEffect(() => {
+    const onKeyChanged = () => void refresh();
+    window.addEventListener("llm-key-changed", onKeyChanged);
+    return () => window.removeEventListener("llm-key-changed", onKeyChanged);
+  }, [refresh]);
+
   const call = React.useCallback(async (input: LLMCallInput): Promise<LLMResult> => {
     const result = await callLLM(input);
     // تحديث العدّاد بعد كل استدعاء (نجاح أو وصول للحد)
