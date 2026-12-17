@@ -65,3 +65,12 @@ describe("طيّ الكتابة الألمانية البديلة في التق�
     expect(r.missedWords).toContain("heiße");
   });
 });
+
+describe("L12: الكلام الزائد بعد الهدف لا يُهمَل", () => {
+  it("الكلمات الزائدة في نهاية التعرّف تظهر كجزء غير مطابق", () => {
+    const segs = charDiff("guten tag", "guten tag heute");
+    const last = segs[segs.length - 1];
+    expect(last.matched).toBe(false);
+    expect(last.text).toContain("heute");
+  });
+});
