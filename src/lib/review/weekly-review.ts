@@ -5,6 +5,7 @@
  */
 
 import type { AnalyticsEvent } from "@/types/analytics";
+import {dayKey as localDayKey} from "@/lib/mastery/mastery";
 
 export interface WeekSummary {
   lessonsCompleted: string[];
@@ -47,7 +48,7 @@ export async function computeWeekSummary(): Promise<WeekSummary> {
   let weekXp = 0;
 
   for (const e of weekEvents) {
-    const dayKey = new Date(e.ts).toISOString().slice(0, 10);
+    const dayKey = localDayKey(e.ts);
     days.add(dayKey);
     switch (e.type) {
       case "lesson-completed":
@@ -172,7 +173,7 @@ export async function computeMonthSummary(): Promise<WeekSummary> {
   let pronCount = 0;
   let weekXp = 0;
   for (const e of monthEvents) {
-    const dayKey = new Date(e.ts).toISOString().slice(0, 10);
+    const dayKey = localDayKey(e.ts);
     days.add(dayKey);
     switch (e.type) {
       case "lesson-completed":

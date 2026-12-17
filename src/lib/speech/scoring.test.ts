@@ -52,3 +52,16 @@ describe("مقارنة التفريغ النصي بالهدف (ليست قياس
     expect(scoreLabel(100).label).not.toMatch(/نطق ممتاز|صحيحاً|إتقان/);
   });
 });
+
+describe("طيّ الكتابة الألمانية البديلة في التقييم", () => {
+  it("heiße ونطقها heisse تُحتسبان مطابقتين", () => {
+    expect(scorePronunciation("Ich heiße Sami", "ich heisse sami").score).toBe(100);
+  });
+  it("Köln ونطقها Koeln تُحتسبان مطابقتين", () => {
+    expect(scorePronunciation("Ich wohne in Köln", "ich wohne in koeln").score).toBe(100);
+  });
+  it("الكلمات الناقصة تُعرض بكتابتها الأصلية (لا بالطيّ)", () => {
+    const r = scorePronunciation("Ich heiße Sami", "ich sami");
+    expect(r.missedWords).toContain("heiße");
+  });
+});
