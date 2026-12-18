@@ -79,7 +79,9 @@ function exercisePoints(exercise: Exercise): number {
 }
 
 export function evaluateMcq(exercise: McqExercise, selected: string): FeedbackResult {
-  const isCorrect = normalizeText(selected) === normalizeText(exercise.options[exercise.correctIndex]);
+  // حالة الأحرف محفوظة: Essen (اسم) ≠ essen (فعل) في الألمانية
+  const isCorrect =
+    normalizeTextCaseSensitive(selected) === normalizeTextCaseSensitive(exercise.options[exercise.correctIndex]);
   const selectedOptionExplanation =
     !isCorrect && exercise.optionExplanations
       ? exercise.optionExplanations[exercise.options.indexOf(selected)]
