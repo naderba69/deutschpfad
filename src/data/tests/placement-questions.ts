@@ -1,6 +1,6 @@
 /**
  * ═══════════════════════════════════════════════════════════
- *  بنك أسئلة تحديد المستوى السريع (27 سؤالاً: 9 A1 + 9 A2 + 9 B1)
+ *  بنك أسئلة تحديد المستوى السريع (36 سؤالاً: 9 A1 + 9 A2 + 9 B1 + 9 B2)
  *  — أُخرج من `placement-test.tsx` (الدفعة 122) ليُصرَّح ويُحرس:
  *  كل `explanation` شاهدٌ بألمانية `[A-Za-zÄÖÜäöüß]{3,}`، وشاشة
  *  النتيجة تعرض المراجعة (جوابك · الصحيح · الشاهد).
@@ -228,5 +228,78 @@ export const PLACEMENT_BANK: McqExercise[] = [
     options: ["dessen", "deren", "dem", "den"],
     correctIndex: 0, explanation: "Genitiv مع Auto (محايد): dessen. (B1)",
     errorType: "case",
+  },
+  /* ── B2 (مستوى 9-…): أسئلة من بنك الاختبارات القائم (b2-g1…g14) ── */
+  {
+    id: "pl-b2-1", type: "multiple-choice",
+    instructionAr: "سؤال تحديد (B2):",
+    questionDe: "Er sagt, er ___ Zeit.",
+    options: ["habe", "hat", "hätte", "haben"],
+    correctIndex: 0, explanation: "Konjunktiv I: habe. (B2)",
+    errorType: "grammar",
+  },
+  {
+    id: "pl-b2-2", type: "multiple-choice",
+    instructionAr: "سؤال تحديد (B2):",
+    questionDe: "Der Mann, ___ ich warte, ist mein Anwalt.",
+    options: ["auf den", "den auf", "auf dem", "auf der"],
+    correctIndex: 0, explanation: "warten auf + Akkusativ: auf den. (B2)",
+    errorType: "grammar",
+  },
+  {
+    id: "pl-b2-3", type: "multiple-choice",
+    instructionAr: "سؤال تحديد (B2):",
+    questionDe: "Man lernt, ___ man übt.",
+    options: ["indem", "anstatt", "ohne", "damit"],
+    correctIndex: 0, explanation: "indem = dadurch, dass (Modalangabe). (B2)",
+    errorType: "grammar",
+  },
+  {
+    id: "pl-b2-4", type: "multiple-choice",
+    instructionAr: "سؤال تحديد (B2):",
+    questionDe: "Bis 2030 werde ich Deutsch gelernt ___.",
+    options: ["haben", "sein", "gehabt", "worden"],
+    correctIndex: 0, explanation: "Futur II: gelernt haben. (B2)",
+    errorType: "grammar",
+  },
+  {
+    id: "pl-b2-5", type: "multiple-choice",
+    instructionAr: "سؤال تحديد (B2):",
+    questionDe: "Ich interessiere mich ___ Musik.",
+    options: ["für", "auf", "von", "um"],
+    correctIndex: 0, explanation: "sich interessieren für + Akkusativ. (B2)",
+    errorType: "grammar",
+  },
+  {
+    id: "pl-b2-6", type: "multiple-choice",
+    instructionAr: "سؤال تحديد (B2):",
+    questionDe: "Das Problem lässt ___ lösen.",
+    options: ["sich", "mich", "dich", "uns"],
+    correctIndex: 0, explanation: "lassen + sich + Infinitiv: sich lösen. (B2)",
+    errorType: "grammar",
+  },
+  {
+    id: "pl-b2-7", type: "multiple-choice",
+    instructionAr: "سؤال تحديد (B2):",
+    questionDe: "Sie erzählte ___ Geschichte, die alle begeisterte.",
+    options: ["eine", "einen", "einer", "einem"],
+    correctIndex: 0, explanation: "erzählen + Akkusativ: eine Geschichte. (B2)",
+    errorType: "grammar",
+  },
+  {
+    id: "pl-b2-8", type: "multiple-choice",
+    instructionAr: "سؤال تحديد (B2):",
+    questionDe: "Er wohnt seit ___ Jahr in Berlin.",
+    options: ["einem", "einen", "einer", "ein"],
+    correctIndex: 0, explanation: "seit + Dativ: seit einem Jahr. (B2)",
+    errorType: "grammar",
+  },
+  {
+    id: "pl-b2-9", type: "multiple-choice",
+    instructionAr: "سؤال تحديد (B2):",
+    questionDe: "Das ist die Frau, ___ Sohn Arzt ist.",
+    options: ["deren", "dessen", "dem", "der"],
+    correctIndex: 0, explanation: "Genitiv mit weiblichem Bezug: deren Sohn. (B2)",
+    errorType: "grammar",
   },
 ];

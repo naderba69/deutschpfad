@@ -1,7 +1,9 @@
 "use client";
 
 import * as React from "react";
+import Link from "next/link";
 import {Eraser, Flag, Info, Sparkles} from "lucide-react";
+import {LESSON_META} from "@/data/lessons/meta";
 
 import {LevelSection} from "@/components/learning-path/level-section";
 import {PathTools} from "@/components/learning-path/path-tools";
@@ -66,6 +68,18 @@ export function LearningPathClient() {
             </li>
           ))}
         </ul>
+        {/* بند رحلة التلميذ 3: روابط الدروس تُرسَم في HTML الخادم (بلا JavaScript) */}
+        <nav aria-label="دروس المسار">
+          <ol className="grid gap-2 sm:grid-cols-2">
+            {LESSON_META.map((l) => (
+              <li key={l.id}>
+                <Link href={`/lesson/${l.id}`} className="font-de text-sm font-semibold text-primary hover:underline">
+                  {l.id} · {l.titleDe}
+                </Link>
+              </li>
+            ))}
+          </ol>
+        </nav>
         <p className="text-sm text-muted-foreground" role="status">
           جارٍ تحميل تقدّمك المحفوظ على هذا الجهاز…
         </p>
