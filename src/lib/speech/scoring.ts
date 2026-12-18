@@ -149,8 +149,10 @@ export function scorePronunciation(target: string, recognized: string): Pronunci
   if (targetWords.length === 0) {
     score = 0;
   } else {
-    const totalSim = similarities.reduce((s, x) => s + x, 0) + missedWords.length * 0;
-    score = Math.round((totalSim / targetWords.length) * 100);
+    const totalSim = similarities.reduce((s, x) => s + x, 0);
+    // كلمة زائدة لا تقابل كلمة مفقودة (البديلة لا تُعاقب مرتين) تُخصم بوزن كلمة هدف
+    const extraWords = Math.max(0, wrongWords.length - missedWords.length);
+    score = Math.max(0, Math.min(100, Math.round(((totalSim - extraWords) / targetWords.length) * 100)));
   }
 
   return {

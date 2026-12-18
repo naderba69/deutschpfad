@@ -138,7 +138,7 @@ export function ReversePlanCard() {
               <div className="space-y-1.5 text-xs">
                 {[
                   { day: "السبت", tasks: `درس جديد (${plan.lessonsPerWeek} دروس أسبوعياً) + 20 دقيقة مفردات` },
-                  { day: "الأحد", tasks: "مراجعة بطاقات SM-2 (" + plan.reviewsPerDay + " بطاقة) + درس جديد" },
+                  { day: "الأحد", tasks: "مراجعة بطاقات المراجعة المتباعدة (" + plan.reviewsPerDay + " بطاقة) + درس جديد" },
                   { day: "الاثنين", tasks: "درس جديد + تمرين كتابة أو إملاء (10 دقائق)" },
                   { day: "الثلاثاء", tasks: "مراجعة بطاقات + استماع (نص واحد من /hoeren)" },
                   { day: "الأربعاء", tasks: "درس جديد + لعبة تركيب جمل (5 دقائق)" },

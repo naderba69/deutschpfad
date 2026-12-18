@@ -173,7 +173,7 @@ export function DailyVocabChallenge() {
         <div className="flex flex-wrap items-center gap-2">
           <Button size="sm" onClick={() => void addAll()} disabled={added.size === daily.length} className="gap-1.5">
             <Check className="h-4 w-4" aria-hidden="true" />
-            {added.size === daily.length ? "أُضيفت للبطاقات ✓" : "أضف الكلمات الخمس لبطاقاتي (SM-2)"}
+            {added.size === daily.length ? "أُضيفت للبطاقات ✓" : "أضف الكلمات الخمس لبطاقاتي (إبنغهاوس)"}
           </Button>
           <Button size="sm" variant="outline" onClick={() => setQuiz((v) => (v === "off" ? "on" : "off"))}>
             {quiz === "off" ? "ابدأ اختبار اليوم" : "إغلاق الاختبار"}

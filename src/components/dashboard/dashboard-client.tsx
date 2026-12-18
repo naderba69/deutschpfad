@@ -231,8 +231,7 @@ export function DashboardClient() {
               <p className="font-de text-4xl font-extrabold text-primary">{coefficient.toFixed(2)}</p>
               <p className="mt-1 text-sm text-muted-foreground">{forgettingCoefficientLabel(coefficient)}</p>
               <p className="mt-3 text-xs text-muted-foreground">
-                يُحسب من متوسط تقييماتك في المراجعات ويضبط فترات SM-2 تلقائياً — ذاكرة أقوى =
-                فترات أطول.
+                يُحسب من متوسط تقييماتك في المراجعات، وهو للاطلاع فقط ولا يغيّر مواعيد المراجعة. ذاكرة أقوى = رقم أعلى.
               </p>
             </CardContent>
           </Card>
@@ -296,7 +295,7 @@ export function DashboardClient() {
       {/* ⑦ أدواتك وتخصيصك */}
       <DashSection step="٧" title="أدواتك وتخصيصك" subtitle="مراجعة يومية، وضع 5 دقائق، اختبار أسبوعي، تفضيلاتك">
         <div className="grid grid-cols-1 gap-3 sm:grid-cols-3">
-          <QuickLink href="/dashboard/review" icon={<CalendarClock className="h-5 w-5" aria-hidden="true" />} title="المراجعة اليومية" sub="بطاقات SM-2 المستحقة + تمارين سريعة" />
+          <QuickLink href="/dashboard/review" icon={<CalendarClock className="h-5 w-5" aria-hidden="true" />} title="المراجعة اليومية" sub="بطاقات المراجعة المتباعدة المستحقة + تمارين سريعة" />
           <QuickLink href="/dashboard/five-minutes" icon={<Clock className="h-5 w-5" aria-hidden="true" />} title="وضع 5 دقائق" sub="كبسولة يومية سريعة للأيام المزدحمة" />
           <QuickLink href="/tests/weekly" icon={<Trophy className="h-5 w-5" aria-hidden="true" />} title="الاختبار الأسبوعي" sub="قس تقدمك التراكمي" />
         </div>

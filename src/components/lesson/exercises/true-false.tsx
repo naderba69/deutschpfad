@@ -8,6 +8,7 @@ import {TextDe} from "@/components/shared/text-de";
 import {Button} from "@/components/ui/button";
 import type { FeedbackResult, TrueFalseExercise } from "@/types/lesson";
 import {cn} from "@/lib/utils";
+import {evaluateExercise} from "@/lib/lesson/exercise-engine";
 
 /**
  * Richtig/Falsch — صيغة Goethe الرسمية (Hören Teil 1 + Lesen Teil 4)
@@ -26,21 +27,10 @@ export function TrueFalseExerciseView({
   const answeredCount = Object.keys(answers).length;
   const allAnswered = answeredCount === exercise.statements.length;
 
+  // مصدر واحد للدرجة: المحرك (نقاط تناسبية عند الإجابة الجزئية)
   const submit = () => {
-    let correct = 0;
-    for (const s of exercise.statements) {
-      if ((answers[s.id] ?? null) === s.isTrue) correct++;
-    }
-    const isCorrect = correct === exercise.statements.length;
-    const pct = correct / exercise.statements.length;
-    onResult?.({
-      isCorrect,
-      partial: !isCorrect && pct > 0,
-      pointsEarned: isCorrect ? exercise.points ?? 1 : 0,
-      explanation: `أجبت صحيحاً على ${correct} من ${exercise.statements.length} — في الامتحان تُحتسب كل عبارة على حدة.`,
-      correctAnswer: exercise.statements.map((s) => (s.isTrue ? "Richtig" : "Falsch")).join("، "),
-      errorType: exercise.errorType,
-    });
+    const result = evaluateExercise(exercise, answers);
+    onResult?.(result);
     setChecked(true);
   };
 

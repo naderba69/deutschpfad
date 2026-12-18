@@ -26,7 +26,7 @@ export interface Sm2CardData {
   lastReview: number | null;
   /** عدد مرات الفشل (q<3) */
   lapses: number;
-  /** مجموع الجودات (لحساب معامل التباعد الشخصي) */
+  /** مجموع الجودات (لحساب مؤشر الأداء الشخصي) */
   qualitySum: number;
   qualityCount: number;
 

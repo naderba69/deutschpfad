@@ -1,5 +1,5 @@
 import Link from "next/link";
-import {Github, Globe, Heart, Mail} from "lucide-react";
+import {Github, Globe, Heart} from "lucide-react";
 
 import {Logo} from "@/components/brand/logo";
 import {Separator} from "@/components/ui/separator";
@@ -24,7 +24,6 @@ const LEVEL_DESCRIPTIONS: Record<string, string> = {
 const CONTACT_LINKS = [
   { icon: Globe, label: "الموقع الرسمي", href: siteConfig.url },
   { icon: Github, label: "المستودع على GitHub", href: "https://github.com/naderba69/deutschpfad" },
-  { icon: Mail, label: "البريد الإلكتروني", href: "mailto:info@deutschpfad.app" },
 ] as const;
 
 const headingClass = "mb-3 text-xs font-extrabold tracking-wide text-foreground";

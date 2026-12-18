@@ -182,7 +182,7 @@ export function SentenceReview() {
 
       <p className="flex items-center justify-center gap-1.5 text-center text-[11px] text-muted-foreground">
         <MessageSquareText className="h-3.5 w-3.5" aria-hidden="true" />
-        {total} جملة في نظامك — التكرار المتباعد (SM-2) يذكّرك بكل جملة في الوقت المثالي لنسيانها.
+        {total} جملة في نظامك — التكرار المتباعد (إبنغهاوس) يذكّرك بكل جملة في الوقت المثالي لنسيانها.
       </p>
     </div>
   );

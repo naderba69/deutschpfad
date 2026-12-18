@@ -262,7 +262,7 @@ export function WeeklyReviewClient({ range = "weekly" }: { range?: "weekly" | "m
           <div className="text-center">
             <p className="flex items-center justify-center gap-1.5 text-[11px] font-bold text-primary">
               <BrainCircuit className="h-3.5 w-3.5" aria-hidden="true" />
-              بطاقة مراجعة ذكية (SM-2)
+              بطاقة مراجعة ذكية (إبنغهاوس)
             </p>
             <p className="font-de mt-3 text-lg font-bold" dir="ltr" lang="de">{current.de}</p>
             {current.ar ? <p className="mt-1 text-sm text-muted-foreground">{current.ar}</p> : null}
