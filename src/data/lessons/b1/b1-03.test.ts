@@ -107,11 +107,11 @@ const expectedFillBlanks: Record<
 
 const expectedFillBlanksExtra: Record<string, { correct: string[]; options: string[][] }> = {
   e14: {
-    correct: ["zu", "", "zu"],
+    correct: ["zu", "(nichts)", "zu"],
     options: [
-      ["zu", "", "um"],
-      ["zu", "", "um"],
-      ["zu", "", "um"],
+      ["zu", "(nichts)", "um"],
+      ["zu", "(nichts)", "um"],
+      ["zu", "(nichts)", "um"],
     ],
   },
 };
