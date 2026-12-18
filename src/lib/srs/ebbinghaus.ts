@@ -207,6 +207,8 @@ export function applyEbbinghausReview(
     const newS = Math.max(MIN_STABILITY, S * 0.5);
     next.stability = newS;
     next.repetitions = 0;
+    // س40: الإتقان يحتاج أيام نجاح بعد آخر فشل فقط؛ وإلا تُحسب أيام قديمة قبل الفشل
+    next.successDays = [];
     next.lapses = card.lapses + 1;
     // الفاصل بالأيام يطابق الموعد الفعلي (10 دقائق) لا يوماً كاملاً
     next.interval = LAPSE_RESCHEDULE_MS / DAY_MS;
