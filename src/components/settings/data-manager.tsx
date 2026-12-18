@@ -196,18 +196,18 @@ export function DataManager() {
 
   return (
     <div className="space-y-6">
-      {/* معامل النسيان */}
+      {/* معامل التباعد الشخصي */}
       <Card>
         <CardHeader className="border-b bg-muted/20">
           <CardTitle className="flex items-center gap-2 text-lg">
             <Wand2 className="h-5 w-5 text-primary" aria-hidden="true" />
-            معامل النسيان الشخصي
+            معامل التباعد الشخصي
           </CardTitle>
         </CardHeader>
         <CardContent className="p-5">
           {coefficientLoadError ? (
             <p className="rounded-lg border border-destructive/30 bg-destructive/5 p-3 text-sm text-destructive" role="status">
-              تعذر قراءة بيانات المراجعة؛ لا يمكن عرض معامل النسيان الآن. أعد المحاولة.
+              تعذر قراءة بيانات المراجعة؛ لا يمكن عرض معامل التباعد الآن. أعد المحاولة.
             </p>
           ) : (
             <>

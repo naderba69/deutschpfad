@@ -5,7 +5,7 @@ import {FlashcardsClient} from "@/components/flashcards/flashcards-client";
 export const metadata: Metadata = {
   title: "بطاقات المراجعة — المراجعة الذكية (SM-2)",
   description:
-    "نظام البطاقات الذكي (SRS) في درب الألمانية: خوارزمية SM-2 للمراجعة المتباعدة مع معامل نسيان شخصي، ومراجعة يومية للبطاقات المستحقة.",
+    "نظام البطاقات الذكي (SRS) في درب الألمانية: خوارزمية SM-2 للمراجعة المتباعدة مع معامل تباعد شخصي، ومراجعة يومية للبطاقات المستحقة.",
 };
 
 export default function FlashcardsPage() {
