@@ -32,3 +32,32 @@ describe("L8: شريط التقدم لا يُمرَّر NaN عند بنك فار
     expect(src).toMatch(/batch\.length \? \(solvedCount \/ batch\.length\) \* 100 : 0/);
   });
 });
+
+describe("بند 20: مؤقتات زر النطق منظّمة", () => {
+  it("لا setTimeout خام في زر النطق (كل مؤقت يمرّ بمؤقت قابل للإلغاء)", () => {
+    const src = readFileSync(path.join(root, "src/components/shared/speak-button.tsx"), "utf8");
+    expect(src).not.toMatch(/globalThis\.setTimeout\(\(\) => setNoVoice/);
+    expect(src).toMatch(/createFlashTimer\(setNoVoice\)/);
+    expect(src).toMatch(/flash\.cancel\(\)/);
+  });
+});
+
+describe("M-8: تسمية معامل التباعد الشخصي", () => {
+  const files = [
+    "src/components/flashcards/flashcards-client.tsx",
+    "src/components/settings/data-manager.tsx",
+    "src/lib/srs/sm2.ts",
+    "src/app/settings/page.tsx",
+    "src/app/flashcards/page.tsx",
+  ];
+  it("لا تظهر عبارة «معامل النسيان» للمستخدم (المعامل يضرب الفاصل ولا يقيس النسيان)", () => {
+    for (const f of files) {
+      const src = readFileSync(path.join(root, f), "utf8");
+      expect(src, f).not.toMatch(/معامل (النسيان|نسيانك|نسيان شخصي)/);
+    }
+  });
+  it("التسمية الجديدة موجودة في الواجهات", () => {
+    const src = readFileSync(path.join(root, "src/components/flashcards/flashcards-client.tsx"), "utf8");
+    expect(src).toMatch(/معامل التباعد الشخصي/);
+  });
+});

@@ -12,8 +12,44 @@ type DistributiveOmit<T, K extends keyof any> = T extends any ? Omit<T, K> : nev
 
 export type AnalyticsEventInput = DistributiveOmit<AnalyticsEvent, "ts"> & { ts?: number };
 
+/** مدة الاحتفاظ بسجل الأحداث (يوم). الأحداث الأقدم تُحذف تلقائياً. */
+export const EVENT_RETENTION_DAYS = 90;
+const DAY_MS_EVENTS = 24 * 60 * 60 * 1000;
+const PRUNE_INTERVAL_MS = 60 * 60 * 1000;
+let lastPruneAt = 0;
+
+/** الحدّ الزمني: كل حدث أقدم منه يُعتبر منتهي الصلاحية (دالة نقية). */
+export function eventRetentionCutoff(now: number, days = EVENT_RETENTION_DAYS): number {
+  return now - days * DAY_MS_EVENTS;
+}
+
+/** يحذف الأحداث الأقدم من مدة الاحتفاظ ويعيد عددها. */
+export async function pruneOldEvents(now = Date.now()): Promise<number> {
+  const cutoff = eventRetentionCutoff(now);
+  const db = await getDb();
+  const tx = db.transaction("events", "readwrite");
+  let removed = 0;
+  let cursor = await tx.store.openCursor();
+  while (cursor) {
+    if ((cursor.value as AnalyticsEvent).ts < cutoff) {
+      await cursor.delete();
+      removed++;
+    }
+    cursor = await cursor.continue();
+  }
+  await tx.done;
+  return removed;
+}
+
 export async function recordEvent(event: AnalyticsEventInput): Promise<boolean> {
   const full: AnalyticsEvent = { ...event, ts: event.ts ?? Date.now() } as AnalyticsEvent;
+  // تقليم دوري بلا انتظار: مرة كل ساعة على الأكثر
+  if (Date.now() - lastPruneAt > PRUNE_INTERVAL_MS) {
+    lastPruneAt = Date.now();
+    pruneOldEvents().catch(() => {
+      /* فشل التقليم لا يؤثر على تسجيل الحدث */
+    });
+  }
   // محاولة بذر العدادات قبل إضافة الحدث لتجنب احتسابه مرتين.
   try {
     const {ensureSeeded} = await import("@/lib/gamification/counters");

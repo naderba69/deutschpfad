@@ -65,8 +65,27 @@ export function wordSimilarity(a: string, b: string): number {
  * المتعلم يُنطق «heiße» ويعيدها التعرف أحياناً «heisse»، وكلاهما نطق صحيح.
  * لا يُعرض الطيّ للمتعلم: الكلمات الناقصة تبقى بكتابتها الأصلية.
  */
+const DE_UNITS = ["null", "eins", "zwei", "drei", "vier", "fuenf", "sechs", "sieben", "acht", "neun"];
+const DE_COMPOUND_UNITS = ["", "ein", "zwei", "drei", "vier", "fuenf", "sechs", "sieben", "acht", "neun"];
+const DE_TEENS = ["zehn", "elf", "zwoelf", "dreizehn", "vierzehn", "fuenfzehn", "sechzehn", "siebzehn", "achtzehn", "neunzehn"];
+const DE_TENS = ["", "", "zwanzig", "dreissig", "vierzig", "fuenfzig", "sechzig", "siebzig", "achtzig", "neunzig"];
+
+/**
+ * يحوّل رقماً من 0 إلى 99 إلى كلمته الألمانية (للمقارنة فقط). غير ذلك يُعاد كما هو.
+ * مثال: «4» ← «vier»، «21» ← «einundzwanzig». ASR يعيد الأرقام أحياناً بدل الكلمات.
+ */
+export function numberToGermanWord(token: string): string {
+  if (!/^\d{1,2}$/.test(token)) return token;
+  const n = Number(token);
+  if (n < 10) return DE_UNITS[n];
+  if (n < 20) return DE_TEENS[n - 10];
+  const tens = Math.floor(n / 10);
+  const unit = n % 10;
+  return unit === 0 ? DE_TENS[tens] : `${DE_COMPOUND_UNITS[unit]}und${DE_TENS[tens]}`;
+}
+
 export function foldGermanSpelling(word: string): string {
-  return word
+  return numberToGermanWord(word)
     .replace(/ß/g, "ss")
     .replace(/ä/g, "ae")
     .replace(/ö/g, "oe")

@@ -8,6 +8,7 @@ import {getPreferredRate} from "@/lib/preferences/audio";
 import {waitForGermanVoice} from "@/lib/speech/voices";
 import {fetchAiSpeechUrl, isAiVoiceEnabled} from "@/lib/speech/ai-tts";
 import {cn} from "@/lib/utils";
+import {createFlashTimer} from "@/lib/ui/flash-timer";
 
 interface SpeakButtonProps {
   /** النص الألماني المراد نطقه */
@@ -44,6 +45,9 @@ export function SpeakButton({
 }: SpeakButtonProps) {
   const [speaking, setSpeaking] = React.useState(false);
   const [noVoice, setNoVoice] = React.useState(false);
+  // مؤقت الرسالة يُلغى عند إلغاء تركيب المكوّن (كان setTimeout بلا تنظيف)
+  const flash = React.useMemo(() => createFlashTimer(setNoVoice), []);
+  React.useEffect(() => () => flash.cancel(), [flash]);
 
   const speak = React.useCallback(
     async (e: React.MouseEvent) => {
@@ -81,8 +85,7 @@ export function SpeakButton({
         }
       }
       if (typeof window === "undefined" || !("speechSynthesis" in window)) {
-        setNoVoice(true);
-        globalThis.setTimeout(() => setNoVoice(false), 3000);
+        flash.show(3000);
         return;
       }
 
@@ -90,8 +93,7 @@ export function SpeakButton({
       // انتظر صوت de فعلياً ولا تنطق النص الألماني بصوت إنجليزي بديل.
       const germanVoice = await waitForGermanVoice();
       if (!germanVoice) {
-        setNoVoice(true);
-        globalThis.setTimeout(() => setNoVoice(false), 5000);
+        flash.show(5000);
         return;
       }
 
@@ -108,8 +110,7 @@ export function SpeakButton({
         utterance.voice = germanVoice;
       } catch {
         // لا تسمح بصوت افتراضي قد يكون إنجليزياً إذا رفض المتصفح الصوت الألماني.
-        setNoVoice(true);
-        globalThis.setTimeout(() => setNoVoice(false), 5000);
+        flash.show(5000);
         return;
       }
 
@@ -119,7 +120,7 @@ export function SpeakButton({
 
       window.speechSynthesis.speak(utterance);
     },
-    [text, rate, audioSrc],
+    [text, rate, audioSrc, flash],
   );
 
   return (

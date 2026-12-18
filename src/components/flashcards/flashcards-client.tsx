@@ -57,11 +57,11 @@ export function FlashcardsClient() {
         ))}
       </div>
 
-      {/* معامل النسيان الشخصي */}
+      {/* معامل التباعد الشخصي */}
       <div className="flex items-start gap-3 rounded-xl border border-primary/20 bg-primary/5 p-4 text-sm">
         <CalendarClock className="mt-0.5 h-5 w-5 shrink-0 text-primary" aria-hidden="true" />
         <p>
-          <span className="font-bold">معامل النسيان الشخصي: </span>
+          <span className="font-bold">معامل التباعد الشخصي: </span>
           <span className="font-de font-bold text-primary">{coefficient.toFixed(2)}</span>
           {" — "}
           {forgettingCoefficientLabel(coefficient)}. يُحسب من متوسط جودة تقييماتك، وهو مؤشر
