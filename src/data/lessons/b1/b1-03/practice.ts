@@ -165,12 +165,12 @@ export const practiceBank: NonNullable<Lesson["practiceBank"]> = [
     {
       id: "e14",
       type: "fill-blank",
-      instructionAr: "أكمل بـzu حيث يلزم، وبلا zu حيث لا يلزم:",
+      instructionAr: "أكمل بـzu حيث يلزم، واختر (nichts) حيث لا يلزم شيء:",
       template: "Es ist wichtig, Wasser ___ sparen. (+) · Ich kann gut ___ schwimmen. · Sie versucht, weniger Plastik ___ kaufen. (+)",
       blanks: [
-        { correct: "zu", options: ["zu", "", "um"] },
-        { correct: "", options: ["zu", "", "um"] },
-        { correct: "zu", options: ["zu", "", "um"] },
+        { correct: "zu", options: ["zu", "(nichts)", "um"] },
+        { correct: "(nichts)", options: ["zu", "(nichts)", "um"] },
+        { correct: "zu", options: ["zu", "(nichts)", "um"] },
       ],
       explanation: "بعد الصفات (wichtig) وبعد الأفعال العادية (versuchen) يلزم zu، أمّا الأفعال الناقصة (können) فتأخذ المصدر المجرّد بلا zu.",
       errorType: "grammar",
