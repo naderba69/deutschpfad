@@ -31,12 +31,14 @@ function readAll(): FavoriteItem[] {
   }
 }
 
-function writeAll(items: FavoriteItem[]): void {
-  if (typeof window === "undefined") return;
+function writeAll(items: FavoriteItem[]): boolean {
+  if (typeof window === "undefined") return false;
   try {
     localStorage.setItem(KEY, JSON.stringify(items));
+    return true;
   } catch {
-    /* التخزين ممتلئ أو غير متاح — تُتجاهل الكتابة بصمت */
+    /* التخزين ممتلئ أو غير متاح — نُرجع false ليعرف المستدعي أن الكتابة فشلت */
+    return false;
   }
 }
 
@@ -65,14 +67,13 @@ export function toggleFavorite(kind: FavoriteKind, id: string, label?: string): 
   const items = readAll();
   const target = keyOf(kind, id);
   const existing = items.findIndex((item) => keyOf(item.kind, item.id) === target);
+  // إن فشلت الكتابة نُرجع الحالة الفعلية المخزّنة (قبل التبديل) لا الحالة المتمناة
   if (existing >= 0) {
     items.splice(existing, 1);
-    writeAll(items);
-    return false;
+    return writeAll(items) ? false : true;
   }
   items.push({ kind, id, label, addedAt: Date.now() });
-  writeAll(items);
-  return true;
+  return writeAll(items) ? true : false;
 }
 
 /** إضافة صريحة (بلا تبديل) */
