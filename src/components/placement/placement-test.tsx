@@ -32,7 +32,7 @@ export function PlacementTest() {
   const [levelCorrect, setLevelCorrect] = React.useState(0);
   const [allQuestions, setAllQuestions] = React.useState<McqExercise[]>([]);
 
-  const LEVELS = ["a1", "a2", "b1"] as const;
+  const LEVELS = ["a1", "a2", "b1", "b2"] as const;
 
   React.useEffect(() => {
     const a1 = sample(PLACEMENT_BANK.filter((q) => q.id.startsWith("pl-a1")), PER_LEVEL);
@@ -165,7 +165,13 @@ export function PlacementTest() {
     );
   }
 
-  const currentLevel = current?.id.startsWith("pl-b1") ? "B1" : current?.id.startsWith("pl-a2") ? "A2" : "A1";
+  const currentLevel = current?.id.startsWith("pl-b2")
+    ? "B2"
+    : current?.id.startsWith("pl-b1")
+      ? "B1"
+      : current?.id.startsWith("pl-a2")
+        ? "A2"
+        : "A1";
 
   return (
     <div className="space-y-4">

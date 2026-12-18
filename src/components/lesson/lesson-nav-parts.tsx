@@ -5,6 +5,7 @@ import Link from "next/link";
 import {ArrowLeft, ArrowRight} from "lucide-react";
 import {LESSON_META} from "@/data/lessons/meta";
 import {LangDe} from "@/components/shared/lang-de";
+import {localDayKey as localDayKeyNow} from "@/lib/time/local-day";
 
 /**
  * مؤشر موضع الدرس في المسار الكامل؛ العدد مشتق من فهرس الدروس الحالي.
@@ -25,9 +26,29 @@ export function LessonPosition({ lessonId }: { lessonId: string }) {
 export function DailyGoalBar() {
   // القيم الافتراضية تُرسَم في HTML الخادمي أيضاً: كان الشريط يُضاف بعد التحميل فيدفع الدرس 62px (CLS 0.17).
   const [profile, setProfile] = React.useState<{ dailyGoalMinutes?: number; studyHour?: number }>({dailyGoalMinutes: 20});
+  const [minutesToday, setMinutesToday] = React.useState(0);
 
   React.useEffect(() => {
     void import("@/lib/storage/learner").then(({getLearnerProfile}) => getLearnerProfile().then(setProfile));
+  }, []);
+
+  // وقت فعلي: كل 15 ثانية تُضاف المدة إن كان التبويب مرئياً (بند رحلة التلميذ 5)
+  React.useEffect(() => {
+    let last = Date.now();
+    const tick = () => {
+      const now = Date.now();
+      if (typeof document !== "undefined" && document.visibilityState === "visible") {
+        void import("@/lib/study/study-time").then(({addStudySeconds, studyMinutesToday}) => {
+          addStudySeconds(localDayKeyNow(), Math.round((now - last) / 1000));
+          setMinutesToday(studyMinutesToday());
+        });
+      }
+      last = now;
+    };
+    setMinutesToday(0);
+    void import("@/lib/study/study-time").then(({studyMinutesToday}) => setMinutesToday(studyMinutesToday()));
+    const id = window.setInterval(tick, 15_000);
+    return () => window.clearInterval(id);
   }, []);
 
   const goal = profile.dailyGoalMinutes ?? 20;
@@ -37,6 +58,9 @@ export function DailyGoalBar() {
     <div className="mb-4 flex flex-wrap items-center gap-2 rounded-xl border border-gold/30 bg-gold/10 px-4 py-2.5 text-sm">
       <p className="text-sm font-semibold">
         هدف اليوم: <span className="font-de font-extrabold text-gold-strong">{goal} دقيقة</span>
+        <span className="ms-2 text-muted-foreground">
+          · درسته اليوم: <span className="font-de font-bold">{minutesToday}</span> دقيقة
+        </span>
         {studyHour !== undefined && (
           <span className="ms-2 text-muted-foreground">
             · وقتك المفضل: <span className="font-de font-bold">{String(studyHour).padStart(2, "0")}:00</span>
