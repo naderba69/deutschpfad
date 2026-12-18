@@ -5,7 +5,7 @@ import {SentenceReview} from "@/components/flashcards/sentence-review";
 export const metadata: Metadata = {
   title: "مراجعة الجمل (SRS) — DeutschPfad",
   description:
-    "راجع الجمل الكاملة من دروسك المكتملة بتكرار متباعد (SM-2): اعرض، استمع، اكشف الترجمة، وقيّم — الجمل لا الكلمات المنعزلة تبني الطلاقة.",
+    "راجع الجمل الكاملة من دروسك المكتملة بتكرار متباعد (إبنغهاوس): اعرض، استمع، اكشف الترجمة، وقيّم — الجمل لا الكلمات المنعزلة تبني الطلاقة.",
 };
 
 export default function SentenceReviewPage() {
@@ -16,7 +16,7 @@ export default function SentenceReviewPage() {
 مراجعة الجمل
         </h1>
         <p className="mt-2 max-w-xl text-sm text-muted-foreground">
-          كل جملة من دروسك المكتملة تُضاف تلقائياً إلى نظام التكرار المتباعد (SM-2).
+          كل جملة من دروسك المكتملة تُضاف تلقائياً إلى نظام التكرار المتباعد (إبنغهاوس).
           النظام يذكّرك بكل جملة في اللحظة المثالية قبل نسيانها — وهذا ما يبني الطلاقة
           الحقيقية: جمل كاملة في سياق، لا كلمات منعزلة.
         </p>

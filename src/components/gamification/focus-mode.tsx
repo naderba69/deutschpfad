@@ -23,7 +23,7 @@ export function FocusMode() {
   const [session, setSession] = React.useState(0);
   const [phase, setPhase] = React.useState<"setup" | "running">("setup");
   const [paused, setPaused] = React.useState(false);
-  const [tasks, setTasks] = React.useState<string[]>(["مراجعة بطاقات SM-2", "درس واحد + تمارينه", "تقييم نطق واحد"]);
+  const [tasks, setTasks] = React.useState<string[]>(["مراجعة بطاقات المراجعة المتباعدة", "درس واحد + تمارينه", "تقييم نطق واحد"]);
   const [done, setDone] = React.useState<Set<number>>(new Set());
   const [newTask, setNewTask] = React.useState("");
 

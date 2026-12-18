@@ -77,7 +77,7 @@ export function ReviewSession({ refreshKey }: ReviewSessionProps) {
         </p>
         {stats.due === 0 && stats.total > 0 && (
           <p className="mt-1 text-xs text-muted-foreground">
-            إجمالي بطاقاتك: {stats.total} — كلها في فترات راحة (SM-2 يقرر مواعيدها).
+            إجمالي بطاقاتك: {stats.total} — كلها في فترات راحة (نموذج إبنغهاوس يقرر مواعيدها).
           </p>
         )}
       </div>

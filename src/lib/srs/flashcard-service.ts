@@ -320,7 +320,7 @@ export function countCardStats(all: readonly Sm2CardData[], now: number): {
   return { total: all.length, due, newCards, learning, mature };
 }
 
-/** معامل التباعد الشخصي — من متوسط جودة كل مراجعات المستخدم */
+/** مؤشر الأداء الشخصي — من متوسط جودة كل مراجعات المستخدم */
 export async function computeForgettingCoefficient(): Promise<number> {
   const all = await getAllCards();
   const totalQ = all.reduce((s, c) => s + c.qualitySum, 0);

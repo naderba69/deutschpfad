@@ -139,7 +139,7 @@ export function MiniTestSection({
             <span className="inline-flex items-center gap-2 rounded-full bg-success/15 px-4 py-2 text-sm font-bold text-success">
               <Award className="h-4 w-4" aria-hidden="true" />
               وحدة «{unitId}» عُلِّمت مكتملة ✓
-              {cardsAdded && " + بطاقات الدرس أُضيفت لحقيبة SM-2"}
+              {cardsAdded && " + بطاقات الدرس أُضيفت لحقيبة المراجعة المتباعدة"}
             </span>
           )}
           <Button variant="outline" onClick={restart}>

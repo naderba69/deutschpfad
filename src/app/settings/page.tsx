@@ -7,7 +7,7 @@ import {ByokCard} from "@/components/settings/byok-card";
 export const metadata: Metadata = {
   title: "الإعدادات — البيانات والنسخ الاحتياطي",
   description:
-    "إدارة بياناتك في درب الألمانية: تصدير واستيراد JSON، النسخ الاحتياطي التلقائي، ومعامل التباعد الشخصي.",
+    "إدارة بياناتك في درب الألمانية: تصدير واستيراد JSON، النسخ الاحتياطي التلقائي، ومؤشر الأداء الشخصي.",
 };
 
 export default function SettingsPage() {

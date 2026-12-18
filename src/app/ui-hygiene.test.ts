@@ -42,22 +42,27 @@ describe("بند 20: مؤقتات زر النطق منظّمة", () => {
   });
 });
 
-describe("M-8: تسمية معامل التباعد الشخصي", () => {
-  const files = [
-    "src/components/flashcards/flashcards-client.tsx",
-    "src/components/settings/data-manager.tsx",
-    "src/lib/srs/sm2.ts",
-    "src/app/settings/page.tsx",
-    "src/app/flashcards/page.tsx",
-  ];
-  it("لا تظهر عبارة «معامل النسيان» للمستخدم (المعامل يضرب الفاصل ولا يقيس النسيان)", () => {
+describe("M-8: مؤشر الأداء لا يدّعي ضبط الجدولة (الجدولة = إبنغهاوس)", () => {
+  const read = (f: string) => readFileSync(path.join(root, f), "utf8");
+  it("لا تظهر تسمية «معامل النسيان» أو «معامل التباعد» للمستخدم", () => {
+    const files = [
+      "src/components/flashcards/flashcards-client.tsx",
+      "src/components/settings/data-manager.tsx",
+      "src/components/dashboard/dashboard-client.tsx",
+      "src/app/settings/page.tsx",
+      "src/app/flashcards/page.tsx",
+    ];
     for (const f of files) {
-      const src = readFileSync(path.join(root, f), "utf8");
-      expect(src, f).not.toMatch(/معامل (النسيان|نسيانك|نسيان شخصي)/);
+      expect(read(f), f).not.toMatch(/معامل (النسيان|التباعد|تباعد)/);
     }
   });
-  it("التسمية الجديدة موجودة في الواجهات", () => {
-    const src = readFileSync(path.join(root, "src/components/flashcards/flashcards-client.tsx"), "utf8");
-    expect(src).toMatch(/معامل التباعد الشخصي/);
+  it("لا تدّعي الواجهات أن المؤشر يضبط مواعيد المراجعة", () => {
+    for (const f of ["src/components/dashboard/dashboard-client.tsx", "src/components/settings/data-manager.tsx"]) {
+      expect(read(f), f).not.toMatch(/يضبط فترات|يُطبَّق تلقائياً على فترات/);
+      expect(read(f), f).toMatch(/لا يغيّر مواعيد المراجعة/);
+    }
+  });
+  it("المؤشر موسوم بالاسم الجديد في صفحة البطاقات", () => {
+    expect(read("src/components/flashcards/flashcards-client.tsx")).toMatch(/مؤشر الأداء الشخصي/);
   });
 });

@@ -196,25 +196,25 @@ export function DataManager() {
 
   return (
     <div className="space-y-6">
-      {/* معامل التباعد الشخصي */}
+      {/* مؤشر الأداء الشخصي */}
       <Card>
         <CardHeader className="border-b bg-muted/20">
           <CardTitle className="flex items-center gap-2 text-lg">
             <Wand2 className="h-5 w-5 text-primary" aria-hidden="true" />
-            معامل التباعد الشخصي
+            مؤشر الأداء الشخصي
           </CardTitle>
         </CardHeader>
         <CardContent className="p-5">
           {coefficientLoadError ? (
             <p className="rounded-lg border border-destructive/30 bg-destructive/5 p-3 text-sm text-destructive" role="status">
-              تعذر قراءة بيانات المراجعة؛ لا يمكن عرض معامل التباعد الآن. أعد المحاولة.
+              تعذر قراءة بيانات المراجعة؛ لا يمكن عرض مؤشر الأداء الآن. أعد المحاولة.
             </p>
           ) : (
             <>
               <p className="font-de text-3xl font-extrabold text-primary">{coefficient.toFixed(2)}</p>
               <p className="mt-1 text-sm text-muted-foreground">
                 {forgettingCoefficientLabel(coefficient)}. يُحسب من متوسط تقييماتك في المراجعات،
-                ويُطبَّق تلقائياً على فترات SM-2.
+                وهو للاطلاع فقط ولا يغيّر مواعيد المراجعة.
               </p>
             </>
           )}

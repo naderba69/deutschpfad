@@ -37,7 +37,7 @@ export function Hero() {
 
           <p className="max-w-xl text-balance text-base leading-relaxed text-muted-foreground sm:text-lg">
             دروس عربية واضحة، ونطق صوتي ألماني، وتمارين تفاعلية بتصحيح فوري يشرح
-            «لماذا»، ومراجعة متباعدة مبنية على SM-2. التدريبات الأساسية متاحة حالياً دون
+            «لماذا»، ومراجعة متباعدة مبنية على نموذج إبنغهاوس. التدريبات الأساسية متاحة حالياً دون
             اشتراك مدفوع؛ وبعض الميزات المتصلة اختيارية.
           </p>
 
@@ -55,7 +55,7 @@ export function Hero() {
               <Link href="/tests/placement" className="text-foreground">حدّد مستواك أولاً</Link>
             </Button>
             <Button asChild size="lg" variant="ghost" className="text-base">
-              <Link href="/lesson/a1-01">جرّب درساً تجريبياً</Link>
+              <Link href="/lesson/a1-01">ابدأ الدرس الأول</Link>
             </Button>
           </div>
 

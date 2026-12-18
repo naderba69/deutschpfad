@@ -94,7 +94,7 @@ export function LernkartenSection({ lessonId, flashcards: sourceCards }: { lesso
             ) : added ? (
               <>
                 <Check className="h-4 w-4" aria-hidden="true" />
-                في حقيبة SM-2 ✓
+                في حقيبة المراجعة المتباعدة ✓
               </>
             ) : (
               <>
@@ -108,7 +108,7 @@ export function LernkartenSection({ lessonId, flashcards: sourceCards }: { lesso
 
       {added && addedCount > 0 && (
         <p className="rounded-xl border border-success/30 bg-success/10 p-3 text-sm font-semibold text-success">
-          أُضيفت {addedCount} بطاقة إلى حقيبة المراجعة ✓ — ستُدار بخوارزمية SM-2 وتظهر عند
+          أُضيفت {addedCount} بطاقة إلى حقيبة المراجعة ✓ — ستُدار بنموذج إبنغهاوس وتظهر عند
           استحقاقها في صفحة البطاقات.
         </p>
       )}
@@ -181,7 +181,7 @@ export function LernkartenSection({ lessonId, flashcards: sourceCards }: { lesso
       </div>
 
       <p className="text-center text-xs text-muted-foreground">
-بعد الإضافة، تُدار البطاقات بخوارزمية SM-2: تقيّم نفسك (نسيت/صعب/حسن/سهل) فتضبط
+بعد الإضافة، تُدار البطاقات بنموذج إبنغهاوس: تقيّم نفسك (نسيت/صعب/حسن/سهل) فتضبط
         مواعيد المراجعة تلقائياً — راجعها في صفحة «بطاقاتي».
       </p>
     </div>

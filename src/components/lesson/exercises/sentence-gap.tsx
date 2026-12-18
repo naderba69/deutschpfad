@@ -8,6 +8,7 @@ import {LangDe} from "@/components/shared/lang-de";
 import {Button} from "@/components/ui/button";
 import type { FeedbackResult, SentenceGapExercise } from "@/types/lesson";
 import {cn} from "@/lib/utils";
+import {evaluateExercise} from "@/lib/lesson/exercise-engine";
 
 /**
  * Lückentext بجمل كاملة — صيغة Goethe الرسمية (Lesen Teil 3)
@@ -36,24 +37,10 @@ export function SentenceGapExerciseView({
   // split بمجموعة واحدة: العناصر الزوجية نصّ، والفردية رقم الفراغ (بلا تكرار الرقم كنص)
   const parts = exercise.textWithGaps.split(/\{(\d+)\}/);
 
+  // مصدر واحد للدرجة: المحرك (نقاط تناسبية عند الإجابة الجزئية)
   const submit = () => {
-    let correct = 0;
-    const right: string[] = [];
-    for (let i = 0; i < gapCount; i++) {
-      const correctId = exercise.gapOrder[i];
-      const chosen = selected[i];
-      right.push(bank.find((b) => b.id === correctId)?.de ?? "");
-      if (chosen === correctId) correct++;
-    }
-    const isCorrect = correct === gapCount;
-    onResult?.({
-      isCorrect,
-      partial: !isCorrect && correct > 0,
-      pointsEarned: isCorrect ? exercise.points ?? 1 : 0,
-      explanation: `أدخلت ${correct} من ${gapCount} جملة صحيحة — في الامتحان: كل فراغ = نقطة مستقلة.`,
-      correctAnswer: right.join(" | "),
-      errorType: exercise.errorType,
-    });
+    const result = evaluateExercise(exercise, selected);
+    onResult?.(result);
     setChecked(true);
   };
 

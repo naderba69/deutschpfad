@@ -181,7 +181,7 @@ export function B2TopicsClient() {
                             ? "border-success bg-success/10 text-success"
                             : "text-muted-foreground hover:border-primary/40 hover:text-primary",
                         )}
-                        title={added.has(w.de) ? "أُضيفت للبطاقات" : "أضف إلى بطاقات المراجعة (SM-2)"}
+                        title={added.has(w.de) ? "أُضيفت للبطاقات" : "أضف إلى بطاقات المراجعة (إبنغهاوس)"}
                       >
                         {added.has(w.de) ? <Check className="h-4 w-4" aria-hidden="true" /> : "+"}
                       </button>

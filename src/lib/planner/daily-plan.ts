@@ -141,7 +141,7 @@ export async function buildDailyPlan(input: {
     // مراجعة SRS
     activities.push({
       kind: "review",
-      title: "مراجعة ذكية (SM-2)",
+      title: "مراجعة ذكية (إبنغهاوس)",
       sub: input.dueCards > 0 ? `${input.dueCards} بطاقة مستحقة — قبل أن تنساها` : "لا بطاقات مستحقة — راجع جمل SRS",
       href: "/sentence-review",
       minutes: 10,

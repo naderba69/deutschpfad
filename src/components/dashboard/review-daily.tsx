@@ -87,7 +87,7 @@ export function ReviewDaily() {
         <CardHeader className="border-b bg-muted/20">
           <CardTitle className="flex items-center gap-2 text-lg">
             <CalendarClock className="h-5 w-5 text-primary" aria-hidden="true" />
-            بطاقاتك المستحقة اليوم (SM-2)
+            بطاقاتك المستحقة اليوم (إبنغهاوس)
             <span className="font-de ms-auto rounded-full bg-primary/10 px-3 py-0.5 text-xs font-bold text-primary">
               {dueCount} بطاقة
             </span>
