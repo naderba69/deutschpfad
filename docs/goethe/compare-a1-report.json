@@ -1,0 +1,1985 @@
+{
+ "official_count": 337,
+ "ours_count": 561,
+ "matches": [
+  {
+   "ours": "deutsch",
+   "official": "deutsch",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 35
+  },
+  {
+   "ours": "der Freund",
+   "official": "Freund",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 40
+  },
+  {
+   "ours": "die Familie",
+   "official": "Familie",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 49
+  },
+  {
+   "ours": "der Bruder",
+   "official": "Bruder",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 52
+  },
+  {
+   "ours": "die Eltern",
+   "official": "Eltern",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 54
+  },
+  {
+   "ours": "dein / deine",
+   "official": "dein",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 66
+  },
+  {
+   "ours": "alt",
+   "official": "alt",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 71
+  },
+  {
+   "ours": "das Essen",
+   "official": "essen",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 79
+  },
+  {
+   "ours": "das Essen",
+   "official": "Essen",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 79
+  },
+  {
+   "ours": "das Brot",
+   "official": "Brot",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 81
+  },
+  {
+   "ours": "der Apfel",
+   "official": "Apfel",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 88
+  },
+  {
+   "ours": "die Banane",
+   "official": "Banane",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 89
+  },
+  {
+   "ours": "das Ei",
+   "official": "Ei",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 92
+  },
+  {
+   "ours": "das Fleisch",
+   "official": "Fleisch",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 94
+  },
+  {
+   "ours": "der Fisch",
+   "official": "Fisch",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 95
+  },
+  {
+   "ours": "das Gemüse",
+   "official": "Gemüse",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 96
+  },
+  {
+   "ours": "essen",
+   "official": "essen",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 99
+  },
+  {
+   "ours": "essen",
+   "official": "Essen",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 99
+  },
+  {
+   "ours": "der Durst",
+   "official": "Durst",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 103
+  },
+  {
+   "ours": "das Bad",
+   "official": "Bad",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 114
+  },
+  {
+   "ours": "der Balkon",
+   "official": "Balkon",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 115
+  },
+  {
+   "ours": "das Bett",
+   "official": "Bett",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 119
+  },
+  {
+   "ours": "neu / alt",
+   "official": "alt",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 129
+  },
+  {
+   "ours": "aufstehen",
+   "official": "aufstehen",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 137
+  },
+  {
+   "ours": "frühstücken",
+   "official": "frühstücken",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 138
+  },
+  {
+   "ours": "arbeiten",
+   "official": "arbeiten",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 139
+  },
+  {
+   "ours": "fernsehen",
+   "official": "fernsehen",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 142
+  },
+  {
+   "ours": "einkaufen",
+   "official": "einkaufen",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 143
+  },
+  {
+   "ours": "anfangen",
+   "official": "anfangen",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 144
+  },
+  {
+   "ours": "der Morgen",
+   "official": "Morgen",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 145
+  },
+  {
+   "ours": "der Vormittag",
+   "official": "Vormittag",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 146
+  },
+  {
+   "ours": "der Mittag",
+   "official": "Mittag",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 147
+  },
+  {
+   "ours": "der Nachmittag",
+   "official": "Nachmittag",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 148
+  },
+  {
+   "ours": "der Abend",
+   "official": "Abend",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 149
+  },
+  {
+   "ours": "die Nacht",
+   "official": "Nacht",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 150
+  },
+  {
+   "ours": "morgen",
+   "official": "Morgen",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 160
+  },
+  {
+   "ours": "die Freizeit",
+   "official": "Freizeit",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 166
+  },
+  {
+   "ours": "der Fußball",
+   "official": "Fußball",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 170
+  },
+  {
+   "ours": "das Buch",
+   "official": "Buch",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 180
+  },
+  {
+   "ours": "allein",
+   "official": "allein",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 187
+  },
+  {
+   "ours": "frei",
+   "official": "frei",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 190
+  },
+  {
+   "ours": "der Euro",
+   "official": "Euro",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 197
+  },
+  {
+   "ours": "billig",
+   "official": "billig",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 199
+  },
+  {
+   "ours": "das Geld",
+   "official": "Geld",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 201
+  },
+  {
+   "ours": "das Gramm",
+   "official": "Gramm",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 203
+  },
+  {
+   "ours": "die Flasche",
+   "official": "Flasche",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 205
+  },
+  {
+   "ours": "der Liter",
+   "official": "Liter",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 206
+  },
+  {
+   "ours": "das Geschäft",
+   "official": "Geschäft",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 212
+  },
+  {
+   "ours": "brauchen",
+   "official": "brauchen",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 214
+  },
+  {
+   "ours": "eins",
+   "official": "eins",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 217
+  },
+  {
+   "ours": "anziehen",
+   "official": "anziehen",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 236
+  },
+  {
+   "ours": "die Farbe",
+   "official": "Farbe",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 237
+  },
+  {
+   "ours": "rot",
+   "official": "rot",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 238
+  },
+  {
+   "ours": "blau",
+   "official": "blau",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 239
+  },
+  {
+   "ours": "grün",
+   "official": "grün",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 240
+  },
+  {
+   "ours": "gelb",
+   "official": "gelb",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 241
+  },
+  {
+   "ours": "schwarz",
+   "official": "schwarz",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 242
+  },
+  {
+   "ours": "weiß",
+   "official": "weiß",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 243
+  },
+  {
+   "ours": "braun",
+   "official": "braun",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 244
+  },
+  {
+   "ours": "grau",
+   "official": "grau",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 245
+  },
+  {
+   "ours": "finden",
+   "official": "finden",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 246
+  },
+  {
+   "ours": "der Montag",
+   "official": "Montag",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 255
+  },
+  {
+   "ours": "der Dienstag",
+   "official": "Dienstag",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 256
+  },
+  {
+   "ours": "der Mittwoch",
+   "official": "Mittwoch",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 257
+  },
+  {
+   "ours": "der Donnerstag",
+   "official": "Donnerstag",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 258
+  },
+  {
+   "ours": "der Freitag",
+   "official": "Freitag",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 259
+  },
+  {
+   "ours": "der Samstag",
+   "official": "Samstag",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 260
+  },
+  {
+   "ours": "der Sonntag",
+   "official": "Sonntag",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 261
+  },
+  {
+   "ours": "der Januar",
+   "official": "Januar",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 263
+  },
+  {
+   "ours": "der Februar",
+   "official": "Februar",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 264
+  },
+  {
+   "ours": "der März",
+   "official": "März",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 265
+  },
+  {
+   "ours": "der April",
+   "official": "April",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 266
+  },
+  {
+   "ours": "der Mai",
+   "official": "Mai",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 267
+  },
+  {
+   "ours": "der Juni / Juli",
+   "official": "Juni",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 268
+  },
+  {
+   "ours": "der Juni / Juli",
+   "official": "Juli",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 268
+  },
+  {
+   "ours": "der August",
+   "official": "August",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 269
+  },
+  {
+   "ours": "der September",
+   "official": "September",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 270
+  },
+  {
+   "ours": "der Oktober",
+   "official": "Oktober",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 271
+  },
+  {
+   "ours": "der November / Dezember",
+   "official": "November",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 272
+  },
+  {
+   "ours": "der November / Dezember",
+   "official": "Dezember",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 272
+  },
+  {
+   "ours": "der Frühling",
+   "official": "Frühling",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 273
+  },
+  {
+   "ours": "der Sommer",
+   "official": "Sommer",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 274
+  },
+  {
+   "ours": "der Herbst",
+   "official": "Herbst",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 275
+  },
+  {
+   "ours": "der Winter",
+   "official": "Winter",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 276
+  },
+  {
+   "ours": "der Geburtstag",
+   "official": "Geburtstag",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 277
+  },
+  {
+   "ours": "die Woche",
+   "official": "Woche",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 278
+  },
+  {
+   "ours": "das Jahr",
+   "official": "Jahr",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 279
+  },
+  {
+   "ours": "der Beruf",
+   "official": "Beruf",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 284
+  },
+  {
+   "ours": "die Arbeit",
+   "official": "Arbeit",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 285
+  },
+  {
+   "ours": "die Firma",
+   "official": "Firma",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 286
+  },
+  {
+   "ours": "der Arzt",
+   "official": "Arzt",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 289
+  },
+  {
+   "ours": "der Fahrer",
+   "official": "Fahrer",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 296
+  },
+  {
+   "ours": "der Beamte",
+   "official": "Beamte",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 299
+  },
+  {
+   "ours": "die Stunde",
+   "official": "Stunde",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 304
+  },
+  {
+   "ours": "das Wochenende",
+   "official": "Wochenende",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 306
+  },
+  {
+   "ours": "der Chef",
+   "official": "Chef",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 310
+  },
+  {
+   "ours": "der Bahnhof",
+   "official": "Bahnhof",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 315
+  },
+  {
+   "ours": "die Bank",
+   "official": "Bank",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 317
+  },
+  {
+   "ours": "geradeaus",
+   "official": "geradeaus",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 326
+  },
+  {
+   "ours": "der Bus",
+   "official": "Bus",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 333
+  },
+  {
+   "ours": "der Grad",
+   "official": "Grad",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 362
+  },
+  {
+   "ours": "bezahlen",
+   "official": "bezahlen",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 25
+  },
+  {
+   "ours": "fragen",
+   "official": "fragen",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 32
+  },
+  {
+   "ours": "antworten",
+   "official": "antworten",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 33
+  },
+  {
+   "ours": "gehen",
+   "official": "gehen",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 38
+  },
+  {
+   "ours": "fahren",
+   "official": "fahren",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 39
+  },
+  {
+   "ours": "geben",
+   "official": "geben",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 40
+  },
+  {
+   "ours": "das Café",
+   "official": "Café",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 45
+  },
+  {
+   "ours": "der Flughafen",
+   "official": "Flughafen",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 47
+  },
+  {
+   "ours": "das Frühstück",
+   "official": "Frühstück",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 49
+  },
+  {
+   "ours": "das Baby",
+   "official": "Baby",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 81
+  },
+  {
+   "ours": "die Frau",
+   "official": "Frau",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 83
+  },
+  {
+   "ours": "die Dame",
+   "official": "Dame",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 85
+  },
+  {
+   "ours": "der Baum",
+   "official": "Baum",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 92
+  },
+  {
+   "ours": "die Blume",
+   "official": "Blume",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 93
+  },
+  {
+   "ours": "das Auto",
+   "official": "Auto",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 99
+  },
+  {
+   "ours": "das Fahrrad",
+   "official": "Fahrrad",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 100
+  },
+  {
+   "ours": "das Flugzeug",
+   "official": "Flugzeug",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 101
+  },
+  {
+   "ours": "der Computer",
+   "official": "Computer",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 105
+  },
+  {
+   "ours": "das Geschenk",
+   "official": "Geschenk",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 108
+  },
+  {
+   "ours": "der Brief",
+   "official": "Brief",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 109
+  },
+  {
+   "ours": "das Foto",
+   "official": "Foto",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 110
+  },
+  {
+   "ours": "die Frage",
+   "official": "Frage",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 111
+  },
+  {
+   "ours": "die Antwort",
+   "official": "Antwort",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 112
+  },
+  {
+   "ours": "das Ende",
+   "official": "Ende",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 115
+  },
+  {
+   "ours": "der Anfang",
+   "official": "Anfang",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 116
+  },
+  {
+   "ours": "danke",
+   "official": "danke",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 117
+  },
+  {
+   "ours": "bitte",
+   "official": "bitte",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 118
+  },
+  {
+   "ours": "bitte",
+   "official": "Bitte",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 118
+  },
+  {
+   "ours": "Entschuldigung",
+   "official": "Entschuldigung",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 119
+  },
+  {
+   "ours": "auch",
+   "official": "auch",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 123
+  },
+  {
+   "ours": "dort",
+   "official": "dort",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 127
+  },
+  {
+   "ours": "die Butter",
+   "official": "Butter",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 12
+  },
+  {
+   "ours": "die Birne",
+   "official": "Birne",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 30
+  },
+  {
+   "ours": "das Bier",
+   "official": "Bier",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 40
+  },
+  {
+   "ours": "der Garten",
+   "official": "Garten",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 48
+  },
+  {
+   "ours": "der Aufzug",
+   "official": "Aufzug",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 51
+  },
+  {
+   "ours": "das Bild",
+   "official": "Bild",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 56
+  },
+  {
+   "ours": "das Auge",
+   "official": "Auge",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 84
+  },
+  {
+   "ours": "der Arm",
+   "official": "Arm",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 91
+  },
+  {
+   "ours": "der Bauch",
+   "official": "Bauch",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 94
+  },
+  {
+   "ours": "das Bein",
+   "official": "Bein",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 96
+  },
+  {
+   "ours": "der Fuß",
+   "official": "Fuß",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 98
+  },
+  {
+   "ours": "die Minute",
+   "official": "Minute",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 105
+  },
+  {
+   "ours": "die Sekunde",
+   "official": "Sekunde",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 106
+  },
+  {
+   "ours": "der Tag",
+   "official": "Tag",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 107
+  },
+  {
+   "ours": "der Bleistift",
+   "official": "Bleistift",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 123
+  },
+  {
+   "ours": "bekommen",
+   "official": "bekommen",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 149
+  },
+  {
+   "ours": "breit",
+   "official": "breit",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 160
+  },
+  {
+   "ours": "bitter",
+   "official": "bitter",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 175
+  }
+ ],
+ "article_mismatch": [],
+ "missing_from_bank": [
+  {
+   "article": "",
+   "lemma": "ab"
+  },
+  {
+   "article": "",
+   "lemma": "abfahren"
+  },
+  {
+   "article": "die",
+   "lemma": "Abfahrt"
+  },
+  {
+   "article": "",
+   "lemma": "abgeben"
+  },
+  {
+   "article": "",
+   "lemma": "abholen"
+  },
+  {
+   "article": "der",
+   "lemma": "Absender"
+  },
+  {
+   "article": "",
+   "lemma": "Achtung"
+  },
+  {
+   "article": "die",
+   "lemma": "Adresse"
+  },
+  {
+   "article": "",
+   "lemma": "all-"
+  },
+  {
+   "article": "",
+   "lemma": "alle"
+  },
+  {
+   "article": "",
+   "lemma": "also"
+  },
+  {
+   "article": "das",
+   "lemma": "Alter"
+  },
+  {
+   "article": "",
+   "lemma": "an"
+  },
+  {
+   "article": "",
+   "lemma": "anbieten"
+  },
+  {
+   "article": "das",
+   "lemma": "Angebot"
+  },
+  {
+   "article": "",
+   "lemma": "ander-"
+  },
+  {
+   "article": "",
+   "lemma": "anklicken"
+  },
+  {
+   "article": "",
+   "lemma": "ankommen"
+  },
+  {
+   "article": "die",
+   "lemma": "Ankunft"
+  },
+  {
+   "article": "",
+   "lemma": "ankreuzen"
+  },
+  {
+   "article": "",
+   "lemma": "anmachen"
+  },
+  {
+   "article": "",
+   "lemma": "anmelden"
+  },
+  {
+   "article": "die",
+   "lemma": "Anmeldung"
+  },
+  {
+   "article": "die",
+   "lemma": "Anrede"
+  },
+  {
+   "article": "",
+   "lemma": "anrufen"
+  },
+  {
+   "article": "der",
+   "lemma": "Anruf"
+  },
+  {
+   "article": "die",
+   "lemma": "Ansage"
+  },
+  {
+   "article": "der",
+   "lemma": "Anschluss"
+  },
+  {
+   "article": "",
+   "lemma": "an sein"
+  },
+  {
+   "article": "die",
+   "lemma": "Anzeige"
+  },
+  {
+   "article": "das",
+   "lemma": "Apartment"
+  },
+  {
+   "article": "der",
+   "lemma": "Appetit"
+  },
+  {
+   "article": "",
+   "lemma": "arbeitslos"
+  },
+  {
+   "article": "der",
+   "lemma": "Arbeitsplatz"
+  },
+  {
+   "article": "",
+   "lemma": "auf"
+  },
+  {
+   "article": "die",
+   "lemma": "Aufgabe"
+  },
+  {
+   "article": "",
+   "lemma": "aufhören"
+  },
+  {
+   "article": "",
+   "lemma": "auf sein"
+  },
+  {
+   "article": "",
+   "lemma": "aus"
+  },
+  {
+   "article": "der",
+   "lemma": "Ausflug"
+  },
+  {
+   "article": "",
+   "lemma": "ausfüllen"
+  },
+  {
+   "article": "der",
+   "lemma": "Ausgang"
+  },
+  {
+   "article": "die",
+   "lemma": "Auskunft"
+  },
+  {
+   "article": "das",
+   "lemma": "Ausland"
+  },
+  {
+   "article": "der",
+   "lemma": "Ausländer"
+  },
+  {
+   "article": "",
+   "lemma": "ausländisch"
+  },
+  {
+   "article": "",
+   "lemma": "ausmachen"
+  },
+  {
+   "article": "die",
+   "lemma": "Aussage"
+  },
+  {
+   "article": "",
+   "lemma": "aussehen"
+  },
+  {
+   "article": "",
+   "lemma": "aus sein"
+  },
+  {
+   "article": "",
+   "lemma": "aussteigen"
+  },
+  {
+   "article": "der",
+   "lemma": "Ausweis"
+  },
+  {
+   "article": "",
+   "lemma": "ausziehen"
+  },
+  {
+   "article": "die",
+   "lemma": "Autobahn"
+  },
+  {
+   "article": "der",
+   "lemma": "Automat"
+  },
+  {
+   "article": "",
+   "lemma": "automatisch"
+  },
+  {
+   "article": "die",
+   "lemma": "Bäckerei"
+  },
+  {
+   "article": "",
+   "lemma": "baden"
+  },
+  {
+   "article": "die",
+   "lemma": "Bahn"
+  },
+  {
+   "article": "der",
+   "lemma": "Bahnsteig"
+  },
+  {
+   "article": "",
+   "lemma": "bald"
+  },
+  {
+   "article": "",
+   "lemma": "bar"
+  },
+  {
+   "article": "",
+   "lemma": "bedeuten"
+  },
+  {
+   "article": "",
+   "lemma": "beginnen"
+  },
+  {
+   "article": "",
+   "lemma": "bei"
+  },
+  {
+   "article": "",
+   "lemma": "beide"
+  },
+  {
+   "article": "das",
+   "lemma": "Beispiel"
+  },
+  {
+   "article": "",
+   "lemma": "zum Beispiel"
+  },
+  {
+   "article": "",
+   "lemma": "bekannt"
+  },
+  {
+   "article": "der/die",
+   "lemma": "Bekannte"
+  },
+  {
+   "article": "",
+   "lemma": "benutzen"
+  },
+  {
+   "article": "",
+   "lemma": "besetzt"
+  },
+  {
+   "article": "",
+   "lemma": "besichtigen"
+  },
+  {
+   "article": "",
+   "lemma": "besser"
+  },
+  {
+   "article": "",
+   "lemma": "best-"
+  },
+  {
+   "article": "",
+   "lemma": "bestellen"
+  },
+  {
+   "article": "",
+   "lemma": "besuchen"
+  },
+  {
+   "article": "",
+   "lemma": "bis"
+  },
+  {
+   "article": "",
+   "lemma": "bisschen"
+  },
+  {
+   "article": "",
+   "lemma": "bitten"
+  },
+  {
+   "article": "",
+   "lemma": "bleiben"
+  },
+  {
+   "article": "der",
+   "lemma": "Blick"
+  },
+  {
+   "article": "der",
+   "lemma": "Bogen"
+  },
+  {
+   "article": "",
+   "lemma": "böse"
+  },
+  {
+   "article": "die",
+   "lemma": "Briefmarke"
+  },
+  {
+   "article": "",
+   "lemma": "bringen"
+  },
+  {
+   "article": "das",
+   "lemma": "Brötchen"
+  },
+  {
+   "article": "der",
+   "lemma": "Buchstabe"
+  },
+  {
+   "article": "",
+   "lemma": "buchstabieren"
+  },
+  {
+   "article": "die",
+   "lemma": "CD"
+  },
+  {
+   "article": "",
+   "lemma": "circa"
+  },
+  {
+   "article": "",
+   "lemma": "da"
+  },
+  {
+   "article": "",
+   "lemma": "daneben"
+  },
+  {
+   "article": "",
+   "lemma": "danken"
+  },
+  {
+   "article": "der",
+   "lemma": "Dank"
+  },
+  {
+   "article": "",
+   "lemma": "dann"
+  },
+  {
+   "article": "das",
+   "lemma": "Datum"
+  },
+  {
+   "article": "",
+   "lemma": "dauern"
+  },
+  {
+   "article": "",
+   "lemma": "denn"
+  },
+  {
+   "article": "",
+   "lemma": "der, die, das"
+  },
+  {
+   "article": "",
+   "lemma": "dich"
+  },
+  {
+   "article": "",
+   "lemma": "dir"
+  },
+  {
+   "article": "die",
+   "lemma": "Disco"
+  },
+  {
+   "article": "der",
+   "lemma": "Doktor"
+  },
+  {
+   "article": "das",
+   "lemma": "Doppelzimmer"
+  },
+  {
+   "article": "das",
+   "lemma": "Dorf"
+  },
+  {
+   "article": "",
+   "lemma": "draußen"
+  },
+  {
+   "article": "",
+   "lemma": "drucken"
+  },
+  {
+   "article": "der",
+   "lemma": "Drucker"
+  },
+  {
+   "article": "",
+   "lemma": "drücken"
+  },
+  {
+   "article": "",
+   "lemma": "durch"
+  },
+  {
+   "article": "die",
+   "lemma": "Durchsage"
+  },
+  {
+   "article": "",
+   "lemma": "dürfen"
+  },
+  {
+   "article": "",
+   "lemma": "duschen"
+  },
+  {
+   "article": "die",
+   "lemma": "Dusche"
+  },
+  {
+   "article": "die",
+   "lemma": "Ecke"
+  },
+  {
+   "article": "die",
+   "lemma": "Ehefrau"
+  },
+  {
+   "article": "der",
+   "lemma": "Ehemann"
+  },
+  {
+   "article": "",
+   "lemma": "eilig"
+  },
+  {
+   "article": "",
+   "lemma": "einfach"
+  },
+  {
+   "article": "der",
+   "lemma": "Eingang"
+  },
+  {
+   "article": "",
+   "lemma": "einladen"
+  },
+  {
+   "article": "die",
+   "lemma": "Einladung"
+  },
+  {
+   "article": "",
+   "lemma": "einmal"
+  },
+  {
+   "article": "",
+   "lemma": "einsteigen"
+  },
+  {
+   "article": "der",
+   "lemma": "Eintritt"
+  },
+  {
+   "article": "das",
+   "lemma": "Einzelzimmer"
+  },
+  {
+   "article": "die",
+   "lemma": "E-Mail"
+  },
+  {
+   "article": "der",
+   "lemma": "Empfänger"
+  },
+  {
+   "article": "",
+   "lemma": "empfehlen"
+  },
+  {
+   "article": "",
+   "lemma": "enden"
+  },
+  {
+   "article": "",
+   "lemma": "entschuldigen"
+  },
+  {
+   "article": "",
+   "lemma": "er"
+  },
+  {
+   "article": "das",
+   "lemma": "Ergebnis"
+  },
+  {
+   "article": "",
+   "lemma": "erklären"
+  },
+  {
+   "article": "",
+   "lemma": "erlauben"
+  },
+  {
+   "article": "der",
+   "lemma": "Erwachsene"
+  },
+  {
+   "article": "",
+   "lemma": "erzählen"
+  },
+  {
+   "article": "",
+   "lemma": "es"
+  },
+  {
+   "article": "",
+   "lemma": "euer"
+  },
+  {
+   "article": "die",
+   "lemma": "Fahrkarte"
+  },
+  {
+   "article": "",
+   "lemma": "falsch"
+  },
+  {
+   "article": "der",
+   "lemma": "Familienname"
+  },
+  {
+   "article": "der",
+   "lemma": "Familienstand"
+  },
+  {
+   "article": "das",
+   "lemma": "Fax"
+  },
+  {
+   "article": "",
+   "lemma": "feiern"
+  },
+  {
+   "article": "",
+   "lemma": "fehlen"
+  },
+  {
+   "article": "der",
+   "lemma": "Fehler"
+  },
+  {
+   "article": "",
+   "lemma": "fertig"
+  },
+  {
+   "article": "das",
+   "lemma": "Feuer"
+  },
+  {
+   "article": "das",
+   "lemma": "Fieber"
+  },
+  {
+   "article": "der",
+   "lemma": "Film"
+  },
+  {
+   "article": "",
+   "lemma": "fliegen"
+  },
+  {
+   "article": "",
+   "lemma": "abfliegen"
+  },
+  {
+   "article": "der",
+   "lemma": "Abflug"
+  },
+  {
+   "article": "das",
+   "lemma": "Formular"
+  },
+  {
+   "article": "",
+   "lemma": "fremd"
+  },
+  {
+   "article": "",
+   "lemma": "freuen"
+  },
+  {
+   "article": "",
+   "lemma": "früher"
+  },
+  {
+   "article": "die",
+   "lemma": "Führung"
+  },
+  {
+   "article": "",
+   "lemma": "für"
+  },
+  {
+   "article": "der",
+   "lemma": "Gast"
+  },
+  {
+   "article": "",
+   "lemma": "geboren"
+  },
+  {
+   "article": "das",
+   "lemma": "Geburtsjahr"
+  },
+  {
+   "article": "der",
+   "lemma": "Geburtsort"
+  },
+  {
+   "article": "",
+   "lemma": "gefallen"
+  },
+  {
+   "article": "",
+   "lemma": "gegen"
+  },
+  {
+   "article": "",
+   "lemma": "gehören"
+  },
+  {
+   "article": "das",
+   "lemma": "Gepäck"
+  },
+  {
+   "article": "",
+   "lemma": "gerade"
+  },
+  {
+   "article": "",
+   "lemma": "gern(e)"
+  },
+  {
+   "article": "der",
+   "lemma": "Wochentag"
+  },
+  {
+   "article": "",
+   "lemma": "Sonnabend"
+  },
+  {
+   "article": "",
+   "lemma": "am Wochenende"
+  },
+  {
+   "article": "das",
+   "lemma": "Frühjahr"
+  },
+  {
+   "article": "",
+   "lemma": "Meter"
+  },
+  {
+   "article": "",
+   "lemma": "Zentimeter"
+  },
+  {
+   "article": "",
+   "lemma": "Kilometer"
+  },
+  {
+   "article": "",
+   "lemma": "Quadratmeter"
+  },
+  {
+   "article": "",
+   "lemma": "Prozent"
+  },
+  {
+   "article": "",
+   "lemma": "Pfund"
+  },
+  {
+   "article": "",
+   "lemma": "Kilo(gramm)"
+  },
+  {
+   "article": "",
+   "lemma": "Deutschland"
+  },
+  {
+   "article": "der/die",
+   "lemma": "Deutsche"
+  },
+  {
+   "article": "",
+   "lemma": "Europa"
+  },
+  {
+   "article": "",
+   "lemma": "Europäer"
+  },
+  {
+   "article": "",
+   "lemma": "europäisch"
+  },
+  {
+   "article": "der",
+   "lemma": "Norden"
+  },
+  {
+   "article": "der",
+   "lemma": "Süden"
+  },
+  {
+   "article": "der",
+   "lemma": "Westen"
+  },
+  {
+   "article": "der",
+   "lemma": "Osten"
+  }
+ ],
+ "bank_not_in_list": [
+  {
+   "ours": "Guten Morgen",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 29
+  },
+  {
+   "ours": "Guten Abend",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 30
+  },
+  {
+   "ours": "Auf Wiedersehen",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 31
+  },
+  {
+   "ours": "arabisch",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 36
+  },
+  {
+   "ours": "die Freundin",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 41
+  },
+  {
+   "ours": "die Geschwister",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 55
+  },
+  {
+   "ours": "der Cousin",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 63
+  },
+  {
+   "ours": "die Cousine",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 64
+  },
+  {
+   "ours": "groß",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 73
+  },
+  {
+   "ours": "das Getränk",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 80
+  },
+  {
+   "ours": "das Fenster",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 122
+  },
+  {
+   "ours": "groß / klein",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 128
+  },
+  {
+   "ours": "aufräumen",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 141
+  },
+  {
+   "ours": "früh / spät",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 154
+  },
+  {
+   "ours": "gestern",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 161
+  },
+  {
+   "ours": "fotografieren",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 178
+  },
+  {
+   "ours": "gern / gerne",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 181
+  },
+  {
+   "ours": "das Bargeld",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 208
+  },
+  {
+   "ours": "ein / eine",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 218
+  },
+  {
+   "ours": "die Brille",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 234
+  },
+  {
+   "ours": "die Größe",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 248
+  },
+  {
+   "ours": "das Büro",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 300
+  },
+  {
+   "ours": "das Gehalt",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 303
+  },
+  {
+   "ours": "fleißig",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 309
+  },
+  {
+   "ours": "die Apotheke",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 316
+  },
+  {
+   "ours": "die Ampel",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 323
+  },
+  {
+   "ours": "eins, zwei, drei…",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 13
+  },
+  {
+   "ours": "gratis",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 18
+  },
+  {
+   "ours": "das Abendessen",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 51
+  },
+  {
+   "ours": "durstig",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 55
+  },
+  {
+   "ours": "gut",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 61
+  },
+  {
+   "ours": "geschlossen",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 69
+  },
+  {
+   "ours": "gesund",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 72
+  },
+  {
+   "ours": "glücklich",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 73
+  },
+  {
+   "ours": "freundlich",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 78
+  },
+  {
+   "ours": "das Eis",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 91
+  },
+  {
+   "ours": "der Essig",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 17
+  },
+  {
+   "ours": "die Gurke",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 21
+  },
+  {
+   "ours": "die Erdbeere",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 26
+  },
+  {
+   "ours": "das Bonbon (Pl.: Bonbons)",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 43
+  },
+  {
+   "ours": "das Badezimmer",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 46
+  },
+  {
+   "ours": "der Flur",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 47
+  },
+  {
+   "ours": "die Garage",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 49
+  },
+  {
+   "ours": "das Geschirr",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 63
+  },
+  {
+   "ours": "das Glas",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 66
+  },
+  {
+   "ours": "die Gabel",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 68
+  },
+  {
+   "ours": "die Bluse",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 71
+  },
+  {
+   "ours": "der Gürtel",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 77
+  },
+  {
+   "ours": "der Anzug",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 80
+  },
+  {
+   "ours": "das Gesicht",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 83
+  },
+  {
+   "ours": "der Finger",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 93
+  },
+  {
+   "ours": "das Gewitter",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 110
+  },
+  {
+   "ours": "die Bibliothek",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 115
+  },
+  {
+   "ours": "die Brücke",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 118
+  },
+  {
+   "ours": "der Bürgersteig",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 119
+  },
+  {
+   "ours": "die Bushaltestelle",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 120
+  },
+  {
+   "ours": "bügeln",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 140
+  },
+  {
+   "ours": "glauben",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 152
+  },
+  {
+   "ours": "eng",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 161
+  },
+  {
+   "ours": "flach",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 163
+  },
+  {
+   "ours": "eckig",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 165
+  },
+  {
+   "ours": "dunkel",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 173
+  }
+ ]
+}
