@@ -108,18 +108,7 @@ describe("مدخلات Goethe A1 المضافة (a1-goethe-gap)", () => {
     expect(dup).toEqual([]);
   });
 
-  it("لا مدخل A1 مُضاف يتكرر بالنص والترجمة معاً في بنوك A2/B1/B2 الدروس (القرار: يبقى في A1 فقط)", () => {
-    // استثناء موثّق: دفعات B1-extra2 وB2-extra2 المُدقَّقة مرجعياً، وقائمتا b2-top500/b2-topics:
-    // لا تُحذف منها (تحرسها اختبارات الدفعات)، وتُستبعد من القوائم المسطّحة بقاعدة «الأدنى مستوى».
-    const higher = [
-      ...Object.values(A2_VOCAB).flat(), ...A2_EXTRA_VOCAB, ...A2_EXTRA2_VOCAB,
-      ...Object.values(B1_VOCAB).flat(), ...B1_EXTRA_VOCAB,
-      ...Object.values(B2_VOCAB).flat(), ...B2_EXTRA_VOCAB,
-    ];
-    const higherPairs = new Set(higher.map((e) => `${e.de.trim()}‖${e.ar.trim()}`));
-    const dup = A1_GOETHE_GAP_VOCAB.filter((e) => higherPairs.has(`${e.de.trim()}‖${e.ar.trim()}`)).map((e) => e.de);
-    expect(dup).toEqual([]);
-  });
+  // تداخل A1 مع A2/B1/B2 (المتطابق والمختلف) مُجمَّد ومُحرَس في `a1-overlap-freeze.test.ts`.
 
   it("كل مادة رسمية A–G موجودة في بنك A1 أو لها تغطية مصرّح بها", () => {
     const bank = new Set([...EXISTING, ...A1_GOETHE_GAP_VOCAB].flatMap((e) => lemmaKeys(e.de)));
