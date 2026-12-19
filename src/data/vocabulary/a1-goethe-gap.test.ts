@@ -13,6 +13,13 @@ import {A1_GOETHE_GAP_VOCAB} from "@/data/vocabulary/a1-goethe-gap";
 import {A1_VOCAB} from "@/data/vocabulary/a1";
 import {A1_EXTRA_VOCAB} from "@/data/vocabulary/a1-extra";
 import {A1_EXTRA2_VOCAB} from "@/data/vocabulary/a1-extra2";
+import {A2_VOCAB} from "@/data/vocabulary/a2";
+import {A2_EXTRA_VOCAB} from "@/data/vocabulary/a2-extra";
+import {A2_EXTRA2_VOCAB} from "@/data/vocabulary/a2-extra2";
+import {B1_VOCAB} from "@/data/vocabulary/b1";
+import {B1_EXTRA_VOCAB} from "@/data/vocabulary/b1-extra";
+import {B2_VOCAB} from "@/data/vocabulary/b2";
+import {B2_EXTRA_VOCAB} from "@/data/vocabulary/b2-extra";
 
 const root = path.resolve(__dirname, "../../..");
 const ARTICLES = new Set(["der", "die", "das", "ein", "eine"]);
@@ -98,6 +105,19 @@ describe("مدخلات Goethe A1 المضافة (a1-goethe-gap)", () => {
       if (seen.has(e.de)) dup.push(e.de);
       seen.add(e.de);
     }
+    expect(dup).toEqual([]);
+  });
+
+  it("لا مدخل A1 مُضاف يتكرر بالنص والترجمة معاً في بنوك A2/B1/B2 الدروس (القرار: يبقى في A1 فقط)", () => {
+    // استثناء موثّق: دفعات B1-extra2 وB2-extra2 المُدقَّقة مرجعياً، وقائمتا b2-top500/b2-topics:
+    // لا تُحذف منها (تحرسها اختبارات الدفعات)، وتُستبعد من القوائم المسطّحة بقاعدة «الأدنى مستوى».
+    const higher = [
+      ...Object.values(A2_VOCAB).flat(), ...A2_EXTRA_VOCAB, ...A2_EXTRA2_VOCAB,
+      ...Object.values(B1_VOCAB).flat(), ...B1_EXTRA_VOCAB,
+      ...Object.values(B2_VOCAB).flat(), ...B2_EXTRA_VOCAB,
+    ];
+    const higherPairs = new Set(higher.map((e) => `${e.de.trim()}‖${e.ar.trim()}`));
+    const dup = A1_GOETHE_GAP_VOCAB.filter((e) => higherPairs.has(`${e.de.trim()}‖${e.ar.trim()}`)).map((e) => e.de);
     expect(dup).toEqual([]);
   });
 
