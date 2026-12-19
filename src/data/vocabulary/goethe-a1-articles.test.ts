@@ -23,7 +23,7 @@ function officialEntries() {
 }
 
 function bankEntries() {
-  const files = ["a1.ts", "a1-extra.ts", "a1-extra2.ts"].map((f) => `src/data/vocabulary/${f}`);
+  const files = ["a1.ts", "a1-extra.ts", "a1-extra2.ts", "a1-goethe-gap.ts"].map((f) => `src/data/vocabulary/${f}`);
   const out: {de: string; article: string; lemmas: string[]}[] = [];
   for (const f of files) {
     const s = read(f);
