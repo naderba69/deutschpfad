@@ -7,6 +7,7 @@
 
 import { A1_EXTRA_VOCAB } from "@/data/vocabulary/a1-extra";
 import { A1_EXTRA2_VOCAB } from "@/data/vocabulary/a1-extra2";
+import { A1_GOETHE_GAP_VOCAB } from "@/data/vocabulary/a1-goethe-gap";
 export interface VocabEntry {
   de: string;
   ar: string;
@@ -368,7 +369,7 @@ export const A1_VOCAB: Record<string, VocabEntry[]> = {
 
 /** كل مفردات مستوى (مصفوفة مسطحة) */
 export function getA1VocabAll(): VocabEntry[] {
-  return [...Object.values(A1_VOCAB).flat(), ...A1_EXTRA_VOCAB, ...A1_EXTRA2_VOCAB];
+  return [...Object.values(A1_VOCAB).flat(), ...A1_EXTRA_VOCAB, ...A1_EXTRA2_VOCAB, ...A1_GOETHE_GAP_VOCAB];
 }
 
 /** مفردات وحدة معينة */
