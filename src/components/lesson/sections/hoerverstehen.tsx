@@ -82,6 +82,10 @@ export function HoerverstehenSection({
 
   return (
     <div className="space-y-6">
+      {/* إفصاح عام (A12/D9): المقاطع مولّدة آلياً، ولم يستمع إليها مراجع بشري */}
+      <p data-testid="listening-review-note" className="rounded-lg border border-warning/40 bg-warning/10 px-3 py-2 text-xs font-semibold">
+        المقاطع في هذا القسم مولّدة آلياً (TTS)، وليست تسجيلاً بشرياً. لم يستمع إليها مراجع بشري قبل النشر، فقد يختلف النطق عن الصوت الطبيعي.
+      </p>
       {/* عناصر التحكم */}
       <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border bg-muted/30 p-3">
         <p className="text-sm font-semibold">سرعة الاستماع:</p>

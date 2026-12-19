@@ -13,7 +13,7 @@
  *
  * الاستخدام:
  *   npm run build && npm run start          # خادم على 3000
- *   node scripts/audit-every-page.mjs       # → /tmp/audit-final/report.json + لقطات
+ *   node scripts/audit-every-page.mjs       # → audit-output/audit-final/report.json + لقطات
  * متغيرات: AUDIT_BASE، AUDIT_OUT، AUDIT_ROUTES (قائمة مفصولة بفواصل)، AUDIT_VERBOSE
  */
 import fs from "node:fs";
@@ -24,7 +24,7 @@ const chromium = require("@sparticuz/chromium").default;
 const puppeteer = require("puppeteer-core");
 
 const BASE = process.env.AUDIT_BASE || "http://127.0.0.1:3000";
-const OUT = process.env.AUDIT_OUT || "/tmp/audit-final";
+const OUT = process.env.AUDIT_OUT || "audit-output/audit-final";
 
 /** مسارات موجودة لكنها غير مُدرجة في sitemap (تُفحص أيضاً) */
 const EXTRA_ROUTES = [

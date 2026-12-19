@@ -12,7 +12,7 @@
  *     لا يُفعَّل به، فالنقر البرمجي يعطي نتيجة كاذبة.)
  *
  * الاستخدام: node scripts/audit-keyboard.mjs   (خادم على 3000)
- * المخرجات: ملخّص على الشاشة + /tmp/a11y.json
+ * المخرجات: ملخّص على الشاشة + audit-output/a11y.json
  */
 import fs from "node:fs";
 import { createRequire } from "node:module";
@@ -24,7 +24,7 @@ const chromium = require("@sparticuz/chromium").default;
 const puppeteer = require("puppeteer-core");
 
 const BASE = process.env.AUDIT_BASE || "http://127.0.0.1:3000";
-const OUT = process.env.AUDIT_OUT || "/tmp/a11y.json";
+const OUT = process.env.AUDIT_OUT || "audit-output/a11y.json";
 const MAX_TABS = Number(process.env.AUDIT_MAX_TABS || 45);
 
 /** مسارات موجودة لكنها غير مُدرجة في sitemap (تُفحص أيضاً) */

@@ -51,7 +51,7 @@ const chromium = require("@sparticuz/chromium").default;
 const puppeteer = require("puppeteer-core");
 
 const BASE = process.env.AUDIT_BASE || "http://127.0.0.1:3000";
-const OUT = process.env.AUDIT_OUT || "/tmp/media.json";
+const OUT = process.env.AUDIT_OUT || "audit-output/media.json";
 const VERBOSE = Boolean(process.env.AUDIT_VERBOSE);
 const FAULT = process.env.AUDIT_FAULT || "";
 

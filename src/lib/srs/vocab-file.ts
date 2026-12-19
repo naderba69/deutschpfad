@@ -11,6 +11,7 @@
  */
 import type {LevelCode} from "@/types/curriculum";
 import type {Sm2CardData} from "@/types/srs";
+import {LEVEL_CODES} from "@/lib/constants/level-codes";
 
 export const VOCAB_FORMAT = "deutschpfad-vocab" as const;
 export const VOCAB_VERSION = 1 as const;
@@ -19,7 +20,7 @@ export const MAX_VOCAB_ITEMS = 2000;
 /** حد أقصى لحجم النص الخام للملف (1 ميغابايت) */
 export const MAX_VOCAB_CHARS = 1_000_000;
 
-const LEVELS: readonly LevelCode[] = ["A1", "A2", "B1", "B2"];
+const LEVELS = LEVEL_CODES;
 const MAX_DE = 120;
 const MAX_AR = 200;
 const MAX_EXAMPLE = 400;

@@ -18,8 +18,8 @@
 set -euo pipefail
 
 WORK="${AUDIT_BROWSER_DIR:-$HOME/.cache/deutschpfad-audit}"
-STUBS="${AUDIT_STUB_DIR:-/tmp/stublibs}"
-CHROME="${AUDIT_CHROMIUM_PATH:-/tmp/chromium}"
+STUBS="${AUDIT_STUB_DIR:-$HOME/.cache/deutschpfad-audit/stublibs}"
+CHROME="${AUDIT_CHROMIUM_PATH:-$HOME/.cache/deutschpfad-audit/chromium}"
 
 echo "▸ تجهيز الحزم في $WORK"
 mkdir -p "$WORK"
@@ -30,7 +30,7 @@ npm i puppeteer-core @sparticuz/chromium --no-audit --no-fund >/dev/null
 echo "▸ تنزيل Chromium (إن لم يكن موجوداً)"
 node -e 'require("@sparticuz/chromium").default.executablePath().then((p) => console.log(p))' >/dev/null
 if [ ! -x "$CHROME" ]; then
-  # executablePath يستخرج الملف إلى /tmp/chromium افتراضياً
+  # executablePath يستخرج الملف إلى ~/.cache/deutschpfad-audit/chromium افتراضياً
   node -e 'require("@sparticuz/chromium").default.executablePath().then((p) => console.log(p))'
 fi
 
@@ -60,7 +60,7 @@ echo "▸ تحقّق"
 cd "$WORK"
 LD_LIBRARY_PATH="$STUBS" node -e '
 const p = require("puppeteer-core");
-p.launch({args:["--no-sandbox"], executablePath: process.env.AUDIT_CHROMIUM_PATH || "/tmp/chromium"})
+p.launch({args:["--no-sandbox"], executablePath: process.env.AUDIT_CHROMIUM_PATH || process.env.HOME + "/.cache/deutschpfad-audit/chromium"})
  .then(async (b) => { console.log("  ✓", await b.version()); await b.close(); })
  .catch((e) => { console.error("  ✗", e.message); process.exit(1); });
 '

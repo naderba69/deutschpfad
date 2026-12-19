@@ -13,6 +13,13 @@ import {A1_GOETHE_GAP_VOCAB} from "@/data/vocabulary/a1-goethe-gap";
 import {A1_VOCAB} from "@/data/vocabulary/a1";
 import {A1_EXTRA_VOCAB} from "@/data/vocabulary/a1-extra";
 import {A1_EXTRA2_VOCAB} from "@/data/vocabulary/a1-extra2";
+import {A2_VOCAB} from "@/data/vocabulary/a2";
+import {A2_EXTRA_VOCAB} from "@/data/vocabulary/a2-extra";
+import {A2_EXTRA2_VOCAB} from "@/data/vocabulary/a2-extra2";
+import {B1_VOCAB} from "@/data/vocabulary/b1";
+import {B1_EXTRA_VOCAB} from "@/data/vocabulary/b1-extra";
+import {B2_VOCAB} from "@/data/vocabulary/b2";
+import {B2_EXTRA_VOCAB} from "@/data/vocabulary/b2-extra";
 
 const root = path.resolve(__dirname, "../../..");
 const ARTICLES = new Set(["der", "die", "das", "ein", "eine"]);
@@ -100,6 +107,8 @@ describe("مدخلات Goethe A1 المضافة (a1-goethe-gap)", () => {
     }
     expect(dup).toEqual([]);
   });
+
+  // تداخل A1 مع A2/B1/B2 (المتطابق والمختلف) مُجمَّد ومُحرَس في `a1-overlap-freeze.test.ts`.
 
   it("كل مادة رسمية A–G موجودة في بنك A1 أو لها تغطية مصرّح بها", () => {
     const bank = new Set([...EXISTING, ...A1_GOETHE_GAP_VOCAB].flatMap((e) => lemmaKeys(e.de)));

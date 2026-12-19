@@ -10,6 +10,7 @@
  */
 
 import type {LevelCode} from "@/types/curriculum";
+import {LEVEL_CODES} from "@/lib/constants/level-codes";
 
 export interface ErrorCardInput {
   /** معرّف البطاقة المستقر (مشتق من معرّف الدفتر) */
@@ -28,7 +29,7 @@ export interface NotebookLike {
   correctAnswer?: string;
 }
 
-const LEVELS: readonly LevelCode[] = ["A1", "A2", "B1", "B2"];
+const LEVELS = LEVEL_CODES;
 
 /** المستوى من معرّف الدرس («a1-03» ⇒ A1)؛ الافتراضي A1 */
 export function levelFromLessonId(lessonId?: string): LevelCode {

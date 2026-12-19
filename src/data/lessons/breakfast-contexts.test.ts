@@ -19,7 +19,7 @@ describe("سياقات الفطور في محتوى A1 وA2", () => {
     expect(story?.segments[0]?.de).toContain("frühstückt die Familie");
     expect(story?.segments[0]?.ar).toContain("تتناول العائلة الفطور");
 
-    const podcast = PODCASTS.find(({ id }) => id === "p-a2-sonnntag");
+    const podcast = PODCASTS.find(({ id }) => id === "p-a2-sonntag");
     expect(podcast?.script).toContain("haben zusammen gefrühstückt");
     expect(podcast?.scriptAr).toContain("تناولنا الفطور معاً");
 

@@ -26,6 +26,7 @@
  */
 import fs from "node:fs";
 import path from "node:path";
+import os from "node:os";
 import zlib from "node:zlib";
 import { fileURLToPath } from "node:url";
 import {createRequire} from "node:module";
@@ -35,7 +36,7 @@ const chromium = require("@sparticuz/chromium").default;
 const puppeteer = require("puppeteer-core");
 
 const BASE = process.env.AUDIT_BASE || "http://127.0.0.1:3000";
-const OUT = process.env.AUDIT_OUT || "/tmp/residual.json";
+const OUT = process.env.AUDIT_OUT || "audit-output/residual.json";
 const VERBOSE = Boolean(process.env.AUDIT_VERBOSE);
 const FAULT = process.env.AUDIT_FAULT || "";
 const THEME = process.env.AUDIT_THEME || "light";
@@ -318,7 +319,7 @@ for (const r of ROUTES) {
 
 if (process.env.AUDIT_SELFTEST) {
   /* عيّنة معطوبة تُثبت أن فاحص المصدر يرى ما يجب أن يراه */
-  const fixture = fs.mkdtempSync("/tmp/residual-src-");
+  const fixture = fs.mkdtempSync(path.join(os.tmpdir(), "residual-src-"));
   fs.writeFileSync(
     path.join(fixture, "broken.tsx"),
     'window.addEventListener("devicemotion", handler);\nconst onKey = (e) => e.key === "k";\n',

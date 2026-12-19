@@ -66,7 +66,7 @@ export const PODCASTS_PART_1: PodcastEpisode[] = [
   },
   /* ─── A2 ─── */
   {
-    id: "p-a2-sonnntag",
+    id: "p-a2-sonntag",
     level: "A2",
     title: "Ein Sonntag in der Familie",
     titleAr: "أحد في العائلة",

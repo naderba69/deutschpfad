@@ -152,7 +152,7 @@ export const LESSON_RELATED_RESOURCES: Record<string, RelatedResource[]> = {
     { kind: "story", id: "a2-geburtstag", reasonAr: "حفلة عيد ميلاد ليزا: المستقبل القريب (werden + Infinitiv) والهدايا." },
     { kind: "story", id: "a2-jahrmarkt", reasonAr: "مهرجان شعبي: Perfekt والمشاعر في احتفال." },
     { kind: "dialogue", id: "a2-15-geschenk", reasonAr: "شراء هدية لصديق — لغة المناسبات." },
-    { kind: "podcast", id: "p-a2-sonnntag", reasonAr: "حلقة «أحد في العائلة» — تجمّع عائلي مسموع." },
+    { kind: "podcast", id: "p-a2-sonntag", reasonAr: "حلقة «أحد في العائلة» — تجمّع عائلي مسموع." },
   ],
   "a2-10": [
     { kind: "story", id: "a2-wochenende-berlin", reasonAr: "نهاية أسبوع في برلين: Perfekt الموسّع — تثبيت ما قبل قفزة B1." },

@@ -12,7 +12,7 @@ describe("A2-09 related resources", () => {
       "story:a2-geburtstag",
       "story:a2-jahrmarkt",
       "dialogue:a2-15-geschenk",
-      "podcast:p-a2-sonnntag",
+      "podcast:p-a2-sonntag",
     ]);
     for (const resource of resources) {
       expect(resource.level).toBe("A2");
@@ -28,7 +28,7 @@ describe("A2-09 related resources", () => {
     expect(giftDialogue?.turns.map(({ de }) => de).join(" ")).toContain("Ich suche ein Geschenk");
     expect(giftDialogue?.turns.map(({ de }) => de).join(" ")).toContain("Wie wäre es mit diesem?");
     expect(giftDialogue?.questions?.[0]?.ar).toBe("ماذا يبحث الشخص؟");
-    const sundayPodcast = PODCASTS.find(({ id }) => id === "p-a2-sonnntag");
+    const sundayPodcast = PODCASTS.find(({ id }) => id === "p-a2-sonntag");
     expect(sundayPodcast?.title).toBe("Ein Sonntag in der Familie");
     expect(sundayPodcast?.questions.length).toBeGreaterThan(0);
   });

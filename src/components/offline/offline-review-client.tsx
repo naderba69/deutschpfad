@@ -18,6 +18,7 @@ import {B1_VOCAB} from "@/data/vocabulary/b1";
 import {B2_VOCAB} from "@/data/vocabulary/b2";
 import type { VocabEntry } from "@/data/vocabulary/a1";
 import {cn} from "@/lib/utils";
+import {LEVEL_FILTER_OPTIONS} from "@/lib/constants/level-codes";
 
 const ALL: { level: string; words: VocabEntry[] }[] = [
   { level: "A1", words: Object.values(A1_VOCAB).flat() },
@@ -26,7 +27,7 @@ const ALL: { level: string; words: VocabEntry[] }[] = [
   { level: "B2", words: Object.values(B2_VOCAB).flat() },
 ];
 
-const LEVELS = ["all", "A1", "A2", "B1", "B2"] as const;
+const LEVELS = LEVEL_FILTER_OPTIONS;
 
 /** عدد البطاقات دفعة واحدة — عرض كل المفردات (نحو 830) دفعة واحدة يُثقل الجوال */
 const PAGE_SIZE = 60;

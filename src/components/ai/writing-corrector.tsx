@@ -7,8 +7,9 @@ import {AiToolShell} from "@/components/ai/ai-tool-shell";
 import {useLLM} from "@/components/providers/llm-provider";
 import {writingCorrectorPrompt} from "@/lib/llm/prompts";
 import {useRadioGroupNav} from "@/lib/use-radio-group-nav";
+import {LEVEL_CODES} from "@/lib/constants/level-codes";
 
-const LEVELS = ["A1", "A2", "B1", "B2"];
+const LEVELS = LEVEL_CODES;
 
 /**
  * مصحح الكتابة الذكي — يحلل فقرة المستخدم ويشرح كل خطأ بالعربية

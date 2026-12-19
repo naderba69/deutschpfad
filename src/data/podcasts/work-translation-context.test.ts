@@ -4,7 +4,7 @@ import {PODCASTS} from "@/data/podcasts";
 
 describe("ترجمة خيارات مفردات العمل في البودكاست", () => {
   it("لا يحذف العمل على البريد الإلكتروني من خيار المشتت", () => {
-    const episode = PODCASTS.find(({ id }) => id === "p-a2-sonnntag");
+    const episode = PODCASTS.find(({ id }) => id === "p-a2-sonntag");
     const option = episode?.questions.flatMap(({ options }) => options)
       .find(({ text }) => text === "Gearbeitet und E-Mails beantwortet");
 

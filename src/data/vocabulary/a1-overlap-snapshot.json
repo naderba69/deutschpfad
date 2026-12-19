@@ -1,0 +1,476 @@
+[
+ {
+  "file": "a2-extra.ts",
+  "de": "der Ausflug",
+  "ar": "النزهة/الرحلة القصيرة",
+  "kind": "gloss"
+ },
+ {
+  "file": "a2-extra.ts",
+  "de": "die Aufgabe",
+  "ar": "المهمة/التمرين",
+  "kind": "gloss"
+ },
+ {
+  "file": "a2-extra.ts",
+  "de": "falsch",
+  "ar": "خاطئ/غير صحيح",
+  "kind": "gloss"
+ },
+ {
+  "file": "a2-extra.ts",
+  "de": "für",
+  "ar": "لـ/من أجل (+Akkusativ)",
+  "kind": "gloss"
+ },
+ {
+  "file": "a2-extra.ts",
+  "de": "gegen",
+  "ar": "ضد/نحو وقت معيّن (+Akkusativ)",
+  "kind": "gloss"
+ },
+ {
+  "file": "a2-extra.ts",
+  "de": "auf",
+  "ar": "على (+Dativ للموقع، Akkusativ للاتجاه)",
+  "kind": "gloss"
+ },
+ {
+  "file": "a2-extra.ts",
+  "de": "an",
+  "ar": "عند/على (+Dativ للموقع، Akkusativ للاتجاه)",
+  "kind": "gloss"
+ },
+ {
+  "file": "a2-extra.ts",
+  "de": "aus",
+  "ar": "من/خارج (+Dativ)",
+  "kind": "gloss"
+ },
+ {
+  "file": "a2-extra.ts",
+  "de": "bis",
+  "ar": "حتى؛ غالباً بلا أداة، أو bis zu + Dativ",
+  "kind": "gloss"
+ },
+ {
+  "file": "a2-extra2.ts",
+  "de": "die Auskunft",
+  "ar": "مكتب المعلومات",
+  "kind": "gloss"
+ },
+ {
+  "file": "a2-extra2.ts",
+  "de": "einsteigen",
+  "ar": "يركب",
+  "kind": "gloss"
+ },
+ {
+  "file": "a2-extra2.ts",
+  "de": "aussteigen",
+  "ar": "ينزل",
+  "kind": "gloss"
+ },
+ {
+  "file": "a2-extra2.ts",
+  "de": "erzählen",
+  "ar": "يحكي",
+  "kind": "gloss"
+ },
+ {
+  "file": "a2-extra2.ts",
+  "de": "fertig",
+  "ar": "منتهٍ",
+  "kind": "gloss"
+ },
+ {
+  "file": "a2.ts",
+  "de": "fliegen",
+  "ar": "يطير",
+  "kind": "gloss"
+ },
+ {
+  "file": "a2.ts",
+  "de": "das Fieber",
+  "ar": "الحمى",
+  "kind": "gloss"
+ },
+ {
+  "file": "a2.ts",
+  "de": "bestellen",
+  "ar": "يطلب (طعاماً)",
+  "kind": "gloss"
+ },
+ {
+  "file": "a2.ts",
+  "de": "die Anzeige",
+  "ar": "الإعلان",
+  "kind": "gloss"
+ },
+ {
+  "file": "a2.ts",
+  "de": "anrufen",
+  "ar": "يتصل",
+  "kind": "gloss"
+ },
+ {
+  "file": "a2.ts",
+  "de": "der Anruf",
+  "ar": "المكالمة",
+  "kind": "gloss"
+ },
+ {
+  "file": "a2.ts",
+  "de": "der Ausweis",
+  "ar": "وثيقة هوية",
+  "kind": "gloss"
+ },
+ {
+  "file": "a2.ts",
+  "de": "die Fahrkarte",
+  "ar": "التذكرة",
+  "kind": "gloss"
+ },
+ {
+  "file": "a2.ts",
+  "de": "abfahren",
+  "ar": "ينطلق",
+  "kind": "gloss"
+ },
+ {
+  "file": "a2.ts",
+  "de": "der Automat",
+  "ar": "جهاز آلي (للتذاكر في هذا السياق)",
+  "kind": "gloss"
+ },
+ {
+  "file": "a2.ts",
+  "de": "sich freuen",
+  "ar": "يفرح بـ + Akk. (über)؛ وينتظر بشوق + Akk. (auf)",
+  "kind": "gloss"
+ },
+ {
+  "file": "a2.ts",
+  "de": "sich anmelden",
+  "ar": "يسجل (نفسه)",
+  "kind": "gloss"
+ },
+ {
+  "file": "a2.ts",
+  "de": "die Briefmarke",
+  "ar": "الطابع",
+  "kind": "gloss"
+ },
+ {
+  "file": "a2.ts",
+  "de": "denn",
+  "ar": "لأنّ (حرف عطف؛ يبقى ترتيب الجملة الرئيسية)",
+  "kind": "gloss"
+ },
+ {
+  "file": "a2.ts",
+  "de": "dann",
+  "ar": "ثم/عندئذٍ؛ يأتي بعدها الفعل المصرف وفق V2",
+  "kind": "gloss"
+ },
+ {
+  "file": "b1-extra.ts",
+  "de": "sich anmelden",
+  "ar": "يسجل",
+  "kind": "gloss"
+ },
+ {
+  "file": "b1-extra.ts",
+  "de": "das Alter",
+  "ar": "العمر/السن",
+  "kind": "gloss"
+ },
+ {
+  "file": "b1-extra.ts",
+  "de": "das Angebot",
+  "ar": "العرض",
+  "kind": "gloss"
+ },
+ {
+  "file": "b1-extra.ts",
+  "de": "besuchen",
+  "ar": "يزور",
+  "kind": "gloss"
+ },
+ {
+  "file": "b1-extra.ts",
+  "de": "das Einzelzimmer",
+  "ar": "غرفة مفردة",
+  "kind": "gloss"
+ },
+ {
+  "file": "b1-extra.ts",
+  "de": "das Doppelzimmer",
+  "ar": "غرفة مزدوجة",
+  "kind": "gloss"
+ },
+ {
+  "file": "b1-extra.ts",
+  "de": "besichtigen",
+  "ar": "يزور (معلم)",
+  "kind": "gloss"
+ },
+ {
+  "file": "b1-extra.ts",
+  "de": "die Führung",
+  "ar": "الجولة المرشدة",
+  "kind": "gloss"
+ },
+ {
+  "file": "b1-extra.ts",
+  "de": "ausfüllen",
+  "ar": "يملأ",
+  "kind": "gloss"
+ },
+ {
+  "file": "b1-extra2/part2.ts",
+  "de": "das Prozent",
+  "ar": "النسبة المئوية",
+  "kind": "gloss"
+ },
+ {
+  "file": "b1-extra2/part2.ts",
+  "de": "der Gast",
+  "ar": "الضيف",
+  "kind": "exact"
+ },
+ {
+  "file": "b1-extra2/part2.ts",
+  "de": "der Dank",
+  "ar": "الشكر",
+  "kind": "exact"
+ },
+ {
+  "file": "b1-extra2/part2.ts",
+  "de": "ausziehen",
+  "ar": "يخلي المسكن/ينتقل منه",
+  "kind": "gloss"
+ },
+ {
+  "file": "b1-extra2/part2.ts",
+  "de": "erlauben",
+  "ar": "يسمح",
+  "kind": "exact"
+ },
+ {
+  "file": "b1-extra2/part3.ts",
+  "de": "bis",
+  "ar": "حتى",
+  "kind": "gloss"
+ },
+ {
+  "file": "b1-extra2/part3.ts",
+  "de": "circa",
+  "ar": "نحو",
+  "kind": "gloss"
+ },
+ {
+  "file": "b1-extra2/part3.ts",
+  "de": "früher",
+  "ar": "سابقاً",
+  "kind": "gloss"
+ },
+ {
+  "file": "b1-extra2/part3.ts",
+  "de": "bald",
+  "ar": "قريباً",
+  "kind": "exact"
+ },
+ {
+  "file": "b1-extra2/part3.ts",
+  "de": "das Beispiel",
+  "ar": "المثال",
+  "kind": "exact"
+ },
+ {
+  "file": "b1-extra2/part3.ts",
+  "de": "zum Beispiel",
+  "ar": "على سبيل المثال",
+  "kind": "exact"
+ },
+ {
+  "file": "b1-extra2/part3.ts",
+  "de": "das Ergebnis",
+  "ar": "النتيجة",
+  "kind": "exact"
+ },
+ {
+  "file": "b1-extra2/part3.ts",
+  "de": "der Anschluss",
+  "ar": "الربط/التوصيل؛ أو الاتصال؛ أو المواصلة (وسيلة النقل)؛ im Anschluss an = عقب",
+  "kind": "gloss"
+ },
+ {
+  "file": "b1-extra2/part3.ts",
+  "de": "der Absender",
+  "ar": "المرسل",
+  "kind": "gloss"
+ },
+ {
+  "file": "b1-extra2/part3.ts",
+  "de": "der Empfänger",
+  "ar": "المستلم",
+  "kind": "gloss"
+ },
+ {
+  "file": "b2-extra.ts",
+  "de": "die Aussage",
+  "ar": "الشهادة/الإفادة",
+  "kind": "gloss"
+ },
+ {
+  "file": "b2-extra.ts",
+  "de": "die Anrede",
+  "ar": "صيغة الخطاب",
+  "kind": "gloss"
+ },
+ {
+  "file": "b2-extra.ts",
+  "de": "circa",
+  "ar": "تقريباً",
+  "kind": "gloss"
+ },
+ {
+  "file": "b2-extra2/part2.ts",
+  "de": "der Film",
+  "ar": "الفيلم",
+  "kind": "exact"
+ },
+ {
+  "file": "b2-extra2/part4.ts",
+  "de": "sich anmelden",
+  "ar": "يسجل",
+  "kind": "gloss"
+ },
+ {
+  "file": "b2-extra2/part4.ts",
+  "de": "der Geburtsort",
+  "ar": "مكان الميلاد",
+  "kind": "exact"
+ },
+ {
+  "file": "b2-top500.ts",
+  "de": "das Angebot",
+  "ar": "العرض",
+  "kind": "gloss"
+ },
+ {
+  "file": "b2-top500.ts",
+  "de": "einladen",
+  "ar": "يدعو",
+  "kind": "exact"
+ },
+ {
+  "file": "b2-top500.ts",
+  "de": "die Einladung",
+  "ar": "الدعوة",
+  "kind": "exact"
+ },
+ {
+  "file": "b2-top500.ts",
+  "de": "der Gast",
+  "ar": "الضيف",
+  "kind": "exact"
+ },
+ {
+  "file": "b2-top500.ts",
+  "de": "feiern",
+  "ar": "يحتفل",
+  "kind": "exact"
+ },
+ {
+  "file": "b2-top500.ts",
+  "de": "die Fahrkarte",
+  "ar": "تذكرة السفر",
+  "kind": "exact"
+ },
+ {
+  "file": "b2-top500.ts",
+  "de": "das Gepäck",
+  "ar": "الأمتعة",
+  "kind": "exact"
+ },
+ {
+  "file": "b2-top500.ts",
+  "de": "die Autobahn",
+  "ar": "الطريق السريع",
+  "kind": "exact"
+ },
+ {
+  "file": "b2-top500.ts",
+  "de": "ausziehen",
+  "ar": "يغادر السكن",
+  "kind": "gloss"
+ },
+ {
+  "file": "b2-top500.ts",
+  "de": "das Ergebnis",
+  "ar": "النتيجة",
+  "kind": "exact"
+ },
+ {
+  "file": "b2-top500.ts",
+  "de": "der Film",
+  "ar": "الفيلم",
+  "kind": "exact"
+ },
+ {
+  "file": "b2-top500.ts",
+  "de": "erklären",
+  "ar": "يشرح",
+  "kind": "exact"
+ },
+ {
+  "file": "b2-top500.ts",
+  "de": "der Anschluss",
+  "ar": "الربط/التوصيلة",
+  "kind": "gloss"
+ },
+ {
+  "file": "b2-topics.ts",
+  "de": "das Angebot",
+  "ar": "العرض",
+  "kind": "gloss"
+ },
+ {
+  "file": "b2-topics.ts",
+  "de": "die Einladung",
+  "ar": "الدعوة",
+  "kind": "exact"
+ },
+ {
+  "file": "b2-topics.ts",
+  "de": "der Gast",
+  "ar": "الضيف",
+  "kind": "exact"
+ },
+ {
+  "file": "b2-topics.ts",
+  "de": "feiern",
+  "ar": "يحتفل",
+  "kind": "exact"
+ },
+ {
+  "file": "b2-topics.ts",
+  "de": "einladen",
+  "ar": "يدعو",
+  "kind": "exact"
+ },
+ {
+  "file": "b2-topics.ts",
+  "de": "der Ausflug",
+  "ar": "الرحلة/النزهة",
+  "kind": "gloss"
+ },
+ {
+  "file": "b2-topics.ts",
+  "de": "die Fahrkarte",
+  "ar": "تذكرة السفر",
+  "kind": "exact"
+ }
+]

@@ -6,7 +6,7 @@
  * (موجودة أو مولَّدة) ويتجاهل الأصول الثابتة. يطبع المسارات المعطوبة ومصدرها.
  *
  * الاستخدام: node scripts/audit-links.mjs   (خادم يعمل على 3000)
- * المخرجات: ملخّص على الشاشة + /tmp/audit-links.json
+ * المخرجات: ملخّص على الشاشة + audit-output/audit-links.json
  */
 import fs from "node:fs";
 
@@ -71,4 +71,4 @@ console.log(`ROUTES ${pages.size} UNIQUE_LINKS ${targets.size}`);
 console.log(`PAGE_ERRORS ${pageErrors.length}`, JSON.stringify(pageErrors.slice(0, 10)));
 console.log(`BROKEN ${broken.length}`);
 for (const b of broken) console.log(" -", b.status, b.path, "من", b.from.join(", "));
-fs.writeFileSync("/tmp/audit-links.json", JSON.stringify({ broken, pageErrors, targets: [...targets.keys()] }, null, 1));
+fs.writeFileSync("audit-output/audit-links.json", JSON.stringify({ broken, pageErrors, targets: [...targets.keys()] }, null, 1));
