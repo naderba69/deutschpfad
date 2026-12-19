@@ -42,7 +42,7 @@ export function buildLocalWeeklyReport(stats: EventStats): string {
 
   // خطة الأسبوع القادم
   lines.push("🎯 خطة الأسبوع القادم:");
-  lines.push("1) راجع 5 بطاقات مستحقة يومياً (SM-2 يذكرك).");
+  lines.push("1) راجع 5 بطاقات مستحقة يومياً (نموذج إبنغهاوس يذكرك).");
   lines.push("2) أكمل درساً واحداً + تمريناته التفاعلية.");
   lines.push("3) درّب النطق 3 مرات؛ وإذا قارنت، فاعتبر التفريغ الآلي بالهدف مقارنة نصية تقريبية لا تقييماً صوتياً.");
   lines.push("");
@@ -60,7 +60,7 @@ export function motivationalMessage(stats: EventStats): string {
     return "أنجزت عدة مقارنات بين التفريغ والهدف؛ تذكّر أن النتيجة تقريبية وتتأثر بالتعرف الآلي. 🎧";
   }
   if (stats.reviewsCount >= 20) {
-    return "مراجعة ذكية رائعة — SM-2 يبني ذاكرتك بصمت. 🔁";
+    return "مراجعة ذكية رائعة — نموذج إبنغهاوس يبني ذاكرتك بصمت. 🔁";
   }
   if (stats.exercisesAnswered === 0) {
     return "ابدأ اليوم بتمرين واحد فقط — أول خطوة هي الأهم! 🌱";

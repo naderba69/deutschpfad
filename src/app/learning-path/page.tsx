@@ -22,7 +22,7 @@ export default function LearningPathPage() {
           <span className="inline-block h-2 w-2 rounded-full bg-current" />
           خارطة الطريق التفاعلية
         </Badge>
-        <h1 className="text-balance text-3xl font-extrabold tracking-tight sm:text-4xl">
+        <h1 className="text-balance text-3xl font-extrabold sm:text-4xl">
           رحلتك كاملة: من <LangDe className="font-extrabold">A1</LangDe> حتى{" "}
           <LangDe className="font-extrabold">B2</LangDe>
         </h1>
@@ -34,7 +34,7 @@ export default function LearningPathPage() {
       <div className="mb-8 rounded-xl border border-gold/40 bg-gold/10 p-4">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div className="min-w-0">
-            <p className="text-sm font-extrabold text-gold-strong">📅 تنظيم التدريب اختياري وقابل للتعديل</p>
+            <p className="text-sm font-extrabold text-gold-strong">تنظيم التدريب اختياري وقابل للتعديل</p>
             <p className="mt-0.5 text-xs text-muted-foreground">
               يمكنك الاستفادة من نموذج جدول تدريبي بحسب وقتك وخبرتك؛ لا يحدد مدة ثابتة للدروس ولا يضمن بلوغ مستوى أو اجتياز اختبار.
             </p>

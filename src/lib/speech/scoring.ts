@@ -29,7 +29,7 @@ export function normalizeGermanText(s: string): string {
 }
 
 /** مسافة ليفنشتاين بين سلسلتين */
-export function levenshtein(a: string, b: string): number {
+function levenshtein(a: string, b: string): number {
   const m = a.length;
   const n = b.length;
   if (m === 0) return n;
@@ -58,6 +58,38 @@ export function wordSimilarity(a: string, b: string): number {
   const dist = levenshtein(a, b);
   const maxLen = Math.max(a.length, b.length, 1);
   return 1 - dist / maxLen;
+}
+
+/**
+ * طيّ الكتابة الألمانية البديلة للمقارنة فقط: ß=ss، وä/ö/ü=ae/oe/ue.
+ * المتعلم يُنطق «heiße» ويعيدها التعرف أحياناً «heisse»، وكلاهما نطق صحيح.
+ * لا يُعرض الطيّ للمتعلم: الكلمات الناقصة تبقى بكتابتها الأصلية.
+ */
+const DE_UNITS = ["null", "eins", "zwei", "drei", "vier", "fuenf", "sechs", "sieben", "acht", "neun"];
+const DE_COMPOUND_UNITS = ["", "ein", "zwei", "drei", "vier", "fuenf", "sechs", "sieben", "acht", "neun"];
+const DE_TEENS = ["zehn", "elf", "zwoelf", "dreizehn", "vierzehn", "fuenfzehn", "sechzehn", "siebzehn", "achtzehn", "neunzehn"];
+const DE_TENS = ["", "", "zwanzig", "dreissig", "vierzig", "fuenfzig", "sechzig", "siebzig", "achtzig", "neunzig"];
+
+/**
+ * يحوّل رقماً من 0 إلى 99 إلى كلمته الألمانية (للمقارنة فقط). غير ذلك يُعاد كما هو.
+ * مثال: «4» ← «vier»، «21» ← «einundzwanzig». ASR يعيد الأرقام أحياناً بدل الكلمات.
+ */
+export function numberToGermanWord(token: string): string {
+  if (!/^\d{1,2}$/.test(token)) return token;
+  const n = Number(token);
+  if (n < 10) return DE_UNITS[n];
+  if (n < 20) return DE_TEENS[n - 10];
+  const tens = Math.floor(n / 10);
+  const unit = n % 10;
+  return unit === 0 ? DE_TENS[tens] : `${DE_COMPOUND_UNITS[unit]}und${DE_TENS[tens]}`;
+}
+
+export function foldGermanSpelling(word: string): string {
+  return numberToGermanWord(word)
+    .replace(/ß/g, "ss")
+    .replace(/ä/g, "ae")
+    .replace(/ö/g, "oe")
+    .replace(/ü/g, "ue");
 }
 
 /** عتبة اعتبار تهجئة الكلمة مطابقة تقريبياً */
@@ -93,7 +125,7 @@ export function scorePronunciation(target: string, recognized: string): Pronunci
     let bestSim = 0;
     for (let j = 0; j < recognizedWords.length; j++) {
       if (usedRecognized.has(j)) continue;
-      const sim = wordSimilarity(targetWord, recognizedWords[j]);
+      const sim = wordSimilarity(foldGermanSpelling(targetWord), foldGermanSpelling(recognizedWords[j]));
       if (sim > bestSim) {
         bestSim = sim;
         bestIdx = j;
@@ -117,8 +149,10 @@ export function scorePronunciation(target: string, recognized: string): Pronunci
   if (targetWords.length === 0) {
     score = 0;
   } else {
-    const totalSim = similarities.reduce((s, x) => s + x, 0) + missedWords.length * 0;
-    score = Math.round((totalSim / targetWords.length) * 100);
+    const totalSim = similarities.reduce((s, x) => s + x, 0);
+    // كلمة زائدة لا تقابل كلمة مفقودة (البديلة لا تُعاقب مرتين) تُخصم بوزن كلمة هدف
+    const extraWords = Math.max(0, wrongWords.length - missedWords.length);
+    score = Math.max(0, Math.min(100, Math.round(((totalSim - extraWords) / targetWords.length) * 100)));
   }
 
   return {
@@ -181,5 +215,7 @@ export function charDiff(target: string, recognized: string): CharDiffSegment[] 
   }
   // بقية الهدف (حروف لم تُنطق)
   if (i < la) segments.push({ text: a.slice(i), matched: false });
+  // كلام زائد بعد نهاية الهدف يظهر كجزء غير مطابق بدل أن يُهمَل
+  if (j < lb) segments.push({ text: b.slice(j), matched: false });
   return segments;
 }

@@ -7,6 +7,7 @@ import {CalendarClock, DatabaseBackup, Layers, PlusCircle, Shuffle} from "lucide
 import {AddCardForm} from "@/components/flashcards/add-card-form";
 import {CardList} from "@/components/flashcards/card-list";
 import {ReviewSession} from "@/components/flashcards/review-session";
+import {VocabIOPanel} from "@/components/flashcards/vocab-io-panel";
 import {Button} from "@/components/ui/button";
 import {Card, CardContent, CardHeader, CardTitle} from "@/components/ui/card";
 import {getCardStats, computeForgettingCoefficient, getAllCards} from "@/lib/srs/flashcard-service";
@@ -56,15 +57,15 @@ export function FlashcardsClient() {
         ))}
       </div>
 
-      {/* معامل النسيان الشخصي */}
+      {/* مؤشر الأداء الشخصي */}
       <div className="flex items-start gap-3 rounded-xl border border-primary/20 bg-primary/5 p-4 text-sm">
         <CalendarClock className="mt-0.5 h-5 w-5 shrink-0 text-primary" aria-hidden="true" />
         <p>
-          <span className="font-bold">معامل النسيان الشخصي: </span>
+          <span className="font-bold">مؤشر الأداء الشخصي: </span>
           <span className="font-de font-bold text-primary">{coefficient.toFixed(2)}</span>
           {" — "}
-          {forgettingCoefficientLabel(coefficient)}. يُحسب من متوسط جودة تقييماتك ويضبط
-          تلقائياً فترات المراجعة لكل بطاقة.
+          {forgettingCoefficientLabel(coefficient)}. يُحسب من متوسط جودة تقييماتك، وهو مؤشر
+          للاطلاع فقط ولا يغيّر فترات المراجعة الحالية.
         </p>
       </div>
 
@@ -73,8 +74,11 @@ export function FlashcardsClient() {
         <CardHeader className="border-b bg-muted/20">
           <CardTitle className="flex items-center gap-2 text-lg">
             <CalendarClock className="h-5 w-5 text-primary" aria-hidden="true" />
-            مراجعة اليوم — خوارزمية SM-2
-            <span className="font-de ms-auto rounded-full bg-primary/10 px-3 py-0.5 text-xs font-bold text-primary">
+            مراجعة اليوم — نموذج إبنغهاوس
+            <span
+              className="font-de ms-auto rounded-full bg-primary/10 px-3 py-0.5 text-xs font-bold text-primary"
+              role="status"
+            >
               {stats.due} بطاقة
             </span>
           </CardTitle>
@@ -120,6 +124,9 @@ export function FlashcardsClient() {
           <AddCardForm onAdded={bump} />
         </CardContent>
       </Card>
+
+      {/* ملف المفردات: تصدير / استيراد / البنك الأساسي */}
+      <VocabIOPanel onChanged={bump} />
 
       {/* رابط البيانات */}
       <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border bg-muted/20 p-4">

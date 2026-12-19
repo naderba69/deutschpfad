@@ -212,6 +212,8 @@ export type Exercise =
 
 export interface FeedbackResult {
   isCorrect: boolean;
+  /** الخيار الذي اختاره المتعلّم (نصّه) — لمراجعة النتيجة (الدفعة 122) */
+  chosen?: string;
   /** هل كانت الإجابة صحيحة جزئياً؟ (مثل ترتيب الكلمات صحيح لكن نقص) */
   partial?: boolean;
   pointsEarned: number;
@@ -359,11 +361,17 @@ export interface ListeningLine {
   speaker: string;
   de: string;
   ar: string;
+  /** نطق دولي (IPA) للسطر الألماني، بلا أقواس [ ] — يُكتب يدوياً ويُراجع */
+  ipa?: string;
+  /** مسار ملف صوتي مرفق لهذا السطر عند توفره، بجانب الصوت النطقي في المتصفح */
+  audioSrc?: string;
 }
 
 export interface ListeningItem {
   id: string;
   title: string;
+  /** إفصاح مصدر الصوت للمقاطع المولّدة آلياً */
+  audioNoteAr?: string;
   lines: ListeningLine[];
 }
 
@@ -442,6 +450,18 @@ export interface MediationTask {
   keyPointsAr: string[];
 }
 
+/** ═══ إنتاج شفهي — مهمة مفتوحة للتسجيل والمراجعة الذاتية، بلا تصحيح آلي ═══ */
+export interface OralProductionTask {
+  id: string;
+  titleAr: string;
+  promptAr: string;
+  promptDe?: string;
+  /** تلميحات اختيارية تساعد المتعلم على إعداد كلامه */
+  prompts?: string[];
+  /** عناصر يراجعها المتعلم ذاتياً بعد أن يتحدث؛ لا تمثل درجة أو إثبات إتقان */
+  selfReview: string[];
+}
+
 /** ═══ مكوّن التفاعل — أدوار متفرعة وتبادل أدوار وطلب توضيح ═══ */
 export interface InteractionTask {
   id: string;
@@ -459,6 +479,22 @@ export interface InteractionTask {
 }
 
 /** الدرس الكامل */
+/** مفردة في قسم «المفردات» (Wortschatz): الكلمة مع جملة مثال كاملة وترجمتها */
+export interface VocabEntry {
+  de: string;
+  ar: string;
+  /** جملة مثال بالألمانية (اختيارية: بعض المفردات في البنك بلا مثال) */
+  exampleDe?: string;
+  /** ترجمة المثال (اختيارية: لا تُترجم كل الأمثلة في البنك) */
+  exampleAr?: string;
+}
+
+/** ملاحظة ثقافية في قسم «الثقافة» (Landeskunde) */
+export interface CultureNote {
+  titleAr: string;
+  bodyAr: string;
+}
+
 export interface Lesson {
   id: string;
   unitId: string;
@@ -491,8 +527,14 @@ export interface Lesson {
   miniTest: Exercise[];
   /** 10 */
   flashcards: Flashcard[];
+  /** مرحلة المفردات (اختياري: الدرس بلا مفردات تُتخطّى مرحلتها) */
+  wortschatz?: VocabEntry[];
+  /** مرحلة الثقافة (اختياري: بلا ملاحظات تُتخطّى مرحلتها) */
+  landeskunde?: CultureNote[];
   /** ═══ مكوّن الوساطة (جديد — CEFR 2020) ═══ */
   mediation?: MediationTask[];
-  /** ═══ مكوّن التفاعل (جديد — CEFR 2020) ═══ */
+  /** ═══ مكوّن التفاعل (CEFR 2020) ═══ */
   interaction?: InteractionTask[];
+  /** تدريب إنتاج شفهي مفتوح مع مراجعة ذاتية غير مقوّمة */
+  oralProduction?: OralProductionTask[];
 }

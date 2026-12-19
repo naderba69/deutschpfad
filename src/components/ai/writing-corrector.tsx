@@ -5,10 +5,11 @@ import {PenLine} from "lucide-react";
 
 import {AiToolShell} from "@/components/ai/ai-tool-shell";
 import {useLLM} from "@/components/providers/llm-provider";
-;
 import {writingCorrectorPrompt} from "@/lib/llm/prompts";
+import {useRadioGroupNav} from "@/lib/use-radio-group-nav";
+import {LEVEL_CODES} from "@/lib/constants/level-codes";
 
-const LEVELS = ["A1", "A2", "B1", "B2"];
+const LEVELS = LEVEL_CODES;
 
 /**
  * مصحح الكتابة الذكي — يحلل فقرة المستخدم ويشرح كل خطأ بالعربية
@@ -17,6 +18,7 @@ export function AiWritingCorrector() {
   const { callLLM } = useLLM();
   const [text, setText] = React.useState("");
   const [level, setLevel] = React.useState("A2");
+  const navLevel = useRadioGroupNav();
   const [result, setResult] = React.useState("");
 
   const generate = async () => {
@@ -30,13 +32,13 @@ export function AiWritingCorrector() {
     });
     if (r.ok && r.content) setResult(r.content);
     else if (r.status === "limit") setResult("⚠️ استنفدت حصتك اليومية — تعود غداً.");
-    else if (r.status === "not-configured") setResult("🔧 أضف مفاتيح LLM أولاً.");
+    else if (r.status === "not-configured") setResult("أضف مفاتيح LLM أولاً.");
   };
 
   return (
     <AiToolShell
       title="مصحح الكتابة الذكي"
-      description="الصق فقرة ألمانية كتبتها — سيصححها المعلّم ويشرح كل خطأ بالعربية مع تصنيف النوع واقتراح درس للمراجعة."
+      description="الصق فقرة ألمانية كتبتها — يصحح المساعد الآلي الأخطاء الموجودة فعلاً ويشرح كل خطأ بالعربية. هذا تصحيح آلي تعليمي وليس تصحيح Goethe الرسمي، وقد لا يكون دقيقاً دائماً."
       icon={<PenLine className="h-5 w-5 text-primary" aria-hidden="true" />}
       canRun={text.trim().length > 10}
       buttonLabel="صحّح فقرتي"
@@ -46,7 +48,7 @@ export function AiWritingCorrector() {
     >
       {(run) => (
         <div className="space-y-3">
-          <div className="flex flex-wrap gap-1.5" role="radiogroup" aria-label="مستوى المتعلم">
+          <div className="flex flex-wrap gap-1.5" role="radiogroup" aria-label="مستوى المتعلم" {...navLevel}>
             {LEVELS.map((l) => (
               <button
                 key={l}
@@ -63,6 +65,7 @@ export function AiWritingCorrector() {
             ))}
           </div>
           <textarea
+            aria-label="النص الألماني للتصحيح"
             value={text}
             onChange={(e) => setText(e.target.value)}
             placeholder="اكتب فقرتك بالألمانية هنا… (مثال: Ich bin gestern nach Berlin gefahren und habe viel gesehen. Das Stadt ist sehr schön.)"

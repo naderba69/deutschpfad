@@ -3,7 +3,7 @@ import {DEFAULT_EASE, MAX_INTERVAL_DAYS, MIN_EASE, type ReviewQuality, type Sm2C
 /**
  * ═══════════════════════════════════════════════════════════
  *  خوارزمية المراجعة المتباعدة SM-2 (النسخة الكلاسيكية)
- *  + معامل النسيان الشخصي لكل مستخدم
+ *  + مؤشر الأداء الشخصي لكل مستخدم
  * ═══════════════════════════════════════════════════════════
  */
 
@@ -43,7 +43,7 @@ export function updateEase(ease: number, q: ReviewQuality): number {
   return Math.max(MIN_EASE, next);
 }
 
-/** الفاصل الزمني القياسي (قبل تطبيق معامل النسيان) */
+/** الفاصل الزمني القياسي (قبل تطبيق مؤشر الأداء) */
 export function standardInterval(
   card: Pick<Sm2CardData, "repetitions" | "interval" | "ease">,
   q: ReviewQuality,
@@ -55,7 +55,7 @@ export function standardInterval(
 }
 
 /**
- * معامل النسيان الشخصي من متوسط جودة المراجعات:
+ * مؤشر الأداء الشخصي من متوسط جودة المراجعات:
  * — ذاكرة قوية (متوسط عالٍ) → فترات أطول (معامل > 1)
  * — نسيان متكرر (متوسط منخفض) → فترات أقصر (معامل < 1)
  * القيمة الافتراضية 1 قبل توفر 5 مراجعات على الأقل.
@@ -66,11 +66,11 @@ export function forgettingCoefficient(avgQuality: number, reviewCount: number): 
   return Math.min(1.4, Math.max(0.7, fc));
 }
 
-/** وصف لفظي لمعامل النسيان بالعربية */
+/** وصف لفظي لمؤشر الأداء بالعربية */
 export function forgettingCoefficientLabel(fc: number): string {
   if (fc > 1.15) return "ذاكرتك ممتازة — يمكنك تباعد المراجعات أكثر";
   if (fc < 0.95) return "تحتاج مراجعات أكثر تكراراً — حسّن جودة إجاباتك";
-  return "معامل نسيانك متوازن — استمر على هذا المنوال";
+  return "مؤشر أدائك متوازن — استمر على هذا المنوال";
 }
 
 /** تطبيق مراجعة بطاقة: يحدّث حالة SM-2 كاملة */

@@ -13,7 +13,7 @@ export default function StrategienPage() {
   return (
     <div className="mx-auto w-full max-w-3xl px-4 py-10 sm:px-6">
       <div className="mb-8">
-        <h1 className="text-balance text-3xl font-extrabold tracking-tight sm:text-4xl">
+        <h1 className="text-balance text-3xl font-extrabold sm:text-4xl">
           استراتيجيات التعلم
         </h1>
         <p className="mt-2 max-w-2xl text-balance text-muted-foreground">
@@ -42,8 +42,8 @@ export default function StrategienPage() {
       </div>
 
       <div className="mt-10 mb-8">
-        <h2 className="text-balance text-3xl font-extrabold tracking-tight">
-          ماذا بعد B2؟ 🎓
+        <h2 className="text-balance text-3xl font-extrabold">
+          ماذا بعد B2؟
         </h2>
         <p className="mt-2 text-muted-foreground">{AFTER_B2.summary}</p>
       </div>
@@ -60,7 +60,7 @@ export default function StrategienPage() {
       </div>
 
       <div className="mt-8 rounded-xl border border-gold/40 bg-gold/10 p-5">
-        <p className="text-lg font-bold">📚 مصادر موصى بها</p>
+        <p className="text-lg font-bold">مصادر موصى بها</p>
         <ul className="mt-2 space-y-1.5 text-sm">
           {AFTER_B2.resources.map((r, i) => (
             <li key={i} className="flex items-start gap-2">

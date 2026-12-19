@@ -7,7 +7,6 @@ import {Card, CardContent, CardHeader, CardTitle} from "@/components/ui/card";
 import {Button} from "@/components/ui/button";
 import {getRecord, putRecord} from "@/lib/storage/db";
 import {getPreferences} from "@/lib/storage/preferences";
-;
 import {cn} from "@/lib/utils";
 
 interface SmartGoal {
@@ -23,7 +22,7 @@ const KEY = "smart-goals:v1";
 
 const SUGGESTIONS = [
   "أكمل درساً واحداً وتمريناته هذا الأسبوع",
-  "راجع 5 بطاقات SM-2 يومياً لمدة 7 أيام",
+  "راجع 5 بطاقات المراجعة المتباعدة يومياً لمدة 7 أيام",
   "احفظ 10 كلمات جديدة من القاموس هذا الأسبوع",
   "درّب نطقك 3 مرات (سجّل وقارن)",
   "أنجز اختبار تحديد مستوى أو اختبار وحدة",
@@ -137,6 +136,7 @@ export function SmartGoalsCard() {
           <div className="flex items-center gap-2">
             <input
               type="text"
+              aria-label="هدف تعلم جديد"
               value={suggested}
               onChange={(e) => setSuggested(e.target.value)}
               onKeyDown={(e) => {
@@ -159,7 +159,7 @@ export function SmartGoalsCard() {
                 key={s}
                 type="button"
                 onClick={() => addGoal(s)}
-                className="rounded-full border bg-background px-2.5 py-1 text-[11px] text-muted-foreground transition-colors hover:border-primary/50 hover:text-primary"
+                className="tap-target rounded-full border bg-background px-2.5 text-[11px] text-muted-foreground transition-colors hover:border-primary/50 hover:text-primary"
               >
                 {s}
               </button>
@@ -169,7 +169,7 @@ export function SmartGoalsCard() {
 
         <p className="text-xs text-muted-foreground">
           SMART: محدّد (Specific) + قابل للقياس (Measurable) + واقعي — راجع أهدافك نهاية كل
-          أسبوع واحتفل بالإنجاز! 🎉
+          أسبوع واحتفل بالإنجاز!
         </p>
       </CardContent>
     </Card>

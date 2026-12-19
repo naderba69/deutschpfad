@@ -8,11 +8,11 @@ import {Card, CardContent} from "@/components/ui/card";
 import {getPreferences, savePreferences, type LearningGoal, type StudyPace} from "@/lib/storage/preferences";
 import {getPersonality, setPersonality, PERSONALITY_META, type TeacherPersonality} from "@/lib/storage/teacher-personality";
 
-const GOALS: { id: LearningGoal; label: string; emoji: string }[] = [
-  { id: "travel", label: "سفر", emoji: "✈️" },
-  { id: "work", label: "عمل", emoji: "💼" },
-  { id: "study", label: "دراسة", emoji: "🎓" },
-  { id: "exam", label: "امتحان Goethe", emoji: "📜" },
+const GOALS: { id: LearningGoal; label: string }[] = [
+  { id: "travel", label: "سفر" },
+  { id: "work", label: "عمل" },
+  { id: "study", label: "دراسة" },
+  { id: "exam", label: "امتحان Goethe" },
 ];
 
 const PACES: { id: StudyPace; label: string; daily: string }[] = [
@@ -71,12 +71,13 @@ export function JourneyPreferences() {
             {GOALS.map((g) => (
               <button type="button"
                 key={g.id}
+                aria-pressed={goal === g.id}
                                 onClick={() => setGoal(g.id)}
                 className={`rounded-lg border px-3 py-1.5 text-xs font-semibold transition-colors ${
                   goal === g.id ? "border-primary bg-primary/10 text-primary" : "border-muted bg-card hover:border-primary/40"
                 }`}
               >
-                {g.emoji} {g.label}
+                {g.label}
               </button>
             ))}
           </div>
@@ -89,6 +90,7 @@ export function JourneyPreferences() {
             {PACES.map((p) => (
               <button type="button"
                 key={p.id}
+                aria-pressed={pace === p.id}
                                 onClick={() => setPace(p.id)}
                 className={`rounded-lg border px-3 py-1.5 text-xs font-semibold transition-colors ${
                   pace === p.id ? "border-gold bg-gold/10 text-gold-strong" : "border-muted bg-card hover:border-gold/40"
@@ -107,13 +109,14 @@ export function JourneyPreferences() {
             {(Object.keys(PERSONALITY_META) as TeacherPersonality[]).map((t) => (
               <button type="button"
                 key={t}
+                aria-pressed={personality === t}
                                 onClick={() => setPersonality(t)}
                 title={PERSONALITY_META[t].desc}
                 className={`rounded-lg border px-3 py-1.5 text-xs font-semibold transition-colors ${
                   personality === t ? "border-success bg-success/10 text-success" : "border-muted bg-card hover:border-success/40"
                 }`}
               >
-                {PERSONALITY_META[t].emoji} {PERSONALITY_META[t].label}
+                {PERSONALITY_META[t].label}
               </button>
             ))}
           </div>

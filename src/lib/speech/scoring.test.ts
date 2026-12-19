@@ -52,3 +52,25 @@ describe("مقارنة التفريغ النصي بالهدف (ليست قياس
     expect(scoreLabel(100).label).not.toMatch(/نطق ممتاز|صحيحاً|إتقان/);
   });
 });
+
+describe("طيّ الكتابة الألمانية البديلة في التقييم", () => {
+  it("heiße ونطقها heisse تُحتسبان مطابقتين", () => {
+    expect(scorePronunciation("Ich heiße Sami", "ich heisse sami").score).toBe(100);
+  });
+  it("Köln ونطقها Koeln تُحتسبان مطابقتين", () => {
+    expect(scorePronunciation("Ich wohne in Köln", "ich wohne in koeln").score).toBe(100);
+  });
+  it("الكلمات الناقصة تُعرض بكتابتها الأصلية (لا بالطيّ)", () => {
+    const r = scorePronunciation("Ich heiße Sami", "ich sami");
+    expect(r.missedWords).toContain("heiße");
+  });
+});
+
+describe("L12: الكلام الزائد بعد الهدف لا يُهمَل", () => {
+  it("الكلمات الزائدة في نهاية التعرّف تظهر كجزء غير مطابق", () => {
+    const segs = charDiff("guten tag", "guten tag heute");
+    const last = segs[segs.length - 1];
+    expect(last.matched).toBe(false);
+    expect(last.text).toContain("heute");
+  });
+});

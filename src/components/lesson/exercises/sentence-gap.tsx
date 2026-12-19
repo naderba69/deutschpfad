@@ -8,6 +8,7 @@ import {LangDe} from "@/components/shared/lang-de";
 import {Button} from "@/components/ui/button";
 import type { FeedbackResult, SentenceGapExercise } from "@/types/lesson";
 import {cn} from "@/lib/utils";
+import {evaluateExercise} from "@/lib/lesson/exercise-engine";
 
 /**
  * Lückentext بجمل كاملة — صيغة Goethe الرسمية (Lesen Teil 3)
@@ -33,26 +34,13 @@ export function SentenceGapExerciseView({
   const allFilled = filled === gapCount;
 
   // تقسيم النص على الفتحات
-  const parts = exercise.textWithGaps.split(/(\{(\d+)\})/g);
+  // split بمجموعة واحدة: العناصر الزوجية نصّ، والفردية رقم الفراغ (بلا تكرار الرقم كنص)
+  const parts = exercise.textWithGaps.split(/\{(\d+)\}/);
 
+  // مصدر واحد للدرجة: المحرك (نقاط تناسبية عند الإجابة الجزئية)
   const submit = () => {
-    let correct = 0;
-    const right: string[] = [];
-    for (let i = 0; i < gapCount; i++) {
-      const correctId = exercise.gapOrder[i];
-      const chosen = selected[i];
-      right.push(bank.find((b) => b.id === correctId)?.de ?? "");
-      if (chosen === correctId) correct++;
-    }
-    const isCorrect = correct === gapCount;
-    onResult?.({
-      isCorrect,
-      partial: !isCorrect && correct > 0,
-      pointsEarned: isCorrect ? exercise.points ?? 1 : 0,
-      explanation: `أدخلت ${correct} من ${gapCount} جملة صحيحة — في الامتحان: كل فراغ = نقطة مستقلة.`,
-      correctAnswer: right.join(" | "),
-      errorType: exercise.errorType,
-    });
+    const result = evaluateExercise(exercise, selected);
+    onResult?.(result);
     setChecked(true);
   };
 
@@ -97,7 +85,12 @@ export function SentenceGapExerciseView({
   return (
     <div className="space-y-4">
       {exercise.instructionAr && (
-        <p className="text-sm font-semibold text-muted-foreground">{exercise.instructionAr}</p>
+        <>
+          <p className="text-sm font-semibold text-muted-foreground">{exercise.instructionAr}</p>
+          {exercise.instructionDe && (
+            <p className="font-de text-xs text-muted-foreground" dir="ltr" lang="de" data-testid="exercise-instruction-de">{exercise.instructionDe}</p>
+          )}
+        </>
       )}
 
       {/* النص مع الفتحات */}
@@ -105,9 +98,8 @@ export function SentenceGapExerciseView({
         {exercise.title && <p className="mb-2 text-xs font-bold text-muted-foreground">{exercise.title}</p>}
         <p className="text-[15px] leading-loose" dir="ltr" lang="de">
           {parts.map((part, i) => {
-            if (part.startsWith("{") && part.endsWith("}")) {
-              const idx = Number(part.slice(1, -1));
-              return <React.Fragment key={i}>{renderGap(idx)}</React.Fragment>;
+            if (i % 2 === 1) {
+              return <React.Fragment key={i}>{renderGap(Number(part))}</React.Fragment>;
             }
             return <React.Fragment key={i}>{part}</React.Fragment>;
           })}

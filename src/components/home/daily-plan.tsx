@@ -10,6 +10,7 @@ import {useProgress} from "@/components/providers/progress-provider";
 import {buildDailyPlan, isPlanDone, markPlanDone, type DailyPlan} from "@/lib/planner/daily-plan";
 import {LESSON_META} from "@/data/lessons/meta";
 import {firstIncompleteLesson} from "@/lib/progress-selectors";
+import {useAdaptiveTraining} from "@/components/learning-path/use-adaptive-training";
 import {getLearnerProfile} from "@/lib/storage/learner";
 import {getCardStats} from "@/lib/srs/flashcard-service";
 import {getDueCardsForReview} from "@/lib/review/weekly-review";
@@ -26,12 +27,16 @@ import {cn} from "@/lib/utils";
  */
 export function DailyPlanCard() {
   const { completedLessonsSet, isHydrated } = useProgress();
+  // محطات التدريب الموصى بها تدخل الخطة. تنتظر البطاقة جهوزيتها لتُبنى الخطة مرة واحدة
+  // (إعادة البناء تغيّر فهارس الأنشطة المحفوظة لليوم).
+  const training = useAdaptiveTraining();
   const [plan, setPlan] = React.useState<DailyPlan | null>(null);
   const [done, setDone] = React.useState(false);
   const [completed, setCompleted] = React.useState<Record<number, boolean>>({});
   const [loading, setLoading] = React.useState(true);
 
   React.useEffect(() => {
+    if (!training.ready) return;
     void (async () => {
       try {
         const profile = await getLearnerProfile();
@@ -49,6 +54,7 @@ export function DailyPlanCard() {
           completedLessons: doneLessons,
           nextLesson: nextLesson ? { id: nextLesson.id, titleDe: nextLesson.titleDe, titleAr: nextLesson.titleAr } : undefined,
           dueCards: Math.max(cards.due, dueCardsArr.length),
+          training: training.items,
         });
         setPlan(p);
         setDone(isPlanDone());
@@ -67,7 +73,7 @@ export function DailyPlanCard() {
         setLoading(false);
       }
     })();
-  }, [completedLessonsSet, isHydrated]);
+  }, [completedLessonsSet, isHydrated, training.ready, training.items]);
 
   if (loading || !plan) return null;
 
@@ -180,7 +186,7 @@ export function DailyPlanCard() {
         </div>
         <p className="mt-1.5 text-center text-[11px] font-semibold text-muted-foreground">
           {done
-            ? "غداً ستخطّط لك خطة جديدة حسب مسارك — نمط مختلف تلقائياً. 🎉"
+            ? "غداً ستخطّط لك خطة جديدة حسب مسارك — نمط مختلف تلقائياً."
             : allDone
               ? "أنجزت كل الأنشطة — اضغط «أنهِ خطة اليوم»!"
               : "اتبع الأنشطة بالترتيب — المعلّم يخطّط وأنت تنفّذ."}

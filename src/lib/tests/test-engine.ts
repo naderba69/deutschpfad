@@ -1,5 +1,6 @@
 import { evaluateWriting } from "@/lib/writing/goethe-local";
-import type { LevelTestConfig, SkillResult, TestLevel, TestQuestion, TestResult, TestSkill } from "@/types/test";
+import type { LevelTestConfig, SkillResult, TestLevel, TestQuestion, TestResult, TestReviewItem, TestSkill } from "@/types/test";
+import {capToExamLevel, examPassed} from "./verdict";
 
 /**
  * محرك الاختبارات — التصحيح والتقييم والمستوى المقدر والاقتراحات التكيفية
@@ -41,6 +42,7 @@ export async function scoreSkill(
 ): Promise<SkillResult> {
   let total = 0;
   let correct = 0;
+  let answered = 0;
   for (const q of questions) {
     if (q.skill !== skill) continue;
 
@@ -53,6 +55,7 @@ export async function scoreSkill(
       for (let i = 0; i < subs.length; i++) {
         total++;
         const ans = answers.get(`${q.id}:${i}`);
+        if (typeof ans === "number") answered++;
         if (typeof ans === "number" && ans === subs[i].correct) correct++;
       }
       continue;
@@ -60,6 +63,7 @@ export async function scoreSkill(
 
     total++;
     const ans = answers.get(q.id);
+    if (typeof ans === "number" || (typeof ans === "string" && ans.trim() !== "")) answered++;
     if (q.kind === "mcq") {
       if (isMcqCorrect(q, typeof ans === "number" ? ans : null)) correct++;
     } else if (q.kind === "writing") {
@@ -69,7 +73,7 @@ export async function scoreSkill(
     }
   }
   const pct = total === 0 ? 0 : Math.round((correct / total) * 100);
-  return { skill, total, correct: Math.round(correct), pct, level: levelFromPct(pct) };
+  return { skill, total, correct: Math.round(correct), pct, level: levelFromPct(pct), answered };
 }
 
 /** مستوى CEFR من نسبة مئوية (تدرج تكيفي) */
@@ -94,10 +98,12 @@ export async function buildTestResult(input: {
     skills.map(async (s) => scoreSkill(s, input.questions, input.answers)),
   )).filter((r) => r.total > 0);
 
+  // موزون بعدد أسئلة كل مهارة: مهارة من سؤال واحد لا تعادل مهارة من عشرة
+  const totalQ = skillResults.reduce((sum, r) => sum + r.total, 0);
   const overallPct =
-    skillResults.length === 0
+    totalQ === 0
       ? 0
-      : Math.round(skillResults.reduce((sum, r) => sum + r.pct, 0) / skillResults.length);
+      : Math.round(skillResults.reduce((sum, r) => sum + r.pct * r.total, 0) / totalQ);
 
   // المستوى المقدر: متوسط مستويات المهارات (بالنقاط)
   const lvPoints: Record<TestLevel, number> = { A1: 1, A2: 2, B1: 3, B2: 4 };
@@ -110,6 +116,51 @@ export async function buildTestResult(input: {
 
   const reinforcement = recommendReinforcement(skillResults, input.level);
 
+  // مراجعة الأدلة (الدفعة 122): كل سؤالٍ بجواب المتعلّم وشاهده —
+  // كانت الشروح المكتوبة في البنك لا تُعرض في أي شاشة نتيجة.
+  const review: TestReviewItem[] = [];
+  for (const q of input.questions) {
+    if (q.kind === "reading" || q.kind === "listening") {
+      const subs = q.questions ?? [];
+      for (let i = 0; i < subs.length; i++) {
+        const ans = input.answers.get(`${q.id}:${i}`);
+        review.push({
+          id: `${q.id}:${i}`,
+          questionDe: subs[i].q,
+          questionAr: subs[i].qAr,
+          options: subs[i].options,
+          correct: subs[i].correct,
+          chosen: typeof ans === "number" ? ans : null,
+          explanation: subs[i].explanation,
+        });
+      }
+      continue;
+    }
+    const ans = input.answers.get(q.id);
+    if (q.kind === "writing") {
+      review.push({
+        id: q.id,
+        questionDe: q.questionDe ?? "",
+        questionAr: q.questionAr,
+        options: [],
+        correct: -1,
+        chosen: null,
+        answerText: typeof ans === "string" ? ans : "",
+        sampleAnswer: q.sampleAnswer,
+      });
+      continue;
+    }
+    review.push({
+      id: q.id,
+      questionDe: q.questionDe ?? "",
+      questionAr: q.questionAr,
+      options: q.options ?? [],
+      correct: q.correctIndex ?? 0,
+      chosen: typeof ans === "number" ? ans : null,
+      explanation: q.explanation,
+    });
+  }
+
   return {
     kind: input.kind,
     level: input.level,
@@ -118,20 +169,49 @@ export async function buildTestResult(input: {
     secondsUsed: Math.round((input.finishedAt - input.startedAt) / 1000),
     skillResults,
     overallPct,
-    estimatedLevel,
+    // السقف: لا يتجاوز مستوى الامتحان (منع A1 ← B2)، والنجاح منفرداً لكل وحدة في B1/B2
+    // التشخيص لا يُسقَف بمستوى امتحان ثابت (كان يُمرَّر دائماً A1، فتصير كل النتائج A1).
+    estimatedLevel: input.kind === "diagnostic" ? estimatedLevel : capToExamLevel(estimatedLevel, input.level),
     reinforcement,
-    passed: overallPct >= 60,
+    review,
+    passed: examPassed(input.level, skillResults),
   };
 }
 
-/** خريطة: مهارة ضعيفة ← درس تقوية */
-const REINFORCEMENT_MAP: Record<TestSkill, { lessonId: string; reason: string }[]> = {
-  grammatik: [{ lessonId: "a1-01", reason: "راجع قواعد الأساسيات: sein/heißen وترتيب الجملة" }],
-  wortschatz: [{ lessonId: "a1-03", reason: "وسّع مفرداتك اليومية (طعام، بيت، مدينة)" }],
-  lesen: [{ lessonId: "a1-00", reason: "قوِّ قراءتك: راجع الأبجدية والأصوات أولاً" }],
-  hören: [{ lessonId: "a1-01", reason: "درّب أذنك: استمع لحوارات التعارف وأجب عن أسئلة" }],
-  schreiben: [{ lessonId: "a1-01", reason: "تدرب على الكتابة: راجع تكوين الجمل الأساسية" }],
-  sprechen: [{ lessonId: "a1-01", reason: "درّب نطقك: استخدم محاكاة الامتحان الشفهي" }],
+/** خريطة: مستوى ← مهارة ← درس تقوية من المستوى نفسه (كانت كل المستويات تشير إلى دروس A1) */
+const REINFORCEMENT_MAP: Record<TestLevel, Partial<Record<TestSkill, { lessonId: string; reason: string }>>> = {
+  A1: {
+    grammatik: { lessonId: "a1-01", reason: "راجع قواعد الأساسيات: sein/heißen وترتيب الجملة" },
+    wortschatz: { lessonId: "a1-03", reason: "وسّع مفرداتك اليومية (طعام، بيت، مدينة)" },
+    lesen: { lessonId: "a1-00", reason: "قوِّ قراءتك: راجع الأبجدية والأصوات أولاً" },
+    hören: { lessonId: "a1-01", reason: "درّب أذنك: استمع لحوارات التعارف وأجب عن أسئلة" },
+    schreiben: { lessonId: "a1-01", reason: "تدرب على الكتابة: راجع تكوين الجمل الأساسية" },
+    sprechen: { lessonId: "a1-01", reason: "درّب نطقك: استخدم محاكاة الامتحان الشفهي" },
+  },
+  A2: {
+    grammatik: { lessonId: "a2-01", reason: "راجع الزمن الماضي وبنية الجملة في المستوى A2" },
+    wortschatz: { lessonId: "a2-01", reason: "وسّع مفرداتك في المواضيع اليومية لـA2" },
+    lesen: { lessonId: "a2-01", reason: "درّب فهم النصوص القصيرة في المستوى A2" },
+    hören: { lessonId: "a2-01", reason: "درّب أذنك على حوارات A2" },
+    schreiben: { lessonId: "a2-01", reason: "تدرب على كتابة رسائل قصيرة في A2" },
+    sprechen: { lessonId: "a2-01", reason: "درّب نطقك في مواقف A2" },
+  },
+  B1: {
+    grammatik: { lessonId: "b1-01", reason: "راجع الجمل الثانوية والأزمنة في المستوى B1" },
+    wortschatz: { lessonId: "b1-01", reason: "وسّع مفرداتك في مواضيع B1" },
+    lesen: { lessonId: "b1-01", reason: "درّب فهم نصوص B1" },
+    hören: { lessonId: "b1-01", reason: "درّب أذنك على حوارات B1" },
+    schreiben: { lessonId: "b1-01", reason: "تدرب على كتابة نصوص B1" },
+    sprechen: { lessonId: "b1-01", reason: "درّب نطقك في مواقف B1" },
+  },
+  B2: {
+    grammatik: { lessonId: "b2-01", reason: "راجع بنى B2 النحوية" },
+    wortschatz: { lessonId: "b2-01", reason: "وسّع مفرداتك الأكاديمية في B2" },
+    lesen: { lessonId: "b2-01", reason: "درّب فهم النصوص الطويلة في B2" },
+    hören: { lessonId: "b2-01", reason: "درّب أذنك على الحوارات الطويلة في B2" },
+    schreiben: { lessonId: "b2-01", reason: "تدرب على كتابة مقالات B2" },
+    sprechen: { lessonId: "b2-01", reason: "درّب نطقك في مواقف B2" },
+  },
 };
 
 /** اقتراحات تقوية تكيفية حسب المهارات الضعيفة */
@@ -139,8 +219,7 @@ export function recommendReinforcement(results: SkillResult[], testedLevel: Test
   const suggestions: { lessonId: string; reason: string }[] = [];
   for (const r of results) {
     if (r.pct < 60) {
-      const list = REINFORCEMENT_MAP[r.skill] ?? [];
-      const pick = list[Math.min(testedLevel === "A1" ? 0 : testedLevel === "A2" ? 0 : 0, list.length - 1)];
+      const pick = REINFORCEMENT_MAP[testedLevel]?.[r.skill];
       if (pick) suggestions.push({ ...pick, reason: `${r.skill} (${r.pct}%): ${pick.reason}` });
     }
   }

@@ -29,6 +29,7 @@ export function SchreibmodelleClient() {
           <button
             key={m.id}
             type="button"
+            aria-pressed={active === i}
             onClick={() => setActive(i)}
             className={cn(
               "rounded-full border px-3 py-1.5 text-xs font-bold transition-colors",
@@ -50,7 +51,7 @@ export function SchreibmodelleClient() {
           </p>
           <p className="text-sm text-muted-foreground">{model.topicAr}</p>
           <div className="rounded-xl bg-muted/30 p-3 text-sm">
-            <p className="font-bold text-primary">📝 المهمة في الامتحان:</p>
+            <p className="font-bold text-primary">المهمة في الامتحان:</p>
             <p className="font-de mt-1" dir="ltr" lang="de">{model.aufgabe}</p>
             <p className="mt-1 text-muted-foreground">{model.aufgabeAr}</p>
           </div>
@@ -61,6 +62,7 @@ export function SchreibmodelleClient() {
       <div className="flex flex-wrap gap-2">
         <button
           type="button"
+          aria-pressed={tab === "forum"}
           onClick={() => setTab("forum")}
           className={cn(
             "inline-flex items-center gap-1.5 rounded-lg border px-3 py-2 text-sm font-bold transition-colors",
@@ -72,6 +74,7 @@ export function SchreibmodelleClient() {
         </button>
         <button
           type="button"
+          aria-pressed={tab === "email"}
           onClick={() => setTab("email")}
           className={cn(
             "inline-flex items-center gap-1.5 rounded-lg border px-3 py-2 text-sm font-bold transition-colors",
@@ -90,6 +93,7 @@ export function SchreibmodelleClient() {
           <button
             key={l}
             type="button"
+            aria-pressed={level === l}
             onClick={() => setLevel(l)}
             className={cn(
               "rounded-full border px-3 py-1 text-xs font-bold transition-colors",
@@ -134,7 +138,7 @@ export function SchreibmodelleClient() {
 
       {/* استماع للنموذج */}
       <div className="flex flex-wrap items-center gap-3 rounded-xl border bg-muted/20 p-4">
-        <p className="text-sm text-muted-foreground">🔊 استمع للنموذج كاملاً (نطق طبيعي):</p>
+        <p className="text-sm text-muted-foreground">استمع للنموذج كاملاً (نطق طبيعي):</p>
         <SpeakButton text={parts.paragraphs.map((p) => p.de).join(" ")} variant="outline" size="sm" label="استمع للنموذج" />
       </div>
     </div>

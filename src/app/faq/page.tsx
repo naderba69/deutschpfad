@@ -1,7 +1,9 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 
 import { FAQ_ITEMS } from "@/data/faq";
 import { siteConfig } from "@/lib/site-config";
+import { serializeJsonLd } from "@/lib/security/json-ld";
 
 export const metadata: Metadata = {
   title: "الأسئلة الشائعة — تعلم الألمانية وشهادة B2",
@@ -10,7 +12,7 @@ export const metadata: Metadata = {
 };
 
 /** بيانات منظمة FAQPage للبحث */
-export const dynamic = "force-static";
+// لا force-static: الصفحة تحمل nonce لكل طلب عبر proxy.ts (انظر src/lib/security/csp.ts)
 
 export default function FaqPage() {
   return (
@@ -19,7 +21,7 @@ export default function FaqPage() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
+          __html: serializeJsonLd({
             "@context": "https://schema.org",
             "@type": "FAQPage",
             mainEntity: FAQ_ITEMS.map((i) => ({
@@ -31,7 +33,7 @@ export default function FaqPage() {
         }}
       />
       <div className="mb-8">
-        <h1 className="text-balance text-3xl font-extrabold tracking-tight sm:text-4xl">
+        <h1 className="text-balance text-3xl font-extrabold sm:text-4xl">
           الأسئلة الشائعة
         </h1>
         <p className="mt-2 max-w-2xl text-balance text-muted-foreground">
@@ -48,7 +50,6 @@ export default function FaqPage() {
               {FAQ_ITEMS.filter((i) => i.category === cat).map((item, idx) => (
                 <details key={idx} className="group rounded-xl border bg-card open:border-primary/40">
                   <summary className="cursor-pointer list-none px-4 py-3 font-bold transition-colors hover:text-primary">
-                    <span className="me-2 text-primary">❓</span>
                     {item.q}
                   </summary>
                   <div className="border-t bg-muted/20 px-4 py-3 text-sm leading-relaxed text-muted-foreground">
@@ -63,9 +64,9 @@ export default function FaqPage() {
 
       <p className="mt-8 text-center text-xs text-muted-foreground">
         لم تجد إجابتك؟ اسأل المعلّم الافتراضي في{" "}
-        <a href="/assistant" className="font-bold text-primary underline underline-offset-2">
+        <Link href="/assistant" className="font-bold text-primary underline underline-offset-2">
           /assistant
-        </a>{" "}
+        </Link>{" "}
         — {siteConfig.name} جاهز دائماً.
       </p>
     </div>

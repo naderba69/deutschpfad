@@ -1,0 +1,25 @@
+[project]
+name = "deutschpfad-audio-service"
+version = "1.0.0"
+description = "خدمة صوتية ذاتية الاستضافة لـ DeutschPfad: نطق (Pronunciada) وتحويل نص إلى كلام (Piper) وكلام إلى نص (Vosk)"
+requires-python = ">=3.10"
+dependencies = [
+  "fastapi>=0.115,<1",
+  "uvicorn>=0.30,<1",
+  "python-multipart>=0.0.9,<1",
+]
+
+[project.optional-dependencies]
+# المحركات الثلاثة اختيارية: إن غابت حزمة أو نموذج يبقى مسارها معطلاً ولا تسقط الخدمة.
+engines = [
+  "piper-tts>=1.9,<2",
+  "vosk>=0.3.45,<1",
+  "pronunciada>=1.4,<2",
+]
+dev = [
+  "pytest>=8,<9",
+  "httpx>=0.27,<1",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
