@@ -129,7 +129,7 @@ describe("شروح البودكاست — دليل ألماني واقتباس �
 
 describe("حراسة مقابلات frühstücken في البودكاست", () => {
   it("تطابق ترجمة نص الأحد وشرح الإجابة الصحيحة", () => {
-    const episode = PODCASTS.find(({ id }) => id === "p-a2-sonnntag");
+    const episode = PODCASTS.find(({ id }) => id === "p-a2-sonntag");
     expect(episode?.script).toContain("Wir haben zusammen gefrühstückt.");
     expect(episode?.scriptAr).toContain("تناولنا الفطور معاً");
     const answer = episode?.questions.find(({ de }) => de === "Was haben sie am Sonntag gemacht?")?.options.find(({ correct }) => correct);

@@ -57,7 +57,7 @@ export const PRODUCED_PODCAST_AUDIO: readonly string[] = [
   "p-a1-geburstag",
   "p-a1-meine-familie",
   /* A2 — مُنتَج (voice-02) */
-  "p-a2-sonnntag",
+  "p-a2-sonntag",
   "p-a2-zug",
   "p-a2-wochenmarkt",
   "p-a2-kinoabend",

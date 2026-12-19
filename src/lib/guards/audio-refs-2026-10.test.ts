@@ -35,4 +35,22 @@ describe("س260: ملفات حوارات B2 المُشار إليها لا تُ�
       expect(dataSrc).toContain(`/audio/dialogues-b2/ai/${f}`);
     });
   });
+
+  it("النسخ القديمة المسطحة (الأصل في base 5ff54b0) غير موجودة", () => {
+    const flat = FILES.map((f) => path.join(ROOT, "public/audio/dialogues-b2", f));
+    expect(flat.filter((p) => existsSync(p))).toEqual([]);
+  });
+});
+
+describe("لا يوجد audioSrc: null في حوارات B2، والأدوار الستة تشير إلى ai/", () => {
+  it("صفر audioSrc: null في src/data/dialogues/b2", () => {
+    const hits = walk(path.join(ROOT, "src/data/dialogues/b2")).filter((f) =>
+      /audioSrc:\s*null/.test(readFileSync(f, "utf8")),
+    );
+    expect(hits).toEqual([]);
+  });
+  it("الأدوار الستة تشير إلى ملفات ai/", () => {
+    const src = walk(path.join(ROOT, "src/data/dialogues/b2")).map((f) => readFileSync(f, "utf8")).join("\n");
+    for (const f of FILES) expect(src).toContain(`/audio/dialogues-b2/ai/${f}`);
+  });
 });
