@@ -1,0 +1,4650 @@
+{
+ "target_lufs": -19,
+ "band_lufs": [
+  -24,
+  -17
+ ],
+ "max_true_peak_dbfs": 0,
+ "files": {
+  "public/audio/dialogues-a1/a1-01-begruessung-1.mp3": {
+   "lufs": -20.0,
+   "true_peak_dbfs": -2.1,
+   "sha256": "083ddf0145f984645fca5e714e5311831a4bcfab9a140db31bc73cf0ca3732f9"
+  },
+  "public/audio/dialogues-a1/a1-01-begruessung-2.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -1.9,
+   "sha256": "c2fd2ff402e0265aa1a12bb26962236b61fde20f9b337dec7a86c442535d68ef"
+  },
+  "public/audio/dialogues-a1/a1-01-begruessung-3.mp3": {
+   "lufs": -20.8,
+   "true_peak_dbfs": -2.9,
+   "sha256": "e27bd29e0b8f9e41a83bd2da96857381a743d8b9c6ec51a99f352aecb904fef3"
+  },
+  "public/audio/dialogues-a1/a1-01-begruessung-4.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -4.2,
+   "sha256": "137de338b5d6d7abcea38a1b24d68a40c34139b697186965a951024cd099b6dd"
+  },
+  "public/audio/dialogues-a1/a1-01-begruessung-5.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.7,
+   "sha256": "6672424a3f0a3d478ade913d1809855c62369c41cac3ea668c1edcaec63cabfb"
+  },
+  "public/audio/dialogues-a1/a1-01-begruessung-6.mp3": {
+   "lufs": -19.8,
+   "true_peak_dbfs": -1.6,
+   "sha256": "1376509998037a74c3279ed7a8ef40d9eedbf60850568585c2f8e9352799e5bf"
+  },
+  "public/audio/dialogues-a1/a1-02-cafe-1.mp3": {
+   "lufs": -19.7,
+   "true_peak_dbfs": -1.5,
+   "sha256": "f83044e7cc87dd6a311f5317847c966057f55c67d26cef02491844c14e7856de"
+  },
+  "public/audio/dialogues-a1/a1-02-cafe-2.mp3": {
+   "lufs": -19.7,
+   "true_peak_dbfs": -1.5,
+   "sha256": "6d6db387001a9a77f41eefb1e8524d06f5eb653fafe3f11e50e7c7a4bca33d05"
+  },
+  "public/audio/dialogues-a1/a1-02-cafe-3.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.6,
+   "sha256": "8227341e21f22b26eddcbdf03f7cdd829a291e6ccac13624d4a66f5d50a57612"
+  },
+  "public/audio/dialogues-a1/a1-02-cafe-4.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.4,
+   "sha256": "9b13d6eeb28d16edcf83d571f3f22882d014c5288745a239996dda124f9afc95"
+  },
+  "public/audio/dialogues-a1/a1-02-cafe-5.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -3.1,
+   "sha256": "14119f0782ffa858f81f7ac48f2654378e4b5f0a8f1034986ac0337685f2e9cc"
+  },
+  "public/audio/dialogues-a1/a1-02-cafe-6.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.2,
+   "sha256": "cb17d25ceef15336ca02d86e97230bac92f30d7a9dd5edd7f126acbb326f6ecc"
+  },
+  "public/audio/dialogues-a1/a1-03-supermarkt-1.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -3.8,
+   "sha256": "907682a65059ec7431941a342458673bec3ad447f5ab7af091a51ea8a56613da"
+  },
+  "public/audio/dialogues-a1/a1-03-supermarkt-2.mp3": {
+   "lufs": -21.3,
+   "true_peak_dbfs": -2.9,
+   "sha256": "d442d497d42d08793543d715ed492a7ee634bbb74af84c9236ee8ab2e8f2ca36"
+  },
+  "public/audio/dialogues-a1/a1-03-supermarkt-3.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -2.6,
+   "sha256": "d350443de5b6966a6c11134fa3308f3615a675676da6696b54592de54817df04"
+  },
+  "public/audio/dialogues-a1/a1-03-supermarkt-4.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -6.7,
+   "sha256": "12dbe64edaecc7f67078b98ff9d58e4dce687445a3527de6ac0cd9e2db0b71a1"
+  },
+  "public/audio/dialogues-a1/a1-03-supermarkt-5.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.4,
+   "sha256": "69791f20ed1e7700474de24c468eb779112b428effb5392da84f73481b824205"
+  },
+  "public/audio/dialogues-a1/a1-03-supermarkt-6.mp3": {
+   "lufs": -21.5,
+   "true_peak_dbfs": -3.2,
+   "sha256": "28b0148d71f52d3b38c09fee2422196308355593ec29847469991148b5a426d9"
+  },
+  "public/audio/dialogues-a1/a1-04-familie-1.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -2.6,
+   "sha256": "351245b01e490204af9375b4395004b825c1b263d7988d0d67ae80b75b483b49"
+  },
+  "public/audio/dialogues-a1/a1-04-familie-2.mp3": {
+   "lufs": -20.4,
+   "true_peak_dbfs": -2.6,
+   "sha256": "28cc505fffcd821086c99b35cfad6cd5e362819c0d0172cfe2371a3efa98cf9c"
+  },
+  "public/audio/dialogues-a1/a1-04-familie-3.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -6.1,
+   "sha256": "cbd43b990ea003c301f10a68b09431a4cd42c1fd3d54b53c74dfd8b225b58b31"
+  },
+  "public/audio/dialogues-a1/a1-04-familie-4.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -1.8,
+   "sha256": "2045f5b5f4a47d55ecef3c32f994ebb92e2e88ae8c3c6986d55988a0448def6a"
+  },
+  "public/audio/dialogues-a1/a1-04-familie-5.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.7,
+   "sha256": "d2233be2cd6e3f8fb55ed069f75179eef009bd12a93acfdca5e16d635cf6fbfd"
+  },
+  "public/audio/dialogues-a1/a1-04-familie-6.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -3.6,
+   "sha256": "a351d457cd670d341719c04e46a154d72b000157dcaedf58bab2bba18389a8e9"
+  },
+  "public/audio/dialogues-a1/a1-05-uhrzeit-1.mp3": {
+   "lufs": -20.4,
+   "true_peak_dbfs": -3.8,
+   "sha256": "b7f25112eb6de096277e90f477a4365283ecf056f81f1c8d40a6a420da821a0e"
+  },
+  "public/audio/dialogues-a1/a1-05-uhrzeit-2.mp3": {
+   "lufs": -20.5,
+   "true_peak_dbfs": -2.8,
+   "sha256": "1e975a7ea2ae290999fe058148b611d2c54a028a5e30cf84c6c2f299a53183f2"
+  },
+  "public/audio/dialogues-a1/a1-05-uhrzeit-3.mp3": {
+   "lufs": -20.4,
+   "true_peak_dbfs": -4.6,
+   "sha256": "f5f55a8872b5b1bfce6c3b02eb9260ed602f4a0db7929b0c720d14057bd403cc"
+  },
+  "public/audio/dialogues-a1/a1-05-uhrzeit-4.mp3": {
+   "lufs": -20.5,
+   "true_peak_dbfs": -4.3,
+   "sha256": "2d8355ec37bd12f3dd6a2afeaf2fd3f4995b3a74c20abb59df207576e16c59a7"
+  },
+  "public/audio/dialogues-a1/a1-05-uhrzeit-5.mp3": {
+   "lufs": -20.5,
+   "true_peak_dbfs": -2.5,
+   "sha256": "3f042f4c9d2b977b587e82f8e941bc29c88bb4f9a6924eff6f409f77713ed1aa"
+  },
+  "public/audio/dialogues-a1/a1-05-uhrzeit-6.mp3": {
+   "lufs": -20.7,
+   "true_peak_dbfs": -2.5,
+   "sha256": "69ec3865260b3b943d14157a1fd30e1343b9cedbb90cbfa8ba3356833eed275d"
+  },
+  "public/audio/dialogues-a1/a1-06-kleidung-1.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.9,
+   "sha256": "9b0f9d1133f1322c4f5219b640897f6d2291690b50dc828a1a3652846c509564"
+  },
+  "public/audio/dialogues-a1/a1-06-kleidung-2.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -1.9,
+   "sha256": "2937fb9e61ef257b248f4405eea1a414a3b81ad7c0786a3f842dd1bf113a9638"
+  },
+  "public/audio/dialogues-a1/a1-06-kleidung-3.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -4.3,
+   "sha256": "ef42f0e0657347a59157dcbde36fe5386cab2f69f26bdfb54be3bce71b47800b"
+  },
+  "public/audio/dialogues-a1/a1-06-kleidung-4.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -3.9,
+   "sha256": "b21b19f50e3ea83b1690638f99f36703355b0e35b7d857d491873432ddded6ab"
+  },
+  "public/audio/dialogues-a1/a1-06-kleidung-5.mp3": {
+   "lufs": -19.1,
+   "true_peak_dbfs": -1.9,
+   "sha256": "41ebf8cf8bd9c3fcb4a788de121b723bbfccee418f3a724af5812b142371cb56"
+  },
+  "public/audio/dialogues-a1/a1-06-kleidung-6.mp3": {
+   "lufs": -20.5,
+   "true_peak_dbfs": -2.4,
+   "sha256": "70f1669d1eaa652d138b124a29ed255c4cf492d1ab0674c1a3bc84be0b7bb311"
+  },
+  "public/audio/dialogues-a1/a1-07-wohnung-1.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -3.7,
+   "sha256": "1fbc1addc8ddc0ad36f5dcb627d2a0576439eefb774957e9914211e16153f231"
+  },
+  "public/audio/dialogues-a1/a1-07-wohnung-2.mp3": {
+   "lufs": -19.7,
+   "true_peak_dbfs": -5.6,
+   "sha256": "7c8785dbc3e6efe1a592118ee62e7fe25fd68f96789e7dc2fad00b062f8e10da"
+  },
+  "public/audio/dialogues-a1/a1-07-wohnung-3.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -4.3,
+   "sha256": "a92b0f6c0d9aec9e7f9c9e71c14af7969770277593577d8c98a3d6adadaa0c2d"
+  },
+  "public/audio/dialogues-a1/a1-07-wohnung-4.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -1.4,
+   "sha256": "3010e29142a55a22f0334b482c98e12ed784f6f0f2e1d6a5ba7a6701eedd634e"
+  },
+  "public/audio/dialogues-a1/a1-07-wohnung-5.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -5.8,
+   "sha256": "a95d0cb7be029d87edbbb7b412f96119cbc026aa0ee3870fbe601b062cef3a17"
+  },
+  "public/audio/dialogues-a1/a1-07-wohnung-6.mp3": {
+   "lufs": -20.3,
+   "true_peak_dbfs": -2.9,
+   "sha256": "84e320f7810f663ea13be251e9316ab8a688aa9ace80fa97d7c12d2aa70b41a0"
+  },
+  "public/audio/dialogues-a1/a1-08-einladung-1.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -4.1,
+   "sha256": "f4ebd11366d6f401f2b5d329098a3df5230687079f6a97c8b8c8d75a69555c9d"
+  },
+  "public/audio/dialogues-a1/a1-08-einladung-2.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -1.9,
+   "sha256": "a7afe4696fe519a00cdca5aa40a3701257214c8ce34ea590c7b451d4dc63b766"
+  },
+  "public/audio/dialogues-a1/a1-08-einladung-3.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -3.3,
+   "sha256": "34c33d8078fa26d9cb7b44ec193887829232ceea2f7ea1f98b60ec46113bcb58"
+  },
+  "public/audio/dialogues-a1/a1-08-einladung-4.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -3.1,
+   "sha256": "9a424e35eec5649736ad2d8ff99c3de0007782797a3f3508beb0abd8c3934731"
+  },
+  "public/audio/dialogues-a1/a1-08-einladung-5.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -4.7,
+   "sha256": "9b35b26a66cf28cf124934f3458d31d0f4959dedfbbc8da58cf4efde148ce933"
+  },
+  "public/audio/dialogues-a1/a1-08-einladung-6.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.6,
+   "sha256": "38e6b45e04a043c8941f76711fc41e1a7d4fa71266b4e990c628df06a0d956d3"
+  },
+  "public/audio/dialogues-a1/a1-09-wegbeschreibung-1.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -5.2,
+   "sha256": "977d33f5c790f66020816aae70d4e062cb56af4d7c40a6b556a15d4c46a78979"
+  },
+  "public/audio/dialogues-a1/a1-09-wegbeschreibung-2.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -3.4,
+   "sha256": "745f035743d605b9c0f4eb322805e2d67a763a865332efd69893979e6e57c8f3"
+  },
+  "public/audio/dialogues-a1/a1-09-wegbeschreibung-3.mp3": {
+   "lufs": -19.7,
+   "true_peak_dbfs": -4.8,
+   "sha256": "ec92f0703716ced363a941e7f9554c61195b45f17d58e2cf7d6b3cf77e818c4f"
+  },
+  "public/audio/dialogues-a1/a1-09-wegbeschreibung-4.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -2.4,
+   "sha256": "5284aeb9826251978dff97a9563eb6a9811a10937870e9ea5a8b14ee8d38f4f3"
+  },
+  "public/audio/dialogues-a1/a1-09-wegbeschreibung-5.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -6.1,
+   "sha256": "ae39318297250b8323a843ea4ef0cf07665b6f6151b96266c08eb66a658c07bb"
+  },
+  "public/audio/dialogues-a1/a1-09-wegbeschreibung-6.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -2.7,
+   "sha256": "4b18be4164808ab1e327dec3a8fc4ce3a18f29968074038b4b607cf62041d920"
+  },
+  "public/audio/dialogues-a1/a1-10-essen-bestellen-1.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -3.1,
+   "sha256": "a3f7fa482dd0b01874bb389472fafd1b69e0a9c98ca2dbdc7e150e1905d63769"
+  },
+  "public/audio/dialogues-a1/a1-10-essen-bestellen-2.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.2,
+   "sha256": "f0badfca06ef2097d168ad7d904c4a7aa938fd878ae70371b5ae971d1fe7f1a6"
+  },
+  "public/audio/dialogues-a1/a1-10-essen-bestellen-3.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -5.0,
+   "sha256": "e6ef386ce23e6cb31fd22e4e1c008cb5445c792eaf103981a524ad5ade057ea5"
+  },
+  "public/audio/dialogues-a1/a1-10-essen-bestellen-4.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -3.7,
+   "sha256": "bcb4b7cdc133a83b93771ec21ab7750abbb34e9f6e701eaa983439ea64436218"
+  },
+  "public/audio/dialogues-a1/a1-10-essen-bestellen-5.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -3.2,
+   "sha256": "dff7e0d701f5217bdcf648f9ba320d0a94f0648a4ab0da51ac6ddd1fd20a2f7b"
+  },
+  "public/audio/dialogues-a1/a1-10-essen-bestellen-6.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -2.8,
+   "sha256": "2f55229206ee0fb10990584b084700cfaebe69c19e04d18ae97f015fa63fdfcc"
+  },
+  "public/audio/dialogues-a1/a1-11-apotheke-1.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -3.5,
+   "sha256": "e70496fc14ba870699f3a4f82348b983ab834a6faf4dbe8749c0c76fb5371616"
+  },
+  "public/audio/dialogues-a1/a1-11-apotheke-2.mp3": {
+   "lufs": -19.6,
+   "true_peak_dbfs": -3.0,
+   "sha256": "066a71325521e5e3cd0ce5629ac4efac07054cd5d2342c08380473a488a5e4c8"
+  },
+  "public/audio/dialogues-a1/a1-11-apotheke-3.mp3": {
+   "lufs": -19.1,
+   "true_peak_dbfs": -3.5,
+   "sha256": "694089aa54cf3261651d3314c1b8c2995bf35243500175a7532af5b3459522aa"
+  },
+  "public/audio/dialogues-a1/a1-11-apotheke-4.mp3": {
+   "lufs": -20.4,
+   "true_peak_dbfs": -1.5,
+   "sha256": "965592b8b7f3bab18db68b3c2df49f5143ecf7116c2ce639649647a6851ffbe4"
+  },
+  "public/audio/dialogues-a1/a1-11-apotheke-5.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -3.2,
+   "sha256": "94e937f9cfd8c61967587160abd5b09b707a8eb680cfacdccdcb246c4ce18715"
+  },
+  "public/audio/dialogues-a1/a1-11-apotheke-6.mp3": {
+   "lufs": -19.8,
+   "true_peak_dbfs": -5.7,
+   "sha256": "31c3afbaaf52e252da0bfafc080a69c2410e06923cc512122433d8784da1923a"
+  },
+  "public/audio/dialogues-a1/a1-12-freizeit-1.mp3": {
+   "lufs": -20.0,
+   "true_peak_dbfs": -1.8,
+   "sha256": "bb4c36022829c70574130fa7573e6a949c9d76519a61159d0916292acf541368"
+  },
+  "public/audio/dialogues-a1/a1-12-freizeit-2.mp3": {
+   "lufs": -21.0,
+   "true_peak_dbfs": -1.5,
+   "sha256": "34f97211267bc4ce6fc193b8a917f25841fc8df7a6119e60fe14daeb202a931f"
+  },
+  "public/audio/dialogues-a1/a1-12-freizeit-3.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.3,
+   "sha256": "b3e809defcd735b1760b75cd5b2c343c2a36836e98afd112322dffee1c7c16df"
+  },
+  "public/audio/dialogues-a1/a1-12-freizeit-4.mp3": {
+   "lufs": -19.9,
+   "true_peak_dbfs": -1.5,
+   "sha256": "d61e07c03c8c6d02efcb1ea58e5bf4fb34ae25e512b5d3760bba930faf1db96e"
+  },
+  "public/audio/dialogues-a1/a1-12-freizeit-5.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -4.6,
+   "sha256": "5bf66e26a34588213161b35f85a10cd296deb4157dbf834a8a905ae881cb4dea"
+  },
+  "public/audio/dialogues-a1/a1-12-freizeit-6.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -3.2,
+   "sha256": "aec94ec3eba42ad404d303fb54053a26be7bf1e5bf264d9910147562e39782a4"
+  },
+  "public/audio/dialogues-a1/a1-13-hotel-1.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -3.7,
+   "sha256": "45bcd9cc38878af9ce6bc366a8ef6903a2e8c710b1d884eff9a180b381969650"
+  },
+  "public/audio/dialogues-a1/a1-13-hotel-2.mp3": {
+   "lufs": -19.7,
+   "true_peak_dbfs": -1.9,
+   "sha256": "e4dd3be7685d8d3024b80425eada6b4436d39f5078c5d84bc14d7906ccd4b1d7"
+  },
+  "public/audio/dialogues-a1/a1-13-hotel-3.mp3": {
+   "lufs": -22.3,
+   "true_peak_dbfs": -2.0,
+   "sha256": "e31344bcc44c3256efe9ae4b9b01dbc62efb80b6c9cf95caaa4fd8f955dc39be"
+  },
+  "public/audio/dialogues-a1/a1-13-hotel-4.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -4.1,
+   "sha256": "24b6019e2301b33128aea7b570e9ec42cbafb8dc9d0ee046953f5e955adb6dd0"
+  },
+  "public/audio/dialogues-a1/a1-13-hotel-5.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -3.9,
+   "sha256": "aab89c1cb8d30e6f6fc4b3420de9db611531e6d1983c09c7b26ec68073efe6c8"
+  },
+  "public/audio/dialogues-a1/a1-13-hotel-6.mp3": {
+   "lufs": -20.3,
+   "true_peak_dbfs": -2.3,
+   "sha256": "aa9b815a1accc39e04a41e9685284a77f2a83e2444b2b15ac39011cdd6d122f7"
+  },
+  "public/audio/dialogues-a1/a1-14-wetter-1.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -4.4,
+   "sha256": "3165976e59ba2f2ee9d6c0e91209fc251202417666e80a3255f4ec2dad983a54"
+  },
+  "public/audio/dialogues-a1/a1-14-wetter-2.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -3.6,
+   "sha256": "bbc66c657b03a0ebe90bb821dd9b32273d8bb62fa49a953beec8a2a66c070b36"
+  },
+  "public/audio/dialogues-a1/a1-14-wetter-3.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.6,
+   "sha256": "b0ab54e53ffd99ae8a9c35161fd043ec0c9bfda7ed8b2f7d1fcf6f6d65ea42bd"
+  },
+  "public/audio/dialogues-a1/a1-14-wetter-4.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.4,
+   "sha256": "4476d347c31f1f07f107b37e7579e74006f105dbd2e4a80b3ccdaff385910d1e"
+  },
+  "public/audio/dialogues-a1/a1-14-wetter-5.mp3": {
+   "lufs": -19.2,
+   "true_peak_dbfs": -1.8,
+   "sha256": "b213cfd4acefe56866ff8a8f476cc48db5f952c7061556f705df19cb4c25d0d7"
+  },
+  "public/audio/dialogues-a1/a1-14-wetter-6.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.4,
+   "sha256": "ba7f0ae44d51b3761fa147840434a59610d54ae60313c47f2afcb23e7573b4b7"
+  },
+  "public/audio/dialogues-a1/a1-15-ticket-1.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.1,
+   "sha256": "6e5b61a1e183a4a2e3d1816c8cb243b90e194f3023af98d4c2f02917f763b3ab"
+  },
+  "public/audio/dialogues-a1/a1-15-ticket-2.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -3.3,
+   "sha256": "91c7ea69cc8e98d773dd7bcf1b3d7b85d2488b174149ba45daad8f5b3fd4cf8c"
+  },
+  "public/audio/dialogues-a1/a1-15-ticket-3.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -3.4,
+   "sha256": "46d842d9954568b7b71bda65cd999bd17b6591ea4328b912264f29aff1bf5892"
+  },
+  "public/audio/dialogues-a1/a1-15-ticket-4.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -3.8,
+   "sha256": "f286167cc6f288a2c927a9c21d806a355abcfb3b12c2496f1607d01b86ff7ae3"
+  },
+  "public/audio/dialogues-a1/a1-15-ticket-5.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -3.6,
+   "sha256": "472e7186b882d47818431e3e8e605c2a620d3214bd887f4b7cfdcd784ae656f6"
+  },
+  "public/audio/dialogues-a1/a1-15-ticket-6.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -4.5,
+   "sha256": "de122628301a0665ccf3358b84d656186f86822cbbb3491cfb21df814ab8eebe"
+  },
+  "public/audio/dialogues-a1/a1-16-bahnhof-1.mp3": {
+   "lufs": -19.7,
+   "true_peak_dbfs": -3.5,
+   "sha256": "731451067ad31339d548e4ed0bdd401e0067100200e063c1bbfa13b644a45878"
+  },
+  "public/audio/dialogues-a1/a1-16-bahnhof-2.mp3": {
+   "lufs": -21.2,
+   "true_peak_dbfs": -1.4,
+   "sha256": "6e2b677cd8dabfd9b9cf2c03b4ba73b7065e00e84e9a921873e01f926859e284"
+  },
+  "public/audio/dialogues-a1/a1-16-bahnhof-3.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -4.8,
+   "sha256": "660df55f72d85ebaad46a580b82c0575612ccf4b88820b8e62f48f37522e9c7f"
+  },
+  "public/audio/dialogues-a1/a1-16-bahnhof-4.mp3": {
+   "lufs": -20.2,
+   "true_peak_dbfs": -1.8,
+   "sha256": "ed8dc0286cd8b46760ddcc11644b9d1e027c2632badb7cb7297cdb70a21fb35b"
+  },
+  "public/audio/dialogues-a1/a1-16-bahnhof-5.mp3": {
+   "lufs": -19.6,
+   "true_peak_dbfs": -1.6,
+   "sha256": "dc8e80179c4d636f40117c2e6ed751adce904342d2c9637dd6fd20bee883d0fb"
+  },
+  "public/audio/dialogues-a1/a1-16-bahnhof-6.mp3": {
+   "lufs": -21.3,
+   "true_peak_dbfs": -1.5,
+   "sha256": "78204ff78bdbe953c1d1deead9c595eaf6514bae08e30f1337b7834bdb4e6b81"
+  },
+  "public/audio/dialogues-a2/a2-01-arzt-1.mp3": {
+   "lufs": -21.0,
+   "true_peak_dbfs": -3.1,
+   "sha256": "fabcb234ff9e98160d4f3079456aac5cea56710bf561a2412d1632614edf4058"
+  },
+  "public/audio/dialogues-a2/a2-01-arzt-2.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -2.1,
+   "sha256": "be55abe5f4481fbd6ac07cba2a1b88bc36b46bb2d603aaff6b27fb07c607651a"
+  },
+  "public/audio/dialogues-a2/a2-01-arzt-3.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -3.5,
+   "sha256": "83021d4c7e194a63e5cf92684b5bc94159cc70fc22b8439dc89c3c8fe6a0a8da"
+  },
+  "public/audio/dialogues-a2/a2-01-arzt-4.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.3,
+   "sha256": "8388cf5b1dab984e9760155320713c2d2cec55a90f7e1e6a8c354abf7dd5cb0d"
+  },
+  "public/audio/dialogues-a2/a2-01-arzt-5.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -3.4,
+   "sha256": "b99295f8f59ce95ea7c98e20c0e8aa4e70b86ecac58ff37b7226a5656211472e"
+  },
+  "public/audio/dialogues-a2/a2-01-arzt-6.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -1.9,
+   "sha256": "ed1a0f5a533be5d8cb80bdd03ecd37d0b6e67a8942be7de8f80a4f7c82b82443"
+  },
+  "public/audio/dialogues-a2/a2-02-restaurant-1.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.2,
+   "sha256": "a9fe0fac809ec7454411228bf11fc65614d1091365a0791f8ca8d4dee25611d9"
+  },
+  "public/audio/dialogues-a2/a2-02-restaurant-2.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -1.8,
+   "sha256": "49a65b89ca1ef8586faf0dae0a072226e303495967df06951815e7c0725c681c"
+  },
+  "public/audio/dialogues-a2/a2-02-restaurant-3.mp3": {
+   "lufs": -22.5,
+   "true_peak_dbfs": -4.5,
+   "sha256": "5aef2a6d940fc3f508752e0dbf114a9d990f4346495cc0df87870492fb3d75ec"
+  },
+  "public/audio/dialogues-a2/a2-02-restaurant-4.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -5.0,
+   "sha256": "6b16f096f408d511863153f18aa07614eda905260d981956066190be1b201fbc"
+  },
+  "public/audio/dialogues-a2/a2-02-restaurant-5.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -3.0,
+   "sha256": "beb99653181428147e3ace36e4a7a474a002b030c45b5398a8a809663830f81a"
+  },
+  "public/audio/dialogues-a2/a2-02-restaurant-6.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -1.9,
+   "sha256": "18083fcb98ebec5429d37b7632223730168c2482926f2361da0bccb94b21bd3d"
+  },
+  "public/audio/dialogues-a2/a2-03-zug-1.mp3": {
+   "lufs": -19.7,
+   "true_peak_dbfs": -2.0,
+   "sha256": "536fe58b205e1570c7096b07afcdad4b87be83ae9db74dd513ef308feaa22449"
+  },
+  "public/audio/dialogues-a2/a2-03-zug-2.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -1.4,
+   "sha256": "cb503596568dee8e7a381ab9e392a4c64226e1e2ab49ce44384523a680e62a5f"
+  },
+  "public/audio/dialogues-a2/a2-03-zug-3.mp3": {
+   "lufs": -19.9,
+   "true_peak_dbfs": -3.5,
+   "sha256": "f131e93f90189566b16c1ddf04eb9ec233d173f40896957987f583536648fb94"
+  },
+  "public/audio/dialogues-a2/a2-03-zug-4.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -3.6,
+   "sha256": "87eff01164c7cf46903fdbc40d8797e7e8a0dd7b621eb9978180fa38c948ede0"
+  },
+  "public/audio/dialogues-a2/a2-03-zug-5.mp3": {
+   "lufs": -19.6,
+   "true_peak_dbfs": -4.8,
+   "sha256": "e673aae1623bb0834c35a083bcf27b09f70cda1fffc5183222a05910c6b200a0"
+  },
+  "public/audio/dialogues-a2/a2-03-zug-6.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -5.2,
+   "sha256": "f0745d73b7217f75d2a40a08b31afef4ecdd6149949f1d23416a36cdc93c7f2b"
+  },
+  "public/audio/dialogues-a2/a2-04-wohnungssuche-1.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.4,
+   "sha256": "28bf6e298fd2eb87c774d2ec45d0cf70901d84aa1ecda2438f47006a5d919850"
+  },
+  "public/audio/dialogues-a2/a2-04-wohnungssuche-2.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -1.8,
+   "sha256": "5d696c349ece43398748199f83415ef9979ed136acdf476c00c718aeab47a2db"
+  },
+  "public/audio/dialogues-a2/a2-04-wohnungssuche-3.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -4.6,
+   "sha256": "9b0621aeb400d2adaa8fc5216d56d434206b6d64f50b1186c208655ca734807b"
+  },
+  "public/audio/dialogues-a2/a2-04-wohnungssuche-4.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -1.9,
+   "sha256": "e3ee247b431d4148d43b0b7c5e1d0944becea9abf486abab6d7e6919f6caef79"
+  },
+  "public/audio/dialogues-a2/a2-04-wohnungssuche-5.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.5,
+   "sha256": "251d38139c00e4a39cd45f789ddf01b0817f65db80d5f253474ed188219a48d1"
+  },
+  "public/audio/dialogues-a2/a2-04-wohnungssuche-6.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -1.6,
+   "sha256": "c35a43e360c5149166892a61c16120b462696f374ed5ea2e82a311fdb1f1f98c"
+  },
+  "public/audio/dialogues-a2/a2-05-reisebuero-1.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -4.5,
+   "sha256": "754c07a39b461e123b8611a1a1cebdca375d2ec4b51a5fa8b3c1cc4424c6fde0"
+  },
+  "public/audio/dialogues-a2/a2-05-reisebuero-2.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.8,
+   "sha256": "3ffbab5bd6eeb20a9b3c3f7264bdbb0f47ea3a226667d000bc64235ae6865731"
+  },
+  "public/audio/dialogues-a2/a2-05-reisebuero-3.mp3": {
+   "lufs": -21.1,
+   "true_peak_dbfs": -3.7,
+   "sha256": "e7b01d6fcbe83929d33ef349b1e4ea11de63a505b8a8d96715e57b915d7b302c"
+  },
+  "public/audio/dialogues-a2/a2-05-reisebuero-4.mp3": {
+   "lufs": -20.9,
+   "true_peak_dbfs": -2.7,
+   "sha256": "b9094ca799b30ea910b61974ca1ea4d9b1138a044c16aeb8029156d102284ead"
+  },
+  "public/audio/dialogues-a2/a2-05-reisebuero-5.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -3.9,
+   "sha256": "a6deae1ed8e6d4723838dd63bb246d042766bea8e5767000041a7a803a30c11b"
+  },
+  "public/audio/dialogues-a2/a2-05-reisebuero-6.mp3": {
+   "lufs": -21.0,
+   "true_peak_dbfs": -1.7,
+   "sha256": "414566d53ea9282ac327a987330dffd4b444b1c629290c80d73bc207fbad0147"
+  },
+  "public/audio/dialogues-a2/a2-06-post-1.mp3": {
+   "lufs": -19.2,
+   "true_peak_dbfs": -3.7,
+   "sha256": "59659d52e2acdd48daeef285c435524efc29e4cf5b9b13d5cc5a4478c43c7df4"
+  },
+  "public/audio/dialogues-a2/a2-06-post-2.mp3": {
+   "lufs": -19.8,
+   "true_peak_dbfs": -5.2,
+   "sha256": "4c8e7fa86ddcb30f3a6c9175fde17c48ce321186a5341055d2a7a86c0e44acf5"
+  },
+  "public/audio/dialogues-a2/a2-06-post-3.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.1,
+   "sha256": "bdc5efae403e22ac01aa3481842481fca2e61595019968d42bd74adcbd74c2d9"
+  },
+  "public/audio/dialogues-a2/a2-06-post-4.mp3": {
+   "lufs": -19.6,
+   "true_peak_dbfs": -6.3,
+   "sha256": "f44c34adf39dde4211cb97f1ddaf9b210215ab31467e441ca232002d3a16fe26"
+  },
+  "public/audio/dialogues-a2/a2-06-post-5.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -3.3,
+   "sha256": "2d7002b66195a1b28134f814c49b08ee0a5815101f125a8b02d169ce2eb5e04b"
+  },
+  "public/audio/dialogues-a2/a2-06-post-6.mp3": {
+   "lufs": -19.9,
+   "true_peak_dbfs": -3.3,
+   "sha256": "10561e8589bafd0f06a0c9172abe99e87f8f5a1fd31cf5c97606221f3467a374"
+  },
+  "public/audio/dialogues-a2/a2-07-bank-1.mp3": {
+   "lufs": -20.1,
+   "true_peak_dbfs": -1.5,
+   "sha256": "7bb4e88c2ad6c18b656c1a786f028f2d40b84315ea61199de9cb060d2902e30f"
+  },
+  "public/audio/dialogues-a2/a2-07-bank-2.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.6,
+   "sha256": "d3a492eeef0bf0ff46b4f4ee1f3b181b551f4894bd34f95f00ed836b9a2b60d3"
+  },
+  "public/audio/dialogues-a2/a2-07-bank-3.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -4.3,
+   "sha256": "2f5436bef0bdb5b84ec746e1496847ecfbe9d151b737ff777f4dd3eb583a99e5"
+  },
+  "public/audio/dialogues-a2/a2-07-bank-4.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -3.8,
+   "sha256": "273eabc376cb53eaf02358253fa29ecd8fdf3f6d16c02df4b08fd4d124a54e1f"
+  },
+  "public/audio/dialogues-a2/a2-07-bank-5.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.3,
+   "sha256": "5b6c178a5b094558ba8b91c2630e6de558737553cc8b00ee4233b39a7ea06658"
+  },
+  "public/audio/dialogues-a2/a2-07-bank-6.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -1.7,
+   "sha256": "6b9710dc2b0acf251df7013bea680e77fc39eb515b7208b806df6ddba8852883"
+  },
+  "public/audio/dialogues-a2/a2-08-handy-1.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -2.5,
+   "sha256": "8d150f5011ed4dcaecc63b3769eefafd3775c1ec3990a26b59fa69c44482eebf"
+  },
+  "public/audio/dialogues-a2/a2-08-handy-2.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -1.7,
+   "sha256": "aec3ed090941c1aedf413b1293f39d8f3cd275daaba357d070c3cd9e57e44774"
+  },
+  "public/audio/dialogues-a2/a2-08-handy-3.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -4.8,
+   "sha256": "1a78b2edfdb85c112d11e13efc68795be38c180ecec1929c526d1562afe6887b"
+  },
+  "public/audio/dialogues-a2/a2-08-handy-4.mp3": {
+   "lufs": -19.8,
+   "true_peak_dbfs": -4.4,
+   "sha256": "baa07992e9240701149de7385f3f122b38502bcd21089b49fd5c4f3d49a84dba"
+  },
+  "public/audio/dialogues-a2/a2-08-handy-5.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -1.8,
+   "sha256": "b90c67b807911cded0c641988372b8e0ba75ea73b26028cfbef19d4f2899553c"
+  },
+  "public/audio/dialogues-a2/a2-08-handy-6.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.1,
+   "sha256": "bcf4e12ac139ae75d78be0c258e78445ea0f3927e86d69ccb83b13efc7bfeb29"
+  },
+  "public/audio/dialogues-a2/a2-09-bus-1.mp3": {
+   "lufs": -20.9,
+   "true_peak_dbfs": -3.0,
+   "sha256": "dc50740705ef438b3721177ebbb32798326a8858777870bc9d51546e48307720"
+  },
+  "public/audio/dialogues-a2/a2-09-bus-2.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.1,
+   "sha256": "a26249e77b83bde4477877303d75710c9669e55a46d6f0f2b17a4c4dea5f58f4"
+  },
+  "public/audio/dialogues-a2/a2-09-bus-3.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -3.0,
+   "sha256": "e165b31a4990509f7c8031bec3bb85da63fd02ce13001551c168bbc003ec3ad2"
+  },
+  "public/audio/dialogues-a2/a2-09-bus-4.mp3": {
+   "lufs": -19.9,
+   "true_peak_dbfs": -1.8,
+   "sha256": "d2f9043964d097eea134dfe7871039fa7a193945cb2a929a6afb6afa7c6762ad"
+  },
+  "public/audio/dialogues-a2/a2-09-bus-5.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -4.6,
+   "sha256": "f69cad2ad3ef880e0a21fb7cdbda6de4f016133106646b803b36eb6ec39a0b22"
+  },
+  "public/audio/dialogues-a2/a2-09-bus-6.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.6,
+   "sha256": "58e4b66f1765ae2fabe5660a2b9a341e045683b896fff1bcae7acd57fe9909c6"
+  },
+  "public/audio/dialogues-a2/a2-10-bewerbung-1.mp3": {
+   "lufs": -19.1,
+   "true_peak_dbfs": -1.7,
+   "sha256": "efe96b21d3c82d891316ae6ab16e67207e8e3aafb3fa8326f9339ee195a0eb0e"
+  },
+  "public/audio/dialogues-a2/a2-10-bewerbung-2.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.3,
+   "sha256": "a7a31d2b0df3d26cf9f8eb06d45afa54e4c904dc1d235532545d17fdfe194a41"
+  },
+  "public/audio/dialogues-a2/a2-10-bewerbung-3.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -2.6,
+   "sha256": "c77a454ee15643988fc6ff8382663c5852ee386a7af49828d804be095f7f62d1"
+  },
+  "public/audio/dialogues-a2/a2-10-bewerbung-4.mp3": {
+   "lufs": -19.1,
+   "true_peak_dbfs": -2.3,
+   "sha256": "eae3d03af32c035c04719518b81dcf4ab7cbe6086272c2ffd03737ae02eaa7d2"
+  },
+  "public/audio/dialogues-a2/a2-10-bewerbung-5.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -3.0,
+   "sha256": "0ebd5aa7be70c0f12f87c23889c3a4507a3cee23af3cb5b44b311fe86f5431c0"
+  },
+  "public/audio/dialogues-a2/a2-10-bewerbung-6.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -4.1,
+   "sha256": "e311a28ee4ce7d7364d67e530938b9ef66cb204918f80324ad7117e38714b02e"
+  },
+  "public/audio/dialogues-a2/a2-11-friseur-1.mp3": {
+   "lufs": -20.7,
+   "true_peak_dbfs": -3.4,
+   "sha256": "a3bc27fee404f3556763f4de21acf98ae625f4df0b628943f5663deabe2aaa1a"
+  },
+  "public/audio/dialogues-a2/a2-11-friseur-2.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.8,
+   "sha256": "0caf5923c63f4130c1ac6ed0e9617d53f94ee852542ad420b0cf2683abb9c671"
+  },
+  "public/audio/dialogues-a2/a2-11-friseur-3.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -4.1,
+   "sha256": "f93cad335a760637debaf06e7560762c2b988c698461cd6192095350e2de396e"
+  },
+  "public/audio/dialogues-a2/a2-11-friseur-4.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -3.6,
+   "sha256": "c4887aa212ebfac229512c23003bf65defcb5e21b2f7613841d270993ee7dc96"
+  },
+  "public/audio/dialogues-a2/a2-11-friseur-5.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -3.2,
+   "sha256": "a8a7ff1d65967ad3cc3e9460273b8dacf84f7f74529bbcc65d0a8aba2d5e1d41"
+  },
+  "public/audio/dialogues-a2/a2-11-friseur-6.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.6,
+   "sha256": "14ab3331a03167650fe1a7afa8941bf0b87af5774fb808f902f9ac79fc7e26e0"
+  },
+  "public/audio/dialogues-a2/a2-12-verspaetet-1.mp3": {
+   "lufs": -19.2,
+   "true_peak_dbfs": -3.1,
+   "sha256": "508f5e0a212bc81392892bb086bb6093cbd84c1361d4b26445ca9281095bf16d"
+  },
+  "public/audio/dialogues-a2/a2-12-verspaetet-2.mp3": {
+   "lufs": -20.3,
+   "true_peak_dbfs": -1.3,
+   "sha256": "c0e7262d5c5d421d9f0f355d8ea8ab3e1ab7fb485d539ab071380f4f03a9f3c5"
+  },
+  "public/audio/dialogues-a2/a2-12-verspaetet-3.mp3": {
+   "lufs": -20.4,
+   "true_peak_dbfs": -2.9,
+   "sha256": "560f83126d99738996ba56ec6db6d9e6f86dc55338f38ce523df9d63612949e3"
+  },
+  "public/audio/dialogues-a2/a2-12-verspaetet-4.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -3.1,
+   "sha256": "8c1ea8577a0056b07bf035789edceae8a0f78893fccf3fa1f1d294444a2c7b8a"
+  },
+  "public/audio/dialogues-a2/a2-12-verspaetet-5.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -1.9,
+   "sha256": "f56e62fb359de3966e3ca08e9bca25594a1591ca2d346dda6122ac05a9d4ba78"
+  },
+  "public/audio/dialogues-a2/a2-12-verspaetet-6.mp3": {
+   "lufs": -19.7,
+   "true_peak_dbfs": -2.1,
+   "sha256": "d8aa022cfca3e7f64f7221a7079526ebeff640c10800ff5f569fde25b4d3df68"
+  },
+  "public/audio/dialogues-a2/a2-13-einkaufen-kleidung-1.mp3": {
+   "lufs": -21.0,
+   "true_peak_dbfs": -3.2,
+   "sha256": "46bab1eda8363cfcb7e5c6d6cf8733d185bad60c806a6d7137b90f70516fca64"
+  },
+  "public/audio/dialogues-a2/a2-13-einkaufen-kleidung-2.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -3.0,
+   "sha256": "255b0d15363fde195c983ad9d6750447278f2fb2f53faf65ceef71e1d9734add"
+  },
+  "public/audio/dialogues-a2/a2-13-einkaufen-kleidung-3.mp3": {
+   "lufs": -23.5,
+   "true_peak_dbfs": -1.7,
+   "sha256": "b9efc8f0b1f30aa4e93791541cbb70a54bceacb1b1c6ca688710d10d7576d8b7"
+  },
+  "public/audio/dialogues-a2/a2-13-einkaufen-kleidung-4.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.7,
+   "sha256": "53e74b4577a84b609f5f416d512b3a3d9371671c10a81fc0b651ec9fe2a2908e"
+  },
+  "public/audio/dialogues-a2/a2-13-einkaufen-kleidung-5.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -2.7,
+   "sha256": "1937fe75cea6bc708ee5e8fc8a53817135d47e961e8cec04b1175cee6e1e60bf"
+  },
+  "public/audio/dialogues-a2/a2-13-einkaufen-kleidung-6.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.4,
+   "sha256": "4db931a86a77919e24ef918628901c6ec8ec8bed005f586ef1ba7bfdbeb81191"
+  },
+  "public/audio/dialogues-a2/a2-14-nachbarn-1.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -5.8,
+   "sha256": "ae24f4303a3e1279e27131f153313cf329d2df118fa495b2ae3cb9718ea77ff2"
+  },
+  "public/audio/dialogues-a2/a2-14-nachbarn-2.mp3": {
+   "lufs": -19.9,
+   "true_peak_dbfs": -2.2,
+   "sha256": "41e1bad64e850b13c1553fa49b83efa1a714eb30ecbaf456c4d8760e8ef9ec1e"
+  },
+  "public/audio/dialogues-a2/a2-14-nachbarn-3.mp3": {
+   "lufs": -20.1,
+   "true_peak_dbfs": -2.8,
+   "sha256": "dea315d43fe3c4129e9ee75c49968748a1dee38517f8ffecdc645e0cb296188e"
+  },
+  "public/audio/dialogues-a2/a2-14-nachbarn-4.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.6,
+   "sha256": "ccdfb7a7ab14f85ad22c758ebfb96be842126be755d177e800af5040ebe16be8"
+  },
+  "public/audio/dialogues-a2/a2-14-nachbarn-5.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -3.5,
+   "sha256": "967a56e2e4a32734dc157118d03e670e7f3d699364406e76903214cb2cf88b66"
+  },
+  "public/audio/dialogues-a2/a2-14-nachbarn-6.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.4,
+   "sha256": "2898bf32aab4ca34fa368593e93f877ca93a23d6c0dbccbc443193a9e22761af"
+  },
+  "public/audio/dialogues-a2/a2-15-geschenk-1.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.1,
+   "sha256": "f1a4be27510e6ffc3f6d9fe80b8e36df78c054da4bc049754b1018c05c2927e7"
+  },
+  "public/audio/dialogues-a2/a2-15-geschenk-2.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.8,
+   "sha256": "e0ba9a33ffb8f157586594a179975c32ccbd4f3ff405999a7285a86a97bda30b"
+  },
+  "public/audio/dialogues-a2/a2-15-geschenk-3.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -4.6,
+   "sha256": "132417a54f84094eb8ec0f516aa1e79f5dfcce89e0eb4ae002854bc7dd4056b3"
+  },
+  "public/audio/dialogues-a2/a2-15-geschenk-4.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.8,
+   "sha256": "1d14a55287d0afc8a0cc3bbdde4ccfd399745415cdfc988a2e7cc30f6849e4a2"
+  },
+  "public/audio/dialogues-a2/a2-15-geschenk-5.mp3": {
+   "lufs": -21.3,
+   "true_peak_dbfs": -3.3,
+   "sha256": "31cca018cb0c824f290ccd1736b26a8dcffabbde29c7aed72cd8e516fc082165"
+  },
+  "public/audio/dialogues-a2/a2-15-geschenk-6.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -1.4,
+   "sha256": "a3b9fd27364b169a56e05269be6dab59191808db726a17ba6ad30ac926e9a4f6"
+  },
+  "public/audio/dialogues-a2/a2-16-erster-arbeitstag-1.mp3": {
+   "lufs": -19.1,
+   "true_peak_dbfs": -4.8,
+   "sha256": "36b82e60915f8604653c9aa738a8be97f99fbea3d6657d5edde1c666293b822b"
+  },
+  "public/audio/dialogues-a2/a2-16-erster-arbeitstag-2.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -3.5,
+   "sha256": "0b17f936309777b195fd02762f88c65987c078d08761758a8827a304099aedbe"
+  },
+  "public/audio/dialogues-a2/a2-16-erster-arbeitstag-3.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -5.6,
+   "sha256": "9e4103ebe9774ea915bb9d81c5d6f81f216c8b00f003aa890879a26528fe9ce8"
+  },
+  "public/audio/dialogues-a2/a2-16-erster-arbeitstag-4.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -2.0,
+   "sha256": "38f15f644dedb9ce5663360671863b84e777d304eb485432e2b5f2b5e98d6e36"
+  },
+  "public/audio/dialogues-a2/a2-16-erster-arbeitstag-5.mp3": {
+   "lufs": -19.0,
+   "true_peak_dbfs": -3.6,
+   "sha256": "07f584b5481077e8b146a10ba7f68b906dd9494aaf9b2137bbcacdd4b02a1d2e"
+  },
+  "public/audio/dialogues-a2/a2-16-erster-arbeitstag-6.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -4.0,
+   "sha256": "26cba0b289f46e57f55c474eb5408090e1fea28904984337d8f7619fcedeaf7b"
+  },
+  "public/audio/dialogues-b1/b1-01-meinung-1.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -3.5,
+   "sha256": "d8eccfc184aab63c59e00c147d82ab24a3d31a06d7ed2558479d4e3bb9c31d0f"
+  },
+  "public/audio/dialogues-b1/b1-01-meinung-2.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -1.8,
+   "sha256": "bac2a484657eebe9cfd33a1bed1a6a4bc1a058b00e821bd628d4b10582b62a20"
+  },
+  "public/audio/dialogues-b1/b1-01-meinung-3.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -4.4,
+   "sha256": "c6869e65f4c656b3a1e882fa8d9fec6c46b2388636ebc79e29dd73ac650aa816"
+  },
+  "public/audio/dialogues-b1/b1-01-meinung-4.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -1.8,
+   "sha256": "bbcee698c51359078387b54be1b7eb8b01f8f2f6d5d29ffd239a47f5926a6ac3"
+  },
+  "public/audio/dialogues-b1/b1-01-meinung-5.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -2.8,
+   "sha256": "06378808b2c6efe7f106513e56fa723423048ad9597f4e61f3df068995d8e273"
+  },
+  "public/audio/dialogues-b1/b1-01-meinung-6.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -1.9,
+   "sha256": "76705dd48f6b87ae5d3e8473119ca29224239fe319b3aca75b322ae4b684218f"
+  },
+  "public/audio/dialogues-b1/b1-02-urlaub-planen-1.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -6.1,
+   "sha256": "dac116bf9058b0a26b4f6c6d6dba7cff5df65fba4f355d4bcfca72bebd0108ba"
+  },
+  "public/audio/dialogues-b1/b1-02-urlaub-planen-2.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -1.9,
+   "sha256": "76a36130b7119316e832fb0ae0429d67923271c897744133c936b05cab6117bc"
+  },
+  "public/audio/dialogues-b1/b1-02-urlaub-planen-3.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -3.6,
+   "sha256": "cf5658cc9d19d5a19350ca938755a9d65fc20822d4cb813d3647d7115baf9d38"
+  },
+  "public/audio/dialogues-b1/b1-02-urlaub-planen-4.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -1.7,
+   "sha256": "d28dc4c0ce7f930e5a7faf67b3d1366da6a39a5d702d63b206edf4f943125c12"
+  },
+  "public/audio/dialogues-b1/b1-02-urlaub-planen-5.mp3": {
+   "lufs": -19.2,
+   "true_peak_dbfs": -1.7,
+   "sha256": "151d7df1369ca06f838a1c016138431c3ae771e93d94ca7f6bad809c4c81bdb3"
+  },
+  "public/audio/dialogues-b1/b1-02-urlaub-planen-6.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.8,
+   "sha256": "abaff758ce49b7b4880661ea517b7da6b29739158e42e8297df7869aaf182bcc"
+  },
+  "public/audio/dialogues-b1/b1-03-beschwerde-1.mp3": {
+   "lufs": -21.0,
+   "true_peak_dbfs": -2.5,
+   "sha256": "517e4605b975ebbb7b7c3687699c5b1135c73d238a78d8b653327fc41ffd66e2"
+  },
+  "public/audio/dialogues-b1/b1-03-beschwerde-2.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -1.9,
+   "sha256": "81d53642e11c0d71f7dbc309d1ae482ea7babfacd242e46ba308448e75b6d73c"
+  },
+  "public/audio/dialogues-b1/b1-03-beschwerde-3.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -3.3,
+   "sha256": "be34e890cb58eb86f2e3d03e829b94620e7ae4c3101772715088647f2ad09aff"
+  },
+  "public/audio/dialogues-b1/b1-03-beschwerde-4.mp3": {
+   "lufs": -20.4,
+   "true_peak_dbfs": -1.9,
+   "sha256": "12027c862336f2c7189a206564cade135f6d8a9d1e5d1f0f78a6adcbfd54a275"
+  },
+  "public/audio/dialogues-b1/b1-03-beschwerde-5.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -3.7,
+   "sha256": "3a78f1437725abc41e88747eda98d7d86eff603571fd5eb479f9ac5033379b03"
+  },
+  "public/audio/dialogues-b1/b1-03-beschwerde-6.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.2,
+   "sha256": "f6b8ffae375063ec4a09e78a7774ed650c06469afc207d9f19142578bdd9e666"
+  },
+  "public/audio/dialogues-b1/b1-04-terminal-1.mp3": {
+   "lufs": -21.4,
+   "true_peak_dbfs": -3.0,
+   "sha256": "370259128d2eee0f692dfe2042367ab2f2b1026cfce0e60ab18422f6a7aba488"
+  },
+  "public/audio/dialogues-b1/b1-04-terminal-2.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -1.9,
+   "sha256": "7de6e6240f3255e1dcd16c86f8ecdd0428e816d0f13c6f594e706bf24289757b"
+  },
+  "public/audio/dialogues-b1/b1-04-terminal-3.mp3": {
+   "lufs": -19.1,
+   "true_peak_dbfs": -3.2,
+   "sha256": "de7b608d42ebec7a31d7debb984ef506c541c06c375e10970fbcdb165630017d"
+  },
+  "public/audio/dialogues-b1/b1-04-terminal-4.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.2,
+   "sha256": "ac7fe46c84d0eb3bb37ecbbcff06e193e25415f5272d727644dcafddd31c710a"
+  },
+  "public/audio/dialogues-b1/b1-04-terminal-5.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -1.8,
+   "sha256": "b1980e0e0289569af08f54bf2a60432abbcf23f4eeaaa732f21b2659961ff9ac"
+  },
+  "public/audio/dialogues-b1/b1-04-terminal-6.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -1.7,
+   "sha256": "d3395f1ccab8a86f7d11afb17b2b2947f50deff85504491569ccc4d7fff3c20b"
+  },
+  "public/audio/dialogues-b1/b1-05-probleme-loesen-1.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -3.3,
+   "sha256": "b9fb2854e7c2de9a2d6abf1f834c81ce026cb394c9eff530af81463db04b8343"
+  },
+  "public/audio/dialogues-b1/b1-05-probleme-loesen-2.mp3": {
+   "lufs": -20.2,
+   "true_peak_dbfs": -1.8,
+   "sha256": "be727e45b91a502834d5332db47f5f586aaf97cfcf408f3d14933d49584a2772"
+  },
+  "public/audio/dialogues-b1/b1-05-probleme-loesen-3.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.1,
+   "sha256": "c35e491c83f0bc337a9dfe740360efa9dca80a3bd9529bb71eef183e408c791d"
+  },
+  "public/audio/dialogues-b1/b1-05-probleme-loesen-4.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.3,
+   "sha256": "05662b408249510cdc5321deb37a9ea24d37a0c97993c112b761e04684c9ef63"
+  },
+  "public/audio/dialogues-b1/b1-05-probleme-loesen-5.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -4.0,
+   "sha256": "b0d951e4e0bca7388016529f72cbc512d94d0953a45e1fd2e32009734885dcb8"
+  },
+  "public/audio/dialogues-b1/b1-05-probleme-loesen-6.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.3,
+   "sha256": "f88496e57c3f957dfd461391d99cf3193b1add7280f35ae659a64f47ba2315c4"
+  },
+  "public/audio/dialogues-b1/b1-06-umwelt-1.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -3.0,
+   "sha256": "a818584a90f356c7a54e188b23900891b341ff8f5013a0505da397a76966a5c3"
+  },
+  "public/audio/dialogues-b1/b1-06-umwelt-2.mp3": {
+   "lufs": -19.0,
+   "true_peak_dbfs": -2.3,
+   "sha256": "bcb5cb47fa7fceb1bf7b8d2c5c62a9ab972778c67ab20065063ab28cfa2f7121"
+  },
+  "public/audio/dialogues-b1/b1-06-umwelt-3.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -2.7,
+   "sha256": "d21fc77a7cfb820d025fa6ee06b1b0e87802be25a84012df73b6a8fa2ef8c7f7"
+  },
+  "public/audio/dialogues-b1/b1-06-umwelt-4.mp3": {
+   "lufs": -19.7,
+   "true_peak_dbfs": -2.0,
+   "sha256": "af797ec5c054547bd897425ceef17c969901d03016c1797cd53684306ef9dc90"
+  },
+  "public/audio/dialogues-b1/b1-06-umwelt-5.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -1.8,
+   "sha256": "773a2dbcf4affc33a330ff14454a55e55a2ce6bade3697296c3cc71a1fe1dc2b"
+  },
+  "public/audio/dialogues-b1/b1-06-umwelt-6.mp3": {
+   "lufs": -19.6,
+   "true_peak_dbfs": -2.1,
+   "sha256": "111855632e5502572ff69ae0f74b37dc40332253b6cecc71f42471d66fba40bc"
+  },
+  "public/audio/dialogues-b1/b1-07-interview-1.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -2.5,
+   "sha256": "49f916054a7133a2ae0449043a358db62aef32ef9f60985c67e8148f5d2b1738"
+  },
+  "public/audio/dialogues-b1/b1-07-interview-2.mp3": {
+   "lufs": -19.6,
+   "true_peak_dbfs": -1.9,
+   "sha256": "1126ef185ec227e6748ab32670dcacf6269fd1b2d22c849f691584ddcd60aced"
+  },
+  "public/audio/dialogues-b1/b1-07-interview-3.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -2.8,
+   "sha256": "7818423da61222c0782a0d4d8dccf148a2a181fde7337350212aea4d410f353c"
+  },
+  "public/audio/dialogues-b1/b1-07-interview-4.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -1.9,
+   "sha256": "7a399a8d1ad8eebfb9180914b2b13a508f630f80c2bb9673349d7fe6908a50c3"
+  },
+  "public/audio/dialogues-b1/b1-07-interview-5.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -4.2,
+   "sha256": "b6b81f8795e42caa9eb75d6a885de1dedfa48fa8c779277c69a0edf0f7ffc9ab"
+  },
+  "public/audio/dialogues-b1/b1-07-interview-6.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -1.6,
+   "sha256": "3d54d944e6b8754296e238961ad9f81f6340ebefe87d6d64f9989a1bf28d5515"
+  },
+  "public/audio/dialogues-b1/b1-08-krankmeldung-1.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -3.0,
+   "sha256": "ceef3394439e1775192eb1ffc173af4c76943ef64e3143ac1bdec8c2e9b707e7"
+  },
+  "public/audio/dialogues-b1/b1-08-krankmeldung-2.mp3": {
+   "lufs": -19.1,
+   "true_peak_dbfs": -3.5,
+   "sha256": "ee996a0c7e8150dc8bfe5f58a2fd5b7c5f475b902b07b291eaff2ee9297bf387"
+  },
+  "public/audio/dialogues-b1/b1-08-krankmeldung-3.mp3": {
+   "lufs": -19.6,
+   "true_peak_dbfs": -2.7,
+   "sha256": "d4e3d960da08c96473eca67bbcffdeb25f97cd788b505f591bd9655b4763681a"
+  },
+  "public/audio/dialogues-b1/b1-08-krankmeldung-4.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -2.8,
+   "sha256": "7444369edc28c31975963152f4a47e3f689d77c0b4c3fbd7ff544285b9820f1e"
+  },
+  "public/audio/dialogues-b1/b1-08-krankmeldung-5.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -3.2,
+   "sha256": "f46da569c4e5248f5f2af902b7b2726f94d5322cf1ee49f2535b0c0ca7a50535"
+  },
+  "public/audio/dialogues-b1/b1-08-krankmeldung-6.mp3": {
+   "lufs": -20.0,
+   "true_peak_dbfs": -1.9,
+   "sha256": "728751740a093dbbbda7d487220aa6551867a58deb2db6d4006542b71acd1285"
+  },
+  "public/audio/dialogues-b1/b1-09-ticket-kaufen-1.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.9,
+   "sha256": "e720b2afac83de92297a399b510fbb4c617f83c8452892473753591e756169d3"
+  },
+  "public/audio/dialogues-b1/b1-09-ticket-kaufen-2.mp3": {
+   "lufs": -20.2,
+   "true_peak_dbfs": -2.3,
+   "sha256": "0d677f0c55b699f2da0162f2b38ce3ae2df94c82a041339097d4aa8464a3b840"
+  },
+  "public/audio/dialogues-b1/b1-09-ticket-kaufen-3.mp3": {
+   "lufs": -20.6,
+   "true_peak_dbfs": -1.9,
+   "sha256": "5aa0cc5ee201aecdc6d541378dbc322948d2e640230dddf34a33466a6fcac3a9"
+  },
+  "public/audio/dialogues-b1/b1-09-ticket-kaufen-4.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -1.7,
+   "sha256": "de49711513b57201699955278b5285f2443f7555fb12d84986f6b894add39492"
+  },
+  "public/audio/dialogues-b1/b1-09-ticket-kaufen-5.mp3": {
+   "lufs": -19.2,
+   "true_peak_dbfs": -2.1,
+   "sha256": "a81fe65fdd30aee93cde91836cbd8ab293b539f70a0006392535f51ea22270fa"
+  },
+  "public/audio/dialogues-b1/b1-09-ticket-kaufen-6.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -2.6,
+   "sha256": "7047182a19311a059a729e1091ee1fede026d25890d7110ac8d8cc49e85fccc7"
+  },
+  "public/audio/dialogues-b1/b1-10-nachhilfe-1.mp3": {
+   "lufs": -18.9,
+   "true_peak_dbfs": -2.0,
+   "sha256": "5c21b6acba4bde45f504866b48bf1c7cbbde339d5b16079330c88657525da8d9"
+  },
+  "public/audio/dialogues-b1/b1-10-nachhilfe-2.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.3,
+   "sha256": "51f4fabf475d75de2358247523c27bbcd804e9f98bf592048d12ec109b17b2b5"
+  },
+  "public/audio/dialogues-b1/b1-10-nachhilfe-3.mp3": {
+   "lufs": -19.0,
+   "true_peak_dbfs": -3.3,
+   "sha256": "83bf4678ae2561b98ea1ae0006a205b341b1900174030b9f654da3eebdd6a170"
+  },
+  "public/audio/dialogues-b1/b1-10-nachhilfe-4.mp3": {
+   "lufs": -19.2,
+   "true_peak_dbfs": -1.6,
+   "sha256": "98c0bbc5cc8a85c8bc24c6f6d0f405c59c1f08aae218a298cd2f0ea678dc374b"
+  },
+  "public/audio/dialogues-b1/b1-10-nachhilfe-5.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -3.6,
+   "sha256": "3efc92f35b9e9c921d34dad6e1a281892d1b75afb5e90332b1fa436c9a0f5c06"
+  },
+  "public/audio/dialogues-b1/b1-10-nachhilfe-6.mp3": {
+   "lufs": -19.2,
+   "true_peak_dbfs": -1.8,
+   "sha256": "7eba07035ac17bedba0a168a804d153b56b62307424ff1d44dc344b92c78921f"
+  },
+  "public/audio/dialogues-b1/b1-11-panne-1.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.2,
+   "sha256": "7b830a9abf0f438172b6f8dce85f3c6a28a81fdc58b2e629ee1ce2445ea9a6bd"
+  },
+  "public/audio/dialogues-b1/b1-11-panne-2.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -3.9,
+   "sha256": "eef9926b6926ea5b7c7b217734ddd50ac084ba1100c26513e2d990cff084734f"
+  },
+  "public/audio/dialogues-b1/b1-11-panne-3.mp3": {
+   "lufs": -19.2,
+   "true_peak_dbfs": -2.6,
+   "sha256": "d46690257ff29d1289d5b1adbe8fba917e47cce7e91a23b7293d327fc5030bac"
+  },
+  "public/audio/dialogues-b1/b1-11-panne-4.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -4.0,
+   "sha256": "25a389b110dcc751d6281103248c7dcee496fc03684cdaa4474b2f8950f04b58"
+  },
+  "public/audio/dialogues-b1/b1-11-panne-5.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.6,
+   "sha256": "2c7b1a86714cfc2e5eda274642cb8659d9532029311aeaf392c337004df91335"
+  },
+  "public/audio/dialogues-b1/b1-11-panne-6.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -1.8,
+   "sha256": "fa90784e119c1e571d340394094a663b4e2ad701d9b000fb2069bcb9490ebc64"
+  },
+  "public/audio/dialogues-b1/b1-12-geld-1.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -3.0,
+   "sha256": "1551ae81253e392d8761fc2b12760a41e31f298ee5228280b8a9c61988472cae"
+  },
+  "public/audio/dialogues-b1/b1-12-geld-2.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -2.0,
+   "sha256": "708f941d7c9879f665df73ef0cdc215610aa8248539e36a556761dbd5c60a8ab"
+  },
+  "public/audio/dialogues-b1/b1-12-geld-3.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -3.0,
+   "sha256": "72079b79cbaa3635bc14d315e1b2104797084bfa20c6cf438f14a5c47600ffc6"
+  },
+  "public/audio/dialogues-b1/b1-12-geld-4.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -2.0,
+   "sha256": "14e803dd1a05178292cf46dfc25211f73a7b4f05f583fa4d4eb11d66cd5d19aa"
+  },
+  "public/audio/dialogues-b1/b1-12-geld-5.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.0,
+   "sha256": "48659bee10ee15f463d6a9a94be3d2022b552755381a3e4e843ff918e5d9f82a"
+  },
+  "public/audio/dialogues-b1/b1-12-geld-6.mp3": {
+   "lufs": -19.2,
+   "true_peak_dbfs": -2.4,
+   "sha256": "3c856164242002fadcc2dd7acb7a7aa73fce8c6d9c0d9da64a9221fb855d554a"
+  },
+  "public/audio/dialogues-b1/b1-13-sport-1.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.8,
+   "sha256": "64c0ae8b3db88617f9706d6b4aa2e366745ec283e9b26d7d69cc3d5096f33cec"
+  },
+  "public/audio/dialogues-b1/b1-13-sport-2.mp3": {
+   "lufs": -20.5,
+   "true_peak_dbfs": -2.2,
+   "sha256": "afd1f57d7b9c0ff640f4cab147019c086be8ebaa4caf9faaac742f980083ffce"
+  },
+  "public/audio/dialogues-b1/b1-13-sport-3.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -4.2,
+   "sha256": "415f67e7499f7107b2631df19e53f6db6c65be15fc67c983695b5c6db9a4044a"
+  },
+  "public/audio/dialogues-b1/b1-13-sport-4.mp3": {
+   "lufs": -21.3,
+   "true_peak_dbfs": -1.5,
+   "sha256": "421ab254a934976ae5c5292e72bd9a09ae930d7cd9b8e1a3c26921a1ce64e4fd"
+  },
+  "public/audio/dialogues-b1/b1-13-sport-5.mp3": {
+   "lufs": -19.2,
+   "true_peak_dbfs": -4.0,
+   "sha256": "7f1fc0db7870c09a994c08630989627c10747d9542263b09dc02ae99a895049b"
+  },
+  "public/audio/dialogues-b1/b1-13-sport-6.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -1.7,
+   "sha256": "b03da9a545eddfa34c20502bfb52737e79498679294faa7b1250eed575921cd5"
+  },
+  "public/audio/dialogues-b1/b1-14-kochen-1.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.7,
+   "sha256": "fb01204ca0ab30fc6051a778ef755a48de248c18400ffc44ca0fd49b82fd0beb"
+  },
+  "public/audio/dialogues-b1/b1-14-kochen-2.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -1.6,
+   "sha256": "cabf91cf57b87a9a75e080bb5499ee6e1d250105034a7b9762ceba18f0ef38cf"
+  },
+  "public/audio/dialogues-b1/b1-14-kochen-3.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -3.6,
+   "sha256": "e9a73fb0f6baa5c96771368698ac03f0667694592a15b739db603b631bb08f2b"
+  },
+  "public/audio/dialogues-b1/b1-14-kochen-4.mp3": {
+   "lufs": -19.6,
+   "true_peak_dbfs": -1.4,
+   "sha256": "62e308ba8a144c1ab70e87815777d260328ab32df54ac8bcd45de348e09ec176"
+  },
+  "public/audio/dialogues-b1/b1-14-kochen-5.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -3.0,
+   "sha256": "1203874c9a7092a8ab9c35b0651318e1c4eac62ab69f5209467f11eaaa327ad7"
+  },
+  "public/audio/dialogues-b1/b1-14-kochen-6.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.4,
+   "sha256": "f58d79c119b124b74661582f6f22643f760370235bfd2d3f82eb790a07547f62"
+  },
+  "public/audio/dialogues-b1/b1-15-wohnungswechsel-1.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.9,
+   "sha256": "a1c9d66c6a4edb6daa5c738bca577e02e985868edc9accd821f1cc6005c7613f"
+  },
+  "public/audio/dialogues-b1/b1-15-wohnungswechsel-2.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -3.5,
+   "sha256": "33eb82003a115446cb04deb066c1edf07cadfdfd6107997bcb4258a3d7a2d027"
+  },
+  "public/audio/dialogues-b1/b1-15-wohnungswechsel-3.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -4.0,
+   "sha256": "6db8baa1566ff8766d3c0b77c1bb877a3808a737ce1b03c380c1ebe1c2d82288"
+  },
+  "public/audio/dialogues-b1/b1-15-wohnungswechsel-4.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.0,
+   "sha256": "ff8a7fd53389de764a59c5b2fe7b350e8d61dea2856647df4d795560f33f8369"
+  },
+  "public/audio/dialogues-b1/b1-15-wohnungswechsel-5.mp3": {
+   "lufs": -21.5,
+   "true_peak_dbfs": -4.1,
+   "sha256": "1c1f6d1fae333926d00a8d9d1b615b1e10125095c64697969a5321e75c65e745"
+  },
+  "public/audio/dialogues-b1/b1-15-wohnungswechsel-6.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -1.8,
+   "sha256": "a3ece2d1cd773337aac5a6b10e676d5e68e3257274ddaa346a68389af6a8cf57"
+  },
+  "public/audio/dialogues-b1/b1-16-bewerbungsgespraech-1.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -2.0,
+   "sha256": "ae082f3815c4726c8afb33bbedcdbbf921ff98d51cf27b75ea645964f9afdcd7"
+  },
+  "public/audio/dialogues-b1/b1-16-bewerbungsgespraech-2.mp3": {
+   "lufs": -19.2,
+   "true_peak_dbfs": -3.9,
+   "sha256": "b8e045fea19cce6d7c5933eb56c7c7eb69fa941afc544c0e6c6c3d79a188f03a"
+  },
+  "public/audio/dialogues-b1/b1-16-bewerbungsgespraech-3.mp3": {
+   "lufs": -19.6,
+   "true_peak_dbfs": -4.4,
+   "sha256": "98076a14fdfd0034e98b98d83b2a47b467cd2bed7a0481160d243f2164c00ee2"
+  },
+  "public/audio/dialogues-b1/b1-16-bewerbungsgespraech-4.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -5.0,
+   "sha256": "ee5351ab46bc67845a2d29a0f8374fa0794511eadcfd89dc0f2958174363538a"
+  },
+  "public/audio/dialogues-b1/b1-16-bewerbungsgespraech-5.mp3": {
+   "lufs": -19.2,
+   "true_peak_dbfs": -3.1,
+   "sha256": "e32f1f28c8a69637fb6b02dc4d2ba82929b0d75f89c028b72ee33a25c85f495f"
+  },
+  "public/audio/dialogues-b1/b1-16-bewerbungsgespraech-6.mp3": {
+   "lufs": -19.8,
+   "true_peak_dbfs": -2.5,
+   "sha256": "703ae70ad6cab357c9a269523805f350add3ee22dff1a6beba6f6a1dafdeae5e"
+  },
+  "public/audio/dialogues-b2/ai/b2-05-pass-verloren-3.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -4.0,
+   "sha256": "73f95a66954675cc71931980593ca5e35201b3c5e52102796bc6bf90f7134c43"
+  },
+  "public/audio/dialogues-b2/ai/b2-05-pass-verloren-4.mp3": {
+   "lufs": -19.2,
+   "true_peak_dbfs": -2.1,
+   "sha256": "e9f63e38a7282d404a44b69933de2a5b260c2834a9e81702bd771606468ab00a"
+  },
+  "public/audio/dialogues-b2/ai/b2-05-pass-verloren-5.mp3": {
+   "lufs": -19.1,
+   "true_peak_dbfs": -2.2,
+   "sha256": "41f0684ac6f59cb3db90d8511d6b68e2b4d7631c7050bdce4ef40efcd4e0415f"
+  },
+  "public/audio/dialogues-b2/ai/b2-07-bewerbung-vertrag-5.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -2.5,
+   "sha256": "dd4240903feae56d5de6ad03828c91241206286040545fcfd54ca4162dba6808"
+  },
+  "public/audio/dialogues-b2/ai/b2-09-wohnungsvertrag-3.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -3.5,
+   "sha256": "5dca25ad7fa99a9f000014beb07463ad611193fb38b329c87af66ab478eda9e9"
+  },
+  "public/audio/dialogues-b2/ai/b2-09-wohnungsvertrag-5.mp3": {
+   "lufs": -19.6,
+   "true_peak_dbfs": -2.2,
+   "sha256": "f4e5a56ae301001955148d995811a268da7930c9ecf3b038f67eea1034f12347"
+  },
+  "public/audio/dialogues-b2/b2-01-gehaltsverhandlung-1.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -1.7,
+   "sha256": "cd1ef02e136921756e1c03792bfa8187868d41cdbe98a0da08ad264fa7920afc"
+  },
+  "public/audio/dialogues-b2/b2-01-gehaltsverhandlung-2.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -1.7,
+   "sha256": "ed16d3617e532222f5ffeb64ff5c997d69f0c22a89208de02de35e08befa5257"
+  },
+  "public/audio/dialogues-b2/b2-01-gehaltsverhandlung-3.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.9,
+   "sha256": "e7c457e43f6ff102602ea07357c4a6da8a74c7a9e29755cb66ba983bfdebf596"
+  },
+  "public/audio/dialogues-b2/b2-01-gehaltsverhandlung-4.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -2.0,
+   "sha256": "7bf58d95de86f54ebeae0131de1eb428561c56081cb30cf94960b5332530babe"
+  },
+  "public/audio/dialogues-b2/b2-01-gehaltsverhandlung-5.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -1.9,
+   "sha256": "dd41333187d736d868fe5dd0384abe1a376ead9b88e423b55d379995aa010416"
+  },
+  "public/audio/dialogues-b2/b2-01-gehaltsverhandlung-6.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -1.6,
+   "sha256": "cd2970f08262ffb6f1c7c2d0e53710be832c227f6e1e3e54ee63406c432b69c2"
+  },
+  "public/audio/dialogues-b2/b2-02-teambesprechung-1.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -1.8,
+   "sha256": "dd95b5da5cfca4ca55236e7f7e63963f7e03382d3a040b303648bb41b028d816"
+  },
+  "public/audio/dialogues-b2/b2-02-teambesprechung-2.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -1.8,
+   "sha256": "b0485b3289bccc6da600df65d35f3ae8f053a469023f06fc4b9aa27c1c2cb7df"
+  },
+  "public/audio/dialogues-b2/b2-02-teambesprechung-3.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -3.4,
+   "sha256": "44cd83619234ad6f079d4feedb816cc0fe1e848138c7feaf2b56566317650b2f"
+  },
+  "public/audio/dialogues-b2/b2-02-teambesprechung-4.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -2.0,
+   "sha256": "0224830a0c02d36da8598debf94df5595d2c799a374566f036392f950d57fe9f"
+  },
+  "public/audio/dialogues-b2/b2-02-teambesprechung-5.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -3.3,
+   "sha256": "ea9bfb8ece1a2d12f041a9cef85ae8b352e9e8d7f016573066be73a77afb5bdc"
+  },
+  "public/audio/dialogues-b2/b2-02-teambesprechung-6.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.0,
+   "sha256": "4f91d819e52287f572068e0ec434861f7ab4b94bf656c4569e78c11222406339"
+  },
+  "public/audio/dialogues-b2/b2-03-konflikt-1.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -1.8,
+   "sha256": "07603add2de2b18c8be4841a6316460ec5b0266bfaf9044173e6e656cd59ffeb"
+  },
+  "public/audio/dialogues-b2/b2-03-konflikt-2.mp3": {
+   "lufs": -19.8,
+   "true_peak_dbfs": -1.5,
+   "sha256": "be6b103bc0af66f8618def69cf414c16f61c08424346e6bf279049590417fd7d"
+  },
+  "public/audio/dialogues-b2/b2-03-konflikt-3.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -3.2,
+   "sha256": "c0c2b7c9d7ae940af9af8af6180a0ebfb6d8b295c9ae44c89ea1fbda5feafdbc"
+  },
+  "public/audio/dialogues-b2/b2-03-konflikt-4.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -1.7,
+   "sha256": "0f66fbb6d25e36de75ef18cde32ea36575f242db5712a1ad58d9e9a169c3b461"
+  },
+  "public/audio/dialogues-b2/b2-03-konflikt-5.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -1.8,
+   "sha256": "c3895d8d628eaf0f3b4036d4f1d3622ad6351611698dd27d9b604071c1ace573"
+  },
+  "public/audio/dialogues-b2/b2-03-konflikt-6.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.1,
+   "sha256": "fe16b33a0e97ec94b6a4e150ed657f4335c9017d8b58f3f807c494de07d1dd34"
+  },
+  "public/audio/dialogues-b2/b2-04-notfall-1.mp3": {
+   "lufs": -21.4,
+   "true_peak_dbfs": -2.6,
+   "sha256": "85fbb5af078ec7db016e7029dd8971ab13a11fdc007dcfb96cac9c38a75e1e95"
+  },
+  "public/audio/dialogues-b2/b2-04-notfall-2.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -1.8,
+   "sha256": "7183630526b3afd3ba179422e43497d8edd2479e62f0dd82bc88b1b1c32246e0"
+  },
+  "public/audio/dialogues-b2/b2-04-notfall-3.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -3.4,
+   "sha256": "5cac1d9c19026db9196b0e5d875e3dd466fffc1bc54397446e87f9025c7df7e8"
+  },
+  "public/audio/dialogues-b2/b2-04-notfall-4.mp3": {
+   "lufs": -19.2,
+   "true_peak_dbfs": -2.0,
+   "sha256": "aa70df65fee12c566f0f688386fa7f1b38f29baa399a927f94b8d1a561636fa6"
+  },
+  "public/audio/dialogues-b2/b2-04-notfall-5.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.3,
+   "sha256": "0725aaae772201f4636acf6a5e074e55c4c1205c6f36212227fbd5e7675a5844"
+  },
+  "public/audio/dialogues-b2/b2-04-notfall-6.mp3": {
+   "lufs": -19.6,
+   "true_peak_dbfs": -2.4,
+   "sha256": "48510159f518c8cbd73c6018a292dbbbf3a9d5fd416d7769978d4972e52e5a0d"
+  },
+  "public/audio/dialogues-b2/b2-05-pass-verloren-1.mp3": {
+   "lufs": -21.1,
+   "true_peak_dbfs": -3.3,
+   "sha256": "2adcc7597d2cc602a2d7fe834bbed83c03ae78c49e5a7f3b78c6dad65f6f926c"
+  },
+  "public/audio/dialogues-b2/b2-05-pass-verloren-2.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.3,
+   "sha256": "26ab911179a4684fb7332623a5e4afcf4e622b52fa5450169eed7ea65807b496"
+  },
+  "public/audio/dialogues-b2/b2-05-pass-verloren-6.mp3": {
+   "lufs": -20.0,
+   "true_peak_dbfs": -2.0,
+   "sha256": "a7ea48d0068c48e010c367aad33f5250244cb8210e4d468a1d150b9487621625"
+  },
+  "public/audio/dialogues-b2/b2-06-akademisch-1.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -4.1,
+   "sha256": "7ccc4c6b4c94c4c9529401a914840d73a4b95b708a980970046e4cfe5d1652f6"
+  },
+  "public/audio/dialogues-b2/b2-06-akademisch-2.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.1,
+   "sha256": "425641872aee61a27cb83eea739ab320132fa08324237e0e4e408b31454f2ba9"
+  },
+  "public/audio/dialogues-b2/b2-06-akademisch-3.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -3.5,
+   "sha256": "bb72aa58d33b5b180829e220f630ecaac2a306a3c7a4afec41c59c79724a9ef9"
+  },
+  "public/audio/dialogues-b2/b2-06-akademisch-4.mp3": {
+   "lufs": -19.9,
+   "true_peak_dbfs": -1.5,
+   "sha256": "ef5dba07857ec3091925187ecf860c06f95a68b87e5d19cb014e6ca731ba62c8"
+  },
+  "public/audio/dialogues-b2/b2-06-akademisch-5.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -1.8,
+   "sha256": "366def5f0d15b91c9fc068e667ea2b46e39b86160b2d40c130e50566bbea5531"
+  },
+  "public/audio/dialogues-b2/b2-06-akademisch-6.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -2.1,
+   "sha256": "58428f5fc950a6c3caf7dcc49f8e11011fb2640a55200f54a18689037172a1a4"
+  },
+  "public/audio/dialogues-b2/b2-07-bewerbung-vertrag-1.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -3.0,
+   "sha256": "c1199e858f58fc2ea1e24786c6c3a4c264e9bffb2a36c73d2bbea9f961d45779"
+  },
+  "public/audio/dialogues-b2/b2-07-bewerbung-vertrag-2.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -2.7,
+   "sha256": "8a42ee33c7bef5ef0c32d5faf5e5d866ea28f874df48ada23f1b6355a744e6b9"
+  },
+  "public/audio/dialogues-b2/b2-07-bewerbung-vertrag-3.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.9,
+   "sha256": "194b36b495cea102ea334e0099cb2ccf866a8dbcc43a0ab2c4bb4aed36aaf37b"
+  },
+  "public/audio/dialogues-b2/b2-07-bewerbung-vertrag-4.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -1.9,
+   "sha256": "65e8c1edc400819958107c8a68cd15fe55b7757664f673486324ce07cbda2255"
+  },
+  "public/audio/dialogues-b2/b2-07-bewerbung-vertrag-6.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -1.9,
+   "sha256": "3f12f6c85ac1118511453430b6ccc2fdbf007bcd47b80973999c3ef44112966c"
+  },
+  "public/audio/dialogues-b2/b2-08-praesentation-1.mp3": {
+   "lufs": -20.0,
+   "true_peak_dbfs": -1.3,
+   "sha256": "5e41ad067fe50cf8a9cad4eacc9ee0f3db0a98c50bc9dbfec9d6a69100a71f7c"
+  },
+  "public/audio/dialogues-b2/b2-08-praesentation-2.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -1.9,
+   "sha256": "0277c655e3db9ff14b39e8b445c2ae2d3ceb3f2facc742cb23fd1ff8c8b72eee"
+  },
+  "public/audio/dialogues-b2/b2-08-praesentation-3.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.2,
+   "sha256": "2d63bce71a76c58013ad46240f08482bb9566e06fb5b9d370391c89950d2767b"
+  },
+  "public/audio/dialogues-b2/b2-08-praesentation-4.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -1.9,
+   "sha256": "ac799b34c5f5c6b0da95d485d553bf0b46addd1adbb8df014c360532c2f26c05"
+  },
+  "public/audio/dialogues-b2/b2-08-praesentation-5.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -3.4,
+   "sha256": "5435cab4d3244a81dddd6a043ffb79456f5abd27fd2203877101307c40a2226d"
+  },
+  "public/audio/dialogues-b2/b2-08-praesentation-6.mp3": {
+   "lufs": -19.1,
+   "true_peak_dbfs": -3.0,
+   "sha256": "9fee7beba7d8e77a224b3ec0d7dd7a0b2bf4f06e19caa5df2ea35ac683ba91be"
+  },
+  "public/audio/dialogues-b2/b2-09-wohnungsvertrag-1.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -1.8,
+   "sha256": "6de5e818ad8431d918cae7e49cdc91524102f8d4fe3166e9514d865afb42f246"
+  },
+  "public/audio/dialogues-b2/b2-09-wohnungsvertrag-2.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -1.6,
+   "sha256": "377eaa30bae48a7a926c8921f69ab54bf65b4df94aebba9d8fdb386dcf06eca4"
+  },
+  "public/audio/dialogues-b2/b2-09-wohnungsvertrag-4.mp3": {
+   "lufs": -18.9,
+   "true_peak_dbfs": -2.4,
+   "sha256": "c957d103a89fe1191722ee2b10321ffe238a92bcd3f926a063c19a175681d332"
+  },
+  "public/audio/dialogues-b2/b2-09-wohnungsvertrag-6.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.1,
+   "sha256": "6ebc08bb1fc8ca85cfb3b155f36fceefbe2f9ca015d6e9f6d5b8fce8adb923fc"
+  },
+  "public/audio/dialogues-b2/b2-10-international-1.mp3": {
+   "lufs": -19.2,
+   "true_peak_dbfs": -2.2,
+   "sha256": "ab0caa9c117d8557c57862bd5ed95311318f7a17d71f46bddc9d20703dcc62f4"
+  },
+  "public/audio/dialogues-b2/b2-10-international-2.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -2.2,
+   "sha256": "53f23e7ad22881965850b1f04eec44e07c03ce4e6bdc9c6dba4d67e7a8d6ed6f"
+  },
+  "public/audio/dialogues-b2/b2-10-international-3.mp3": {
+   "lufs": -20.1,
+   "true_peak_dbfs": -2.5,
+   "sha256": "648fc5db5ca4292521e7dc4eb3ddf4757bc350b3e28e2782370f1ec236bd9daa"
+  },
+  "public/audio/dialogues-b2/b2-10-international-4.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -1.5,
+   "sha256": "4592a746e7f6bf1775d3a00c2a6369efebc786e09d55de5da6c8a7a7abc08dbb"
+  },
+  "public/audio/dialogues-b2/b2-10-international-5.mp3": {
+   "lufs": -19.7,
+   "true_peak_dbfs": -2.3,
+   "sha256": "cb0b1e114949b2bb8a8cefdd2e3d32a380ed3ed51afc7b41be00bda1b20b73f7"
+  },
+  "public/audio/dialogues-b2/b2-10-international-6.mp3": {
+   "lufs": -23.6,
+   "true_peak_dbfs": -3.4,
+   "sha256": "d7d5d0dcbddbae514721302487a7df9284812f3795aea03a396f085db4d90d90"
+  },
+  "public/audio/dialogues-b2/b2-11-verhandlung-kunde-1.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -1.8,
+   "sha256": "93cdb5376ad3e43c17977b119f212bf077502bbb25db90c40e63a3fc4d1613e8"
+  },
+  "public/audio/dialogues-b2/b2-11-verhandlung-kunde-2.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -1.9,
+   "sha256": "1d445d9c9a07c51e2bc429643dbbc4a0274f5bc8d98e00ddec6b1b47ba372953"
+  },
+  "public/audio/dialogues-b2/b2-11-verhandlung-kunde-3.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -4.0,
+   "sha256": "7a7cf242131c0468d01ff5349b1ccd90d07d49faf681ca7b9eeb3330c1c8a72d"
+  },
+  "public/audio/dialogues-b2/b2-11-verhandlung-kunde-4.mp3": {
+   "lufs": -19.8,
+   "true_peak_dbfs": -1.6,
+   "sha256": "042af01da0fbd0f4ec1c84c7e3c08b634f2979e911e7dae7f5072e60bd78bf2f"
+  },
+  "public/audio/dialogues-b2/b2-11-verhandlung-kunde-5.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -1.9,
+   "sha256": "6966e0155022c2a2fab9f9e1e9c2d254b368c7377baebc1e5f98cf79d36ebd0a"
+  },
+  "public/audio/dialogues-b2/b2-11-verhandlung-kunde-6.mp3": {
+   "lufs": -20.4,
+   "true_peak_dbfs": -1.7,
+   "sha256": "67e0bc0c06daad9cbf928c8fe0786dfad49d31269d318e99fbfa4723d11ceaa9"
+  },
+  "public/audio/dialogues-b2/b2-12-arzt-spezialist-1.mp3": {
+   "lufs": -21.1,
+   "true_peak_dbfs": -1.8,
+   "sha256": "7729b2e125af798a1618432dce1739d82abd02443a52f5fc9a40acd9b48cc232"
+  },
+  "public/audio/dialogues-b2/b2-12-arzt-spezialist-2.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -1.8,
+   "sha256": "f5b44e6e630e26a51135e654ce1adc1f1fa8cee185a4f4a42801aed4d727c256"
+  },
+  "public/audio/dialogues-b2/b2-12-arzt-spezialist-3.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -4.2,
+   "sha256": "0449eddd62313dc2a3d34c8b0c9f4834b622da67ffb9a17b270b82bf71f61beb"
+  },
+  "public/audio/dialogues-b2/b2-12-arzt-spezialist-4.mp3": {
+   "lufs": -19.8,
+   "true_peak_dbfs": -1.4,
+   "sha256": "d5b9ce36afd40427d883d4ede5efd9a5d1b072e84c2c2dc608911411e4d8b664"
+  },
+  "public/audio/dialogues-b2/b2-12-arzt-spezialist-5.mp3": {
+   "lufs": -19.8,
+   "true_peak_dbfs": -4.5,
+   "sha256": "777c7e4b42aef1f2b00cf708a17a5e2c5700bb7f8519a9cb608afde84bc97087"
+  },
+  "public/audio/dialogues-b2/b2-12-arzt-spezialist-6.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -1.9,
+   "sha256": "4ec9f1296b3795048e1402fe907b9670c5b2de2bcfc2b63112598194e7c89954"
+  },
+  "public/audio/dialogues-b2/b2-13-flug-1.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -2.0,
+   "sha256": "4c8bbac66d8bcaf32520878b682d835323cb5a244e594cb36540ff194871d324"
+  },
+  "public/audio/dialogues-b2/b2-13-flug-2.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -1.9,
+   "sha256": "d893487cd26a8a873fa3727fe830a73b4762012f93c165c52277cd2679e8c02b"
+  },
+  "public/audio/dialogues-b2/b2-13-flug-3.mp3": {
+   "lufs": -19.0,
+   "true_peak_dbfs": -2.3,
+   "sha256": "ebc7dcd6b8b096f0a4de394d9f41dc56713e7b9fe85e5cc08dab90976962e0ba"
+  },
+  "public/audio/dialogues-b2/b2-13-flug-4.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -5.4,
+   "sha256": "5dc53689840a3dedc2cf538df394dc4702cee61d14dfac831dd0d1cbb71fd9c1"
+  },
+  "public/audio/dialogues-b2/b2-13-flug-5.mp3": {
+   "lufs": -21.0,
+   "true_peak_dbfs": -1.2,
+   "sha256": "ce4cb71ab5318b196a51057556284d5e4fe073f2ad5470cc77b9898391b08575"
+  },
+  "public/audio/dialogues-b2/b2-13-flug-6.mp3": {
+   "lufs": -19.1,
+   "true_peak_dbfs": -2.0,
+   "sha256": "836acc03a3710f13fa84dbc3f1b4e1364bb796471e07dd299e3021181da300f2"
+  },
+  "public/audio/dialogues-b2/b2-14-medien-1.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -1.6,
+   "sha256": "292d7211ea22b0f80c659214f3b0fd74656d444b4f09da858f0894a110676883"
+  },
+  "public/audio/dialogues-b2/b2-14-medien-2.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.0,
+   "sha256": "9aaeab59b1c17f47902453023825a543e24898d8af406b56bc226af9f6792adb"
+  },
+  "public/audio/dialogues-b2/b2-14-medien-3.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -1.9,
+   "sha256": "2fbb953d859aa65214580ac8fa8da4f4fb86acf38c2c4e5538aa66ba2e21b329"
+  },
+  "public/audio/dialogues-b2/b2-14-medien-4.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -1.9,
+   "sha256": "5840c62e53a97556c2b16737b278a050c9369d23a6c54faf1e906d9c00e47171"
+  },
+  "public/audio/dialogues-b2/b2-14-medien-5.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -4.0,
+   "sha256": "72d42302d40360f16b5ee7e108dd852793b9a2713a27359260d7521e7240f8ae"
+  },
+  "public/audio/dialogues-b2/b2-14-medien-6.mp3": {
+   "lufs": -20.0,
+   "true_peak_dbfs": -1.4,
+   "sha256": "581eca2bd8a9c071e98dd73b31ee35fb4a7865139d32d5c0965e3b7804e3766c"
+  },
+  "public/audio/dialogues-b2/b2-15-umzug-firma-1.mp3": {
+   "lufs": -19.2,
+   "true_peak_dbfs": -3.5,
+   "sha256": "31909edea86983efc6c8507946b762cdd9a917822238d0ab4356533e619f75ab"
+  },
+  "public/audio/dialogues-b2/b2-15-umzug-firma-2.mp3": {
+   "lufs": -20.0,
+   "true_peak_dbfs": -3.4,
+   "sha256": "00a22e72d20db993a2939112f30bee19138cc890c402a9e6298334ed267b7892"
+  },
+  "public/audio/dialogues-b2/b2-15-umzug-firma-3.mp3": {
+   "lufs": -20.6,
+   "true_peak_dbfs": -4.4,
+   "sha256": "0522e387634b3954e75de8f8efd230b0bcf032a3b1b8833cd25262e5607ad324"
+  },
+  "public/audio/dialogues-b2/b2-15-umzug-firma-4.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -2.9,
+   "sha256": "ddd9e81b9ebe1dfa49cee384caa18aab8595f56b9623e4346d2aed21d9aa654f"
+  },
+  "public/audio/dialogues-b2/b2-15-umzug-firma-5.mp3": {
+   "lufs": -19.9,
+   "true_peak_dbfs": -5.1,
+   "sha256": "b3156338d2ea0cd3f8aa4e292d5e6c0c066e01c86cf2d709eb28da1fbce95a8e"
+  },
+  "public/audio/dialogues-b2/b2-15-umzug-firma-6.mp3": {
+   "lufs": -19.2,
+   "true_peak_dbfs": -2.7,
+   "sha256": "b0e2bd569cc755a4e8a01a61592a4eb9a7bbe7e4b7bfc6b50c61d3b3c90b8fc2"
+  },
+  "public/audio/dialogues-b2/b2-16-ki-im-betrieb-1.mp3": {
+   "lufs": -19.1,
+   "true_peak_dbfs": -2.4,
+   "sha256": "70506f640fa7136b07d0432e69fc28822c9d4e58214047f4f5aa343a1842e0ec"
+  },
+  "public/audio/dialogues-b2/b2-16-ki-im-betrieb-2.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -1.7,
+   "sha256": "ac701529029171b49267aae8c89f5c79c191e8a15b94b4ae4061c60a78c0f0ad"
+  },
+  "public/audio/dialogues-b2/b2-16-ki-im-betrieb-3.mp3": {
+   "lufs": -19.6,
+   "true_peak_dbfs": -2.9,
+   "sha256": "fe6a449fe100ef5845f0d98863d95b3de1ea89a5ba539e9b8d05bdd75150ace2"
+  },
+  "public/audio/dialogues-b2/b2-16-ki-im-betrieb-4.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -4.4,
+   "sha256": "8918648295e9abfc1beea3cc52669af71c8048464d6ea5b0d0e6958c4781d50d"
+  },
+  "public/audio/dialogues-b2/b2-16-ki-im-betrieb-5.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -4.9,
+   "sha256": "30c9f8dfa51d4fb08196100d8b228e82690b3c00f1060b2b0806af64522b35e4"
+  },
+  "public/audio/dialogues-b2/b2-16-ki-im-betrieb-6.mp3": {
+   "lufs": -19.2,
+   "true_peak_dbfs": -1.8,
+   "sha256": "3c918002d898104deff42acdf9b1ddcb47c0128f4f6642b60473bdf31e90116d"
+  },
+  "public/audio/exam-a1/hoeren-a1-t1.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -1.6,
+   "sha256": "5f7d6a58ca5602a5b474795147d6c12398a8fe2e0741aa8721cb142c0d1b4f61"
+  },
+  "public/audio/exam-a1/hoeren-a1-t2.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -3.7,
+   "sha256": "d7515676c5c63466c43552659320e9071534184e4d6376aaa2604c0b2186dcff"
+  },
+  "public/audio/exam-a1/hoeren-a1-t3.mp3": {
+   "lufs": -19.6,
+   "true_peak_dbfs": -1.9,
+   "sha256": "8de77131e82d14e8719d2a4542c2f719f254bd284a2163dda8464b3d3ec6c3bc"
+  },
+  "public/audio/exam-a1/m2/hoeren-t1.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -3.4,
+   "sha256": "fb42cde2ec66be3ef5cfcbf62050e0347f56feab800444e97cabfd268e229df9"
+  },
+  "public/audio/exam-a1/m2/hoeren-t2-g1-a.mp3": {
+   "lufs": -19.2,
+   "true_peak_dbfs": -3.6,
+   "sha256": "eaddb4bd1b5dafd676756e471b57bac5a367ee468643380cd38f101271902aaa"
+  },
+  "public/audio/exam-a1/m2/hoeren-t2-g1-b.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -4.2,
+   "sha256": "3253eee57fa2f464a04a631064761f301e63da075358e5fc74f8df4c6e026ac1"
+  },
+  "public/audio/exam-a1/m2/hoeren-t2-g1-c.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -2.8,
+   "sha256": "6dae59d60c56129ab804422ba5662d195a6ed17e61f5f1c46081008407faccca"
+  },
+  "public/audio/exam-a1/m2/hoeren-t2-g2-a.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -4.6,
+   "sha256": "2de51031b367c5e588b854743ab65b4f14341c049cdfce7bec66bc2384aa0c61"
+  },
+  "public/audio/exam-a1/m2/hoeren-t2-g2-b.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -5.7,
+   "sha256": "55af4564aebd3a50f7525e2447c52e5fd2e23bd6a8250782690666990972b1f6"
+  },
+  "public/audio/exam-a1/m2/hoeren-t2-g3-a.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -3.9,
+   "sha256": "39194a3d57f6317c22401c58e30ea26ef336d1f73eeedbb041695dcad6e9c55f"
+  },
+  "public/audio/exam-a1/m2/hoeren-t2-g3-b.mp3": {
+   "lufs": -19.0,
+   "true_peak_dbfs": -3.8,
+   "sha256": "c7d2c0bb627336224a72e6d7914aa19b44abf695834bbe3d6d968f3d56e596b2"
+  },
+  "public/audio/exam-a1/m2/hoeren-t2-g4-a.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -2.9,
+   "sha256": "998c6e9955737db04100205538e19624b3f64f7009e49df56fd0d147f10439c1"
+  },
+  "public/audio/exam-a1/m2/hoeren-t2-g4-b.mp3": {
+   "lufs": -19.1,
+   "true_peak_dbfs": -1.4,
+   "sha256": "7cbb3c0d021ae41cec066def56e73fcfee662dd5d0aca71ef25302f9d0d4ec14"
+  },
+  "public/audio/exam-a1/m2/hoeren-t2-g5-a.mp3": {
+   "lufs": -19.0,
+   "true_peak_dbfs": -4.3,
+   "sha256": "44f6f576c9b1711b5cdc61b56fa72f9ec324c276500bfdedf8a73f6a590bf954"
+  },
+  "public/audio/exam-a1/m2/hoeren-t2-g5-b.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -3.3,
+   "sha256": "463301b3300855ffd275647b5eab60e3537cc1f41150f05a5e8abd4e1f76dd04"
+  },
+  "public/audio/exam-a1/m2/hoeren-t2-g6-a.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -2.0,
+   "sha256": "2b463e2ba8f6b7df799d13205989129a4fd7052775487ad2b24897482e0682b7"
+  },
+  "public/audio/exam-a1/m2/hoeren-t2-g6-b.mp3": {
+   "lufs": -19.1,
+   "true_peak_dbfs": -2.4,
+   "sha256": "304a7df044c847383b507dd1c2a78b328faf265c39529bdb9e716884e398bc98"
+  },
+  "public/audio/exam-a1/m2/hoeren-t3-n1.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -2.0,
+   "sha256": "62bee32133cbc17f86bfbcc4e869e54dec2dae3ae01abe733faa6d56b3ccf849"
+  },
+  "public/audio/exam-a1/m2/hoeren-t3-n2.mp3": {
+   "lufs": -19.2,
+   "true_peak_dbfs": -2.9,
+   "sha256": "da256fc1526b2f7daf0bbb5b95b12ed20a4ffd07cd691ee6972aa9f629812412"
+  },
+  "public/audio/exam-a1/m2/hoeren-t3-n3.mp3": {
+   "lufs": -19.2,
+   "true_peak_dbfs": -3.4,
+   "sha256": "cffbd2b05832da475d09936a1df2679f6a7abd14e928d474b600f09a04219756"
+  },
+  "public/audio/exam-a1/m2/hoeren-t3-n4.mp3": {
+   "lufs": -18.9,
+   "true_peak_dbfs": -2.6,
+   "sha256": "c763f23c91e81f9b3a8e8816428d00f880578a3af26f5fbe40af1e8f3a221753"
+  },
+  "public/audio/exam-a1/m2/hoeren-t3.mp3": {
+   "lufs": -19.2,
+   "true_peak_dbfs": -2.5,
+   "sha256": "8d3c43a331f9527b1cf17aa4919ff4642b3be2eaded4725091f168772dd9166d"
+  },
+  "public/audio/exam-a1/m3/hoeren-t1.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -3.3,
+   "sha256": "74bbedfb513b01d556b7f907cf6d6314c7b0589ae42264cdf151d84444e734a6"
+  },
+  "public/audio/exam-a1/m3/hoeren-t2-g1-a.mp3": {
+   "lufs": -19.2,
+   "true_peak_dbfs": -2.8,
+   "sha256": "8e68633f94a172b85b696d8f35a5874fbab38d811521367a4bfa4b6750c534ff"
+  },
+  "public/audio/exam-a1/m3/hoeren-t2-g1-b.mp3": {
+   "lufs": -19.2,
+   "true_peak_dbfs": -5.0,
+   "sha256": "ddbc100d822e62b70c51899a10c5016335115e8f40f0872f393f498d989bfb4e"
+  },
+  "public/audio/exam-a1/m3/hoeren-t2-g2-a.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -4.1,
+   "sha256": "90070c86ee07c6561652d54ab58977d84c0bf3c5cbdb27fa2c531ba9ce414519"
+  },
+  "public/audio/exam-a1/m3/hoeren-t2-g2-b.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -3.5,
+   "sha256": "9f1895c30bcc8f55c1e62b12e707f3f29388f937a51af3e01b1045659057ad42"
+  },
+  "public/audio/exam-a1/m3/hoeren-t2-g3-a.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -2.4,
+   "sha256": "6383e9ab7dbc3988150a54309c63614d191439a58da8585f12edecaf21fc4537"
+  },
+  "public/audio/exam-a1/m3/hoeren-t2-g3-b.mp3": {
+   "lufs": -19.0,
+   "true_peak_dbfs": -3.3,
+   "sha256": "3d58e8f50691afb9424d4d362ab16442f747579c2275be6d3b60bc401d39a4ac"
+  },
+  "public/audio/exam-a1/m3/hoeren-t2-g4-a.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -4.6,
+   "sha256": "c3c079e90e604400e858cacb55ebe5b044b18c1c9220764e695d881f10b21be8"
+  },
+  "public/audio/exam-a1/m3/hoeren-t2-g4-b.mp3": {
+   "lufs": -19.1,
+   "true_peak_dbfs": -2.4,
+   "sha256": "f08dba4d1f8f2a18c4fa01c676f52f2902811bb0ca7435dc9d6db2e942f18cf7"
+  },
+  "public/audio/exam-a1/m3/hoeren-t2-g5-a.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -5.0,
+   "sha256": "c751eb0b4459cd79ca323e9a7e5cbc7891620941581cacf4b0ada7d947b122c3"
+  },
+  "public/audio/exam-a1/m3/hoeren-t2-g5-b.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -4.0,
+   "sha256": "9239c2cd5d9516a2f88e88e7b290a17212aa74d263cc57c83fc483aaaae70521"
+  },
+  "public/audio/exam-a1/m3/hoeren-t2-g6-a.mp3": {
+   "lufs": -19.6,
+   "true_peak_dbfs": -3.5,
+   "sha256": "0f5b4811aae261d8110aa5a332eeef490d3b39cd992d69845a0b625e11d21172"
+  },
+  "public/audio/exam-a1/m3/hoeren-t2-g6-b.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.1,
+   "sha256": "da4e9e9232ecbca00f79b5141add38f1e7be886fec3107db0d8aa99af1ad265e"
+  },
+  "public/audio/exam-a1/m3/hoeren-t3-n1.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -4.0,
+   "sha256": "5cbf11dbec0cff124a6b75a090b1ba1ad7da40476fe457b70352d8f37743c211"
+  },
+  "public/audio/exam-a1/m3/hoeren-t3-n2.mp3": {
+   "lufs": -19.1,
+   "true_peak_dbfs": -3.2,
+   "sha256": "62c44593e6602b8ab85e0968b9377e802b6d12168dad3a43e00f5eab1c2dfa84"
+  },
+  "public/audio/exam-a1/m3/hoeren-t3-n3.mp3": {
+   "lufs": -19.2,
+   "true_peak_dbfs": -2.4,
+   "sha256": "90cbf4aef07c99d033ba4e63621c8e1198d90e6ef9c4755e7d39432eab02a34d"
+  },
+  "public/audio/exam-a1/m3/hoeren-t3-n4.mp3": {
+   "lufs": -19.7,
+   "true_peak_dbfs": -2.6,
+   "sha256": "9bc88c626cdac5121cee7d36f80209c881eeaaf5fb7c2026b0303972b1c01e3f"
+  },
+  "public/audio/exam-a1/m3/hoeren-t3.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -3.1,
+   "sha256": "50a9d9d318ebfc9510e576382d29b7bc50f7195072a64e14b336466af863bf91"
+  },
+  "public/audio/exam-a2/hoeren-a2-t1.mp3": {
+   "lufs": -19.1,
+   "true_peak_dbfs": -3.0,
+   "sha256": "57e2b9912ceb8e0d0b53172c530b6a8f31184415f7442b11fda9baeb63f17dc0"
+  },
+  "public/audio/exam-a2/hoeren-a2-t2.mp3": {
+   "lufs": -19.8,
+   "true_peak_dbfs": -1.6,
+   "sha256": "26fe5ef11e4dccb2fa123f572d9ade9feb5c659f35eb4bf5692516c983067e8b"
+  },
+  "public/audio/exam-a2/hoeren-a2-t3-g1.mp3": {
+   "lufs": -19.9,
+   "true_peak_dbfs": -2.3,
+   "sha256": "0393130d77b4a75d24aacff63b55a12a00a09b5afad9c00049933aa3fc8253d5"
+  },
+  "public/audio/exam-a2/hoeren-a2-t3-g2.mp3": {
+   "lufs": -20.2,
+   "true_peak_dbfs": -2.5,
+   "sha256": "34b84889792562e258ec8eb6479615db6d45008f8748e1a9c22ed088291ed770"
+  },
+  "public/audio/exam-a2/hoeren-a2-t3-g3.mp3": {
+   "lufs": -19.7,
+   "true_peak_dbfs": -2.9,
+   "sha256": "6511995efddd01bf33c3e94272b9c800b9dff87a2004e5decf507979c4b59a2d"
+  },
+  "public/audio/exam-a2/hoeren-a2-t3-g4.mp3": {
+   "lufs": -19.8,
+   "true_peak_dbfs": -4.5,
+   "sha256": "ecd50b92635792dc695399f0deae8f8d0ac7ce1ea7bd9949f73d4789afdce0c7"
+  },
+  "public/audio/exam-a2/hoeren-a2-t3-g5.mp3": {
+   "lufs": -19.6,
+   "true_peak_dbfs": -3.5,
+   "sha256": "727e674a6ecd5248cf550fa6b84e6d59836c43446c30d6b1ebf9a1d40555116f"
+  },
+  "public/audio/exam-a2/hoeren-a2-t4.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -1.9,
+   "sha256": "890b8113f851a6754540e801295e1bb086b367b36dc2ddb9908b15c5ecafdf78"
+  },
+  "public/audio/exam-a2/m2/hoeren-a2-t1.mp3": {
+   "lufs": -19.6,
+   "true_peak_dbfs": -2.0,
+   "sha256": "cccfb9ef9f50c4172476dc8ab3b0bcc107ed561608206693850914bff55595fc"
+  },
+  "public/audio/exam-a2/m2/hoeren-a2-t2.mp3": {
+   "lufs": -20.0,
+   "true_peak_dbfs": -3.0,
+   "sha256": "b23fc78cefb625cdca61e688ef756e81944fe484c5437079799f586889c397e7"
+  },
+  "public/audio/exam-a2/m2/hoeren-a2-t3-g1.mp3": {
+   "lufs": -19.9,
+   "true_peak_dbfs": -4.1,
+   "sha256": "4c375f9e22e58f60747b0bd931f1c2f74eba88ad222764023319876c727821ad"
+  },
+  "public/audio/exam-a2/m2/hoeren-a2-t3-g2.mp3": {
+   "lufs": -20.1,
+   "true_peak_dbfs": -4.4,
+   "sha256": "57b51f3377622556a890cbb3e5db4ca5297d74f5500882c815fc60f335934bd4"
+  },
+  "public/audio/exam-a2/m2/hoeren-a2-t3-g3.mp3": {
+   "lufs": -19.7,
+   "true_peak_dbfs": -4.2,
+   "sha256": "f0d559bc3983a197436a349fb7e00f3b1bf84d88ff16810a0f260a29f00a71f7"
+  },
+  "public/audio/exam-a2/m2/hoeren-a2-t3-g4.mp3": {
+   "lufs": -20.0,
+   "true_peak_dbfs": -3.7,
+   "sha256": "55a5fd13fcf23987592cf4c142abf2a890db274a843805dab74399e63c73f88a"
+  },
+  "public/audio/exam-a2/m2/hoeren-a2-t3-g5.mp3": {
+   "lufs": -19.9,
+   "true_peak_dbfs": -3.0,
+   "sha256": "a4735a2e7e1db9924c5336df606f4a7a69ef6549e2a798163ec598eaac40935f"
+  },
+  "public/audio/exam-a2/m2/hoeren-a2-t4.mp3": {
+   "lufs": -19.0,
+   "true_peak_dbfs": -1.9,
+   "sha256": "20785819c8d299155b789f3e1f5c7d19f0b7b9a3c1e36d0affd5922ea1a282f8"
+  },
+  "public/audio/exam-a2/m3/hoeren-a2-t1.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -1.9,
+   "sha256": "7aa96cc7c6c017fd4d7fb44b43ec66cb71345a1e52318c8391e0f88466b6e5b8"
+  },
+  "public/audio/exam-a2/m3/hoeren-a2-t2.mp3": {
+   "lufs": -20.0,
+   "true_peak_dbfs": -3.6,
+   "sha256": "4e9b37b3edf3dfac2fbffaa1af3caad4f7420dcf25e1c9a0eccfe028bf18c668"
+  },
+  "public/audio/exam-a2/m3/hoeren-a2-t3-g1.mp3": {
+   "lufs": -20.0,
+   "true_peak_dbfs": -3.2,
+   "sha256": "2a9c74bbcb6b62f062096438edc08a216d0a510c600696bb29bed978483ff8f2"
+  },
+  "public/audio/exam-a2/m3/hoeren-a2-t3-g2.mp3": {
+   "lufs": -20.1,
+   "true_peak_dbfs": -3.2,
+   "sha256": "9bec1c528e8e00519de849d0e1c0f61317f336d38503e7aea3e7c80fe7abbb01"
+  },
+  "public/audio/exam-a2/m3/hoeren-a2-t3-g3.mp3": {
+   "lufs": -20.1,
+   "true_peak_dbfs": -2.2,
+   "sha256": "dd65c2ac4d9b0cecebc6f5f43c5c2bda7a7aadba1c510dd133c2777d3046b935"
+  },
+  "public/audio/exam-a2/m3/hoeren-a2-t3-g4.mp3": {
+   "lufs": -20.1,
+   "true_peak_dbfs": -3.5,
+   "sha256": "ec2c89d5b3339c78964c1c5335ba62b8154b88a8553ff536e106dcd9b460d808"
+  },
+  "public/audio/exam-a2/m3/hoeren-a2-t3-g5.mp3": {
+   "lufs": -20.0,
+   "true_peak_dbfs": -4.0,
+   "sha256": "b05feb80d376a21ec4fab4a848b0089bcdf728b6be357e47a589dfd4e286476e"
+  },
+  "public/audio/exam-a2/m3/hoeren-a2-t4.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -3.7,
+   "sha256": "47176913d308be0516634ebd2ba2ec8adba758c473c5795befc6d7a31f208e98"
+  },
+  "public/audio/exam-b1/hoeren-b1-t1-1.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -0.8,
+   "sha256": "809c6b82c69bcc10edd645cc859e55dcab6ea2b6e584360545efe2d8aa867171"
+  },
+  "public/audio/exam-b1/hoeren-b1-t1-2.mp3": {
+   "lufs": -19.6,
+   "true_peak_dbfs": -4.6,
+   "sha256": "40dcc0ea5e064cfecd8a8aecdd50f126e13b9383348a43861a560a117d384732"
+  },
+  "public/audio/exam-b1/hoeren-b1-t1-3.mp3": {
+   "lufs": -19.0,
+   "true_peak_dbfs": -2.7,
+   "sha256": "b203de970a014dd96fd23c665a30f77d0c4728cbe87e6cac0f8fe1bf48c3ce43"
+  },
+  "public/audio/exam-b1/hoeren-b1-t1-4.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -3.2,
+   "sha256": "cac817d2a6f63b22bdf142bd801413af24d9431f5485f81d7f3aea406e3124f3"
+  },
+  "public/audio/exam-b1/hoeren-b1-t1-5.mp3": {
+   "lufs": -19.8,
+   "true_peak_dbfs": -1.9,
+   "sha256": "f1b497f5efcee7a3d8ab6fb5c0d6205ade9dc800ae46ae4d472982a6f670cd81"
+  },
+  "public/audio/exam-b1/hoeren-b1-t2-g1.mp3": {
+   "lufs": -19.9,
+   "true_peak_dbfs": -4.0,
+   "sha256": "eada777457699fc9286460547ce7dbf1e82af309406fe179a897a4e074f45eb3"
+  },
+  "public/audio/exam-b1/hoeren-b1-t2-g2.mp3": {
+   "lufs": -20.1,
+   "true_peak_dbfs": -2.8,
+   "sha256": "6acb65df1de3559a77748747f55092a1094837345700588dd126f365a14e98bf"
+  },
+  "public/audio/exam-b1/hoeren-b1-t2-g3.mp3": {
+   "lufs": -19.9,
+   "true_peak_dbfs": -4.2,
+   "sha256": "54dd9e2188dd1443965bcce837ffcae27b9477241649bf059c43684e9b1c227e"
+  },
+  "public/audio/exam-b1/hoeren-b1-t2-g4.mp3": {
+   "lufs": -19.7,
+   "true_peak_dbfs": -3.5,
+   "sha256": "df5a2c314a290afc7ac6be11e0f2f86e6a952ad245bf61266226b7242f745407"
+  },
+  "public/audio/exam-b1/hoeren-b1-t2-g5.mp3": {
+   "lufs": -19.9,
+   "true_peak_dbfs": -3.6,
+   "sha256": "665b011d794ea50f0ea1376f655a6af872fb0454b6ba78f094a0c9c4b57f4a08"
+  },
+  "public/audio/exam-b1/hoeren-b1-t3.mp3": {
+   "lufs": -19.7,
+   "true_peak_dbfs": -1.8,
+   "sha256": "76099d84856634615de9ae7262d5773f7ee5083e32fce4f63d69a3785e1bcd60"
+  },
+  "public/audio/exam-b1/hoeren-b1-t4-a.mp3": {
+   "lufs": -19.8,
+   "true_peak_dbfs": -1.0,
+   "sha256": "f9ac48541b804f59bc989f9d61f70aac9c3c738b18f0294fde8c7a7d7b7a1bcd"
+  },
+  "public/audio/exam-b1/hoeren-b1-t4-b.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -3.4,
+   "sha256": "cd742b0023d462953cc015a49266512a952a226ef7f0de8b7990a9655f9f28fc"
+  },
+  "public/audio/exam-b1/m2/hoeren-b1-t1-1.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -4.3,
+   "sha256": "aeb431acddcf69f0d3efd6fc75cdda7613fd5e3542597a0265a40223e4952dcc"
+  },
+  "public/audio/exam-b1/m2/hoeren-b1-t1-2.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -3.3,
+   "sha256": "0b2048bb4689f4090a109dd601638cf811cd2eaea9755efd1f840bfca5324f95"
+  },
+  "public/audio/exam-b1/m2/hoeren-b1-t1-3.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -3.8,
+   "sha256": "0919abc533380030a6b2b9e6fb76d568fced64e910a6ca410c64ba46f81032d6"
+  },
+  "public/audio/exam-b1/m2/hoeren-b1-t1-4.mp3": {
+   "lufs": -19.2,
+   "true_peak_dbfs": -3.3,
+   "sha256": "6bbf736112a104ef06e3d4e4847aaaa73c383cbdc1a158e59c19478cd34e41c1"
+  },
+  "public/audio/exam-b1/m2/hoeren-b1-t1-5.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -2.6,
+   "sha256": "329b5d5fe8d520505d453a19b2b1d6bf5784796ab0b2af4838cabed3d00773ee"
+  },
+  "public/audio/exam-b1/m2/hoeren-b1-t2-g1.mp3": {
+   "lufs": -20.1,
+   "true_peak_dbfs": -2.4,
+   "sha256": "2d60c3618480a58bc35974f7ea5bafb85e0f8a300de11cc13643478a3c158aa9"
+  },
+  "public/audio/exam-b1/m2/hoeren-b1-t2-g2.mp3": {
+   "lufs": -19.9,
+   "true_peak_dbfs": -2.0,
+   "sha256": "48014562ac479c26cb62203e35501ff54977d945eeaeb241615a60480bf95055"
+  },
+  "public/audio/exam-b1/m2/hoeren-b1-t2-g3.mp3": {
+   "lufs": -19.7,
+   "true_peak_dbfs": -3.1,
+   "sha256": "3bd2a12afe9503f292bda49749b38134259eaf8d1955921d2148c94215a47948"
+  },
+  "public/audio/exam-b1/m2/hoeren-b1-t2-g4.mp3": {
+   "lufs": -19.8,
+   "true_peak_dbfs": -4.2,
+   "sha256": "0d49fcc9b7215672ed06786f16c28d1a69f603dc2b5664a33d31b81fd1174730"
+  },
+  "public/audio/exam-b1/m2/hoeren-b1-t2-g5.mp3": {
+   "lufs": -19.8,
+   "true_peak_dbfs": -2.6,
+   "sha256": "643a2b634a4a9a25a20b3c2fd6f154e07fbb72659909f4384b42f7b7c9928341"
+  },
+  "public/audio/exam-b1/m2/hoeren-b1-t3.mp3": {
+   "lufs": -19.8,
+   "true_peak_dbfs": -2.2,
+   "sha256": "33777e02f1185da9c5da66aaf19df43e08600d303e64568ccaa8b2c9f4917580"
+  },
+  "public/audio/exam-b1/m2/hoeren-b1-t4-a.mp3": {
+   "lufs": -19.1,
+   "true_peak_dbfs": -2.1,
+   "sha256": "9ca555cba7d82f64bc3563a136a702598301377da65677bc45c9a0ee7db22b05"
+  },
+  "public/audio/exam-b1/m2/hoeren-b1-t4-b.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -1.9,
+   "sha256": "618d8d651eb0e6c8d09326d59584fa476de53e433e9e055809d23c678f98306b"
+  },
+  "public/audio/exam-b1/m3/hoeren-b1-t1-1.mp3": {
+   "lufs": -19.2,
+   "true_peak_dbfs": -2.4,
+   "sha256": "a42665be13f4b52d33a4af2b8fe8914d5631cd362d3c0cc57fc0beccbea18125"
+  },
+  "public/audio/exam-b1/m3/hoeren-b1-t1-2.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -3.2,
+   "sha256": "2a1acadf43827bbd8407d5b3f7ba81903a3a5330af2001bb2055482b9a01da8d"
+  },
+  "public/audio/exam-b1/m3/hoeren-b1-t1-3.mp3": {
+   "lufs": -19.1,
+   "true_peak_dbfs": -3.8,
+   "sha256": "850462247b3ea4027fceedb022196bf050053d060b02688e79e214e7f23ab8a2"
+  },
+  "public/audio/exam-b1/m3/hoeren-b1-t1-4.mp3": {
+   "lufs": -19.2,
+   "true_peak_dbfs": -2.8,
+   "sha256": "09b7c3d952fba6de4a905bafd652bdc1c5286fc1820cc46b3747f01a5471fb4e"
+  },
+  "public/audio/exam-b1/m3/hoeren-b1-t1-5.mp3": {
+   "lufs": -19.6,
+   "true_peak_dbfs": -4.1,
+   "sha256": "367e3a6205fb5b7d9c190d8539c284d38e0c3e20d6ef60196505a26e605a991c"
+  },
+  "public/audio/exam-b1/m3/hoeren-b1-t2-g1.mp3": {
+   "lufs": -19.8,
+   "true_peak_dbfs": -3.0,
+   "sha256": "1561fd9502305acf84e544ea6d65f7927cb8839ca50bbad41aa483b12f85fea9"
+  },
+  "public/audio/exam-b1/m3/hoeren-b1-t2-g2.mp3": {
+   "lufs": -19.7,
+   "true_peak_dbfs": -4.7,
+   "sha256": "6434b60847f875d421e690da37a1c99587632247ff2af5df64dbd54d8e94cb9f"
+  },
+  "public/audio/exam-b1/m3/hoeren-b1-t2-g3.mp3": {
+   "lufs": -19.7,
+   "true_peak_dbfs": -2.4,
+   "sha256": "ca8a3f004f0bc701679243d2892466b4b53d1495905c302d43751a0748325f7c"
+  },
+  "public/audio/exam-b1/m3/hoeren-b1-t2-g4.mp3": {
+   "lufs": -19.7,
+   "true_peak_dbfs": -2.8,
+   "sha256": "a62e4e451d53b367912c9820cb4ad56ecb732957f67afb7c7fa58d50e24cbce1"
+  },
+  "public/audio/exam-b1/m3/hoeren-b1-t2-g5.mp3": {
+   "lufs": -19.6,
+   "true_peak_dbfs": -3.5,
+   "sha256": "d2c5e75fcb8724cef60cc7aa98afc65a965bc270c10ec340243eb1e39bf418ba"
+  },
+  "public/audio/exam-b1/m3/hoeren-b1-t3.mp3": {
+   "lufs": -19.8,
+   "true_peak_dbfs": -0.6,
+   "sha256": "840b1814e94f241d41dca159a79d793be63e185267f513b0039f60f94565ed31"
+  },
+  "public/audio/exam-b1/m3/hoeren-b1-t4-a.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -2.5,
+   "sha256": "38fff24b59425fb760213575b92c4847716cd75962126327f1b4d53d078d24e1"
+  },
+  "public/audio/exam-b1/m3/hoeren-b1-t4-b.mp3": {
+   "lufs": -20.1,
+   "true_peak_dbfs": -2.9,
+   "sha256": "f19ba1eb1153c15173593819c1c383771fca5c820a9a13b7f310bc065b2bef95"
+  },
+  "public/audio/exam-b2-sim/h1.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.5,
+   "sha256": "9e1ce08f0aa0828d88d02f8f6a8130130c614da04b13c8a40b9fbef57571dc87"
+  },
+  "public/audio/exam-b2-sim/h2.mp3": {
+   "lufs": -19.6,
+   "true_peak_dbfs": -3.1,
+   "sha256": "b3fa58c626db332b98018347e658227103787de463d52c176dc3b3921b0e5488"
+  },
+  "public/audio/exam-b2-sim/h3.mp3": {
+   "lufs": -19.2,
+   "true_peak_dbfs": -3.6,
+   "sha256": "062c23abfecff74589a3694c5dd85fac18041f65874f8a3e9274f10c83dbeaa2"
+  },
+  "public/audio/exam-b2-sim/h4.mp3": {
+   "lufs": -19.0,
+   "true_peak_dbfs": -4.3,
+   "sha256": "68b82ebe675246bc66a1ebd2b9879c86f5235c18619cdeb48c895a5d487d1eb5"
+  },
+  "public/audio/exam-b2/a/hoeren-t1.mp3": {
+   "lufs": -19.7,
+   "true_peak_dbfs": -1.9,
+   "sha256": "d2861ebbdf7fc6f1d37f4d6bfc1d568604e5143640e9bc909a6dfef1764e1538"
+  },
+  "public/audio/exam-b2/a/hoeren-t2.mp3": {
+   "lufs": -19.7,
+   "true_peak_dbfs": -1.9,
+   "sha256": "211cb76a34a4da1dc87884c77769297a0f423252433f456b660a0073c43623a0"
+  },
+  "public/audio/exam-b2/a/hoeren-t3.mp3": {
+   "lufs": -19.8,
+   "true_peak_dbfs": -1.4,
+   "sha256": "4e1bf8b078ec08882cbcb5aaf6d37b0647913414d3e5093e062030436f9e184c"
+  },
+  "public/audio/exam-b2/a/hoeren-t4-a.mp3": {
+   "lufs": -19.7,
+   "true_peak_dbfs": -1.4,
+   "sha256": "e1b1952ec3a7769b3bd1ff2ebf18ee65df769abbe3a9c95929096a998f7ed86d"
+  },
+  "public/audio/exam-b2/a/hoeren-t4-b.mp3": {
+   "lufs": -19.8,
+   "true_peak_dbfs": -1.5,
+   "sha256": "9fc19b45ccd8adc9059cf6b1997313314ae42b072ecde27594dc8d1a14ff6ec4"
+  },
+  "public/audio/exam-b2/b/hoeren-t1.mp3": {
+   "lufs": -19.7,
+   "true_peak_dbfs": -1.5,
+   "sha256": "ac4b006255836890264de2f007f8da3bfdc59ba79a7f2c40697926c457649a77"
+  },
+  "public/audio/exam-b2/b/hoeren-t2.mp3": {
+   "lufs": -19.7,
+   "true_peak_dbfs": -1.5,
+   "sha256": "a3d9adce6fe8533919c6813cbb4da9fa91ed96dec9b5d1d4048adc852cc80196"
+  },
+  "public/audio/exam-b2/b/hoeren-t3.mp3": {
+   "lufs": -19.8,
+   "true_peak_dbfs": -0.6,
+   "sha256": "3af5e24851e36f18a911113a43d45995e8cb18d4ea255ddd5fdce26fbf2bacb6"
+  },
+  "public/audio/exam-b2/b/hoeren-t4-a.mp3": {
+   "lufs": -19.7,
+   "true_peak_dbfs": -1.6,
+   "sha256": "1a9865ecf21673a0c0d386815b6b343637da577a0684bece1f4c291051e3b099"
+  },
+  "public/audio/exam-b2/b/hoeren-t4-b.mp3": {
+   "lufs": -19.7,
+   "true_peak_dbfs": -1.3,
+   "sha256": "b94dcac8497e7b4660d4c2b11b0ed2dd6465581cd9ffbf705737fcae8b38a31d"
+  },
+  "public/audio/exam-b2/c/hoeren-t1.mp3": {
+   "lufs": -19.7,
+   "true_peak_dbfs": -1.3,
+   "sha256": "a98fd4f6e9ebaa64eee8995ef56bd8964e7fb4d85e7dd444102524a161f80d13"
+  },
+  "public/audio/exam-b2/c/hoeren-t2.mp3": {
+   "lufs": -19.8,
+   "true_peak_dbfs": -1.8,
+   "sha256": "defa48e95d328dc4b547a456724b97faad38b7141c7f2fe7f0c4cbfdfa0af095"
+  },
+  "public/audio/exam-b2/c/hoeren-t3.mp3": {
+   "lufs": -19.8,
+   "true_peak_dbfs": -1.3,
+   "sha256": "568d1974c7f9822e44f4461d4269e767c2624d145e58ba506d428c6d05c002be"
+  },
+  "public/audio/exam-b2/c/hoeren-t4-a.mp3": {
+   "lufs": -19.9,
+   "true_peak_dbfs": -1.5,
+   "sha256": "63b86fbc4b0e469e11a04adf1c4211430706cb8ad45c44b743df8a43d4d263de"
+  },
+  "public/audio/exam-b2/c/hoeren-t4-b.mp3": {
+   "lufs": -19.7,
+   "true_peak_dbfs": -1.4,
+   "sha256": "5f4f441242392409f9488c03af4a9da57e2c1332e3e5451e5bcd4c67bddc0b7e"
+  },
+  "public/audio/lessons/a1-02/ls-a1-02-2-1.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -3.0,
+   "sha256": "924a5b2eb367b155fb4817c472940dd40f2eb31c1fc1218c9d6fc3dc58025c93"
+  },
+  "public/audio/lessons/a1-02/ls-a1-02-2-2.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -3.2,
+   "sha256": "d876105bded791eca37ce4067566ab3c4c97b3272ef8bef99a46caf325ab83a5"
+  },
+  "public/audio/lessons/a1-02/ls-a1-02-2-3.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -2.4,
+   "sha256": "efe50e6c7d518ff533327389f4468c126fbb59534c3410dc28a9ac514d1ee7e3"
+  },
+  "public/audio/lessons/a1-02/ls-a1-02-2-4.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -3.6,
+   "sha256": "0c6e59ebf96cae168cf54f3a5383c5dd324d7c4486c334f77fdfa0dc5da906d8"
+  },
+  "public/audio/lessons/a1-02/ls-a1-02-2-5.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -3.6,
+   "sha256": "49ed9bc7adb85244c2c704ec9d92bf9d2bd02d54264523d602f588903bc316b4"
+  },
+  "public/audio/lessons/a1-02/ls-a1-02-2-6.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -4.7,
+   "sha256": "7f40afa0cb57c2e17b81aa93977c06ae4e98585c1ebf87d2b284a9c87f8cf4b3"
+  },
+  "public/audio/lessons/a1-03/ls-a1-03-3-1.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -5.1,
+   "sha256": "a53864d652fc78a4b5614533191bc15816b92a43cf9eeb6f394f771519be7e1f"
+  },
+  "public/audio/lessons/a1-03/ls-a1-03-3-2.mp3": {
+   "lufs": -19.0,
+   "true_peak_dbfs": -2.5,
+   "sha256": "16b8dc610d3bc20be4d726e5617614e88b6d9474ec42f643eafed8d6be71ec46"
+  },
+  "public/audio/lessons/a1-03/ls-a1-03-3-3.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -5.8,
+   "sha256": "43a70e87f68f5b8971f66453d24f37e7a0743a14d754eee7c111e2c464577256"
+  },
+  "public/audio/lessons/a1-03/ls-a1-03-3-4.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -4.1,
+   "sha256": "28dc308e534d6abf6cf7667b8d09b1a6b7a88d32bf94b789183cfbe8e32393d8"
+  },
+  "public/audio/lessons/a1-03/ls-a1-03-3-5.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -5.0,
+   "sha256": "20a305b8832e10ffaf0fe4bd80773be3c550cef4156880a1734b90156bd947e9"
+  },
+  "public/audio/lessons/a1-03/ls-a1-03-3-6.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -7.0,
+   "sha256": "f5bfedc46233445d774f79b21e4ae7b57c1d8caccc16e8c093c1b15534699e13"
+  },
+  "public/audio/lessons/a1-04/ls-a1-04-3-1.mp3": {
+   "lufs": -19.7,
+   "true_peak_dbfs": -4.9,
+   "sha256": "aad325302f87902adaaa074d09ed056c693475d8bcedc376c2f90f0ccab13aa0"
+  },
+  "public/audio/lessons/a1-04/ls-a1-04-3-2.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.0,
+   "sha256": "9271db7520b3fb315632c4863cb91ed9e87f0842e53b51795364a1fa30c02b1d"
+  },
+  "public/audio/lessons/a1-04/ls-a1-04-3-3.mp3": {
+   "lufs": -19.8,
+   "true_peak_dbfs": -4.2,
+   "sha256": "1c1ebb6ef3d2b8ed7a6b3bef94993248952d9d2a6349041f053bee4c7839824d"
+  },
+  "public/audio/lessons/a1-04/ls-a1-04-3-4.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -3.2,
+   "sha256": "75773991416dcf4da1432c5e5edfa8c0425cd5f346201fa1a49195a50223acd5"
+  },
+  "public/audio/lessons/a1-04/ls-a1-04-3-5.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -5.0,
+   "sha256": "101ad5415961a02e5d1c83867668db1e720bcc76c761ccf5c9510c6cee93aea1"
+  },
+  "public/audio/lessons/a1-04/ls-a1-04-3-6.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.2,
+   "sha256": "e10110245a18d76c65a5e563fd1b2c0f31bcac78097eff06b7387dd95e8ea799"
+  },
+  "public/audio/lessons/a1-05/ls-a1-05-3-1.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -6.1,
+   "sha256": "2d54c99b2c49c56a46440f7632dbacd57c4bc66ae00ef5a33b0de534f2ecdd5c"
+  },
+  "public/audio/lessons/a1-05/ls-a1-05-3-2.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -3.4,
+   "sha256": "cab52114db329f599d86d009f57f34dd5c1a0090a3ff1d5c95315d9f78bbde6a"
+  },
+  "public/audio/lessons/a1-05/ls-a1-05-3-3.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -6.7,
+   "sha256": "306ae8387c7bf258282f2d8003978a6d8c5676ed3138ff8b2c08e63507c9a21b"
+  },
+  "public/audio/lessons/a1-05/ls-a1-05-3-4.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -3.8,
+   "sha256": "47b51f821b8ee40d368b454de93b1f10ce38660a4f420a3ed2c49237564de8ae"
+  },
+  "public/audio/lessons/a1-05/ls-a1-05-3-5.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -6.4,
+   "sha256": "aa0704b28561040763d4a4038573d167c4902f27068884b4ac0c48cf40b4fe8d"
+  },
+  "public/audio/lessons/a1-05/ls-a1-05-3-6.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -4.2,
+   "sha256": "54debde4551844b0d40cd39ad24e8c801214b67cde5db08526794fa794ba603e"
+  },
+  "public/audio/lessons/a1-06/ls-a1-06-3-1.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -4.7,
+   "sha256": "506a9bafedef469225a1067b5bd5bf5a3b3a131510d683c56263c15d28a1f6c7"
+  },
+  "public/audio/lessons/a1-06/ls-a1-06-3-2.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.7,
+   "sha256": "d1b63c4cef34009c864961f2f4365ad42f2ca1ffa82a1fd81f562cb0dcb95bc3"
+  },
+  "public/audio/lessons/a1-06/ls-a1-06-3-3.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -5.1,
+   "sha256": "44868ef4b21b761006ea263b7acacb3d9bf8595af9f5cd78bd3840e230a5a67e"
+  },
+  "public/audio/lessons/a1-06/ls-a1-06-3-4.mp3": {
+   "lufs": -19.1,
+   "true_peak_dbfs": -2.7,
+   "sha256": "2ccad94912fe656993525d415fdd1e93c3dba297a75fc1c1dd906e2e7d7c3d4c"
+  },
+  "public/audio/lessons/a1-06/ls-a1-06-3-5.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -6.7,
+   "sha256": "966133a7e0f99f29001422bc9ba7a47d6a19cd320c9e7351b4cdbb035fdf879f"
+  },
+  "public/audio/lessons/a1-06/ls-a1-06-3-6.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -2.2,
+   "sha256": "23fcf0e5d68d2f320b08e5ca33b215e80f9cf8402e1d7aad5dde6cc1ac44ed8e"
+  },
+  "public/audio/lessons/a1-07/ls-a1-07-kiosk-1.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -3.7,
+   "sha256": "a02073d6d9f56b9960d1cf5d52ffeab49951dd7f7d48d68bf65298376e539d82"
+  },
+  "public/audio/lessons/a1-07/ls-a1-07-kiosk-2.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -4.1,
+   "sha256": "644271bceb8d688a1da713cc7c84f634f5bc6c6c110945c423ed4b8bec5819da"
+  },
+  "public/audio/lessons/a1-07/ls-a1-07-kiosk-3.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -6.8,
+   "sha256": "49818d800238d79d515ceae751db2d0093dbdae561567ff09bc6f13714eb5692"
+  },
+  "public/audio/lessons/a1-07/ls-a1-07-kiosk-4.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -3.1,
+   "sha256": "dc7c359fb349f5de904bcc03f3771b825dc893537b08f1da56123bd026ab6fe8"
+  },
+  "public/audio/lessons/a1-07/ls-a1-07-kiosk-5.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -5.5,
+   "sha256": "b42aa6c494edb8d21b3a5c61fac185a8dd05985d82b6c4d224b08a92c4c5bf0f"
+  },
+  "public/audio/lessons/a1-07/ls-a1-07-kiosk-6.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -3.8,
+   "sha256": "1fe29147f579773141b2a0890c359c03beb85d01b88ddc9a914a2c92423fa523"
+  },
+  "public/audio/lessons/a1-08/ls-a1-08-3-1.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -5.1,
+   "sha256": "bf9e807c41edc41bfaa33a91f5ed5c3b9d11ce319faaf56dc5af24c0338c8c64"
+  },
+  "public/audio/lessons/a1-08/ls-a1-08-3-2.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -4.2,
+   "sha256": "e8da5c2cb57e3a01c4d7bf79a2f59713c804bad7e6759459bd0231f8ef1d8e96"
+  },
+  "public/audio/lessons/a1-08/ls-a1-08-3-3.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -5.0,
+   "sha256": "a5789b77e7ac7b55e7bfcb5c585c6482f5acc194e66e72db3709c06aa156666f"
+  },
+  "public/audio/lessons/a1-08/ls-a1-08-3-4.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -5.1,
+   "sha256": "a7a6f843db83182d8e884b19a41c52edde4b4aa62b34b98ab8830a6de09c9040"
+  },
+  "public/audio/lessons/a1-08/ls-a1-08-3-5.mp3": {
+   "lufs": -18.7,
+   "true_peak_dbfs": -2.1,
+   "sha256": "ead493e5cb404c1d350f248677bdd6474a8ebeeffe18bd4add7a9cb2b112c268"
+  },
+  "public/audio/lessons/a1-08/ls-a1-08-3-6.mp3": {
+   "lufs": -19.6,
+   "true_peak_dbfs": -4.2,
+   "sha256": "531265a2d682119f857c391ca4e3d2dfbdeac073f4df0308c190d06583a5fd4a"
+  },
+  "public/audio/lessons/a1-09/ls-a1-09-3-1.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -2.8,
+   "sha256": "b82c9cc48780b137905eaecff425e184621e083148033368607360066a7acae8"
+  },
+  "public/audio/lessons/a1-09/ls-a1-09-3-2.mp3": {
+   "lufs": -19.7,
+   "true_peak_dbfs": -5.0,
+   "sha256": "d5aea009e5e5837d7dffa2f0c31081516800aaeaadefb5d9bb340c043b9f48aa"
+  },
+  "public/audio/lessons/a1-09/ls-a1-09-3-3.mp3": {
+   "lufs": -19.7,
+   "true_peak_dbfs": -4.2,
+   "sha256": "fca840e6e9098f759ec793520579a5db1676e21b91b77f2cacd5863499772729"
+  },
+  "public/audio/lessons/a1-09/ls-a1-09-3-4.mp3": {
+   "lufs": -21.7,
+   "true_peak_dbfs": -8.2,
+   "sha256": "3cb4e278959c105d02ed0692c6353183265af0bddb0d06cce7004209d6eae963"
+  },
+  "public/audio/lessons/a1-09/ls-a1-09-3-5.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -4.1,
+   "sha256": "d1d02cc44fb77450b6d2a1a54d566772e1651436baae9adc959a866df73e80f6"
+  },
+  "public/audio/lessons/a1-09/ls-a1-09-3-6.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -4.6,
+   "sha256": "fd66ce44a022c3fc77c71c30437693439754e2a277f0f0cc4467de760746b57d"
+  },
+  "public/audio/lessons/a1-10/ls-a1-10-3-1.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -5.9,
+   "sha256": "cb9449a6ffce5a55f9167c428bd6b80e1f16d125db46934491175ebe8ee7d41f"
+  },
+  "public/audio/lessons/a1-10/ls-a1-10-3-2.mp3": {
+   "lufs": -19.6,
+   "true_peak_dbfs": -2.5,
+   "sha256": "441547dbd87e174c68f3b54b5efbabf89d8c48b266d3a1f7223091f1c0b0d6ba"
+  },
+  "public/audio/lessons/a1-10/ls-a1-10-3-3.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -3.8,
+   "sha256": "e4b52ff5edef8e7e79caeb1ad1bf9bd388d794eeffd9e08f2156ce13f9ed7c19"
+  },
+  "public/audio/lessons/a1-10/ls-a1-10-3-4.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -4.2,
+   "sha256": "83bd26376e3d44a7dd1e403c9abfb5f39f458261a02457fe2c4ba9584a4621de"
+  },
+  "public/audio/lessons/a1-10/ls-a1-10-3-5.mp3": {
+   "lufs": -19.2,
+   "true_peak_dbfs": -4.3,
+   "sha256": "058155640f03ab88eb5b6bb0ddfe00331e984056817458f7a7c77c14d85ed0ee"
+  },
+  "public/audio/lessons/a1-10/ls-a1-10-3-6.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -6.6,
+   "sha256": "e32586ffd0eb8deced0eeb6ab2b60d854fb21008d03396b958daf9428bb991cd"
+  },
+  "public/audio/lessons/a1-11/ls-a1-11-3-1.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -4.6,
+   "sha256": "e696329ea2633dc2d9177e6149f26c19c18dee3f448c4e64d9eb9e6701c49991"
+  },
+  "public/audio/lessons/a1-11/ls-a1-11-3-2.mp3": {
+   "lufs": -20.0,
+   "true_peak_dbfs": -6.0,
+   "sha256": "9d64c13899ab1fcf401d5387f90119fd121613c092144d2b9d043b389b2b7eaf"
+  },
+  "public/audio/lessons/a1-11/ls-a1-11-3-3.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -4.8,
+   "sha256": "07b40c321c06a1be10dd1abc7c7f99fb1f49efe51ca6f1ac9dfaf2c32e8ac321"
+  },
+  "public/audio/lessons/a1-11/ls-a1-11-3-4.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -5.9,
+   "sha256": "c32a40a8f02b935a5fd33eaf27a234642700141b1abff07a8d4bb27a6473e2df"
+  },
+  "public/audio/lessons/a1-11/ls-a1-11-3-5.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -7.5,
+   "sha256": "d2d1faf3f9a53693ff3e272b2165a8c8bf973642f609a7b22762929142d7a006"
+  },
+  "public/audio/lessons/a1-11/ls-a1-11-3-6.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -6.4,
+   "sha256": "b705aa119e0a2f6677c76004c2c34f7410ac9cd72899a5a1544774b8591daa7c"
+  },
+  "public/audio/lessons/a1-12/ls-a1-12-3-1.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -3.2,
+   "sha256": "94035f2656fe5d712cf8bc67fe545ed70a350637214b91c4fda40c95590817d0"
+  },
+  "public/audio/lessons/a1-12/ls-a1-12-3-2.mp3": {
+   "lufs": -19.2,
+   "true_peak_dbfs": -2.6,
+   "sha256": "048d8d14824f2d63814431aa484506564c5fa18b272d9fc5e03a5dadcefb1483"
+  },
+  "public/audio/lessons/a1-12/ls-a1-12-3-3.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -4.9,
+   "sha256": "5425f0c7a01b151000a5e540169ed3f431cbfb2a1ac563b1d34acaf0d8634695"
+  },
+  "public/audio/lessons/a1-12/ls-a1-12-3-4.mp3": {
+   "lufs": -19.7,
+   "true_peak_dbfs": -2.7,
+   "sha256": "dfa18e4eec2b58afe26c14767cae0b878f775f79d2fcb5ff730a9b4a4bdfd557"
+  },
+  "public/audio/lessons/a1-12/ls-a1-12-3-5.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -6.8,
+   "sha256": "2816b500f30b533b2c361d61689c43fb950b1ee65687c7da6077533c9e553a52"
+  },
+  "public/audio/lessons/a1-12/ls-a1-12-3-6.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -6.3,
+   "sha256": "b92723270bc826358a9f74868a1e3229dc26f82360f751c5d3924545d2b02495"
+  },
+  "public/audio/lessons/a1-13/ls-a1-13-3-1.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -3.9,
+   "sha256": "5e755de9459b35f00140967fb82fd5f1b4208ae9d76608cc7ed3965a6148f56f"
+  },
+  "public/audio/lessons/a1-13/ls-a1-13-3-2.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -5.2,
+   "sha256": "3237a98c56c63024932bba490e2aa4e79e57e4938b957fc0d638307658ff88d5"
+  },
+  "public/audio/lessons/a1-13/ls-a1-13-3-3.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -4.6,
+   "sha256": "9422c9712a41b2009e83a6a86378d084e34805d0cdac827d0089b7f99fcf13b2"
+  },
+  "public/audio/lessons/a1-13/ls-a1-13-3-4.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -4.2,
+   "sha256": "d1edac57c231962b5b163ac7c899269e50fd15e3039a6a1c8f42a69a9634483a"
+  },
+  "public/audio/lessons/a1-13/ls-a1-13-3-5.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -3.5,
+   "sha256": "9a41f572bf9757386bf0f8de0bfe5b45c250c8a62dd9a0dc9a27340126e461af"
+  },
+  "public/audio/lessons/a1-13/ls-a1-13-3-6.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -2.0,
+   "sha256": "2151b371ac11cc8868e2189ec7e9a72f1f7ffbe61ef01f9bc53d6483c3d37eea"
+  },
+  "public/audio/lessons/a1-14/ls-a1-14-2-1.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -4.5,
+   "sha256": "ea2e656c71a20757ad26e364510a37e2ae622d71f2bd5b258c529e27c0fed0cd"
+  },
+  "public/audio/lessons/a1-14/ls-a1-14-2-2.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -5.4,
+   "sha256": "ceed1b104e201aa1ff14daf16e4d78f0e301127ec6ead6eff9ed1881440740f5"
+  },
+  "public/audio/lessons/a1-14/ls-a1-14-2-3.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -2.6,
+   "sha256": "f5b2faf92b7db03135219c26ed5482eb49b35b1d98af702d2c382a281757b3a7"
+  },
+  "public/audio/lessons/a1-14/ls-a1-14-2-4.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -5.6,
+   "sha256": "a89eeedc5623c5a3391ab1e58a084b20c4507946fb55421763a97f30d4e7c92e"
+  },
+  "public/audio/lessons/a1-14/ls-a1-14-2-5.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -3.4,
+   "sha256": "29b7da9a6b8c4c99a976267dab2c39d366e14c32080751ee387656c76803bbf1"
+  },
+  "public/audio/lessons/a1-14/ls-a1-14-2-6.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -5.2,
+   "sha256": "6e2683c0f6419edd74770786bd4983bdcee9e2c8a26f61bd3cb1073cc2aa236c"
+  },
+  "public/audio/lessons/a1-14/ls-a1-14-3-1.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -5.4,
+   "sha256": "f5b1668e66ad8c71be3d6240e28a70505a438a912c03632028790c022d074f0b"
+  },
+  "public/audio/lessons/a1-14/ls-a1-14-3-2.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -5.6,
+   "sha256": "fd02fade00720e2c8838e33c6b0f3701258623946beaf2129fc742d8c5fd5686"
+  },
+  "public/audio/lessons/a1-14/ls-a1-14-3-3.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -5.6,
+   "sha256": "5e43ff1f552df74c70c5222e44eb3cfb6a47b8c75a9d6488029c4606de6b4f12"
+  },
+  "public/audio/lessons/a1-14/ls-a1-14-3-4.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -4.1,
+   "sha256": "520a5d2e789b32aa84d5edb13b0f1640b392d358a85751f294287dbdc117bd57"
+  },
+  "public/audio/lessons/a1-14/ls-a1-14-3-5.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -5.3,
+   "sha256": "141bd8cdc45837de7c52726628ba145c0a404479e377eb5a28c4275a4a59fc6e"
+  },
+  "public/audio/lessons/a1-14/ls-a1-14-3-6.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -5.4,
+   "sha256": "d08194bd1163ad7c25c95b514cda32e9bf3f49a8a05afa2a18a0e665095e6912"
+  },
+  "public/audio/lessons/a2-01/ls-a2-01-3-1.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -5.2,
+   "sha256": "0e11f4ca24e4007773ed63906d3fabba5351cafb7e85f158bec04efdacf63d58"
+  },
+  "public/audio/lessons/a2-01/ls-a2-01-3-2.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -5.9,
+   "sha256": "6bc8ffefd2b41daf5a16b8de6e91ae6f11291808a6103ae053bcdc1071d2f970"
+  },
+  "public/audio/lessons/a2-01/ls-a2-01-3-3.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -4.8,
+   "sha256": "cf632e3ec12feca6a04f0b9bfc8138f25977d6a9acb0d7dbd5aa4ce3712af469"
+  },
+  "public/audio/lessons/a2-01/ls-a2-01-3-4.mp3": {
+   "lufs": -19.7,
+   "true_peak_dbfs": -3.9,
+   "sha256": "ad838168b47cbaf4226af0805de402fe36bf1db374db9678436d641c3d922d8e"
+  },
+  "public/audio/lessons/a2-01/ls-a2-01-3-5.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -8.3,
+   "sha256": "ca8ff1f64aa3fd42322b53549eb12960ac995f42e61a80549d84e2a8ebdde497"
+  },
+  "public/audio/lessons/a2-01/ls-a2-01-3-6.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -4.8,
+   "sha256": "47b4ef271be6dc1afb35592ed55200a1094a70e51b79c2a7461ddff66545e01f"
+  },
+  "public/audio/lessons/a2-02/ls-a2-02-3-1.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -1.7,
+   "sha256": "48568ff3bf01dc56b7726848ce32dd81890a7a637c95a4bba54d4d99defee3be"
+  },
+  "public/audio/lessons/a2-02/ls-a2-02-3-2.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -3.4,
+   "sha256": "0b9ccd9e26817e3dac244e542716c80e87e4bd3a20e865cc3c35de04599dbcd0"
+  },
+  "public/audio/lessons/a2-02/ls-a2-02-3-3.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -5.4,
+   "sha256": "91916f814205db6a9e7cc2fa5527b0e8db04c647219e78292de47f3d4c778d59"
+  },
+  "public/audio/lessons/a2-02/ls-a2-02-3-4.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -5.4,
+   "sha256": "d0c85d561bcd04305e0bfc0a1f628fd956397cfab7c22fb34954e1201f2fc28f"
+  },
+  "public/audio/lessons/a2-02/ls-a2-02-3-5.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -3.3,
+   "sha256": "a4cb2a680dfab141ab74e56086baea1f6b1132e2cfd1c362fd026bc40921acd6"
+  },
+  "public/audio/lessons/a2-02/ls-a2-02-3-6.mp3": {
+   "lufs": -18.4,
+   "true_peak_dbfs": -4.3,
+   "sha256": "296f5e4bd92c85cdf4adf3b5a5d0fcce0f2f8c4bcbc5c54edb731783383eb1e6"
+  },
+  "public/audio/lessons/a2-03/ls-a2-03-3-1.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -3.6,
+   "sha256": "51e371d74ebf015139390dca995e3a0550332c189f70567b6e59a098ae57171f"
+  },
+  "public/audio/lessons/a2-03/ls-a2-03-3-2.mp3": {
+   "lufs": -19.6,
+   "true_peak_dbfs": -4.9,
+   "sha256": "8a212acdfca082f77ce92b4673424b33943d8b83b727d650d133fa8618fc69b2"
+  },
+  "public/audio/lessons/a2-03/ls-a2-03-3-3.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -5.6,
+   "sha256": "439fd17423cf02741097e87cf59f3b6c5a9bfefdd3fe7180cc526ed4b220c890"
+  },
+  "public/audio/lessons/a2-03/ls-a2-03-3-4.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -1.6,
+   "sha256": "9d7d45d21bed0e9bc1a6d919f83b633f3c1c6e8aa12c28f0db3563706b27a9e1"
+  },
+  "public/audio/lessons/a2-03/ls-a2-03-3-5.mp3": {
+   "lufs": -19.0,
+   "true_peak_dbfs": -7.4,
+   "sha256": "49596eba814f61a26d3f81b10535eba4a94dcf1746c6b04d7e09f113df055609"
+  },
+  "public/audio/lessons/a2-03/ls-a2-03-3-6.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.1,
+   "sha256": "7fbb86599233e7246ff5f7d9c7e6730c70f9c3e4127a26a4f7454e0fd46f0254"
+  },
+  "public/audio/lessons/a2-04/ls-a2-04-4-1.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -6.3,
+   "sha256": "b6689b9e023c94fc39009cb98235326de49310285de7246a240fa2d5c305b2b4"
+  },
+  "public/audio/lessons/a2-04/ls-a2-04-4-2.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -3.6,
+   "sha256": "469d782507b69d154ebbc99d84e643d6a31f01f2ed78df16489ae8c8bb4cc917"
+  },
+  "public/audio/lessons/a2-04/ls-a2-04-4-3.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -4.8,
+   "sha256": "13c6a11bf47b210ea93d62081068171c01cedff69186bca59b5f3137eeb22925"
+  },
+  "public/audio/lessons/a2-04/ls-a2-04-4-4.mp3": {
+   "lufs": -19.0,
+   "true_peak_dbfs": -1.9,
+   "sha256": "265c21d4c4cd889fd2d9ccd3d5d75ca452c3d60ce9bc5306ca81b7e587545fb2"
+  },
+  "public/audio/lessons/a2-04/ls-a2-04-4-5.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -5.3,
+   "sha256": "7d05f181c014474b9c8781c803d8fc7a3063b3e98b107c8e0cf382d444b06b22"
+  },
+  "public/audio/lessons/a2-04/ls-a2-04-4-6.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -4.6,
+   "sha256": "e668c07df01fc9809e7e87c78b36336a42ce63d85c3a66be28ca95c32e408548"
+  },
+  "public/audio/lessons/a2-05/ls-a2-05-3-1.mp3": {
+   "lufs": -19.1,
+   "true_peak_dbfs": -2.9,
+   "sha256": "578af1a05bede3e2347444fff5bab6bcfc8c9695526c9187fa830f11a0a017c0"
+  },
+  "public/audio/lessons/a2-05/ls-a2-05-3-2.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -5.8,
+   "sha256": "29f11f8a8a07f55bb2b6be9df0ed98cf2eea239676d1cd5dcf48d190685766aa"
+  },
+  "public/audio/lessons/a2-05/ls-a2-05-3-3.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -4.4,
+   "sha256": "3e79688982c0c1f2d3c98afbdd498184840c046b6873bf21784e2accd5623a52"
+  },
+  "public/audio/lessons/a2-05/ls-a2-05-3-4.mp3": {
+   "lufs": -19.9,
+   "true_peak_dbfs": -4.9,
+   "sha256": "79967c3beeddb564fbdd5e39584d27cb6bc5b27250bbd60d5e49e287e17249d3"
+  },
+  "public/audio/lessons/a2-05/ls-a2-05-3-5.mp3": {
+   "lufs": -18.3,
+   "true_peak_dbfs": -3.3,
+   "sha256": "c74f7ee134ad7b0db8f30997594bb41933753feab20e1a7a97aa7293d510635c"
+  },
+  "public/audio/lessons/a2-05/ls-a2-05-3-6.mp3": {
+   "lufs": -20.1,
+   "true_peak_dbfs": -5.9,
+   "sha256": "913dea9bd53d86f703d5801671e5b34fc0e1cedd7b61f1b28d9a67262f38a683"
+  },
+  "public/audio/lessons/a2-06/ls-a2-06-3-1.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -3.8,
+   "sha256": "05c8a9b0aeb87aafa7df81077e07de6fdde407a0d32072e78b379b4ec1f58d99"
+  },
+  "public/audio/lessons/a2-06/ls-a2-06-3-2.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -4.9,
+   "sha256": "2e08ddc1e60e478dc2db64753071955966603bbfede41950232236705f9bf377"
+  },
+  "public/audio/lessons/a2-06/ls-a2-06-3-3.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -3.8,
+   "sha256": "cae8a006eb0e673808febf369718a01827b4e57c1a7fe9199d6e61ada5e8a507"
+  },
+  "public/audio/lessons/a2-06/ls-a2-06-3-4.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -4.1,
+   "sha256": "dd38bb47732e8348bc061f442fa9f8a41a7c7b362930da2830f8d11b960fd1b4"
+  },
+  "public/audio/lessons/a2-06/ls-a2-06-3-5.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -4.2,
+   "sha256": "282d6d5f0e96e56b26bf1afc2b924f243c62ec5314db2c524315658b286a212a"
+  },
+  "public/audio/lessons/a2-06/ls-a2-06-3-6.mp3": {
+   "lufs": -19.2,
+   "true_peak_dbfs": -2.4,
+   "sha256": "e20747f1a1d7f30b7da97e80303e3b4fefa4c2804fc8334f129c4180e4be7b87"
+  },
+  "public/audio/lessons/a2-06/ls-a2-06-4-1.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -5.1,
+   "sha256": "2be4c48cd68bf576d05d18e25023396d43a0718c10846610e850fff059d1717e"
+  },
+  "public/audio/lessons/a2-06/ls-a2-06-4-2.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -2.6,
+   "sha256": "bf0b84bf5c740e15cbf5626024b3821b72c7448c5af3028cfe820622f1a736fc"
+  },
+  "public/audio/lessons/a2-06/ls-a2-06-4-3.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -3.9,
+   "sha256": "f30bebd68011025214fd899e2a18d8e789f67605d8ab228e70229edf3cf1a669"
+  },
+  "public/audio/lessons/a2-06/ls-a2-06-4-4.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.8,
+   "sha256": "b206c6ebd853fc01ed3af7b383d5c5dedce6d77e8f174e2c275279b00f50ef26"
+  },
+  "public/audio/lessons/a2-06/ls-a2-06-4-5.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -4.0,
+   "sha256": "8d0194b0f73bffd6d70766c16a85f64a64bac7dd5dbeb58e612aa0df52937c52"
+  },
+  "public/audio/lessons/a2-06/ls-a2-06-4-6.mp3": {
+   "lufs": -19.1,
+   "true_peak_dbfs": -2.0,
+   "sha256": "85dfac198464618a908a5dcdabfc2dc3f5a7fe2d35ecfc147aa9b3864e483b16"
+  },
+  "public/audio/lessons/a2-07/ls-a2-07-3-1.mp3": {
+   "lufs": -19.7,
+   "true_peak_dbfs": -4.0,
+   "sha256": "2890fa7df04d8eab7cef48c3695af38452c9bdee1ce0e4bbc02dcb17c9b84138"
+  },
+  "public/audio/lessons/a2-07/ls-a2-07-3-2.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -4.1,
+   "sha256": "08351247d9e951af2c17b88794068c3857da3c52369e5b8c3f94fe857e27a6d2"
+  },
+  "public/audio/lessons/a2-07/ls-a2-07-3-3.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -1.9,
+   "sha256": "e736dd7466364cb2411d602e2f7dd318e570cdecd7f9a555b70018fc689d1f9f"
+  },
+  "public/audio/lessons/a2-07/ls-a2-07-3-4.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -3.7,
+   "sha256": "f3cc3772d0bd4ab8c7b075629851b49f4675aef9075257e8c4a60866490be2d8"
+  },
+  "public/audio/lessons/a2-07/ls-a2-07-3-5.mp3": {
+   "lufs": -18.4,
+   "true_peak_dbfs": -2.4,
+   "sha256": "53c32685668e5ad6d5fc70b3f51db9149270ed53b73d0c339f46a52a512d0c0b"
+  },
+  "public/audio/lessons/a2-07/ls-a2-07-3-6.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -5.3,
+   "sha256": "085eaf61d4795ba4a74b2b090c4538385b13d92976fd97589cfd6b0dd83ce139"
+  },
+  "public/audio/lessons/a2-07/ls-a2-07-4-1.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -5.2,
+   "sha256": "c564ed432ecae273688bb68650a40403b135fc0e9df66ea52b37450302442053"
+  },
+  "public/audio/lessons/a2-07/ls-a2-07-4-2.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -5.4,
+   "sha256": "33bebef28fe0c58cb6a661b7408a7482bd6039b878bc147a933eeb90139a54dd"
+  },
+  "public/audio/lessons/a2-07/ls-a2-07-4-3.mp3": {
+   "lufs": -18.7,
+   "true_peak_dbfs": -2.0,
+   "sha256": "0d85cd03ca39e2f43b8785f13a706425bdf91d6f0afca2de869eb6736d34e809"
+  },
+  "public/audio/lessons/a2-07/ls-a2-07-4-4.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -4.0,
+   "sha256": "ec80fccfb368eb13f5e2988eff7f5a580ba70bbdce1e4df486d3e867041319a3"
+  },
+  "public/audio/lessons/a2-07/ls-a2-07-4-5.mp3": {
+   "lufs": -18.6,
+   "true_peak_dbfs": -3.7,
+   "sha256": "26c779cadf5213df2eed37fbc6372381b8ccbd6c4e5502a391dbf96b5763042f"
+  },
+  "public/audio/lessons/a2-07/ls-a2-07-4-6.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -5.1,
+   "sha256": "a002dd4cd1a9abf4c1ff34fdb7ef7e92881a9c3b5676d789e5b4b88ee6a12332"
+  },
+  "public/audio/lessons/a2-08/ls-a2-08-3-1.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -2.6,
+   "sha256": "5a488e6253750108bdda17fee981f5ce09fba00acc9aeb010576f9c133afcaaa"
+  },
+  "public/audio/lessons/a2-08/ls-a2-08-3-2.mp3": {
+   "lufs": -19.0,
+   "true_peak_dbfs": -2.3,
+   "sha256": "1c385fcb26ee44017c9a5b1646ca19813bac688c5add3b42bd988f8889af6563"
+  },
+  "public/audio/lessons/a2-08/ls-a2-08-3-3.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -6.5,
+   "sha256": "0d606db9f2afbc4cb19e085ca09fbe05ade2a3915ad848d6a8618f00a78476c8"
+  },
+  "public/audio/lessons/a2-08/ls-a2-08-3-4.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -3.7,
+   "sha256": "a312470550933a8e6c7ca3100e93fd84be1ca74c75e70dc088db34e35fdf2e91"
+  },
+  "public/audio/lessons/a2-08/ls-a2-08-3-5.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -3.7,
+   "sha256": "f28528bf9bef698a7f486af7d03b4fa25c29d8a2470c1854968c2997c161625d"
+  },
+  "public/audio/lessons/a2-08/ls-a2-08-3-6.mp3": {
+   "lufs": -19.1,
+   "true_peak_dbfs": -4.2,
+   "sha256": "b1342370481db39a1b18efa92b9a9289e6de6e23798630ae4d5a4eb3405c9c80"
+  },
+  "public/audio/lessons/a2-08/ls-a2-08-4-1.mp3": {
+   "lufs": -19.2,
+   "true_peak_dbfs": -6.2,
+   "sha256": "d4095d00be339e848c5767c31f2d81da9d7538e0b6276fc584b07c62467953d3"
+  },
+  "public/audio/lessons/a2-08/ls-a2-08-4-2.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -4.6,
+   "sha256": "2a6787a5926b499fdc5fe4d08dad7aca27a5cfe29b1f48c362f0aea2fc3a68d1"
+  },
+  "public/audio/lessons/a2-08/ls-a2-08-4-3.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -4.7,
+   "sha256": "9758b5f6a3e67327e7ffe2a88b46a9bcc6fba348be45ac6e8858d0c5bf56088d"
+  },
+  "public/audio/lessons/a2-08/ls-a2-08-4-4.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -3.6,
+   "sha256": "535ea8ad0bffe9db0480dda9f702a748abd6acdab4c8c073e5d009289eadd68a"
+  },
+  "public/audio/lessons/a2-08/ls-a2-08-4-5.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -6.0,
+   "sha256": "76bb9a94deeb94017a591487df67a0e99f0399a0a265e72efc2d689ba84ba408"
+  },
+  "public/audio/lessons/a2-08/ls-a2-08-4-6.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -5.6,
+   "sha256": "62198f753abee92682adbcbf979c21ba4cd8418599eb8926e3dbfa90ff586ea8"
+  },
+  "public/audio/lessons/a2-09/ls-a2-09-3-1.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -5.1,
+   "sha256": "495f667ea9181888562eb8ac71a8f7057007ba438e7452b16c99a233f0178f77"
+  },
+  "public/audio/lessons/a2-09/ls-a2-09-3-2.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -4.1,
+   "sha256": "ee9c218b99fe694c687c66d81f738868b9f85b2f4088881959a9de3bdcb96951"
+  },
+  "public/audio/lessons/a2-09/ls-a2-09-3-3.mp3": {
+   "lufs": -19.6,
+   "true_peak_dbfs": -5.2,
+   "sha256": "c79a4c8802dc27259c2f91c4842d69c43daecece54adea79a4a4fe25214c3211"
+  },
+  "public/audio/lessons/a2-09/ls-a2-09-3-4.mp3": {
+   "lufs": -18.8,
+   "true_peak_dbfs": -3.7,
+   "sha256": "ac03691b40142691d2139ff5c229b782456bc25311cb440d3c26c37cab45a902"
+  },
+  "public/audio/lessons/a2-09/ls-a2-09-3-5.mp3": {
+   "lufs": -19.6,
+   "true_peak_dbfs": -4.6,
+   "sha256": "be521e09a1f40620a80eb1f0bd407f00d9d8aa3bf8a2d6b2c4871e9768b2aba5"
+  },
+  "public/audio/lessons/a2-09/ls-a2-09-3-6.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -4.8,
+   "sha256": "5e0a596f08ad3b5f82e6c92dbf4886287e5ecbb58413ae14bf0535aaab02c668"
+  },
+  "public/audio/lessons/a2-09/ls-a2-09-4-1.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -5.9,
+   "sha256": "7f47c6ca912bfac92708a2c4a3136773c3ce1c5ffb582f5e699f0f8230ae52f2"
+  },
+  "public/audio/lessons/a2-09/ls-a2-09-4-2.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -3.1,
+   "sha256": "44bd88917d606c3e29301bcda716c1f3cb5b51d925a45b0b308ef120009f2b6d"
+  },
+  "public/audio/lessons/a2-09/ls-a2-09-4-3.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -4.6,
+   "sha256": "e81587bfb8b253215416fb54f5681f18a2cdf9ceb96af8fa4afadba206509d8b"
+  },
+  "public/audio/lessons/a2-09/ls-a2-09-4-4.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -2.8,
+   "sha256": "e0e502d20cf512129f72755e5ccf445e0c5fd40cf1615abeffa3254a5edcaee5"
+  },
+  "public/audio/lessons/a2-09/ls-a2-09-4-5.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -5.2,
+   "sha256": "a77822f663f74a938a398492b21d5898245a2ee248bdcfc8af71ea73f2502775"
+  },
+  "public/audio/lessons/a2-09/ls-a2-09-4-6.mp3": {
+   "lufs": -19.1,
+   "true_peak_dbfs": -3.9,
+   "sha256": "1801b799ced5f4fb6577b17af93b07f02b45e3f98513f0ee756576172322f228"
+  },
+  "public/audio/lessons/a2-10/ls-a2-10-3-1.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -2.9,
+   "sha256": "938878a7771e2bb93db9f6e55f4595b03a5cdf622f708dda2a52dc50fe91847e"
+  },
+  "public/audio/lessons/a2-10/ls-a2-10-3-2.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -3.6,
+   "sha256": "56907c6ee96acba72bc77f81eba655a1bffd7c3be27cafa4cc6173423d682f53"
+  },
+  "public/audio/lessons/a2-10/ls-a2-10-3-3.mp3": {
+   "lufs": -20.0,
+   "true_peak_dbfs": -4.4,
+   "sha256": "5b9c90ea2d532ac920184ccab8b9b9e7573ec6541c75aa3925c2d5bb4f25f481"
+  },
+  "public/audio/lessons/a2-10/ls-a2-10-3-4.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -4.1,
+   "sha256": "29df3fb0e8721996b72f8e9d17b0358c8ff6cb4991d7c950a67bdd2ad8031d3e"
+  },
+  "public/audio/lessons/a2-10/ls-a2-10-3-5.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -4.3,
+   "sha256": "656ff8a3b238392cf58d9ccdaec9ef9cc7ca5eaec16ef4693b1a463060df537c"
+  },
+  "public/audio/lessons/a2-10/ls-a2-10-3-6.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -3.3,
+   "sha256": "b230cb75f6d05ba2adb7ebc2a2295101cbb6c1acd2fd0ea4fd6ae589203046f3"
+  },
+  "public/audio/lessons/a2-10/ls-a2-10-4-1.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.5,
+   "sha256": "90fdad7055f60cb787b9348eae614990954136ebda2a8cce5ba0062960b05716"
+  },
+  "public/audio/lessons/a2-10/ls-a2-10-4-2.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -3.6,
+   "sha256": "d2b9bdc547ce5fdb6a3a45b3e31ddb7f244bd0c786ad24e6124afd173318f372"
+  },
+  "public/audio/lessons/a2-10/ls-a2-10-4-3.mp3": {
+   "lufs": -19.1,
+   "true_peak_dbfs": -4.9,
+   "sha256": "aa9bb535b07c9acfc10af8b02cbfec803203280f4a8b743da5c06015c0e2ea1d"
+  },
+  "public/audio/lessons/a2-10/ls-a2-10-4-4.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -3.7,
+   "sha256": "1b61f847789ed26e9284ed11b522731de9503568c6d2e6df5376001ba1978e4f"
+  },
+  "public/audio/lessons/a2-10/ls-a2-10-4-5.mp3": {
+   "lufs": -19.6,
+   "true_peak_dbfs": -6.9,
+   "sha256": "0f05179dc5fa6bd81228cbc9ff0504df183a3956dc3473cd53b1f5cb2c1569ec"
+  },
+  "public/audio/lessons/a2-10/ls-a2-10-4-6.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -4.6,
+   "sha256": "19b35bf5ce41fe15737ddad0312267a461ef4fe02b144dd3264494484dd88c65"
+  },
+  "public/audio/lessons/a2-11/ls-a2-11-4-1.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.5,
+   "sha256": "1764ee99d3d61cbe12f6be77cf4f106c71b59cbc8dc5deafc9ce4d726b85a3f8"
+  },
+  "public/audio/lessons/a2-11/ls-a2-11-4-2.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -4.3,
+   "sha256": "9a3fe1aff7b5e9054026c183eafd9cd668df8453c5b757f01e75f3159f6120fd"
+  },
+  "public/audio/lessons/a2-11/ls-a2-11-4-3.mp3": {
+   "lufs": -19.7,
+   "true_peak_dbfs": -7.2,
+   "sha256": "78a2dd0b399cc4140456d0ef98dda21750b6c572388a095cfad64e3b3633883b"
+  },
+  "public/audio/lessons/a2-11/ls-a2-11-4-4.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -2.0,
+   "sha256": "e0e580b10e13c2ed4648d17d6584345530126785a58099f41b971de81deb5b09"
+  },
+  "public/audio/lessons/a2-11/ls-a2-11-4-5.mp3": {
+   "lufs": -19.6,
+   "true_peak_dbfs": -3.9,
+   "sha256": "44a7c566cb44933ed1d9830f9609a19a91b2f2bacdd6e7a2c96e35bae6b0ac58"
+  },
+  "public/audio/lessons/a2-11/ls-a2-11-4-6.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -4.8,
+   "sha256": "0b044121dbbbbf993d912d7a4b9ee205f6372ff5da959e749f771095144ac4e7"
+  },
+  "public/audio/lessons/a2-12/ls-a2-12-3-1.mp3": {
+   "lufs": -19.8,
+   "true_peak_dbfs": -4.0,
+   "sha256": "05ca8379a3a4989bbb0c24f08d1272e3a1e84c4489177bcacc45ad9d03e616bf"
+  },
+  "public/audio/lessons/a2-12/ls-a2-12-3-2.mp3": {
+   "lufs": -18.9,
+   "true_peak_dbfs": -4.8,
+   "sha256": "85b6c4f7916514c7b1fc757a52e5b2904b765d3c68d68e0de1a1c44196e9ed6f"
+  },
+  "public/audio/lessons/a2-12/ls-a2-12-3-3.mp3": {
+   "lufs": -19.6,
+   "true_peak_dbfs": -1.9,
+   "sha256": "0ed2a7920165e99a258f230a1c076220c2305cb0527e7f636e19c7cc07c58ffe"
+  },
+  "public/audio/lessons/a2-12/ls-a2-12-3-4.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -3.9,
+   "sha256": "ecfff9ebbd93086c35ca263882188a0ce0dd960925d76f7125abc2aca652b4f2"
+  },
+  "public/audio/lessons/a2-12/ls-a2-12-3-5.mp3": {
+   "lufs": -19.7,
+   "true_peak_dbfs": -4.2,
+   "sha256": "31a7d05917ec551420c3f7cee3b0fd6c1cfcdecdccb315d651f81bc1b9b9b981"
+  },
+  "public/audio/lessons/a2-12/ls-a2-12-3-6.mp3": {
+   "lufs": -19.1,
+   "true_peak_dbfs": -2.1,
+   "sha256": "60eabdaa9637724556132073144e252385cb5f18b2bcfcfe3ae7fb68aede7a68"
+  },
+  "public/audio/lessons/a2-12/ls-a2-12-4-1.mp3": {
+   "lufs": -19.2,
+   "true_peak_dbfs": -2.0,
+   "sha256": "e073fccb4743655b878b6158238aa52e9e43665ab31a17b9768c16aaad73f357"
+  },
+  "public/audio/lessons/a2-12/ls-a2-12-4-2.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -4.1,
+   "sha256": "a9392bab2905cbf7be7f68593bcd62bdcdfe9846a2d4b906a12c4d13e0f48d46"
+  },
+  "public/audio/lessons/a2-12/ls-a2-12-4-3.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -2.4,
+   "sha256": "6725b00a6893200732908c6753b6c55d3a06907058f12deff0e173fa873d2ad5"
+  },
+  "public/audio/lessons/a2-12/ls-a2-12-4-4.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -4.5,
+   "sha256": "d62e78cf50327645bb574ab03954b381393adcca06f85171f08dd99da4c11082"
+  },
+  "public/audio/lessons/a2-12/ls-a2-12-4-5.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -3.4,
+   "sha256": "b3d3d2aa71469593502696694a8c4c07e3040aab7dd33e0cb16969ac5a021161"
+  },
+  "public/audio/lessons/a2-12/ls-a2-12-4-6.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -3.0,
+   "sha256": "60f69808855a1356b1f57eca1e21449b74b49c4f584903f78a6ff7b94523bd33"
+  },
+  "public/audio/lessons/a2-13/ls-a2-13-3-1.mp3": {
+   "lufs": -19.8,
+   "true_peak_dbfs": -2.0,
+   "sha256": "ccd6bedba9c2ab86f50213825dc400521a43270faf933d5777bb0f4f3b65363a"
+  },
+  "public/audio/lessons/a2-13/ls-a2-13-3-2.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -1.9,
+   "sha256": "f58be801a340f1b8f476cd9a626dc1de6a528a62eb38dd56131c66c9145b2425"
+  },
+  "public/audio/lessons/a2-13/ls-a2-13-3-3.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -4.6,
+   "sha256": "b59f9e4b87db6130c6ed8dd3a062ad2bbc11f0e50d0df198859a609231495557"
+  },
+  "public/audio/lessons/a2-13/ls-a2-13-3-4.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -3.4,
+   "sha256": "59a0b2e11c0ca40c01a7ef57374ed374a5f2db0dbcdcf895d0c4c49449db788c"
+  },
+  "public/audio/lessons/a2-13/ls-a2-13-3-5.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -4.3,
+   "sha256": "02b9266aa7d4d39c82b3669640e575cf51ccfea404fcbb51038aa961f25c524f"
+  },
+  "public/audio/lessons/a2-13/ls-a2-13-3-6.mp3": {
+   "lufs": -19.2,
+   "true_peak_dbfs": -3.2,
+   "sha256": "8bc00aa4feaa31ccda007b4d3b6442a523c561a49794cab0e6579dc4cefd58ac"
+  },
+  "public/audio/lessons/b1-01/ls-b1-01-3-1.mp3": {
+   "lufs": -18.9,
+   "true_peak_dbfs": -3.3,
+   "sha256": "157e0ec3694b44f3732f484856f314cabce8127ff45ac6aa7d778dc54adb11eb"
+  },
+  "public/audio/lessons/b1-01/ls-b1-01-3-2.mp3": {
+   "lufs": -19.2,
+   "true_peak_dbfs": -1.9,
+   "sha256": "4567066aed661db31e6af4934bda67a9a8d98c720c2dabdb5290cbaaab2c1c1d"
+  },
+  "public/audio/lessons/b1-01/ls-b1-01-3-3.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -4.4,
+   "sha256": "c5438d54003f36dcbc860beaa1f140c4ebb4427ae0d4ed0fcfb2e0acf89283b2"
+  },
+  "public/audio/lessons/b1-01/ls-b1-01-3-4.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -3.2,
+   "sha256": "8d1e776f0f1eda449fc9d7676ee664a8363fd059850426b49fe95708c6ba2f38"
+  },
+  "public/audio/lessons/b1-01/ls-b1-01-3-5.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -4.2,
+   "sha256": "8dfc1549f4eb8c7353c810b6f8783b0f489df318fa9016b22e9f039591b3a9e0"
+  },
+  "public/audio/lessons/b1-01/ls-b1-01-3-6.mp3": {
+   "lufs": -19.1,
+   "true_peak_dbfs": -3.3,
+   "sha256": "dce81e44777c6600441ca8e4d7d482a5a0af299ea735f54cd8e3a589f401a7bf"
+  },
+  "public/audio/lessons/b1-02/ls-b1-02-3-1.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -3.3,
+   "sha256": "f62a1634aaed8dac32b80ce3f104dc963ad18404556786bf2c11e7864d4c50cb"
+  },
+  "public/audio/lessons/b1-02/ls-b1-02-3-2.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -3.1,
+   "sha256": "29b7b183a528ec8243d0f7255ac27d57e8f48a1090b86cb208395c2e7e8708f5"
+  },
+  "public/audio/lessons/b1-02/ls-b1-02-3-3.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -3.8,
+   "sha256": "fa55b6da716184a275418b564c2a4473fe4c53ffbfd7b483cb6bb3cc69b26218"
+  },
+  "public/audio/lessons/b1-02/ls-b1-02-3-4.mp3": {
+   "lufs": -19.9,
+   "true_peak_dbfs": -1.5,
+   "sha256": "cc60d007700add043d4fb81bd8c2dd285fcb73e69e76a09b6beaa59f8c95190e"
+  },
+  "public/audio/lessons/b1-02/ls-b1-02-3-5.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -6.2,
+   "sha256": "e49f2c631ff7a11a0fca88cf3dbe68e3cf0340226eaf911aea6ffeadb6d7e55a"
+  },
+  "public/audio/lessons/b1-02/ls-b1-02-3-6.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -1.9,
+   "sha256": "0a085989312d3c0403e8d27994aae3baba576ce2a44536ba4ea81bb63f40e524"
+  },
+  "public/audio/lessons/b1-03/ls-b1-03-4-1.mp3": {
+   "lufs": -18.9,
+   "true_peak_dbfs": -4.1,
+   "sha256": "68aece1a87e2f571c934739723f719472aad179ec5ee49a5387bfaca193daa26"
+  },
+  "public/audio/lessons/b1-03/ls-b1-03-4-2.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -2.8,
+   "sha256": "565b6862cf2cc12303f38216ebc15e44b19f91460dfddaf3c50591fe92442b3d"
+  },
+  "public/audio/lessons/b1-03/ls-b1-03-4-3.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -3.8,
+   "sha256": "4a9c6d917a7f335af58400ec3bc2f0b7f053931273f17b519e11b02f71e39026"
+  },
+  "public/audio/lessons/b1-03/ls-b1-03-4-4.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -3.9,
+   "sha256": "b186e1ed9e32401e01e5668b3f80d4227b70cb6d3140e76f4a03c62cf8eba9a6"
+  },
+  "public/audio/lessons/b1-03/ls-b1-03-4-5.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -5.3,
+   "sha256": "960d40230cccfe9f95d12d934c02599a20a15e1ea74063eb461bc6bae619d5d5"
+  },
+  "public/audio/lessons/b1-03/ls-b1-03-4-6.mp3": {
+   "lufs": -19.0,
+   "true_peak_dbfs": -2.7,
+   "sha256": "a7775ffe3fa414fba285125a821ae0ee85688ee8611c4db0ff804de9a0b4c92f"
+  },
+  "public/audio/lessons/b1-04/ls-b1-04-3-1.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -5.4,
+   "sha256": "92699bcf9072553ea95e7e4e02c5cc6321157493553068ee9558e687a922d00f"
+  },
+  "public/audio/lessons/b1-04/ls-b1-04-3-2.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -4.8,
+   "sha256": "b6d9b9cc0aef128fb28777973b12cad9bc2b89c9f1c6df128768578a5faf23ee"
+  },
+  "public/audio/lessons/b1-04/ls-b1-04-3-3.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -5.5,
+   "sha256": "9b782a9d7f1fd95e7255e7751b47f440b64ce3d560aa421f8d4385030e031278"
+  },
+  "public/audio/lessons/b1-04/ls-b1-04-3-4.mp3": {
+   "lufs": -19.1,
+   "true_peak_dbfs": -3.6,
+   "sha256": "55ca5460d49520ae09ba6adb97446cf6dee1c818178ca5337c09ed80828e663f"
+  },
+  "public/audio/lessons/b1-04/ls-b1-04-3-5.mp3": {
+   "lufs": -19.2,
+   "true_peak_dbfs": -3.3,
+   "sha256": "be35544dc61cf9c8da6c73f7f8ad843b93d97e79e9e9a725bc971bcf922a5f4c"
+  },
+  "public/audio/lessons/b1-04/ls-b1-04-3-6.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -4.4,
+   "sha256": "c4c322c6daffabe80210c2f3e9929c72245619a651a6cb150dd042edb68c5df6"
+  },
+  "public/audio/lessons/b1-05/ls-b1-05-3-1.mp3": {
+   "lufs": -19.0,
+   "true_peak_dbfs": -2.5,
+   "sha256": "975d3825a18c843e6bdb90801a847c399903c73c8d9b7ae1f28e7acdbc237ea7"
+  },
+  "public/audio/lessons/b1-05/ls-b1-05-3-2.mp3": {
+   "lufs": -19.2,
+   "true_peak_dbfs": -2.9,
+   "sha256": "8723ed207dfc21a4abd256e2b7e3bae3d27c06d22f9c45fe0b0f6ed430604e5b"
+  },
+  "public/audio/lessons/b1-05/ls-b1-05-3-3.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -5.3,
+   "sha256": "72adb8ff1140c8956a929293677db0bb42bdcdff173df950c94f4c61cb41a32c"
+  },
+  "public/audio/lessons/b1-05/ls-b1-05-3-4.mp3": {
+   "lufs": -19.2,
+   "true_peak_dbfs": -2.9,
+   "sha256": "5f72684e12f677e2e4d936df409483aa24d204fc9a2ded238a6db62b6f58703a"
+  },
+  "public/audio/lessons/b1-05/ls-b1-05-3-5.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -4.8,
+   "sha256": "a8ce73acdc2a9f3327707eaa68ce7266d7a10c46fde96ccd521af53404257f40"
+  },
+  "public/audio/lessons/b1-05/ls-b1-05-3-6.mp3": {
+   "lufs": -19.0,
+   "true_peak_dbfs": -4.4,
+   "sha256": "22a25f7bce1b7ee48e7e26874d5ba392c5133b77ef071d27dfd42ce8551de166"
+  },
+  "public/audio/lessons/b1-06/ls-b1-06-3-1.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -7.6,
+   "sha256": "ae9685ff416f046edb22b602f4379649b909a941f2a27bc232dd191ca7109d42"
+  },
+  "public/audio/lessons/b1-06/ls-b1-06-3-2.mp3": {
+   "lufs": -19.2,
+   "true_peak_dbfs": -3.7,
+   "sha256": "164c7a2ebe719d7e9331a93cdbdc5d514244a3292624d8f14bda5973f4381d17"
+  },
+  "public/audio/lessons/b1-06/ls-b1-06-3-3.mp3": {
+   "lufs": -19.2,
+   "true_peak_dbfs": -2.4,
+   "sha256": "d257bcce1c0892a187ebbadb75f073d5016e16f60a825d180693903527bd9d45"
+  },
+  "public/audio/lessons/b1-06/ls-b1-06-3-4.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -3.8,
+   "sha256": "e9544904656469c62694497c1b946e0db5c94f1c28be043bced388f89982f5ad"
+  },
+  "public/audio/lessons/b1-06/ls-b1-06-3-5.mp3": {
+   "lufs": -18.5,
+   "true_peak_dbfs": -5.1,
+   "sha256": "3788b153f355d8477ade212204c7145d20bf6542c914ca7a94c7b756cf24846c"
+  },
+  "public/audio/lessons/b1-06/ls-b1-06-3-6.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -3.8,
+   "sha256": "24bbf198b926390943e3370ad57a752eef33e3a07ea88d45a92dda66bf85e44e"
+  },
+  "public/audio/lessons/b1-07/ls-b1-07-3-1.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.3,
+   "sha256": "fdf50e7e8e452d9046878027c66d7649ef4c90b6ec4153a65121ebeb85acb7a0"
+  },
+  "public/audio/lessons/b1-07/ls-b1-07-3-2.mp3": {
+   "lufs": -19.2,
+   "true_peak_dbfs": -3.5,
+   "sha256": "267b367d4e6619f5284199ed433c953b2f008ae93cde1aff45fc98bdf9110b48"
+  },
+  "public/audio/lessons/b1-07/ls-b1-07-3-3.mp3": {
+   "lufs": -20.2,
+   "true_peak_dbfs": -4.5,
+   "sha256": "bc30ffbe94ccf870b394dee779b9e11cd59dee6146137689e630f8d877c885a5"
+  },
+  "public/audio/lessons/b1-07/ls-b1-07-3-4.mp3": {
+   "lufs": -19.2,
+   "true_peak_dbfs": -3.0,
+   "sha256": "5f048b95660d5615e1889fbcf316353705e067ad418d058d237e39a9624fc837"
+  },
+  "public/audio/lessons/b1-07/ls-b1-07-3-5.mp3": {
+   "lufs": -19.7,
+   "true_peak_dbfs": -2.3,
+   "sha256": "75971f52a746b154141343754a313c8c0e2ebf2f8da1d37616b6c9b91bc63315"
+  },
+  "public/audio/lessons/b1-07/ls-b1-07-3-6.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -2.9,
+   "sha256": "d2f7d861cfe33e6bd8f24185e4c1705bfebdcd387841d632dba17d9433c0cce2"
+  },
+  "public/audio/lessons/b1-08/ls-b1-08-3-1.mp3": {
+   "lufs": -19.9,
+   "true_peak_dbfs": -2.7,
+   "sha256": "c7989da3a459bc9af5d48f22e0c826d49283ab883124c7effffe92afc000ce39"
+  },
+  "public/audio/lessons/b1-08/ls-b1-08-3-2.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -4.3,
+   "sha256": "c4625cc93a2d4eaf18c1329a07a25ea68ec8faa39a574ea0ca71fe3fd6f6dc87"
+  },
+  "public/audio/lessons/b1-08/ls-b1-08-3-3.mp3": {
+   "lufs": -19.7,
+   "true_peak_dbfs": -2.3,
+   "sha256": "59bfba5dfbe93bf6ed312a3dda32c615663f7e7f6b5aa3f882bc4bb7afc28c24"
+  },
+  "public/audio/lessons/b1-08/ls-b1-08-3-4.mp3": {
+   "lufs": -19.2,
+   "true_peak_dbfs": -3.5,
+   "sha256": "cc6995c8eef4b3e106ecd4dce8788696ee86589288ddfd55c695f1aba85ff350"
+  },
+  "public/audio/lessons/b1-08/ls-b1-08-3-5.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -1.9,
+   "sha256": "3d394645c5e77cb81809fce89fe77e430e6f6df6d12344c8af02dc97d2a0154d"
+  },
+  "public/audio/lessons/b1-08/ls-b1-08-3-6.mp3": {
+   "lufs": -19.1,
+   "true_peak_dbfs": -3.5,
+   "sha256": "807aa1d8b7d5cff28143d25f9e4dadd4229a6aa2a2d38002ded5c67df4988366"
+  },
+  "public/audio/lessons/b1-09/ls-b1-09-3-1.mp3": {
+   "lufs": -19.9,
+   "true_peak_dbfs": -2.0,
+   "sha256": "21c116909f8ae2d4ad8533cff913e6a40a3ba45b28334ff5451cc0ee191ef39d"
+  },
+  "public/audio/lessons/b1-09/ls-b1-09-3-2.mp3": {
+   "lufs": -19.2,
+   "true_peak_dbfs": -4.2,
+   "sha256": "9d39399df9955181d87e4eb0ea5518cb81fe6cb0d1a38810371e600e371d68d0"
+  },
+  "public/audio/lessons/b1-09/ls-b1-09-3-3.mp3": {
+   "lufs": -19.6,
+   "true_peak_dbfs": -5.0,
+   "sha256": "5e430c4f9c14bbd27bd684a5f740b76cca330c813a85565c9ecffa511f220f3f"
+  },
+  "public/audio/lessons/b1-09/ls-b1-09-3-4.mp3": {
+   "lufs": -19.2,
+   "true_peak_dbfs": -3.9,
+   "sha256": "ba3b607954cc8ed7ef4cf3648f3e489eee5bb59f520c44cafa7fd052978fd170"
+  },
+  "public/audio/lessons/b1-09/ls-b1-09-3-5.mp3": {
+   "lufs": -19.6,
+   "true_peak_dbfs": -4.2,
+   "sha256": "afb9a4b701b27ade80e7c6d8c0469f7084425762628c861196aa9f5bd811fe91"
+  },
+  "public/audio/lessons/b1-09/ls-b1-09-3-6.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -3.3,
+   "sha256": "356a73d891036b15b32788f96705401fab2c01a6702cc1876dcdbbef36cb9d11"
+  },
+  "public/audio/lessons/b1-10/ls-b1-10-3-1.mp3": {
+   "lufs": -19.9,
+   "true_peak_dbfs": -1.7,
+   "sha256": "bc7b670b31eff6ca9e4641cb8642a8906129bb2bddf8c830296d74d4484e1a39"
+  },
+  "public/audio/lessons/b1-10/ls-b1-10-3-2.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -3.0,
+   "sha256": "1d11bbeff2c9f48f8da942cd18b126e2cd4f09ec251732582d2a4795c2d0934d"
+  },
+  "public/audio/lessons/b1-10/ls-b1-10-3-3.mp3": {
+   "lufs": -19.2,
+   "true_peak_dbfs": -2.9,
+   "sha256": "97a3b027eed81d2f44ea5bc7601efc0ad85db42aca3618fab2397b448ebba3fc"
+  },
+  "public/audio/lessons/b1-10/ls-b1-10-3-4.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -3.1,
+   "sha256": "be41bb1d493946a75bb61ff30bee97e9807690bfb4769162b78d911f46edb125"
+  },
+  "public/audio/lessons/b1-10/ls-b1-10-3-5.mp3": {
+   "lufs": -19.6,
+   "true_peak_dbfs": -1.8,
+   "sha256": "255e7e52b6882493bea47f0cb50aef214ecb810a5081511a4993d9cbb54db1b5"
+  },
+  "public/audio/lessons/b1-10/ls-b1-10-3-6.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -5.0,
+   "sha256": "69f2a416525552526915412837b7e279b84563e00895ead2316944164cea2b0c"
+  },
+  "public/audio/lessons/b1-11/ls-b1-11-2-1.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -5.4,
+   "sha256": "95e233a45ae7164d79c18f472e0d396cae8ef7b066969c075b9935344ab4c9d0"
+  },
+  "public/audio/lessons/b1-11/ls-b1-11-2-2.mp3": {
+   "lufs": -19.0,
+   "true_peak_dbfs": -2.1,
+   "sha256": "72bbf12175ed3d2eadeaed6fbce2ab016033ed59551e28dd7b185aea3910366f"
+  },
+  "public/audio/lessons/b1-11/ls-b1-11-2-3.mp3": {
+   "lufs": -19.2,
+   "true_peak_dbfs": -5.6,
+   "sha256": "60598ee9ac2096f197be4f4b09ea9e2a5ba74f8e4517f10af47016bad2c6a1d1"
+  },
+  "public/audio/lessons/b1-11/ls-b1-11-2-4.mp3": {
+   "lufs": -19.2,
+   "true_peak_dbfs": -3.7,
+   "sha256": "5fa2f6ee929d851a41bc2f439c006ffa5161caa255a8ba3b97ca648c81715bfc"
+  },
+  "public/audio/lessons/b1-11/ls-b1-11-2-5.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -4.2,
+   "sha256": "e7c727ea3528bdbbe5ffa7f73c1f7c00cea4ce8d53f5cee33d1c54381fd7ceb8"
+  },
+  "public/audio/lessons/b1-11/ls-b1-11-2-6.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -2.7,
+   "sha256": "a7d3570dcdb3bfe90803d94f064290d85e50974c0fcee7a8f2ee8b4d87218c7f"
+  },
+  "public/audio/lessons/b1-11/ls-b1-11-3-1.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.4,
+   "sha256": "e142fa9d6b0c663ec2a15061fb056bf0cb86598cb5cfdca7b6111de2cf833c09"
+  },
+  "public/audio/lessons/b1-11/ls-b1-11-3-2.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -4.0,
+   "sha256": "b7370b0ba3a3a368867f0b1f2265f539c6ca894d4ab6c2b52b0e4143a7a0dfdd"
+  },
+  "public/audio/lessons/b1-11/ls-b1-11-3-3.mp3": {
+   "lufs": -19.7,
+   "true_peak_dbfs": -3.8,
+   "sha256": "675ebcdb539c8ea549affc330fba75f8a60826631e9c5e7d52f0ebe3a730f725"
+  },
+  "public/audio/lessons/b1-11/ls-b1-11-3-4.mp3": {
+   "lufs": -19.1,
+   "true_peak_dbfs": -4.1,
+   "sha256": "b9b9a7cac21ee88dcb9e414e0873d33b432c3a009f8aca60b062e80d6b01a946"
+  },
+  "public/audio/lessons/b1-11/ls-b1-11-3-5.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -4.1,
+   "sha256": "aa654f905bc4d0879243857d6b31291a59014d5bda03028edb24809b21789f1e"
+  },
+  "public/audio/lessons/b1-11/ls-b1-11-3-6.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.9,
+   "sha256": "51f6dff6de91e3d340a667c330ebf106f0dd50f302d85fcdb9764e85b7fbc3dd"
+  },
+  "public/audio/lessons/b1-12/ls-b1-12-3-1.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.5,
+   "sha256": "e05faa3bf9203d83442a34b95da7abc6a6203bf0d638de9d866c83edf92fbc09"
+  },
+  "public/audio/lessons/b1-12/ls-b1-12-3-2.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -1.6,
+   "sha256": "66ebad4b4507bd1f3f70969dd3f11ae11811834e0d0ddae6e6b55b05fa25aba9"
+  },
+  "public/audio/lessons/b1-12/ls-b1-12-3-3.mp3": {
+   "lufs": -19.6,
+   "true_peak_dbfs": -2.5,
+   "sha256": "cbad42103a833f800103c46918c0c23512b3cb26a61023033bbf26b66f7cbc28"
+  },
+  "public/audio/lessons/b1-12/ls-b1-12-3-4.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -3.4,
+   "sha256": "9ea22a79c39b1d93aba81ba598cad9982ea4b454d0da04ee85add6245e292548"
+  },
+  "public/audio/lessons/b1-12/ls-b1-12-3-5.mp3": {
+   "lufs": -19.6,
+   "true_peak_dbfs": -3.0,
+   "sha256": "f218dc25ddb0bdf915328d66351474b63f24fcd19fd71153d7be69f0ca7131c0"
+  },
+  "public/audio/lessons/b1-12/ls-b1-12-3-6.mp3": {
+   "lufs": -19.6,
+   "true_peak_dbfs": -3.2,
+   "sha256": "4381d8bdfb9c27e95d5da053e7627a3bbc0f2d77c7a5efab735521286b84b160"
+  },
+  "public/audio/lessons/b2-01/ls-b2-01-3-1.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -2.6,
+   "sha256": "6c8e3175f466e3c2b531baabf78638c125223c5ec59ba39240c5c2e8cf01f68e"
+  },
+  "public/audio/lessons/b2-01/ls-b2-01-3-2.mp3": {
+   "lufs": -19.1,
+   "true_peak_dbfs": -4.3,
+   "sha256": "0ce7650ac563e646c3116240eac4c7509c27d26e515e064b897e174ab20abd45"
+  },
+  "public/audio/lessons/b2-01/ls-b2-01-3-3.mp3": {
+   "lufs": -20.3,
+   "true_peak_dbfs": -4.0,
+   "sha256": "1e8b67850240325b2dd07bc666aa4358080993a0e00bac20e15b3c234ef71f3c"
+  },
+  "public/audio/lessons/b2-01/ls-b2-01-3-4.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.8,
+   "sha256": "0df65d953f51646d1880aa34f32024c0183b5ad049c97c5724bf44a411eae4a1"
+  },
+  "public/audio/lessons/b2-01/ls-b2-01-3-5.mp3": {
+   "lufs": -19.6,
+   "true_peak_dbfs": -2.1,
+   "sha256": "28d53e8975c182b0650f8724645535d7188e56e433e26b1b29fe68691db6297c"
+  },
+  "public/audio/lessons/b2-01/ls-b2-01-3-6.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -4.3,
+   "sha256": "9c6dce5ad86dc525a2f80ecc820e30787a7bebf1988b65cf650a8fafd5979ae4"
+  },
+  "public/audio/lessons/b2-02/ls-b2-02-3-1.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -3.8,
+   "sha256": "3eabf48dcfbca5661fefa325487294c212cc8f28a840c8cea032721f5f7de869"
+  },
+  "public/audio/lessons/b2-02/ls-b2-02-3-2.mp3": {
+   "lufs": -19.1,
+   "true_peak_dbfs": -3.6,
+   "sha256": "43974e6a2b2cbc47d7fa5add00f160f018c51c43c3e9e04993a964c586173f73"
+  },
+  "public/audio/lessons/b2-02/ls-b2-02-3-3.mp3": {
+   "lufs": -18.5,
+   "true_peak_dbfs": -2.5,
+   "sha256": "c5892c8d84a75964effe9c86d616538e132c025f8d8bc5a691ec897fdb1a66f3"
+  },
+  "public/audio/lessons/b2-02/ls-b2-02-3-4.mp3": {
+   "lufs": -19.1,
+   "true_peak_dbfs": -3.6,
+   "sha256": "c27ff7fa3fd9ebea802b7bc7df03c4b533629778a624b8ba4e6f2d130e04de64"
+  },
+  "public/audio/lessons/b2-02/ls-b2-02-3-5.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -3.4,
+   "sha256": "ce2284032773a0588524e10668bab1738cffaa523ac14199b515367bc0812fa9"
+  },
+  "public/audio/lessons/b2-02/ls-b2-02-3-6.mp3": {
+   "lufs": -19.2,
+   "true_peak_dbfs": -4.5,
+   "sha256": "1a73d77753e6724af84405cde5bd2bf95d7e51ac9170151400eb765f943abdf9"
+  },
+  "public/audio/lessons/b2-03/ls-b2-03-3-1.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -2.0,
+   "sha256": "e0796fc1a71498b60535b4ffcea97df31b4ffe3cb375d14d9717621067c3a087"
+  },
+  "public/audio/lessons/b2-03/ls-b2-03-3-2.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -4.5,
+   "sha256": "0a017354369f7b136ba91632120779f71a12d19267e322a58e05f96b37c54e96"
+  },
+  "public/audio/lessons/b2-03/ls-b2-03-3-3.mp3": {
+   "lufs": -20.2,
+   "true_peak_dbfs": -4.0,
+   "sha256": "576d4c669c7dc8c32aeb24cc034d0731130117b3f49a76a05a5338ff301b4b49"
+  },
+  "public/audio/lessons/b2-03/ls-b2-03-3-4.mp3": {
+   "lufs": -19.2,
+   "true_peak_dbfs": -3.8,
+   "sha256": "6f6ab6a02eaa96cb85518098b12155fe0f175eab15597ff8fa9915edf0d6e02b"
+  },
+  "public/audio/lessons/b2-03/ls-b2-03-3-5.mp3": {
+   "lufs": -19.7,
+   "true_peak_dbfs": -3.6,
+   "sha256": "dd730b29285bec30d6f982d909635028e94ec527027ac0547569e1aaed54cd85"
+  },
+  "public/audio/lessons/b2-03/ls-b2-03-3-6.mp3": {
+   "lufs": -19.1,
+   "true_peak_dbfs": -3.4,
+   "sha256": "b3d4e3a6eac62c4ae20f38a7c1227141f7d550ce7a1943edbe0a27fa2a45c992"
+  },
+  "public/audio/lessons/b2-04/ls-b2-04-3-1.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -2.8,
+   "sha256": "858f2a0b04e1fed2fac7c42504a2f51f2474399142b72bf79070f789a774fae0"
+  },
+  "public/audio/lessons/b2-04/ls-b2-04-3-2.mp3": {
+   "lufs": -19.2,
+   "true_peak_dbfs": -3.1,
+   "sha256": "90cb15c54adc37a88c57210fb39da11779b4fec3f10928b2dae3853669bd71b6"
+  },
+  "public/audio/lessons/b2-04/ls-b2-04-3-3.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -4.7,
+   "sha256": "eedae7deb06b506751369f748c1a8befcb177669406212841f0f3ca372773bb2"
+  },
+  "public/audio/lessons/b2-04/ls-b2-04-3-4.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -4.0,
+   "sha256": "e9a0a34253ecfb2fc2b1f9c60eb9a9367976706e0341e5715e98ff7a7f55d35a"
+  },
+  "public/audio/lessons/b2-04/ls-b2-04-3-5.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -2.3,
+   "sha256": "0b3dff16e9c80613a46f7ee4c77ac2e73ff3ae9b87013ad89b35a454a04f3d29"
+  },
+  "public/audio/lessons/b2-04/ls-b2-04-3-6.mp3": {
+   "lufs": -19.2,
+   "true_peak_dbfs": -3.2,
+   "sha256": "0758bf65916f9832b8c50b70f9fbb6fd92c0b1a48d503a6004bcc694eb1271f0"
+  },
+  "public/audio/lessons/b2-05/ls-b2-05-3-1.mp3": {
+   "lufs": -19.7,
+   "true_peak_dbfs": -2.0,
+   "sha256": "3c5999ebf3b775481a6e1fdf27ca5cca7d1c8f6d35e768afa259def4978f64e5"
+  },
+  "public/audio/lessons/b2-05/ls-b2-05-3-2.mp3": {
+   "lufs": -19.1,
+   "true_peak_dbfs": -2.2,
+   "sha256": "00bc1ee76807cafc9e55dd8242bbb868a598d7561b88023c2f696d996b5fd702"
+  },
+  "public/audio/lessons/b2-05/ls-b2-05-3-3.mp3": {
+   "lufs": -19.7,
+   "true_peak_dbfs": -1.6,
+   "sha256": "a76b86dc3f5632e0a94a7b51998027134920509410cc571982e0c39e45ef813f"
+  },
+  "public/audio/lessons/b2-05/ls-b2-05-3-4.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -3.8,
+   "sha256": "798637d7bdcba5efcf027c74b3382fe92e06d4a5ff0452db565bb48b1db539a1"
+  },
+  "public/audio/lessons/b2-05/ls-b2-05-3-5.mp3": {
+   "lufs": -19.0,
+   "true_peak_dbfs": -1.7,
+   "sha256": "065dadfb9afa463f82be4bc800287576cd837b8598ae7620c5d9eeeb1e136812"
+  },
+  "public/audio/lessons/b2-05/ls-b2-05-3-6.mp3": {
+   "lufs": -19.1,
+   "true_peak_dbfs": -4.1,
+   "sha256": "77e65c9e8da6e75fcf95d1da346878b2065fc67aa0878d858e65981e405bc87a"
+  },
+  "public/audio/lessons/b2-06/ls-b2-06-3-1.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -2.7,
+   "sha256": "c2459044e82b632383948f661a0faee4f3804aae3e33b8a44a99db1f0a70bb2e"
+  },
+  "public/audio/lessons/b2-06/ls-b2-06-3-2.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -3.4,
+   "sha256": "a125f1fb27d1511ad6b03fdc3b2dabbb7a2ba92c511fead6e3191f8eadf794a8"
+  },
+  "public/audio/lessons/b2-06/ls-b2-06-3-3.mp3": {
+   "lufs": -19.9,
+   "true_peak_dbfs": -1.7,
+   "sha256": "2e58a5ebd5a2d1506f635b9171195a2a6ac4d8cd61db4bb9dba4ead179311fae"
+  },
+  "public/audio/lessons/b2-06/ls-b2-06-3-4.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -2.1,
+   "sha256": "0e69367f015bfaddcb51bb8efd978ea3bef086330afc3bc17992ed11cc114cd4"
+  },
+  "public/audio/lessons/b2-06/ls-b2-06-3-5.mp3": {
+   "lufs": -20.0,
+   "true_peak_dbfs": -2.3,
+   "sha256": "30c01a1e0cce7c80e9d19339baf6b5cfdc5e566312cc6c98a416712bffc4e084"
+  },
+  "public/audio/lessons/b2-06/ls-b2-06-3-6.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -1.5,
+   "sha256": "658d4e71ed3b98aceab45b5625e3fb15adaf0b86fa251a0b13b36e661d74057f"
+  },
+  "public/audio/lessons/b2-07/ls-b2-07-3-1.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -3.2,
+   "sha256": "c48d92a67d32ec9a593857ee88e6d6a192685ea0efda2b416ff755056fc91b4c"
+  },
+  "public/audio/lessons/b2-07/ls-b2-07-3-2.mp3": {
+   "lufs": -18.9,
+   "true_peak_dbfs": -1.9,
+   "sha256": "6838099d1d45d29115d41a2967790561c85803a3dcc4b43c28e2217d45d14f7d"
+  },
+  "public/audio/lessons/b2-07/ls-b2-07-3-3.mp3": {
+   "lufs": -19.6,
+   "true_peak_dbfs": -1.8,
+   "sha256": "2ad99d9e3640e8e1c39bcc946027663919424ff85339403d6103346485d3b2ed"
+  },
+  "public/audio/lessons/b2-07/ls-b2-07-3-4.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -4.2,
+   "sha256": "2f66988f39d36a93d7cc630aebd35a725281b43ac120722e486eb61dad88f055"
+  },
+  "public/audio/lessons/b2-07/ls-b2-07-3-5.mp3": {
+   "lufs": -19.9,
+   "true_peak_dbfs": -2.9,
+   "sha256": "3512c74294f62394f712884fc610a7b66131c772bce8060c84a836b4f408d98c"
+  },
+  "public/audio/lessons/b2-07/ls-b2-07-3-6.mp3": {
+   "lufs": -19.1,
+   "true_peak_dbfs": -3.3,
+   "sha256": "cf18f32e23bb877a386ef3a33268204bb2fb36886c109d1d10c5fde6453b4c96"
+  },
+  "public/audio/lessons/b2-08/ls-b2-08-3-1.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -1.9,
+   "sha256": "eeee451c3cfa6f7b07c81ebbd28b982840bce06f1e81611408db2e08aee5cccc"
+  },
+  "public/audio/lessons/b2-08/ls-b2-08-3-2.mp3": {
+   "lufs": -19.8,
+   "true_peak_dbfs": -4.0,
+   "sha256": "d4c02344232abdc1a52c26371d8a2e53f269d0c620aea7bc2d8fe8ce375cd31c"
+  },
+  "public/audio/lessons/b2-08/ls-b2-08-3-3.mp3": {
+   "lufs": -21.9,
+   "true_peak_dbfs": -4.0,
+   "sha256": "bbb750840cfb45445e2917416ab1c9925b8d6f517be3e10c610717c754eacff1"
+  },
+  "public/audio/lessons/b2-08/ls-b2-08-3-4.mp3": {
+   "lufs": -19.8,
+   "true_peak_dbfs": -2.1,
+   "sha256": "b65f7a69d0cd0a496d616d76cc5274df3424f196ec1b7d51ebed28f924c6b691"
+  },
+  "public/audio/lessons/b2-08/ls-b2-08-3-5.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -1.8,
+   "sha256": "2563c9c98cbc11b6d3b426e6af254fa7868c2ede76a2bd81636e63904d8bd47f"
+  },
+  "public/audio/lessons/b2-08/ls-b2-08-3-6.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -3.0,
+   "sha256": "bfbca1bbdcd0d6e28fa8b10ad7b8335fd50072833500ddf0291e59e39cb75260"
+  },
+  "public/audio/lessons/b2-09/ls-b2-09-3-1.mp3": {
+   "lufs": -19.6,
+   "true_peak_dbfs": -4.4,
+   "sha256": "fc527926eed3de28fd3eb09db0fb5c5da60fc48f009b1966bde9fdcb7678763a"
+  },
+  "public/audio/lessons/b2-09/ls-b2-09-3-2.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -5.1,
+   "sha256": "b436ae2ed526ee6edcffc0b1fb397063b736006322059ae36dafe3aa7b4c9dc0"
+  },
+  "public/audio/lessons/b2-09/ls-b2-09-3-3.mp3": {
+   "lufs": -20.1,
+   "true_peak_dbfs": -5.8,
+   "sha256": "3dd4b11df8abdc8c370df77943186e2c096e1d8a8c2483bc49315b694c40c0d7"
+  },
+  "public/audio/lessons/b2-09/ls-b2-09-3-4.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -4.1,
+   "sha256": "2fc98b2e89cee3a454b464c7a4c38260bc964d0b10de4191ad64dece702286a9"
+  },
+  "public/audio/lessons/b2-09/ls-b2-09-3-5.mp3": {
+   "lufs": -19.8,
+   "true_peak_dbfs": -6.8,
+   "sha256": "7df0112f45a148f39fdc53524d6adb9fd909a43e7db30f1e3a6335b2bea66e81"
+  },
+  "public/audio/lessons/b2-09/ls-b2-09-3-6.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -3.9,
+   "sha256": "47108a0f2f84bb707bc78b81741bbf99d3cd42cbbd57a1403c13778e4cf0a447"
+  },
+  "public/audio/lessons/b2-10/ls-b2-10-3-1.mp3": {
+   "lufs": -19.0,
+   "true_peak_dbfs": -4.7,
+   "sha256": "51e015054a3f7afdf1e9baf26ef332ea8b2d9c4bdccc67ab2768c448fc8282db"
+  },
+  "public/audio/lessons/b2-10/ls-b2-10-3-2.mp3": {
+   "lufs": -18.8,
+   "true_peak_dbfs": -4.6,
+   "sha256": "8fd6702131f341ab2a58e23efee54770c490555cbba36689fdf93362730528c4"
+  },
+  "public/audio/lessons/b2-10/ls-b2-10-3-3.mp3": {
+   "lufs": -19.1,
+   "true_peak_dbfs": -3.5,
+   "sha256": "8b5393e6bb5839ce67f3870f03ed31e777ad6d8466f7bc8da156ba600aebda65"
+  },
+  "public/audio/lessons/b2-10/ls-b2-10-3-4.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -4.7,
+   "sha256": "0c2767d5dca5d45e5f9a699bc00bcc0cfa5d777a8780fc8ab381eab5fd950398"
+  },
+  "public/audio/lessons/b2-10/ls-b2-10-3-5.mp3": {
+   "lufs": -19.0,
+   "true_peak_dbfs": -4.9,
+   "sha256": "3ade701740ab41ace464518e1bdac50fd197e0df37160753a3eb057ed59068c5"
+  },
+  "public/audio/lessons/b2-10/ls-b2-10-3-6.mp3": {
+   "lufs": -18.4,
+   "true_peak_dbfs": -3.1,
+   "sha256": "ab81c37bfccd010c3f0a958d9e3ae82aa598f36d89033de8cadf849e31d920b7"
+  },
+  "public/audio/lessons/b2-11/ls-b2-11-3-1.mp3": {
+   "lufs": -19.6,
+   "true_peak_dbfs": -2.5,
+   "sha256": "c6e6761216c0aa595cc84580befb98db0fa1b3bdca051f3ec968745bd5179740"
+  },
+  "public/audio/lessons/b2-11/ls-b2-11-3-2.mp3": {
+   "lufs": -19.2,
+   "true_peak_dbfs": -4.7,
+   "sha256": "a5aee3c731ab7f52e5e056dd019c1496733425c27644906184b033d7f9f6e5cc"
+  },
+  "public/audio/lessons/b2-11/ls-b2-11-3-3.mp3": {
+   "lufs": -19.6,
+   "true_peak_dbfs": -3.1,
+   "sha256": "17238205e4a5257dd26712b1be2ec0d0b1839d48c05f44f9d8f510b97123dd43"
+  },
+  "public/audio/lessons/b2-11/ls-b2-11-3-4.mp3": {
+   "lufs": -19.9,
+   "true_peak_dbfs": -5.6,
+   "sha256": "439d7004891a8fa35a230986a73a8ba3817781c7989b74834ccd27ac786c32eb"
+  },
+  "public/audio/lessons/b2-11/ls-b2-11-3-5.mp3": {
+   "lufs": -19.6,
+   "true_peak_dbfs": -1.4,
+   "sha256": "a9d1bb35d83784d712135f3cbe501e02920626bd3f8769e08d50e7324bdcae3a"
+  },
+  "public/audio/lessons/b2-11/ls-b2-11-3-6.mp3": {
+   "lufs": -19.0,
+   "true_peak_dbfs": -4.5,
+   "sha256": "c44fd7a83e4b886e9a5b638b57b069d6f84d9602748971a2a242448bd65155a5"
+  },
+  "public/audio/podcasts/p-a1-geburstag.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -1.9,
+   "sha256": "a8f5d4c2a87d1703248ae0a2fb553c230ed417ee619d7c8e931cbdaa6af81c88"
+  },
+  "public/audio/podcasts/p-a1-haustier.mp3": {
+   "lufs": -19.2,
+   "true_peak_dbfs": -2.8,
+   "sha256": "39619c36610d75d854ace83ed5c6a5d9c3cef20d398401e0b2b94c2b444998e6"
+  },
+  "public/audio/podcasts/p-a1-markt.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -2.6,
+   "sha256": "bf51dda862d3fb996cf1cc60ed3d3d845257e45f5725ee41b87007f2728fb5fe"
+  },
+  "public/audio/podcasts/p-a1-meine-familie.mp3": {
+   "lufs": -19.2,
+   "true_peak_dbfs": -2.9,
+   "sha256": "9b05087d1d1477ed6730f7dbae43325ad4ec069c1604861b9c5992719d3d1d94"
+  },
+  "public/audio/podcasts/p-a2-kinoabend.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -2.5,
+   "sha256": "1c1cc70c5929319d437023a384559336e969701c082ebdfb2cd5dc29b91180b6"
+  },
+  "public/audio/podcasts/p-a2-sonnntag.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -3.7,
+   "sha256": "d7ccbbd4d8e5a99dfd5528b82321f042a15f22a43af73e07c3a13d30911139f5"
+  },
+  "public/audio/podcasts/p-a2-wochenmarkt.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -3.8,
+   "sha256": "fd39475d0343c9195d291ed4cdc2b43a5ad11b7a0005ae90254227ec97fa6b43"
+  },
+  "public/audio/podcasts/p-a2-wohnung.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -3.6,
+   "sha256": "c8dcb64d2ab11cb07c44f6a484e5d32bc4a8e55dbcd4c055fd34ffc754c536e2"
+  },
+  "public/audio/podcasts/p-a2-zug.mp3": {
+   "lufs": -19.2,
+   "true_peak_dbfs": -2.9,
+   "sha256": "c31f651ff36e7cfcbc6adec9d685707f32bd8fcee0448a2b979eabff763dc234"
+  },
+  "public/audio/podcasts/p-b1-erster-job.mp3": {
+   "lufs": -19.7,
+   "true_peak_dbfs": -2.3,
+   "sha256": "abf6c6937fa9e1d5858cfc37c17d8ff2bae18afe0d197fb5b1738d6d14e0dd8a"
+  },
+  "public/audio/podcasts/p-b1-gesundheit.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -1.7,
+   "sha256": "5691e87c37ec967b8d8c6429857fc1e6cb7c7d2148c44395a6446eed53ac9b52"
+  },
+  "public/audio/podcasts/p-b1-homeoffice.mp3": {
+   "lufs": -18.9,
+   "true_peak_dbfs": -3.1,
+   "sha256": "1f4aec45bb2d349dd35136a373b7173b849fa85a4d4356e6091524cac33ab8b7"
+  },
+  "public/audio/podcasts/p-b1-lernen.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -2.9,
+   "sha256": "20bc7392db87f7fdb9486a8560305f7867582dc294a8a055181682b594621da9"
+  },
+  "public/audio/podcasts/p-b1-reisen.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.8,
+   "sha256": "205058feabe2f3a6a12f5ec0e2b58c91aaa21530b18fe98d422e743a6eb0e839"
+  },
+  "public/audio/podcasts/p-b1-umwelt.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -2.6,
+   "sha256": "f02b5c896da498678a2303b737cc99862463668c8cdcd491a9ab95d6960ff915"
+  },
+  "public/audio/podcasts/p-b2-digitalisierung.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -3.2,
+   "sha256": "c36267df36cf625d2f6c3fd5260a2e29011522fd7303ffa48a591c2e650eea89"
+  },
+  "public/audio/podcasts/p-b2-gesunde-ernaehrung.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -2.1,
+   "sha256": "fe087bfb4e0e9ae8a647a258352e4252d0793e856d07f8492089edc1e500f557"
+  },
+  "public/audio/podcasts/p-b2-globalisierung.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -2.1,
+   "sha256": "94676439edfce8aa22d8c0179569bc09a7745f3ea188e81149b14d3c9eb54767"
+  },
+  "public/audio/podcasts/p-b2-kuenstliche-intelligenz.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -2.6,
+   "sha256": "260a95f3c81c3b065600bb8bf4b4cb339eea0ff492239eb6ebe81792817c2a28"
+  },
+  "public/audio/podcasts/p-b2-migration.mp3": {
+   "lufs": -19.8,
+   "true_peak_dbfs": -1.2,
+   "sha256": "0daf694dbab216bee0cf9c86ab8aad001782241c2326345e59b46f08376ce8dc"
+  },
+  "public/audio/podcasts/p-b2-weiterbildung.mp3": {
+   "lufs": -19.7,
+   "true_peak_dbfs": -1.8,
+   "sha256": "69865109f1c643f5c4404e0e48033490de9c0f93af1c05484f93b8f258f335b3"
+  },
+  "public/audio/podcasts/p-b2-work-life-balance.mp3": {
+   "lufs": -19.2,
+   "true_peak_dbfs": -2.5,
+   "sha256": "3b4c24b4f28d36741f1fe19b9867838aa9ec5611fd3b24c872e6ed7840732769"
+  },
+  "public/audio/speaking-a1/m1-1.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.4,
+   "sha256": "72b25d2f2d6491d788beba067d49b168c9aba6e142cbec94156cde4d4aab6409"
+  },
+  "public/audio/speaking-a1/m1-2.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -5.2,
+   "sha256": "f3c1580d63c0f10e6f4b4f44dabd2fee5f5867ee3f1f3c40f206dca8c25e51d0"
+  },
+  "public/audio/speaking-a1/m1-3.mp3": {
+   "lufs": -20.0,
+   "true_peak_dbfs": -2.4,
+   "sha256": "27c779955dee2bca9dceb5f97e858b35990991c27507db990e6b789b5a78889a"
+  },
+  "public/audio/speaking-a1/m2-1.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.1,
+   "sha256": "208f688577793f16471c64fd73e1715aedc3959259d0351ad6e98fc397b000c4"
+  },
+  "public/audio/speaking-a1/m2-2.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -3.4,
+   "sha256": "abe99d9b7983e14d56d513f2fe5ad798a56f8e761d8677be32ae0f2c35586ea6"
+  },
+  "public/audio/speaking-a1/m2-3.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -6.3,
+   "sha256": "2950aaf7bc368a712bb82223444e7766665c81bdc8b01381d1a37f14ed3ba351"
+  },
+  "public/audio/speaking-a1/m2-4.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.3,
+   "sha256": "01f958cfb7cba3abfd60e77789559f3c8ace07b6819582c605207649e65cb359"
+  },
+  "public/audio/speaking-a1/m3-1.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -1.9,
+   "sha256": "72024e07aca7e94349929e4979f57148ff5731ad0bb1e1d710b04d5b94d02cd8"
+  },
+  "public/audio/speaking-a1/t1-1.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -1.4,
+   "sha256": "3e13c6ca9ec9d144bdf7d5ba5ea1ab0fc47559aac7e4cb9090cc9ea1de6b18bd"
+  },
+  "public/audio/speaking-a1/t1-2.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -5.9,
+   "sha256": "ff7322b65fc9e07f86448a459e1a1e583879ea252751fdbd77e38f08fd467bcb"
+  },
+  "public/audio/speaking-a1/t1-3.mp3": {
+   "lufs": -20.3,
+   "true_peak_dbfs": -2.6,
+   "sha256": "91011766b4c0d9fa58a383a53b4be2614331906dc4a3b89a01307e426e41c5d4"
+  },
+  "public/audio/speaking-a1/t2-1.mp3": {
+   "lufs": -19.9,
+   "true_peak_dbfs": -2.5,
+   "sha256": "3c0d46dd73fecdf9dd0b1adeabc44e38082e21a12a4df9303bcc75255cf25746"
+  },
+  "public/audio/speaking-a1/t2-2.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.7,
+   "sha256": "e16342c7d66e5e902414e5b048d5bc2e96dae049fcd59348f2c5b7f094d10acd"
+  },
+  "public/audio/speaking-a1/t2-3.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -4.6,
+   "sha256": "8e49e8e9f8caf8cf3c33ceb2affb9e385fe44cbebf71618d32a6e9d247a65cba"
+  },
+  "public/audio/speaking-a1/t2-4.mp3": {
+   "lufs": -19.8,
+   "true_peak_dbfs": -1.5,
+   "sha256": "11def5678a83cbfb6da483812193470da288869d353b3a7ca28ca2b6d5b76a82"
+  },
+  "public/audio/speaking-a1/t3-1.mp3": {
+   "lufs": -19.9,
+   "true_peak_dbfs": -1.9,
+   "sha256": "77182a4f0f14ca7ef452dd06cbf2c7ddd1e102edf1dc01080c6c6b406d7f0f96"
+  },
+  "public/audio/speaking-a2/m1-1.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -1.9,
+   "sha256": "39c78b6270bbefab113f67f1629ae6e0e338ec0cdd2c38e227a12e91b6f13f2a"
+  },
+  "public/audio/speaking-a2/m1-2.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -1.9,
+   "sha256": "50ccebab52f16d7751ffb526310710a927457d04e4d816c8dfacde0d973a347f"
+  },
+  "public/audio/speaking-a2/m1-3.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -1.9,
+   "sha256": "c5aacfb1a1dc35e583ee1aed3b75c1d85d64bab42d9c7fcf01b80c5e711ab826"
+  },
+  "public/audio/speaking-a2/m2-1.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -1.7,
+   "sha256": "bc8630706c95cb5bf833c81bc99d01048755f27870bcabee3b3d7313e51c131e"
+  },
+  "public/audio/speaking-a2/m2-2.mp3": {
+   "lufs": -18.9,
+   "true_peak_dbfs": -2.6,
+   "sha256": "ac9b5ccf8905f101c61245e7242936cd9ee625641d47f4d1e71c2de5ab93daeb"
+  },
+  "public/audio/speaking-a2/m2-3.mp3": {
+   "lufs": -18.9,
+   "true_peak_dbfs": -1.9,
+   "sha256": "8990712169d511d47d4ae7e5f5a731e27acbecd77d497ae4722242c80e862ec3"
+  },
+  "public/audio/speaking-a2/m3-1.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -2.0,
+   "sha256": "1d1e99b093304d9d5ca123687a7623dfbfa2ff715354f47013ddbbc1dad0257b"
+  },
+  "public/audio/speaking-a2/t1-1.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -1.6,
+   "sha256": "23e752d5bb5e4eab3a9f49c97ba98d6a39a5ce921341b3aeb7a84b862d82219e"
+  },
+  "public/audio/speaking-a2/t1-2.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -3.5,
+   "sha256": "8100251b6b50c420a48f4587384f8e0b0b1b5c6ce53d101fccbea92f5827dd16"
+  },
+  "public/audio/speaking-a2/t1-3.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -1.6,
+   "sha256": "f774831051251691d58cea61f22fe91f39a616026982607d1d8ef5c838aa6d07"
+  },
+  "public/audio/speaking-a2/t2-1.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.0,
+   "sha256": "e8ae73fb4ec41e1dfb66042f8dfb1a0d4c12094a380c386b271640287a8dbe33"
+  },
+  "public/audio/speaking-a2/t2-2.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -3.2,
+   "sha256": "a29e65b9f4a3188db2d5a65ef366eb862eef5f2cabfcc31ea52a9b25b94989e5"
+  },
+  "public/audio/speaking-a2/t2-3.mp3": {
+   "lufs": -20.1,
+   "true_peak_dbfs": -2.2,
+   "sha256": "99dd0726d0136dadf333de8a4a2d2f2bcf7d4efa0435184ed21a896fa5f1b5ac"
+  },
+  "public/audio/speaking-a2/t3-1.mp3": {
+   "lufs": -19.2,
+   "true_peak_dbfs": -2.0,
+   "sha256": "4cdec2aadc54d9877e571bbb566a46c755316db616af953bec4f6ae30c5938cc"
+  },
+  "public/audio/speaking-b1/m1-1.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -1.8,
+   "sha256": "0399110c22ff926a83d250718504a13420a52f481693f2950a5daa2b2bc3b5d1"
+  },
+  "public/audio/speaking-b1/m1-2.mp3": {
+   "lufs": -19.6,
+   "true_peak_dbfs": -1.6,
+   "sha256": "e3978eca58b4ab12c6a8fc8ba3ad3c5669a766f4d140306d40c53f7155d1c3f7"
+  },
+  "public/audio/speaking-b1/m1-3.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.1,
+   "sha256": "cca00ccb5db85b1ca3ee1ff8aec27d4303d81900ebd5951e94d079750f254a3e"
+  },
+  "public/audio/speaking-b1/m2-1.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -1.8,
+   "sha256": "aa65ba2ae3d96becf32d534e4a59174e904175d5405e05a5bd0bb757450d5ae6"
+  },
+  "public/audio/speaking-b1/m2-2.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -1.8,
+   "sha256": "08e1fab49b80619e12b92cbeb9392f6a5030d5b935c9a3527029c8f88ac7090d"
+  },
+  "public/audio/speaking-b1/m3-1.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -1.5,
+   "sha256": "a7c62071727802ba260be37552a9ebb4f2504d146d18f5d9b8529c4cb71665a9"
+  },
+  "public/audio/speaking-b1/t1-1.mp3": {
+   "lufs": -19.5,
+   "true_peak_dbfs": -1.9,
+   "sha256": "49436af890cc128fe2a75797432b873b88636bf2f74fd62c502661ed7ab87ac8"
+  },
+  "public/audio/speaking-b1/t1-2.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -1.7,
+   "sha256": "321646439dc45137caa263559991a361c1c064354fde2a2f80051c5b088ddc7b"
+  },
+  "public/audio/speaking-b1/t1-3.mp3": {
+   "lufs": -20.5,
+   "true_peak_dbfs": -2.6,
+   "sha256": "7fd404e9b2d5cae1e623b5baea43412dd1bb1a49ebcd7e47a33416e5b096d195"
+  },
+  "public/audio/speaking-b1/t2-1.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.9,
+   "sha256": "dbb0e99e9a658854f4f26797766016d27e4f723fc227a336e38131c305b74316"
+  },
+  "public/audio/speaking-b1/t2-2.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -3.6,
+   "sha256": "ed65eddb6483446ed4baeb1cff5c561f5ee885a1250408e70414ffcd2ad4a748"
+  },
+  "public/audio/speaking-b1/t3-1.mp3": {
+   "lufs": -19.6,
+   "true_peak_dbfs": -1.5,
+   "sha256": "8690e705172839afb4d590236b38884dff546d0dcba1d905676ee3097192092f"
+  },
+  "public/audio/speaking-b2/a/d1.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -2.0,
+   "sha256": "a8e4209091d3b9231996a3e9f162b8cd61576b87c7285fbd8b57fd40dcbe57e1"
+  },
+  "public/audio/speaking-b2/a/d2.mp3": {
+   "lufs": -19.2,
+   "true_peak_dbfs": -3.6,
+   "sha256": "77031df385f8d5062f484535f9765c351757d72a98abcb3925bd1b392a4470d7"
+  },
+  "public/audio/speaking-b2/a/d3.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -2.8,
+   "sha256": "c5445e9565546b4f5392d4707fc3ee07098a84355438ab0b8b987f7eeb3187ed"
+  },
+  "public/audio/speaking-b2/a/d4.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -3.0,
+   "sha256": "f154dc4ee7ef0b967ca13fe7068e73b9cfb05222edcc103fb94a06493e448e91"
+  },
+  "public/audio/speaking-b2/a/v1.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -1.9,
+   "sha256": "ebfc0e298e354441e15f3bffe5e0ba9b0d12e8b531dd0fff4e8f87e72455b34a"
+  },
+  "public/audio/speaking-b2/a/v2.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -3.2,
+   "sha256": "ad751d1c63ff33bbbf7697ead6ae17c5eff24f1b4c5755c0fb174b5bc805b92a"
+  },
+  "public/audio/speaking-b2/a/v3.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -2.8,
+   "sha256": "ea070d0286f2f31070ef7fbc59dba02bd284839c28b3de5e59f3055d0392eec2"
+  },
+  "public/audio/speaking-b2/a/v4.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -2.3,
+   "sha256": "506fb6e1ee5a25bd0d2f921b68cec01eaea51f85c62cb9952f328a64a1a3f751"
+  },
+  "public/audio/speaking-b2/b/b-d1.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -3.3,
+   "sha256": "6fc0f0d1e2f36c167d672f859b4bbebc480f7d1abc381bbe6e4b2a84d4a89376"
+  },
+  "public/audio/speaking-b2/b/b-d2.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -2.2,
+   "sha256": "b51ab0730e38a74f9add0639c8f52637bd29b6b9c655dd3487c32ea64d8c73ea"
+  },
+  "public/audio/speaking-b2/b/b-d3.mp3": {
+   "lufs": -19.2,
+   "true_peak_dbfs": -3.1,
+   "sha256": "8fed9c2a9e71a9b719e70c881b010193131e8ca43a4427a0cc40ed91c8aa7f8f"
+  },
+  "public/audio/speaking-b2/b/b-d4.mp3": {
+   "lufs": -19.2,
+   "true_peak_dbfs": -2.3,
+   "sha256": "6791f1698f8b0bf48e5a972aff6cc2bec8b3ae07e248cad279e94b4d6dd7ae60"
+  },
+  "public/audio/speaking-b2/b/b-v1.mp3": {
+   "lufs": -19.2,
+   "true_peak_dbfs": -2.5,
+   "sha256": "fc231b4fef73c424abd1a7b4bce3aee2f1f88fde934654202bbfb539091ca47a"
+  },
+  "public/audio/speaking-b2/b/b-v2.mp3": {
+   "lufs": -19.2,
+   "true_peak_dbfs": -2.8,
+   "sha256": "7943f65af2f28330515675c9a703b746e48980001a26fd724847063d08be7c1f"
+  },
+  "public/audio/speaking-b2/b/b-v3.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -2.8,
+   "sha256": "a49c75953950fa70d9e83095da4e0ae0e04e46ae43f099b13065193bd770b423"
+  },
+  "public/audio/speaking-b2/b/b-v4.mp3": {
+   "lufs": -19.3,
+   "true_peak_dbfs": -2.0,
+   "sha256": "e73e33bc24822c480d160c3546b7b6daf3a14ece5764a16928bcb393a544c0db"
+  }
+ }
+}
