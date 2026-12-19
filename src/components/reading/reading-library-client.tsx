@@ -11,8 +11,9 @@ import {READING_LIBRARY, type ReadingText} from "@/data/reading/library";
 import {prepareReadingQuestions} from "@/lib/reading/prepare-questions";
 import {speakSequence} from "@/lib/speech/voices";
 import {cn} from "@/lib/utils";
+import {LEVEL_FILTER_OPTIONS} from "@/lib/constants/level-codes";
 
-const LEVELS = ["all", "A1", "A2", "B1", "B2"] as const;
+const LEVELS = LEVEL_FILTER_OPTIONS;
 
 /**
  * مكتبة القراءة المتدرجة — نصوص A1→B2 مع أسئلة فهم

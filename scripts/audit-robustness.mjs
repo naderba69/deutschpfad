@@ -19,7 +19,7 @@
  *     حقيقي، والانحياز البصري يزعج القارئ أكثر من بطء التحميل.
  *
  * الاستخدام: node scripts/audit-robustness.mjs   (خادم على 3000)
- * المخرجات: ملخّص + /tmp/robustness.json
+ * المخرجات: ملخّص + audit-output/robustness.json
  */
 import fs from "node:fs";
 import { createRequire } from "node:module";
@@ -29,7 +29,7 @@ const chromium = require("@sparticuz/chromium").default;
 const puppeteer = require("puppeteer-core");
 
 const BASE = process.env.AUDIT_BASE || "http://127.0.0.1:3000";
-const OUT = process.env.AUDIT_OUT || "/tmp/robustness.json";
+const OUT = process.env.AUDIT_OUT || "audit-output/robustness.json";
 const CLS_LIMIT = Number(process.env.AUDIT_CLS_LIMIT || 0.1);
 
 const EXTRA_ROUTES = [

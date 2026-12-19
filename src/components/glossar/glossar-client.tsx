@@ -17,6 +17,7 @@ import {B2_VOCAB} from "@/data/vocabulary/b2";
 import type { VocabEntry } from "@/data/vocabulary/a1";
 import {cn} from "@/lib/utils";
 import {FilterChip} from "@/components/ui/filter-chip";
+import {LEVEL_FILTER_OPTIONS} from "@/lib/constants/level-codes";
 
 const LEVEL_MAP: Record<string, Record<string, VocabEntry[]>> = {
   A1: A1_VOCAB,
@@ -25,7 +26,7 @@ const LEVEL_MAP: Record<string, Record<string, VocabEntry[]>> = {
   B2: B2_VOCAB,
 };
 
-const LEVELS = ["all", "A1", "A2", "B1", "B2"] as const;
+const LEVELS = LEVEL_FILTER_OPTIONS;
 
 /** عدد الكلمات المعروضة دفعة واحدة — القاموس يضم آلاف المداخل، وعرضها كلها يبطئ الصفحة */
 const PAGE_SIZE = 120;

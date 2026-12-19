@@ -13,8 +13,9 @@ import {deleteCard, getAllCards} from "@/lib/srs/flashcard-service";
 import {cn} from "@/lib/utils";
 import type { LevelCode } from "@/types/curriculum";
 import type { Sm2CardData } from "@/types/srs";
+import {LEVEL_FILTER_OPTIONS} from "@/lib/constants/level-codes";
 
-const LEVELS: (LevelCode | "all")[] = ["all", "A1", "A2", "B1", "B2"];
+const LEVELS = LEVEL_FILTER_OPTIONS;
 
 /** تنسيق تاريخ الاستحقاق */
 function dueLabel(card: Sm2CardData): string {

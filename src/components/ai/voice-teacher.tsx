@@ -18,8 +18,9 @@ import {createConversationState, respondToUser, type ConversationState} from "@/
 import {speakGerman, stopSpeaking} from "@/lib/speech/voices";
 import {createRecognitionEngine, isRecognitionSupported, unsupportedRecognitionNote, type RecognitionEngine} from "@/lib/speech/speech-recognition";
 import {cn} from "@/lib/utils";
+import {LEVEL_CODES} from "@/lib/constants/level-codes";
 
-const LEVELS = ["A1", "A2", "B1", "B2"] as const;
+const LEVELS = LEVEL_CODES;
 
 const TOPICS = [
   { id: "Alltag", label: "الحياة اليومية", de: "deinen Alltag" },

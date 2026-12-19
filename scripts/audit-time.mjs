@@ -40,7 +40,7 @@ const chromium = require("@sparticuz/chromium").default;
 const puppeteer = require("puppeteer-core");
 
 const BASE = process.env.AUDIT_BASE || "http://127.0.0.1:3000";
-const OUT = process.env.AUDIT_OUT || "/tmp/time.json";
+const OUT = process.env.AUDIT_OUT || "audit-output/time.json";
 const VERBOSE = Boolean(process.env.AUDIT_VERBOSE);
 const FAULT = process.env.AUDIT_FAULT || "";
 const SKIP_EXPIRY = process.env.AUDIT_SKIP_EXPIRY === "1";

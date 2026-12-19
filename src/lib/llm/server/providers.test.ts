@@ -31,3 +31,28 @@ describe("LLM provider cancellation", () => {
     expect(fetchMock).toHaveBeenCalledOnce();
   });
 });
+
+describe("F4: رسالة خطأ المزوّد لا تحمل نص الرد", () => {
+  const SECRET = "ACCOUNT-SECRET-7731 sk-internal-trace";
+
+  it("خطأ 500 من المزوّد: لا يظهر نص الرد في رسالة الخطأ", async () => {
+    vi.stubGlobal(
+      "fetch",
+      vi.fn(async () => new Response(`upstream says ${SECRET}`.repeat(20), {status: 500})),
+    );
+    const err = await callGroq([{role: "user", content: "x"}], {}).catch((e: unknown) => e);
+    expect(err).toBeInstanceOf(Error);
+    expect((err as Error).message).not.toContain(SECRET);
+    expect((err as Error).message.length).toBeLessThanOrEqual(200);
+  });
+
+  it("خطأ 400 من المزوّد: لا يظهر نص الرد، والرسالة قصيرة", async () => {
+    vi.stubGlobal(
+      "fetch",
+      vi.fn(async () => new Response(SECRET, {status: 400})),
+    );
+    const err = await callGroq([{role: "user", content: "x"}], {}).catch((e: unknown) => e);
+    expect((err as Error).message).not.toContain(SECRET);
+    expect((err as Error).message).toContain("400");
+  });
+});

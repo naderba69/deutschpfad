@@ -9,8 +9,9 @@ import {Label} from "@/components/ui/label";
 import {addManualCard} from "@/lib/srs/flashcard-service";
 import type { LevelCode } from "@/types/curriculum";
 import {useRadioGroupNav} from "@/lib/use-radio-group-nav";
+import {LEVEL_CODES} from "@/lib/constants/level-codes";
 
-const LEVELS: LevelCode[] = ["A1", "A2", "B1", "B2"];
+const LEVELS = LEVEL_CODES;
 
 /**
  * إضافة بطاقة يدوية إلى حقيبة المراجعة
