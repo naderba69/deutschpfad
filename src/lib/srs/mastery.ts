@@ -15,10 +15,11 @@
 
 import type {LevelCode} from "@/types/curriculum";
 import type {Sm2CardData} from "@/types/srs";
+import {LEVEL_CODES} from "@/lib/constants/level-codes";
 
 export const MASTERY_STREAK = 3;
 export const MASTERY_DAYS = 2;
-export const LEVELS: readonly LevelCode[] = ["A1", "A2", "B1", "B2"];
+export const LEVELS = LEVEL_CODES;
 
 export type CardCategory = "mastered" | "due" | "scheduled";
 

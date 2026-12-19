@@ -15,8 +15,9 @@ import {goetheWritingPrompt} from "@/lib/llm/prompts";
 import {Progress} from "@/components/ui/progress";
 import {cn} from "@/lib/utils";
 import {useRadioGroupNav} from "@/lib/use-radio-group-nav";
+import {LEVEL_CODES} from "@/lib/constants/level-codes";
 
-const LEVELS = ["A2", "B1", "B2"];
+const LEVELS = LEVEL_CODES.filter((l) => l !== "A1");
 
 const TASK_TYPES = [
   { id: "Forumsbeitrag", label: "Teil 1 — Forumsbeitrag (مشاركة منتدى)" },

@@ -39,7 +39,7 @@
 
 - تحتاج نسخة إنتاجية عاملة: `npm run build && npm run start` (المنفذ 3000 افتراضياً).
 - العنوان قابل للتغيير: `BASE_URL=http://localhost:3100 npm run audit:dom`.
-- مجلد المخرجات قابل للتغيير: `OUT_DIR=/tmp/dp-audit npm run audit:dom`
+- مجلد المخرجات قابل للتغيير: `OUT_DIR=audit-output/dom npm run audit:dom`
   (الافتراضي `audit-report/` و`screenshots/` وكلاهما مُستبعَد من Git).
 - داخل بيئة بلا متصفح مثبَّت: `npx playwright install chromium` أولاً.
 

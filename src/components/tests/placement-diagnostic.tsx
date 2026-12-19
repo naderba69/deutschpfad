@@ -15,6 +15,7 @@ import {buildTestResult} from "@/lib/tests/test-engine";
 import {buildDiagnosticQuestionBank, type DiagnosticQuestion} from "@/lib/tests/placement-questions";
 import {cn} from "@/lib/utils";
 import type { TestLevel, TestResult, TestSkill } from "@/types/test";
+import {LEVEL_CODES} from "@/lib/constants/level-codes";
 
 const SKILLS: { skill: TestSkill; label: string }[] = [
   { skill: "grammatik", label: "القواعد" },
@@ -24,7 +25,7 @@ const SKILLS: { skill: TestSkill; label: string }[] = [
   { skill: "schreiben", label: "الكتابة" },
 ];
 
-const LEVELS: TestLevel[] = ["A1", "A2", "B1", "B2"];
+const LEVELS = LEVEL_CODES;
 const QUESTIONS_PER_LEVEL = 3;
 const PASS_THRESHOLD = 2;
 

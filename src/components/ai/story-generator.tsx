@@ -7,8 +7,9 @@ import {AiToolShell} from "@/components/ai/ai-tool-shell";
 import {useLLM} from "@/components/providers/llm-provider";
 import {storyGeneratorPrompt} from "@/lib/llm/prompts";
 import {useRadioGroupNav} from "@/lib/use-radio-group-nav";
+import {LEVEL_CODES} from "@/lib/constants/level-codes";
 
-const LEVELS = ["A1", "A2", "B1", "B2"];
+const LEVELS = LEVEL_CODES;
 const LENGTHS = [
   { id: "قصيرة (5-7 جمل)", label: "قصيرة" },
   { id: "متوسطة (8-12 جملة)", label: "متوسطة" },

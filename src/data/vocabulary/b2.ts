@@ -25,7 +25,6 @@ export const B2_VOCAB: Record<string, VocabEntry[]> = {
     { de: "behaupten", ar: "يزعم", g: "v", ex: "Er behauptet, dass er alles weiß.", exAr: "هو يزعم أنه يعرف كل شيء." },
     { de: "der Wissenschaftler", ar: "العالم/الباحث", g: "der", ex: "Der Wissenschaftler veröffentlicht seine Studie.", exAr: "العالم ينشر دراسته." },
     { de: "die Studie", ar: "الدراسة", g: "die", ex: "Eine neue Studie zeigt den Zusammenhang.", exAr: "دراسة جديدة تبيّن العلاقة." },
-    { de: "das Ergebnis", ar: "النتيجة", g: "das", ex: "Das Ergebnis ist überraschend.", exAr: "النتيجة مفاجئة." },
     { de: "beweisen", ar: "يثبت", g: "v", ex: "Die Messung beweist seine Theorie.", exAr: "القياس يثبت نظريته." },
     { de: "die Hypothese", ar: "الفرضية", g: "die", ex: "Die Hypothese muss überprüft werden.", exAr: "الفرضية يجب التحقق منها." },
     { de: "das Labor", ar: "المختبر", g: "das", ex: "Im Labor arbeiten viele Forscher.", exAr: "في المختبر يعمل كثير من الباحثين." },

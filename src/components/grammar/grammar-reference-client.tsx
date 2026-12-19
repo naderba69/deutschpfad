@@ -11,8 +11,9 @@ import {GRAMMAR_CATEGORIES, GRAMMAR_REFERENCE, type GrammarCategory, type Gramma
 import {errorTypeLabel} from "@/lib/lesson/error-types";
 import {cn} from "@/lib/utils";
 import {FilterChip} from "@/components/ui/filter-chip";
+import {LEVEL_FILTER_OPTIONS} from "@/lib/constants/level-codes";
 
-const LEVELS = ["all", "A1", "A2", "B1", "B2"] as const;
+const LEVELS = LEVEL_FILTER_OPTIONS;
 
 /**
  * المرجع النحوي — بحث + فلترة بالمستوى والفئة + بطاقات قابلة للتوسيع

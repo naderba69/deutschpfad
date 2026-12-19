@@ -38,7 +38,7 @@ const chromium = require("@sparticuz/chromium").default;
 const puppeteer = require("puppeteer-core");
 
 const BASE = process.env.AUDIT_BASE || "http://127.0.0.1:3000";
-const OUT = process.env.AUDIT_OUT || "/tmp/interactive.json";
+const OUT = process.env.AUDIT_OUT || "audit-output/interactive.json";
 const MAX_TRIGGERS = Number(process.env.AUDIT_MAX_TRIGGERS || 60);
 const VIEWPORT = (process.env.AUDIT_VIEWPORT || "1280x900").split("x").map(Number);
 /**

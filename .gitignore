@@ -68,3 +68,7 @@ __pycache__/
 
 # Locally retained audio comparison originals
 /tmp/audio-review-b2-09/
+
+# مخرجات سكربتات التدقيق (تُعاد توليدها؛ .gitkeep يُبقي المجلد)
+audit-output/*
+!audit-output/.gitkeep
