@@ -7,6 +7,7 @@ import {LangDe} from "@/components/shared/lang-de";
 import {Button} from "@/components/ui/button";
 import type { FeedbackResult, ZuordnungExercise } from "@/types/lesson";
 import {cn} from "@/lib/utils";
+import {evaluateExercise} from "@/lib/lesson/exercise-engine";
 
 /**
  * Zuordnung — صيغة Goethe الرسمية (Lesen Teil 1/4 + Hören Teil 3)
@@ -38,27 +39,22 @@ export function ZuordnungExerciseView({
     setSelected((prev) => ({ ...prev, [itemId]: catId }));
   };
 
+  // مصدر واحد للدرجة: المحرك (نقاط تناسبية عند الإجابة الجزئية)
   const submit = () => {
-    let correct = 0;
-    for (const it of items) {
-      if (selected[it.id] === exercise.correctMap[it.id]) correct++;
-    }
-    const isCorrect = correct === items.length;
-    onResult?.({
-      isCorrect,
-      partial: !isCorrect && correct > 0,
-      pointsEarned: isCorrect ? exercise.points ?? 1 : 0,
-      explanation: `طابقت ${correct} من ${items.length} — في الامتحان: كل Zuordnung = نقطة مستقلة.`,
-      correctAnswer: items.map((it) => exercise.correctMap[it.id]).join("، "),
-      errorType: exercise.errorType,
-    });
+    const result = evaluateExercise(exercise, selected);
+    onResult?.(result);
     setChecked(true);
   };
 
   return (
     <div className="space-y-4">
       {exercise.instructionAr && (
-        <p className="text-sm font-semibold text-muted-foreground">{exercise.instructionAr}</p>
+        <>
+          <p className="text-sm font-semibold text-muted-foreground">{exercise.instructionAr}</p>
+          {exercise.instructionDe && (
+            <p className="font-de text-xs text-muted-foreground" dir="ltr" lang="de" data-testid="exercise-instruction-de">{exercise.instructionDe}</p>
+          )}
+        </>
       )}
 
       {/* الفئات (العناوين) */}

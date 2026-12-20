@@ -64,6 +64,14 @@ export type AnalyticsEvent =
     }
   | {
       id?: number;
+      type: "section-completed";
+      ts: number;
+      lessonId: string;
+      /** معرّف القسم في LESSON_SECTIONS، ويجب أن يكون ضمن مراحل الحصة. */
+      sectionId: string;
+    }
+  | {
+      id?: number;
       type: "lesson-view";
       ts: number;
       lessonId: string;
@@ -80,6 +88,47 @@ export type AnalyticsEvent =
       type: "test-result";
       ts: number;
       result: import("@/types/test").TestResult;
+    }
+  | {
+      id?: number;
+      type: "interaction-round";
+      ts: number;
+      lessonId: string;
+      taskId: string;
+      roundIndex: number;
+      /** صحيح إن اختار المتعلم الخيار الأفضل في الجولة (اختيار من متعدد، لا تقييم لغوي). */
+      correct: boolean;
+    }
+  | {
+      id?: number;
+      type: "mediation-task";
+      ts: number;
+      lessonId: string;
+      taskId: string;
+    }
+  | {
+      id?: number;
+      type: "interaction-reply";
+      ts: number;
+      lessonId: string;
+      taskId: string;
+      roundIndex: number;
+      /** نص ردّ المتعلم كما كتبه أو نطقه (مقصوص إلى حد أقصى). يُحفظ على الجهاز فقط. */
+      text: string;
+      words: number;
+      /** كيف أُدخل النص: كتابة يدوية أو تعرّف على الكلام في المتصفح. */
+      mode: "typed" | "spoken";
+    }
+  | {
+      id?: number;
+      type: "mediation-reply";
+      ts: number;
+      lessonId: string;
+      taskId: string;
+      /** نص الوساطة كما كتبه المتعلم أو نطقه (مقصوص إلى حد أقصى). يُحفظ على الجهاز فقط. */
+      text: string;
+      words: number;
+      mode: "typed" | "spoken";
     }
   | {
       id?: number;

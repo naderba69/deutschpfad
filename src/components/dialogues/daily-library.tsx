@@ -5,14 +5,20 @@ import {GraduationCap, MessageSquareText} from "lucide-react";
 
 import {DailyDialoguePlayer} from "@/components/dialogues/daily-dialogue-player";
 import {Badge} from "@/components/ui/badge";
+import {Button} from "@/components/ui/button";
+
+/** عدد حوارات كل مستوى المعروضة قبل «عرض الكل» — الحوارات الخمسة الأولى في كل مستوى هي الأساسية */
+const PREVIEW = 6;
 import {getLearnerProfile} from "@/lib/storage/learner";
 import {DAILY_DIALOGUES, DIALOGUE_LEVEL_COUNTS, DIALOGUE_LEVEL_ORDER, getDialoguesByLevel, type DailyDialogue} from "@/data/dialogues";
 import type { LevelCode } from "@/types/curriculum";
 
-/** مكتبة الحوارات اليومية المتدرجة — 60 حواراً */
+/** مكتبة الحوارات اليومية المتدرجة — 64 حواراً */
 export function DailyLibrary() {
   const [current, setCurrent] = React.useState<DailyDialogue | null>(null);
   const [suggested, setSuggested] = React.useState<LevelCode | null>(null);
+  /** فتح/طيّ يدوي لكل مستوى؛ المستوى المقترح يُفتح افتراضياً */
+  const [expanded, setExpanded] = React.useState<Partial<Record<LevelCode, boolean>>>({});
 
   React.useEffect(() => {
     void getLearnerProfile().then((p) => {
@@ -39,7 +45,7 @@ export function DailyLibrary() {
             مستواك: {suggested} — ابدأ بحوارات {suggested}
           </p>
           <p className="mt-1 text-xs text-muted-foreground">
-            كل حوار: محادثة كاملة + نطق + ترجمة + أسئلة فهم + وضع «دورك» 🎭
+            كل حوار: محادثة كاملة + نطق + ترجمة + أسئلة فهم + وضع «دورك»
           </p>
         </div>
       )}
@@ -47,6 +53,8 @@ export function DailyLibrary() {
       {DIALOGUE_LEVEL_ORDER.map((level) => {
         const dialogues = getDialoguesByLevel(level);
         if (dialogues.length === 0) return null;
+        const open = expanded[level] ?? level === suggested;
+        const shownList = open ? dialogues : dialogues.slice(0, PREVIEW);
         return (
           <section key={level}>
             <div className="mb-3 flex items-center gap-2">
@@ -59,7 +67,7 @@ export function DailyLibrary() {
               </h2>
             </div>
             <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2 lg:grid-cols-3">
-              {dialogues.map((d) => (
+              {shownList.map((d) => (
                 <button
                   key={d.id}
                   type="button"
@@ -74,11 +82,23 @@ export function DailyLibrary() {
                     </span>
                   </div>
                   <h3 className="mt-2 text-sm font-extrabold group-hover:text-primary">{d.title}</h3>
-                  <p className="font-de mt-0.5 text-xs font-bold text-muted-foreground" dir="ltr">{d.titleDe}</p>
+                  <p className="font-de mt-0.5 text-xs font-bold text-muted-foreground" dir="ltr" lang="de">{d.titleDe}</p>
                   <p className="mt-1.5 text-[11px] leading-relaxed text-muted-foreground">{d.situation}</p>
                 </button>
               ))}
             </div>
+            {dialogues.length > PREVIEW ? (
+              <div className="mt-3 flex justify-center">
+                <Button
+                  variant="outline"
+                  size="sm"
+                  aria-expanded={open}
+                  onClick={() => setExpanded((e) => ({ ...e, [level]: !open }))}
+                >
+                  {open ? "عرض الأقل" : `عرض ${dialogues.length - PREVIEW} حواراً آخر في ${level}`}
+                </Button>
+              </div>
+            ) : null}
           </section>
         );
       })}

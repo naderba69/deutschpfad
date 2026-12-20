@@ -1,14 +1,16 @@
 "use client";
 
 import * as React from "react";
-import {Award, ClipboardCheck, RotateCcw, Trophy} from "lucide-react";
+import {Award, BookOpenCheck, ClipboardCheck, RotateCcw, Trophy} from "lucide-react";
 
 import {ExerciseRenderer} from "@/components/lesson/exercises/exercise-renderer";
 import {useProgress} from "@/components/providers/progress-provider";
 import {Button} from "@/components/ui/button";
 import {Progress} from "@/components/ui/progress";
 import {recordEvent} from "@/lib/analytics/events";
+import {markSectionCompleted} from "@/lib/session/section-completion";
 import {addLessonFlashcards} from "@/lib/srs/flashcard-service";
+import {ERROR_TYPE_LABELS, getNotebookResult, type NotebookEntry} from "@/lib/storage/error-notebook";
 import {cn} from "@/lib/utils";
 import type { Exercise, FeedbackResult, Flashcard } from "@/types/lesson";
 
@@ -42,6 +44,20 @@ export function MiniTestSection({
   const [finished, setFinished] = React.useState(false);
   const [round, setRound] = React.useState(0);
   const [cardsAdded, setCardsAdded] = React.useState(false);
+  const [pastErrors, setPastErrors] = React.useState<NotebookEntry[]>([]);
+  const [showErrorReview, setShowErrorReview] = React.useState(false);
+
+  // مراجعة الأخطاء السابقة من هذا الدرس قبل بدء الاختبار
+  React.useEffect(() => {
+    if (!lessonId) return;
+    void getNotebookResult().then((res) => {
+      if (!res.ok) return;
+      const lessonErrors = res.rows
+        .filter((e) => e.lessonId === lessonId && !e.mastered)
+        .slice(0, 5);
+      setPastErrors(lessonErrors);
+    });
+  }, [lessonId]);
 
   const current = questions[index];
   const answered = Object.keys(scores).length;
@@ -90,14 +106,15 @@ export function MiniTestSection({
   React.useEffect(() => {
     if (finished && passed) {
       completeUnit(unitId);
-      if (lessonId && !lessonDone) {
-        void recordEvent({ type: "lesson-completed", lessonId, unitId });
-      }
+      // إنجاز قسم الاختبار المصغّر = اجتيازه (دليل فعلي للبوابة)
+      if (lessonId) void markSectionCompleted(lessonId, "minitest");
+      // حدث «درس مكتمل» يُسجَّل مرة واحدة فقط عند تأكيد الإتمام (claimLessonCompletionReward)،
+      // لا هنا، حتى لا يُحتسب الدرس مرتين (XP وعداد) عند تأكيد المتعلم الإنهاء.
       if (flashcards && flashcards.length > 0 && !cardsAdded) {
         void addLessonFlashcards(flashcards).then(() => setCardsAdded(true));
       }
     }
-  }, [finished, passed, unitId, lessonId, flashcards, cardsAdded, lessonDone, completeUnit]);
+  }, [finished, passed, unitId, lessonId, flashcards, cardsAdded, completeUnit]);
 
   if (finished) {
     return (
@@ -110,7 +127,7 @@ export function MiniTestSection({
           )}
         </span>
         <h3 className="mt-4 text-2xl font-extrabold">
-          {passed ? "أحسنت! اجتزت التقييم 🎉" : "لا بأس — المحاولة جزء من التعلم"}
+          {passed ? "أحسنت! اجتزت التقييم" : "لا بأس — المحاولة جزء من التعلم"}
         </h3>
         <p className="font-de mt-2 text-4xl font-extrabold text-primary">{score}%</p>
         <p className="mt-2 text-sm text-muted-foreground">
@@ -122,7 +139,7 @@ export function MiniTestSection({
             <span className="inline-flex items-center gap-2 rounded-full bg-success/15 px-4 py-2 text-sm font-bold text-success">
               <Award className="h-4 w-4" aria-hidden="true" />
               وحدة «{unitId}» عُلِّمت مكتملة ✓
-              {cardsAdded && " + بطاقات الدرس أُضيفت لحقيبة SM-2"}
+              {cardsAdded && " + بطاقات الدرس أُضيفت لحقيبة المراجعة المتباعدة"}
             </span>
           )}
           <Button variant="outline" onClick={restart}>
@@ -136,6 +153,35 @@ export function MiniTestSection({
 
   return (
     <div className="space-y-5">
+      {/* مراجعة الأخطاء السابقة — قبل بدء الاختبار */}
+      {pastErrors.length > 0 && (
+        <div className="rounded-xl border border-amber-500/30 bg-amber-500/5 p-4">
+          <button
+            type="button"
+            onClick={() => setShowErrorReview((s) => !s)}
+            className="flex w-full items-center gap-2 text-sm font-bold text-amber-700 dark:text-amber-300"
+            aria-expanded={showErrorReview}
+          >
+            <BookOpenCheck className="h-4 w-4" aria-hidden="true" />
+            راجع أخطاءك السابقة ({pastErrors.length}) قبل الاختبار
+            <span className="ms-auto text-xs">{showErrorReview ? "إخفاء" : "عرض"}</span>
+          </button>
+          {showErrorReview && (
+            <ul className="mt-3 space-y-2">
+              {pastErrors.map((e) => (
+                <li key={e.id} className="rounded-lg bg-background/60 p-2.5 text-xs leading-relaxed">
+                  <span className="font-bold">{ERROR_TYPE_LABELS[e.errorType] ?? e.errorType}</span>
+                  {e.correctAnswer && (
+                    <> · الصحيح: <span dir="ltr" lang="de" className="font-de font-bold">{e.correctAnswer}</span></>
+                  )}
+                  {e.explanation && <p className="mt-1 text-muted-foreground">{e.explanation}</p>}
+                </li>
+              ))}
+            </ul>
+          )}
+        </div>
+      )}
+
       <div className="rounded-xl border bg-muted/30 p-4">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <p className="inline-flex items-center gap-2 text-sm font-semibold">
@@ -154,11 +200,11 @@ export function MiniTestSection({
 
       {current && (
         <div key={`${current.id}-${round}`}>
-          <ExerciseRenderer exercise={current} onResult={(r) => handleResult(r, current)} />
+          <ExerciseRenderer sourceId={lessonId ?? unitId} lessonId={lessonId} exercise={current} onResult={(r) => handleResult(r, current)} />
         </div>
       )}
 
-      <div className="flex gap-1.5" aria-label="تقدم الأسئلة">
+      <div className="flex gap-1.5" role="group" aria-label="تقدم الأسئلة">
         {questions.map((q, i) => {
           const state = scores[q.id];
           return (
@@ -177,7 +223,7 @@ export function MiniTestSection({
       <p className="text-xs text-muted-foreground">
         {wrongCount > 0
           ? `لاحظت ${wrongCount} خطأً حتى الآن — كل خطأ مصنّف لك في التصحيح الفوري.`
-          : "لا أخطاء حتى الآن — استمر! ⭐"}
+          : "لا أخطاء حتى الآن — استمر!"}
       </p>
     </div>
   );

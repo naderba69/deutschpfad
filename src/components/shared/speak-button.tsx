@@ -5,7 +5,10 @@ import {Loader2, Volume2} from "lucide-react";
 
 import {Button} from "@/components/ui/button";
 import {getPreferredRate} from "@/lib/preferences/audio";
+import {waitForGermanVoice} from "@/lib/speech/voices";
+import {fetchAiSpeechUrl, isAiVoiceEnabled} from "@/lib/speech/ai-tts";
 import {cn} from "@/lib/utils";
+import {createFlashTimer} from "@/lib/ui/flash-timer";
 
 interface SpeakButtonProps {
   /** النص الألماني المراد نطقه */
@@ -19,8 +22,7 @@ interface SpeakButtonProps {
   label?: string;
   /** اسم وصول مستقل عند ضرورة إخفاء النص المرئي/المسموع قبل كشفه. */
   ariaLabel?: string;
-  autoLabel?: boolean;
-  /** ملف صوت بشري مسجّل (مثل /audio/dialogues-a1/…mp3). إن تعذّر تشغيله يُستعمل صوت الجهاز. */
+  /** ملف صوت محلي (مثل /audio/dialogues-a1/…mp3)؛ مصدره غير مُعلن هنا ولا يُفترض أنه بشري. إن تعذّر تشغيله يُستعمل صوت الجهاز. */
   audioSrc?: string;
 }
 
@@ -43,6 +45,9 @@ export function SpeakButton({
 }: SpeakButtonProps) {
   const [speaking, setSpeaking] = React.useState(false);
   const [noVoice, setNoVoice] = React.useState(false);
+  // مؤقت الرسالة يُلغى عند إلغاء تركيب المكوّن (كان setTimeout بلا تنظيف)
+  const flash = React.useMemo(() => createFlashTimer(setNoVoice), []);
+  React.useEffect(() => () => flash.cancel(), [flash]);
 
   const speak = React.useCallback(
     async (e: React.MouseEvent) => {
@@ -59,30 +64,37 @@ export function SpeakButton({
           // لا يوجد ملف أو تعذّر التشغيل: نرجع إلى صوت الجهاز
         }
       }
+      // الصوت الذكي (اختياري، مغلق افتراضياً): إن فشل يبقى صوت المتصفح أدناه
+      if (isAiVoiceEnabled()) {
+        setSpeaking(true);
+        const aiUrl = await fetchAiSpeechUrl(text);
+        if (aiUrl) {
+          try {
+            currentClip?.pause();
+            const clip = new Audio(aiUrl);
+            currentClip = clip;
+            clip.onended = () => setSpeaking(false);
+            clip.onerror = () => setSpeaking(false);
+            await clip.play();
+            return;
+          } catch {
+            setSpeaking(false);
+          }
+        } else {
+          setSpeaking(false);
+        }
+      }
       if (typeof window === "undefined" || !("speechSynthesis" in window)) {
-        setNoVoice(true);
-        globalThis.setTimeout(() => setNoVoice(false), 3000);
+        flash.show(3000);
         return;
       }
 
-      // ═══ إصلاح «الاستماع الصامت»: بعض المتصفحات تُحمّل أصوات النطق
-      // متأخراً (voiceschanged) أو لا تملكها أصلاً. ننتظر لحظة قصيرة ثم
-      // نُخبر المستخدم بوضوح بدل الصمت التام ═══
-      let voices = window.speechSynthesis.getVoices();
-      if (voices.length === 0) {
-        const ready = await new Promise<boolean>((resolve) => {
-          const timer = globalThis.setTimeout(() => resolve(window.speechSynthesis.getVoices().length > 0), 1500);
-          window.speechSynthesis.onvoiceschanged = () => {
-            globalThis.clearTimeout(timer);
-            resolve(window.speechSynthesis.getVoices().length > 0);
-          };
-        });
-        if (!ready) {
-          setNoVoice(true);
-          globalThis.setTimeout(() => setNoVoice(false), 3000);
-          return;
-        }
-        voices = window.speechSynthesis.getVoices();
+      // Firefox/بعض أنظمة الحاسوب قد يعرض أصواتاً إنجليزية أولاً ثم يحمّل الألمانية لاحقاً.
+      // انتظر صوت de فعلياً ولا تنطق النص الألماني بصوت إنجليزي بديل.
+      const germanVoice = await waitForGermanVoice();
+      if (!germanVoice) {
+        flash.show(5000);
+        return;
       }
 
       window.speechSynthesis.cancel();
@@ -94,16 +106,12 @@ export function SpeakButton({
       utterance.rate = Math.min(1.5, Math.max(0.5, rate * pref));
       utterance.pitch = 1;
 
-      // اختيار صوت ألماني إن وجد — مع حماية: لو رفض المتصفح الكائن
-      // (قد يرمي خطأ في بعض البيئات) نكمل بالصوت الافتراضي بدل الانهيار
-      const germanVoice =
-        voices.find((v) => v.lang === "de-DE") ?? voices.find((v) => v.lang.startsWith("de"));
-      if (germanVoice) {
-        try {
-          utterance.voice = germanVoice;
-        } catch {
-          /* صوت افتراضي */
-        }
+      try {
+        utterance.voice = germanVoice;
+      } catch {
+        // لا تسمح بصوت افتراضي قد يكون إنجليزياً إذا رفض المتصفح الصوت الألماني.
+        flash.show(5000);
+        return;
       }
 
       utterance.onstart = () => setSpeaking(true);
@@ -112,7 +120,7 @@ export function SpeakButton({
 
       window.speechSynthesis.speak(utterance);
     },
-    [text, rate, audioSrc],
+    [text, rate, audioSrc, flash],
   );
 
   return (
@@ -122,8 +130,10 @@ export function SpeakButton({
         variant={variant}
         size={size}
         onClick={speak}
-        aria-label={ariaLabel ?? `استمع: ${text}`}
-        title={ariaLabel ?? `استمع: ${text}`}
+        /* 2.5.3: إن كان للزر نص مرئي («استمع للفعل») فلا بد أن يكون جزءاً من
+           الاسم الميسور، وإلا لم يجده من يستخدم الإدخال الصوتي بما ينطقه. */
+        aria-label={ariaLabel ?? (label ? `${label}: ${text}` : `استمع: ${text}`)}
+        title={ariaLabel ?? (label ? `${label}: ${text}` : `استمع: ${text}`)}
         className={cn("shrink-0", className)}
       >
         {speaking ? <Loader2 className="h-4 w-4 animate-spin" /> : <Volume2 className="h-4 w-4" />}
@@ -131,10 +141,10 @@ export function SpeakButton({
       </Button>
       {noVoice && (
         <span
-          className="max-w-40 rounded-md border border-gold/40 bg-gold/10 px-1.5 py-0.5 text-[9px] font-bold leading-tight text-gold-strong"
+          className="max-w-40 rounded-md border border-gold/40 bg-gold/10 px-1.5 py-0.5 text-[11px] font-bold leading-tight text-gold-strong"
           role="status"
         >
-          لا يتوفر صوت نطق في هذا المتصفح — جرّب Chrome أو فعّل أصوات ألمانية من إعدادات الجهاز
+          لا يوجد صوت ألماني مثبت على الجهاز — ثبّت حزمة صوت ألماني ثم أعد المحاولة
         </span>
       )}
     </div>

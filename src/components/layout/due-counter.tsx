@@ -51,7 +51,7 @@ export function DueCounter() {
             </Badge>
           </Link>
         </TooltipTrigger>
-        <TooltipContent>بطاقات مستحقة للمراجعة اليوم (SM-2) — اضغط للمراجعة</TooltipContent>
+        <TooltipContent>بطاقات مستحقة للمراجعة اليوم (إبنغهاوس) — اضغط للمراجعة</TooltipContent>
       </Tooltip>
     </TooltipProvider>
   );

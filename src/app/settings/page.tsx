@@ -7,14 +7,14 @@ import {ByokCard} from "@/components/settings/byok-card";
 export const metadata: Metadata = {
   title: "الإعدادات — البيانات والنسخ الاحتياطي",
   description:
-    "إدارة بياناتك في درب الألمانية: تصدير واستيراد JSON، النسخ الاحتياطي التلقائي، ومعامل النسيان الشخصي.",
+    "إدارة بياناتك في درب الألمانية: تصدير واستيراد JSON، النسخ الاحتياطي التلقائي، ومؤشر الأداء الشخصي.",
 };
 
 export default function SettingsPage() {
   return (
     <div className="mx-auto w-full max-w-3xl px-4 py-10 sm:px-6">
       <div className="mb-8">
-        <h1 className="text-balance text-3xl font-extrabold tracking-tight sm:text-4xl">
+        <h1 className="text-balance text-3xl font-extrabold sm:text-4xl">
           الإعدادات والبيانات
         </h1>
         <p className="mt-2 max-w-2xl text-balance text-muted-foreground">

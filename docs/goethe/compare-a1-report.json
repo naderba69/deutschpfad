@@ -1,0 +1,2371 @@
+{
+ "official_count": 337,
+ "ours_count": 749,
+ "matches": [
+  {
+   "ours": "deutsch",
+   "official": "deutsch",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 36
+  },
+  {
+   "ours": "der Freund",
+   "official": "Freund",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 41
+  },
+  {
+   "ours": "die Familie",
+   "official": "Familie",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 50
+  },
+  {
+   "ours": "der Bruder",
+   "official": "Bruder",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 53
+  },
+  {
+   "ours": "die Eltern",
+   "official": "Eltern",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 55
+  },
+  {
+   "ours": "dein / deine",
+   "official": "dein",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 67
+  },
+  {
+   "ours": "alt",
+   "official": "alt",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 72
+  },
+  {
+   "ours": "das Essen",
+   "official": "essen",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 80
+  },
+  {
+   "ours": "das Essen",
+   "official": "Essen",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 80
+  },
+  {
+   "ours": "das Brot",
+   "official": "Brot",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 82
+  },
+  {
+   "ours": "der Apfel",
+   "official": "Apfel",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 89
+  },
+  {
+   "ours": "die Banane",
+   "official": "Banane",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 90
+  },
+  {
+   "ours": "das Ei",
+   "official": "Ei",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 93
+  },
+  {
+   "ours": "das Fleisch",
+   "official": "Fleisch",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 95
+  },
+  {
+   "ours": "der Fisch",
+   "official": "Fisch",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 96
+  },
+  {
+   "ours": "das Gemüse",
+   "official": "Gemüse",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 97
+  },
+  {
+   "ours": "essen",
+   "official": "essen",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 100
+  },
+  {
+   "ours": "essen",
+   "official": "Essen",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 100
+  },
+  {
+   "ours": "der Durst",
+   "official": "Durst",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 104
+  },
+  {
+   "ours": "das Bad",
+   "official": "Bad",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 115
+  },
+  {
+   "ours": "der Balkon",
+   "official": "Balkon",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 116
+  },
+  {
+   "ours": "das Bett",
+   "official": "Bett",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 120
+  },
+  {
+   "ours": "neu / alt",
+   "official": "alt",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 130
+  },
+  {
+   "ours": "aufstehen",
+   "official": "aufstehen",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 138
+  },
+  {
+   "ours": "frühstücken",
+   "official": "frühstücken",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 139
+  },
+  {
+   "ours": "arbeiten",
+   "official": "arbeiten",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 140
+  },
+  {
+   "ours": "fernsehen",
+   "official": "fernsehen",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 143
+  },
+  {
+   "ours": "einkaufen",
+   "official": "einkaufen",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 144
+  },
+  {
+   "ours": "anfangen",
+   "official": "anfangen",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 145
+  },
+  {
+   "ours": "der Morgen",
+   "official": "Morgen",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 146
+  },
+  {
+   "ours": "der Vormittag",
+   "official": "Vormittag",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 147
+  },
+  {
+   "ours": "der Mittag",
+   "official": "Mittag",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 148
+  },
+  {
+   "ours": "der Nachmittag",
+   "official": "Nachmittag",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 149
+  },
+  {
+   "ours": "der Abend",
+   "official": "Abend",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 150
+  },
+  {
+   "ours": "die Nacht",
+   "official": "Nacht",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 151
+  },
+  {
+   "ours": "morgen",
+   "official": "Morgen",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 161
+  },
+  {
+   "ours": "die Freizeit",
+   "official": "Freizeit",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 167
+  },
+  {
+   "ours": "der Fußball",
+   "official": "Fußball",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 171
+  },
+  {
+   "ours": "das Buch",
+   "official": "Buch",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 181
+  },
+  {
+   "ours": "gern / gerne",
+   "official": "gern(e)",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 182
+  },
+  {
+   "ours": "allein",
+   "official": "allein",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 188
+  },
+  {
+   "ours": "frei",
+   "official": "frei",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 191
+  },
+  {
+   "ours": "der Euro",
+   "official": "Euro",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 198
+  },
+  {
+   "ours": "billig",
+   "official": "billig",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 200
+  },
+  {
+   "ours": "das Geld",
+   "official": "Geld",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 202
+  },
+  {
+   "ours": "das Kilo",
+   "official": "Kilo(gramm)",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 203
+  },
+  {
+   "ours": "das Gramm",
+   "official": "Gramm",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 204
+  },
+  {
+   "ours": "die Flasche",
+   "official": "Flasche",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 206
+  },
+  {
+   "ours": "der Liter",
+   "official": "Liter",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 207
+  },
+  {
+   "ours": "das Geschäft",
+   "official": "Geschäft",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 213
+  },
+  {
+   "ours": "brauchen",
+   "official": "brauchen",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 215
+  },
+  {
+   "ours": "eins",
+   "official": "eins",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 218
+  },
+  {
+   "ours": "anziehen",
+   "official": "anziehen",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 237
+  },
+  {
+   "ours": "die Farbe",
+   "official": "Farbe",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 238
+  },
+  {
+   "ours": "rot",
+   "official": "rot",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 239
+  },
+  {
+   "ours": "blau",
+   "official": "blau",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 240
+  },
+  {
+   "ours": "grün",
+   "official": "grün",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 241
+  },
+  {
+   "ours": "gelb",
+   "official": "gelb",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 242
+  },
+  {
+   "ours": "schwarz",
+   "official": "schwarz",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 243
+  },
+  {
+   "ours": "weiß",
+   "official": "weiß",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 244
+  },
+  {
+   "ours": "braun",
+   "official": "braun",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 245
+  },
+  {
+   "ours": "grau",
+   "official": "grau",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 246
+  },
+  {
+   "ours": "finden",
+   "official": "finden",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 247
+  },
+  {
+   "ours": "der Montag",
+   "official": "Montag",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 256
+  },
+  {
+   "ours": "der Dienstag",
+   "official": "Dienstag",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 257
+  },
+  {
+   "ours": "der Mittwoch",
+   "official": "Mittwoch",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 258
+  },
+  {
+   "ours": "der Donnerstag",
+   "official": "Donnerstag",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 259
+  },
+  {
+   "ours": "der Freitag",
+   "official": "Freitag",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 260
+  },
+  {
+   "ours": "der Samstag",
+   "official": "Samstag",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 261
+  },
+  {
+   "ours": "der Sonntag",
+   "official": "Sonntag",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 262
+  },
+  {
+   "ours": "der Januar",
+   "official": "Januar",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 264
+  },
+  {
+   "ours": "der Februar",
+   "official": "Februar",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 265
+  },
+  {
+   "ours": "der März",
+   "official": "März",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 266
+  },
+  {
+   "ours": "der April",
+   "official": "April",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 267
+  },
+  {
+   "ours": "der Mai",
+   "official": "Mai",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 268
+  },
+  {
+   "ours": "der Juni / Juli",
+   "official": "Juni",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 269
+  },
+  {
+   "ours": "der Juni / Juli",
+   "official": "Juli",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 269
+  },
+  {
+   "ours": "der August",
+   "official": "August",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 270
+  },
+  {
+   "ours": "der September",
+   "official": "September",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 271
+  },
+  {
+   "ours": "der Oktober",
+   "official": "Oktober",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 272
+  },
+  {
+   "ours": "der November / Dezember",
+   "official": "November",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 273
+  },
+  {
+   "ours": "der November / Dezember",
+   "official": "Dezember",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 273
+  },
+  {
+   "ours": "der Frühling",
+   "official": "Frühling",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 274
+  },
+  {
+   "ours": "der Sommer",
+   "official": "Sommer",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 275
+  },
+  {
+   "ours": "der Herbst",
+   "official": "Herbst",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 276
+  },
+  {
+   "ours": "der Winter",
+   "official": "Winter",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 277
+  },
+  {
+   "ours": "der Geburtstag",
+   "official": "Geburtstag",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 278
+  },
+  {
+   "ours": "die Woche",
+   "official": "Woche",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 279
+  },
+  {
+   "ours": "das Jahr",
+   "official": "Jahr",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 280
+  },
+  {
+   "ours": "der Beruf",
+   "official": "Beruf",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 285
+  },
+  {
+   "ours": "die Arbeit",
+   "official": "Arbeit",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 286
+  },
+  {
+   "ours": "die Firma",
+   "official": "Firma",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 287
+  },
+  {
+   "ours": "der Arzt",
+   "official": "Arzt",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 290
+  },
+  {
+   "ours": "der Fahrer",
+   "official": "Fahrer",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 297
+  },
+  {
+   "ours": "der Beamte",
+   "official": "Beamte",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 300
+  },
+  {
+   "ours": "die Stunde",
+   "official": "Stunde",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 305
+  },
+  {
+   "ours": "das Wochenende",
+   "official": "Wochenende",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 307
+  },
+  {
+   "ours": "der Chef",
+   "official": "Chef",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 311
+  },
+  {
+   "ours": "der Bahnhof",
+   "official": "Bahnhof",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 316
+  },
+  {
+   "ours": "die Bank",
+   "official": "Bank",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 318
+  },
+  {
+   "ours": "geradeaus",
+   "official": "geradeaus",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 327
+  },
+  {
+   "ours": "der Bus",
+   "official": "Bus",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 334
+  },
+  {
+   "ours": "der Grad",
+   "official": "Grad",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 363
+  },
+  {
+   "ours": "bezahlen",
+   "official": "bezahlen",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 25
+  },
+  {
+   "ours": "fragen",
+   "official": "fragen",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 32
+  },
+  {
+   "ours": "antworten",
+   "official": "antworten",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 33
+  },
+  {
+   "ours": "gehen",
+   "official": "gehen",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 38
+  },
+  {
+   "ours": "fahren",
+   "official": "fahren",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 39
+  },
+  {
+   "ours": "geben",
+   "official": "geben",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 40
+  },
+  {
+   "ours": "das Café",
+   "official": "Café",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 45
+  },
+  {
+   "ours": "der Flughafen",
+   "official": "Flughafen",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 47
+  },
+  {
+   "ours": "das Frühstück",
+   "official": "Frühstück",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 49
+  },
+  {
+   "ours": "das Baby",
+   "official": "Baby",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 81
+  },
+  {
+   "ours": "die Frau",
+   "official": "Frau",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 83
+  },
+  {
+   "ours": "die Dame",
+   "official": "Dame",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 85
+  },
+  {
+   "ours": "der Baum",
+   "official": "Baum",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 92
+  },
+  {
+   "ours": "die Blume",
+   "official": "Blume",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 93
+  },
+  {
+   "ours": "das Auto",
+   "official": "Auto",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 99
+  },
+  {
+   "ours": "das Fahrrad",
+   "official": "Fahrrad",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 100
+  },
+  {
+   "ours": "das Flugzeug",
+   "official": "Flugzeug",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 101
+  },
+  {
+   "ours": "der Computer",
+   "official": "Computer",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 105
+  },
+  {
+   "ours": "das Geschenk",
+   "official": "Geschenk",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 108
+  },
+  {
+   "ours": "der Brief",
+   "official": "Brief",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 109
+  },
+  {
+   "ours": "das Foto",
+   "official": "Foto",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 110
+  },
+  {
+   "ours": "die Frage",
+   "official": "Frage",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 111
+  },
+  {
+   "ours": "die Antwort",
+   "official": "Antwort",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 112
+  },
+  {
+   "ours": "das Ende",
+   "official": "Ende",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 115
+  },
+  {
+   "ours": "der Anfang",
+   "official": "Anfang",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 116
+  },
+  {
+   "ours": "danke",
+   "official": "danke",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 117
+  },
+  {
+   "ours": "bitte",
+   "official": "bitte",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 118
+  },
+  {
+   "ours": "bitte",
+   "official": "Bitte",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 118
+  },
+  {
+   "ours": "Entschuldigung",
+   "official": "Entschuldigung",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 119
+  },
+  {
+   "ours": "auch",
+   "official": "auch",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 123
+  },
+  {
+   "ours": "dort",
+   "official": "dort",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 127
+  },
+  {
+   "ours": "die Butter",
+   "official": "Butter",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 12
+  },
+  {
+   "ours": "die Birne",
+   "official": "Birne",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 30
+  },
+  {
+   "ours": "das Bier",
+   "official": "Bier",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 40
+  },
+  {
+   "ours": "der Garten",
+   "official": "Garten",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 48
+  },
+  {
+   "ours": "der Aufzug",
+   "official": "Aufzug",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 51
+  },
+  {
+   "ours": "das Bild",
+   "official": "Bild",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 56
+  },
+  {
+   "ours": "das Auge",
+   "official": "Auge",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 84
+  },
+  {
+   "ours": "der Arm",
+   "official": "Arm",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 91
+  },
+  {
+   "ours": "der Bauch",
+   "official": "Bauch",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 94
+  },
+  {
+   "ours": "das Bein",
+   "official": "Bein",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 96
+  },
+  {
+   "ours": "der Fuß",
+   "official": "Fuß",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 98
+  },
+  {
+   "ours": "die Minute",
+   "official": "Minute",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 105
+  },
+  {
+   "ours": "die Sekunde",
+   "official": "Sekunde",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 106
+  },
+  {
+   "ours": "der Tag",
+   "official": "Tag",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 107
+  },
+  {
+   "ours": "der Bleistift",
+   "official": "Bleistift",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 123
+  },
+  {
+   "ours": "bekommen",
+   "official": "bekommen",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 149
+  },
+  {
+   "ours": "breit",
+   "official": "breit",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 160
+  },
+  {
+   "ours": "bitter",
+   "official": "bitter",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 175
+  },
+  {
+   "ours": "ab",
+   "official": "ab",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 14
+  },
+  {
+   "ours": "abfahren",
+   "official": "abfahren",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 15
+  },
+  {
+   "ours": "die Abfahrt",
+   "official": "Abfahrt",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 16
+  },
+  {
+   "ours": "abfliegen",
+   "official": "abfliegen",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 17
+  },
+  {
+   "ours": "abgeben",
+   "official": "abgeben",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 18
+  },
+  {
+   "ours": "abholen",
+   "official": "abholen",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 19
+  },
+  {
+   "ours": "der Abflug",
+   "official": "Abflug",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 20
+  },
+  {
+   "ours": "der Absender",
+   "official": "Absender",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 21
+  },
+  {
+   "ours": "Achtung",
+   "official": "Achtung",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 22
+  },
+  {
+   "ours": "die Adresse",
+   "official": "Adresse",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 23
+  },
+  {
+   "ours": "alle",
+   "official": "alle",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 24
+  },
+  {
+   "ours": "also",
+   "official": "also",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 25
+  },
+  {
+   "ours": "das Alter",
+   "official": "Alter",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 26
+  },
+  {
+   "ours": "an",
+   "official": "an",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 27
+  },
+  {
+   "ours": "anbieten",
+   "official": "anbieten",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 28
+  },
+  {
+   "ours": "das Angebot",
+   "official": "Angebot",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 29
+  },
+  {
+   "ours": "anklicken",
+   "official": "anklicken",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 31
+  },
+  {
+   "ours": "ankommen",
+   "official": "ankommen",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 32
+  },
+  {
+   "ours": "die Ankunft",
+   "official": "Ankunft",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 33
+  },
+  {
+   "ours": "ankreuzen",
+   "official": "ankreuzen",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 34
+  },
+  {
+   "ours": "anmachen",
+   "official": "anmachen",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 35
+  },
+  {
+   "ours": "die Anmeldung",
+   "official": "Anmeldung",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 36
+  },
+  {
+   "ours": "die Anrede",
+   "official": "Anrede",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 37
+  },
+  {
+   "ours": "anrufen",
+   "official": "anrufen",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 38
+  },
+  {
+   "ours": "der Anruf",
+   "official": "Anruf",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 39
+  },
+  {
+   "ours": "die Ansage",
+   "official": "Ansage",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 40
+  },
+  {
+   "ours": "der Anschluss",
+   "official": "Anschluss",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 41
+  },
+  {
+   "ours": "an sein",
+   "official": "an sein",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 42
+  },
+  {
+   "ours": "die Anzeige",
+   "official": "Anzeige",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 43
+  },
+  {
+   "ours": "das Apartment",
+   "official": "Apartment",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 44
+  },
+  {
+   "ours": "der Appetit",
+   "official": "Appetit",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 45
+  },
+  {
+   "ours": "arbeitslos",
+   "official": "arbeitslos",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 46
+  },
+  {
+   "ours": "der Arbeitsplatz",
+   "official": "Arbeitsplatz",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 47
+  },
+  {
+   "ours": "auf",
+   "official": "auf",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 48
+  },
+  {
+   "ours": "die Aufgabe",
+   "official": "Aufgabe",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 49
+  },
+  {
+   "ours": "aufhören",
+   "official": "aufhören",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 50
+  },
+  {
+   "ours": "auf sein",
+   "official": "auf sein",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 51
+  },
+  {
+   "ours": "aus",
+   "official": "aus",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 52
+  },
+  {
+   "ours": "der Ausflug",
+   "official": "Ausflug",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 53
+  },
+  {
+   "ours": "ausfüllen",
+   "official": "ausfüllen",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 54
+  },
+  {
+   "ours": "der Ausgang",
+   "official": "Ausgang",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 55
+  },
+  {
+   "ours": "die Auskunft",
+   "official": "Auskunft",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 56
+  },
+  {
+   "ours": "das Ausland",
+   "official": "Ausland",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 57
+  },
+  {
+   "ours": "der Ausländer",
+   "official": "Ausländer",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 58
+  },
+  {
+   "ours": "ausländisch",
+   "official": "ausländisch",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 59
+  },
+  {
+   "ours": "ausmachen",
+   "official": "ausmachen",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 60
+  },
+  {
+   "ours": "die Aussage",
+   "official": "Aussage",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 61
+  },
+  {
+   "ours": "aussehen",
+   "official": "aussehen",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 62
+  },
+  {
+   "ours": "aus sein",
+   "official": "aus sein",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 63
+  },
+  {
+   "ours": "aussteigen",
+   "official": "aussteigen",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 64
+  },
+  {
+   "ours": "der Ausweis",
+   "official": "Ausweis",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 65
+  },
+  {
+   "ours": "ausziehen",
+   "official": "ausziehen",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 66
+  },
+  {
+   "ours": "die Autobahn",
+   "official": "Autobahn",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 67
+  },
+  {
+   "ours": "der Automat",
+   "official": "Automat",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 68
+  },
+  {
+   "ours": "automatisch",
+   "official": "automatisch",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 69
+  },
+  {
+   "ours": "die Bäckerei",
+   "official": "Bäckerei",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 70
+  },
+  {
+   "ours": "baden",
+   "official": "baden",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 71
+  },
+  {
+   "ours": "die Bahn",
+   "official": "Bahn",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 72
+  },
+  {
+   "ours": "der Bahnsteig",
+   "official": "Bahnsteig",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 73
+  },
+  {
+   "ours": "bald",
+   "official": "bald",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 74
+  },
+  {
+   "ours": "bar",
+   "official": "bar",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 75
+  },
+  {
+   "ours": "bedeuten",
+   "official": "bedeuten",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 76
+  },
+  {
+   "ours": "beginnen",
+   "official": "beginnen",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 77
+  },
+  {
+   "ours": "bei",
+   "official": "bei",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 78
+  },
+  {
+   "ours": "beide",
+   "official": "beide",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 79
+  },
+  {
+   "ours": "das Beispiel",
+   "official": "Beispiel",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 80
+  },
+  {
+   "ours": "zum Beispiel",
+   "official": "zum Beispiel",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 81
+  },
+  {
+   "ours": "bekannt",
+   "official": "bekannt",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 82
+  },
+  {
+   "ours": "benutzen",
+   "official": "benutzen",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 83
+  },
+  {
+   "ours": "besetzt",
+   "official": "besetzt",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 84
+  },
+  {
+   "ours": "besichtigen",
+   "official": "besichtigen",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 85
+  },
+  {
+   "ours": "besser",
+   "official": "besser",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 86
+  },
+  {
+   "ours": "bestellen",
+   "official": "bestellen",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 88
+  },
+  {
+   "ours": "besuchen",
+   "official": "besuchen",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 89
+  },
+  {
+   "ours": "bis",
+   "official": "bis",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 90
+  },
+  {
+   "ours": "ein bisschen",
+   "official": "bisschen",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 91
+  },
+  {
+   "ours": "bitten",
+   "official": "bitten",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 92
+  },
+  {
+   "ours": "bleiben",
+   "official": "bleiben",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 93
+  },
+  {
+   "ours": "der Blick",
+   "official": "Blick",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 94
+  },
+  {
+   "ours": "der Bogen",
+   "official": "Bogen",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 95
+  },
+  {
+   "ours": "böse",
+   "official": "böse",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 96
+  },
+  {
+   "ours": "die Briefmarke",
+   "official": "Briefmarke",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 97
+  },
+  {
+   "ours": "bringen",
+   "official": "bringen",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 98
+  },
+  {
+   "ours": "das Brötchen",
+   "official": "Brötchen",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 99
+  },
+  {
+   "ours": "der Buchstabe",
+   "official": "Buchstabe",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 100
+  },
+  {
+   "ours": "buchstabieren",
+   "official": "buchstabieren",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 101
+  },
+  {
+   "ours": "die CD",
+   "official": "CD",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 102
+  },
+  {
+   "ours": "circa",
+   "official": "circa",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 103
+  },
+  {
+   "ours": "da",
+   "official": "da",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 104
+  },
+  {
+   "ours": "daneben",
+   "official": "daneben",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 105
+  },
+  {
+   "ours": "danken",
+   "official": "danken",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 106
+  },
+  {
+   "ours": "der Dank",
+   "official": "Dank",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 107
+  },
+  {
+   "ours": "dann",
+   "official": "dann",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 108
+  },
+  {
+   "ours": "das Datum",
+   "official": "Datum",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 109
+  },
+  {
+   "ours": "dauern",
+   "official": "dauern",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 110
+  },
+  {
+   "ours": "denn",
+   "official": "denn",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 111
+  },
+  {
+   "ours": "der, die, das",
+   "official": "der, die, das",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 112
+  },
+  {
+   "ours": "dich",
+   "official": "dich",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 113
+  },
+  {
+   "ours": "dir",
+   "official": "dir",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 114
+  },
+  {
+   "ours": "die Disco",
+   "official": "Disco",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 115
+  },
+  {
+   "ours": "der Doktor",
+   "official": "Doktor",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 116
+  },
+  {
+   "ours": "das Doppelzimmer",
+   "official": "Doppelzimmer",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 117
+  },
+  {
+   "ours": "das Dorf",
+   "official": "Dorf",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 118
+  },
+  {
+   "ours": "draußen",
+   "official": "draußen",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 119
+  },
+  {
+   "ours": "drucken",
+   "official": "drucken",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 120
+  },
+  {
+   "ours": "der Drucker",
+   "official": "Drucker",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 121
+  },
+  {
+   "ours": "drücken",
+   "official": "drücken",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 122
+  },
+  {
+   "ours": "durch",
+   "official": "durch",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 123
+  },
+  {
+   "ours": "die Durchsage",
+   "official": "Durchsage",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 124
+  },
+  {
+   "ours": "dürfen",
+   "official": "dürfen",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 125
+  },
+  {
+   "ours": "duschen",
+   "official": "duschen",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 126
+  },
+  {
+   "ours": "die Dusche",
+   "official": "Dusche",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 127
+  },
+  {
+   "ours": "die Ecke",
+   "official": "Ecke",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 128
+  },
+  {
+   "ours": "die Ehefrau",
+   "official": "Ehefrau",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 129
+  },
+  {
+   "ours": "der Ehemann",
+   "official": "Ehemann",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 130
+  },
+  {
+   "ours": "eilig",
+   "official": "eilig",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 131
+  },
+  {
+   "ours": "einfach",
+   "official": "einfach",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 132
+  },
+  {
+   "ours": "der Eingang",
+   "official": "Eingang",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 133
+  },
+  {
+   "ours": "einladen",
+   "official": "einladen",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 134
+  },
+  {
+   "ours": "die Einladung",
+   "official": "Einladung",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 135
+  },
+  {
+   "ours": "einmal",
+   "official": "einmal",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 136
+  },
+  {
+   "ours": "einsteigen",
+   "official": "einsteigen",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 137
+  },
+  {
+   "ours": "der Eintritt",
+   "official": "Eintritt",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 138
+  },
+  {
+   "ours": "das Einzelzimmer",
+   "official": "Einzelzimmer",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 139
+  },
+  {
+   "ours": "die E-Mail",
+   "official": "E-Mail",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 140
+  },
+  {
+   "ours": "der Empfänger",
+   "official": "Empfänger",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 141
+  },
+  {
+   "ours": "empfehlen",
+   "official": "empfehlen",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 142
+  },
+  {
+   "ours": "enden",
+   "official": "enden",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 143
+  },
+  {
+   "ours": "entschuldigen",
+   "official": "entschuldigen",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 144
+  },
+  {
+   "ours": "er",
+   "official": "er",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 145
+  },
+  {
+   "ours": "das Ergebnis",
+   "official": "Ergebnis",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 146
+  },
+  {
+   "ours": "erklären",
+   "official": "erklären",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 147
+  },
+  {
+   "ours": "erlauben",
+   "official": "erlauben",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 148
+  },
+  {
+   "ours": "der Erwachsene",
+   "official": "Erwachsene",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 149
+  },
+  {
+   "ours": "erzählen",
+   "official": "erzählen",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 150
+  },
+  {
+   "ours": "es",
+   "official": "es",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 151
+  },
+  {
+   "ours": "euer",
+   "official": "euer",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 152
+  },
+  {
+   "ours": "die Fahrkarte",
+   "official": "Fahrkarte",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 153
+  },
+  {
+   "ours": "falsch",
+   "official": "falsch",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 154
+  },
+  {
+   "ours": "der Familienname",
+   "official": "Familienname",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 155
+  },
+  {
+   "ours": "der Familienstand",
+   "official": "Familienstand",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 156
+  },
+  {
+   "ours": "das Fax",
+   "official": "Fax",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 157
+  },
+  {
+   "ours": "feiern",
+   "official": "feiern",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 158
+  },
+  {
+   "ours": "fehlen",
+   "official": "fehlen",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 159
+  },
+  {
+   "ours": "der Fehler",
+   "official": "Fehler",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 160
+  },
+  {
+   "ours": "fertig",
+   "official": "fertig",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 161
+  },
+  {
+   "ours": "das Feuer",
+   "official": "Feuer",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 162
+  },
+  {
+   "ours": "das Fieber",
+   "official": "Fieber",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 163
+  },
+  {
+   "ours": "der Film",
+   "official": "Film",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 164
+  },
+  {
+   "ours": "fliegen",
+   "official": "fliegen",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 165
+  },
+  {
+   "ours": "das Formular",
+   "official": "Formular",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 166
+  },
+  {
+   "ours": "fremd",
+   "official": "fremd",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 167
+  },
+  {
+   "ours": "früher",
+   "official": "früher",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 168
+  },
+  {
+   "ours": "die Führung",
+   "official": "Führung",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 169
+  },
+  {
+   "ours": "für",
+   "official": "für",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 170
+  },
+  {
+   "ours": "der Gast",
+   "official": "Gast",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 171
+  },
+  {
+   "ours": "geboren",
+   "official": "geboren",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 172
+  },
+  {
+   "ours": "das Geburtsjahr",
+   "official": "Geburtsjahr",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 173
+  },
+  {
+   "ours": "der Geburtsort",
+   "official": "Geburtsort",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 174
+  },
+  {
+   "ours": "gefallen",
+   "official": "gefallen",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 175
+  },
+  {
+   "ours": "gegen",
+   "official": "gegen",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 176
+  },
+  {
+   "ours": "gehören",
+   "official": "gehören",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 177
+  },
+  {
+   "ours": "das Gepäck",
+   "official": "Gepäck",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 178
+  },
+  {
+   "ours": "gerade",
+   "official": "gerade",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 179
+  },
+  {
+   "ours": "der Wochentag",
+   "official": "Wochentag",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 180
+  },
+  {
+   "ours": "der Sonnabend",
+   "official": "Sonnabend",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 181
+  },
+  {
+   "ours": "am Wochenende",
+   "official": "am Wochenende",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 182
+  },
+  {
+   "ours": "das Frühjahr",
+   "official": "Frühjahr",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 183
+  },
+  {
+   "ours": "der Meter",
+   "official": "Meter",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 184
+  },
+  {
+   "ours": "der Zentimeter",
+   "official": "Zentimeter",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 185
+  },
+  {
+   "ours": "der Kilometer",
+   "official": "Kilometer",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 186
+  },
+  {
+   "ours": "der Quadratmeter",
+   "official": "Quadratmeter",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 187
+  },
+  {
+   "ours": "das Prozent",
+   "official": "Prozent",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 188
+  },
+  {
+   "ours": "das Pfund",
+   "official": "Pfund",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 189
+  },
+  {
+   "ours": "Deutschland",
+   "official": "Deutschland",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 190
+  },
+  {
+   "ours": "der/die Deutsche",
+   "official": "Deutsche",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 191
+  },
+  {
+   "ours": "Europa",
+   "official": "Europa",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 192
+  },
+  {
+   "ours": "der Europäer",
+   "official": "Europäer",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 193
+  },
+  {
+   "ours": "europäisch",
+   "official": "europäisch",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 194
+  },
+  {
+   "ours": "der Norden",
+   "official": "Norden",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 195
+  },
+  {
+   "ours": "der Süden",
+   "official": "Süden",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 196
+  },
+  {
+   "ours": "der Westen",
+   "official": "Westen",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 197
+  },
+  {
+   "ours": "der Osten",
+   "official": "Osten",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 198
+  },
+  {
+   "ours": "sich anmelden",
+   "official": "anmelden",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 199
+  },
+  {
+   "ours": "sich freuen",
+   "official": "freuen",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 200
+  },
+  {
+   "ours": "der/die Bekannte",
+   "official": "Bekannte",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 201
+  }
+ ],
+ "article_mismatch": [],
+ "missing_from_bank": [
+  {
+   "article": "",
+   "lemma": "all-"
+  },
+  {
+   "article": "",
+   "lemma": "ander-"
+  },
+  {
+   "article": "",
+   "lemma": "best-"
+  }
+ ],
+ "bank_not_in_list": [
+  {
+   "ours": "Guten Morgen",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 30
+  },
+  {
+   "ours": "Guten Abend",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 31
+  },
+  {
+   "ours": "Auf Wiedersehen",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 32
+  },
+  {
+   "ours": "arabisch",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 37
+  },
+  {
+   "ours": "die Freundin",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 42
+  },
+  {
+   "ours": "die Geschwister",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 56
+  },
+  {
+   "ours": "der Cousin",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 64
+  },
+  {
+   "ours": "die Cousine",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 65
+  },
+  {
+   "ours": "groß",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 74
+  },
+  {
+   "ours": "das Getränk",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 81
+  },
+  {
+   "ours": "das Fenster",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 123
+  },
+  {
+   "ours": "groß / klein",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 129
+  },
+  {
+   "ours": "aufräumen",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 142
+  },
+  {
+   "ours": "früh / spät",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 155
+  },
+  {
+   "ours": "gestern",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 162
+  },
+  {
+   "ours": "fotografieren",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 179
+  },
+  {
+   "ours": "das Bargeld",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 209
+  },
+  {
+   "ours": "ein / eine",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 219
+  },
+  {
+   "ours": "die Brille",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 235
+  },
+  {
+   "ours": "die Größe",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 249
+  },
+  {
+   "ours": "das Büro",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 301
+  },
+  {
+   "ours": "das Gehalt",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 304
+  },
+  {
+   "ours": "fleißig",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 310
+  },
+  {
+   "ours": "die Apotheke",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 317
+  },
+  {
+   "ours": "die Ampel",
+   "file": "src/data/vocabulary/a1.ts",
+   "line": 324
+  },
+  {
+   "ours": "eins, zwei, drei…",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 13
+  },
+  {
+   "ours": "gratis",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 18
+  },
+  {
+   "ours": "das Abendessen",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 51
+  },
+  {
+   "ours": "durstig",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 55
+  },
+  {
+   "ours": "gut",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 61
+  },
+  {
+   "ours": "geschlossen",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 69
+  },
+  {
+   "ours": "gesund",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 72
+  },
+  {
+   "ours": "glücklich",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 73
+  },
+  {
+   "ours": "freundlich",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 78
+  },
+  {
+   "ours": "das Eis",
+   "file": "src/data/vocabulary/a1-extra.ts",
+   "line": 91
+  },
+  {
+   "ours": "der Essig",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 17
+  },
+  {
+   "ours": "die Gurke",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 21
+  },
+  {
+   "ours": "die Erdbeere",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 26
+  },
+  {
+   "ours": "das Bonbon (Pl.: Bonbons)",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 43
+  },
+  {
+   "ours": "das Badezimmer",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 46
+  },
+  {
+   "ours": "der Flur",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 47
+  },
+  {
+   "ours": "die Garage",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 49
+  },
+  {
+   "ours": "das Geschirr",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 63
+  },
+  {
+   "ours": "das Glas",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 66
+  },
+  {
+   "ours": "die Gabel",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 68
+  },
+  {
+   "ours": "die Bluse",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 71
+  },
+  {
+   "ours": "der Gürtel",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 77
+  },
+  {
+   "ours": "der Anzug",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 80
+  },
+  {
+   "ours": "das Gesicht",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 83
+  },
+  {
+   "ours": "der Finger",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 93
+  },
+  {
+   "ours": "das Gewitter",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 110
+  },
+  {
+   "ours": "die Bibliothek",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 115
+  },
+  {
+   "ours": "die Brücke",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 118
+  },
+  {
+   "ours": "der Bürgersteig",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 119
+  },
+  {
+   "ours": "die Bushaltestelle",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 120
+  },
+  {
+   "ours": "bügeln",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 140
+  },
+  {
+   "ours": "sich erinnern an + Akk.",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 151
+  },
+  {
+   "ours": "glauben",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 152
+  },
+  {
+   "ours": "eng",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 161
+  },
+  {
+   "ours": "flach",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 163
+  },
+  {
+   "ours": "eckig",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 165
+  },
+  {
+   "ours": "dunkel",
+   "file": "src/data/vocabulary/a1-extra2.ts",
+   "line": 173
+  },
+  {
+   "ours": "andere",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 30
+  },
+  {
+   "ours": "beste",
+   "file": "src/data/vocabulary/a1-goethe-gap.ts",
+   "line": 87
+  }
+ ]
+}

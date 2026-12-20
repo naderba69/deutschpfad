@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 
 import { GoetheA1Exam } from "@/components/tests/goethe-a1-exam";
+import { ExamStructureNote } from "@/components/tests/exam-structure-note";
 
 export const metadata: Metadata = {
   title: "نموذج تدريبي A2 — DeutschPfad",
@@ -9,5 +10,10 @@ export const metadata: Metadata = {
 };
 
 export default function A2ExamPage() {
-  return <GoetheA1Exam level="A2" />;
+  return (
+    <>
+      <ExamStructureNote />
+      <GoetheA1Exam level="A2" />
+    </>
+  );
 }

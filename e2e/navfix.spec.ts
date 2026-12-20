@@ -44,7 +44,7 @@ async function openLesson(page: Page, id = "a1-01") {
   await expect(page.getByText("الأهداف التعليمية", { exact: false }).first()).toBeVisible({ timeout: 8000 });
 }
 
-test("الدرس: شريط التقدم وشريط «السابق/التالي» يلتصقان أثناء التمرير (إصلاح sticky)", async ({ page }) => {
+test("الدرس: شريط واحد لاصق (التقدم + السابق/التالي) أثناء التمرير", async ({ page }) => {
   await page.setViewportSize(MOBILE);
   await openLesson(page);
 
@@ -53,15 +53,17 @@ test("الدرس: شريط التقدم وشريط «السابق/التالي»
   await page.waitForTimeout(700);
 
   const measure = await page.evaluate(() => {
-    const progressBar = [...document.querySelectorAll("div")].find(
-      (d) => d.className.toString().includes("sticky top-16") && d.textContent?.includes("/"),
-    );
     const bottomBar = [...document.querySelectorAll("div")].find(
       (d) => d.className.toString().includes("sticky bottom") && d.textContent?.includes("التالي"),
     );
+    // التصميم الجديد: لا شريط لاصق ثانٍ تحت الهيدر، فالتقدم داخل الشريط السفلي
+    const stickyTop = [...document.querySelectorAll("div")].filter(
+      (d) => d.className.toString().includes("sticky top-16"),
+    ).length;
     const nav = document.querySelector('nav[aria-label="التنقل السفلي"]');
     return {
-      progress: progressBar ? Math.round(progressBar.getBoundingClientRect().top) : null,
+      stickyTop,
+      progressInBottom: bottomBar ? (bottomBar.textContent ?? "").includes("/") : false,
       bottomBarTop: bottomBar ? Math.round(bottomBar.getBoundingClientRect().top) : null,
       bottomBarBottom: bottomBar ? Math.round(bottomBar.getBoundingClientRect().bottom) : null,
       navTop: nav ? Math.round(nav.getBoundingClientRect().top) : null,
@@ -69,10 +71,10 @@ test("الدرس: شريط التقدم وشريط «السابق/التالي»
     };
   });
 
-  // شريط التقدم يجب أن يكون لاصقاً تحت الهيدر مباشرة (~64px)
-  expect(measure.progress, `شريط التقدم لاصق عند ${measure.progress}px (متوقع ~64px)`).not.toBeNull();
-  expect(measure.progress!).toBeGreaterThan(40);
-  expect(measure.progress!).toBeLessThan(130);
+  // شريط واحد فقط للدرس تحت الهيدر — لا تكرار للتقدم في الأعلى
+  expect(measure.stickyTop, "لا يجب أن يوجد شريط لاصق ثانٍ تحت الهيدر").toBe(0);
+  // التقدم (مثل 1/16) داخل الشريط السفلي اللاصق نفسه
+  expect(measure.progressInBottom, "مؤشر التقدم يجب أن يكون داخل الشريط السفلي").toBe(true);
 
   // شريط «السابق/التالي» يجب أن يكون لاصقاً قرب أسفل الشاشة (فوق ناف الجوال)
   expect(measure.bottomBarTop, "شريط السابق/التالي يجب أن يلتصق أسفل الشاشة").not.toBeNull();
@@ -92,18 +94,14 @@ test("الدرس: زر «التالي» في الشريط السفلي لا يت
     if (!nav) return { ok: false as const, reason: "شريط التنقل السفلي غير موجود" };
     const navTop = Math.round(nav.getBoundingClientRect().top);
 
-    // زر «التالي» الظاهر داخل الشريط اللاصق السفلي
-    const stuckBtn = [...document.querySelectorAll("button")].find((b) => {
-      const t = b.textContent ?? "";
-      if (!t.includes("التالي")) return false;
-      if (b.offsetParent === null) return false;
-      const r = b.getBoundingClientRect();
-      // ظاهر ضمن منطقة الشريط السفلي اللاصق فقط
-      return r.top > window.innerHeight - 260 && r.bottom <= window.innerHeight + 8;
-    });
-    if (!stuckBtn) return { ok: false as const, reason: "لا يوجد زر «التالي» ظاهر في الشريط اللاصق" };
+    // افحص زر الشريط اللاصق نفسه، لا زر الإجراء المكرر داخل نهاية محتوى القسم.
+    const stickyBar = document.querySelector<HTMLElement>('div.sticky[class*="bottom"]');
+    const stickyButton = stickyBar
+      ? [...stickyBar.querySelectorAll("button")].find((button) => (button.textContent ?? "").includes("التالي"))
+      : undefined;
+    if (!stickyButton) return { ok: false as const, reason: "لا يوجد زر «التالي» داخل الشريط اللاصق" };
 
-    const r = stuckBtn.getBoundingClientRect();
+    const r = stickyButton.getBoundingClientRect();
     return {
       ok: true as const,
       barButtonBottom: Math.round(r.bottom),
@@ -135,8 +133,8 @@ test("الدرس: الضغط على «التالي» ينقل تلقائياً �
   await nextBtn.click();
   await page.waitForTimeout(1100);
 
-  // القسم الثاني (التمهيد) ظاهر
-  await expect(page.getByText("التمهيد وتنشيط", { exact: false }).first()).toBeVisible({ timeout: 6000 });
+  // القسم الثاني (المراجعة السابقة) ظاهر
+  await expect(page.getByText("مراجعة تراكمية من", { exact: false }).first()).toBeVisible({ timeout: 6000 });
 
   // ═══ التحقق الأساسي: بطاقة القسم الجديد في «أول المحتوى» (قرب أعلى الشاشة)
   const y = await page.evaluate(() => {
@@ -145,4 +143,12 @@ test("الدرس: الضغط على «التالي» ينقل تلقائياً �
   });
   expect(y, `موضع بطاقة القسم بعد «التالي» = ${y}px (يجب أن يكون قرب أعلى الشاشة)`).toBeGreaterThan(-20);
   expect(y, `موضع بطاقة القسم بعد «التالي» = ${y}px (يجب ألا يبقى في منتصف الصفحة)`).toBeLessThan(230);
+});
+
+test("الجوال: زر الرجوع الأيقوني موجود في الشريط السفلي ومعطّل في القسم الأول", async ({ page }) => {
+  await page.setViewportSize(MOBILE);
+  await openLesson(page);
+  const back = page.getByRole("button", { name: "الخطوة السابقة" });
+  await expect(back).toBeVisible();
+  await expect(back).toBeDisabled();
 });
