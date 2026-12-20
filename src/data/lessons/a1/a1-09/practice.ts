@@ -327,7 +327,7 @@ export const practiceBank: NonNullable<Lesson["practiceBank"]> = [
       id: "e27",
       type: "multiple-choice",
       instructionAr: "اختر الرد الذي يؤكد أن الوقت المقترح يناسبك:",
-      questionDe: "Wir haben am Donnerstag um zehn Uhr einen Termin frei. Welche Antwort bestätigt diesen Vorschlag?",
+      questionDe: "Eine Kollegin schlägt einen Termin vor. Welche Antwort stimmt zu?",
       options: [
         "Ja, am Donnerstag um zehn Uhr passt es mir gut.",
         "Nein, am Donnerstag kann ich leider nicht.",

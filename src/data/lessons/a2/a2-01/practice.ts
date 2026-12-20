@@ -470,7 +470,7 @@ export const practiceBank: NonNullable<Lesson["practiceBank"]> = [
       id: "e25",
       type: "multiple-choice",
       instructionAr: "اختر العبارة التي تطابق نوع الغرفة والفترة المذكورين:",
-      questionDe: "Am Telefon: Sie möchten vom 10. bis zum 12. Juli ein Doppelzimmer reservieren. Was sagen Sie?",
+      questionDe: "Am Telefon: Sie möchten für zwei Personen ein Zimmer für ein Wochenende buchen. Was sagen Sie?",
       options: [
         "Ich möchte ein Doppelzimmer vom 10. bis zum 12. Juli reservieren, bitte.",
         "Ich möchte ein Einzelzimmer vom 10. bis zum 12. Juli reservieren, bitte.",

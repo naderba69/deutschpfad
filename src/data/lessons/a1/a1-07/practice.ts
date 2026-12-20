@@ -295,7 +295,7 @@ export const practiceBank: NonNullable<Lesson["practiceBank"]> = [
       id: "e24",
       type: "multiple-choice",
       instructionAr: "اختر السؤال الذي يطلب من الشخص تهجئة الاسم حرفاً حرفاً.",
-      questionDe: "Wie bittet man jemanden, einen Namen zu buchstabieren?",
+      questionDe: "Wie bittet man jemanden, Buchstabe für Buchstabe zu sagen, wie er heißt?",
       options: [
         "Können Sie den Namen bitte buchstabieren?",
         "Können Sie den Namen bitte wiederholen?",

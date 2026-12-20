@@ -70,9 +70,11 @@ describe("ب3: قياس الاستبعاد بالحذف في تمارين الا
     expect(uniqueLongest / bank.length).toBeLessThanOrEqual(0.25);
   });
 
-  it("عدد تمارين «الصدى» (الصحيح وحده يكرر كلمة من السؤال) لا يزيد عن القائمة المعروفة", () => {
-    const echoes = bank.filter(({ ex }) => isEchoOnly(ex));
-    // القائمة المعروفة وقت الكتابة: 7 حالات بعد استبعاد أدوات الربط والضمائر والمحددات.
-    expect(echoes.length).toBeLessThanOrEqual(7);
+  it("تمارين «الصدى» المتبقية معروفة وموثقة، ولا تزيد عنها", () => {
+    const echoes = bank.filter(({ ex }) => isEchoOnly(ex)).map(({ lessonId, ex }) => `${lessonId}/${ex.id}`);
+    // حالتان متبقيتان بقرار تعليمي موثق في docs/audit/practice-echo-2026-12.md:
+    //  - a2-01/e9: الجملة في السؤال هي المثال الذي تشرحه الخيارات.
+    //  - a2-03/e16: السؤال يسمّي التركيب المستهدف، وتغييره يجعل «möchte» إجابة صحيحة أيضاً.
+    expect(echoes.sort()).toEqual(["a2-01/e9", "a2-03/e16"]);
   });
 });

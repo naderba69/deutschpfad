@@ -146,7 +146,7 @@ export const practiceBank: NonNullable<Lesson["practiceBank"]> = [
       id: "e11",
       type: "multiple-choice",
       instructionAr: "اختر معنى الفعل في سياق التحويل المصرفي:",
-      questionDe: "Was bedeutet „Geld auf ein anderes Konto überweisen“?",
+      questionDe: "Was bedeutet „überweisen“ im Bankalltag?",
       options: [
           "Einen Geldbetrag von einem Konto auf ein anderes Konto übertragen.",
         "Am Automaten Bargeld aus dem eigenen Konto holen und einzahlen.",
