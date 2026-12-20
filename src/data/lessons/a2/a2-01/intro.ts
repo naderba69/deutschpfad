@@ -148,4 +148,21 @@ export const review: NonNullable<Lesson["review"]> = [
       explanation: "عندي جوع = أنا جائع (درس الطعام).",
       errorType: "word-order",
     },
+    {
+      id: "r4",
+      type: "multiple-choice",
+      instructionAr: "مراجعة من A1 (درس a1-14 — الماضي Perfekt): اختر الفعل المساعد الصحيح مع فعل حركة له اتجاه محدد:",
+      questionDe: "Ich ___ gestern mit dem Zug nach Hamburg ___.",
+      questionAr: "أي تركيب صحيح للماضي؟",
+      options: ["bin … gefahren", "habe … gefahren", "bin … fahren", "habe … fahren"],
+      correctIndex: 0,
+      optionExplanations: [
+        undefined,
+        "لا — «haben» هو الأصل، لكن فعل الحركة مع اتجاه محدد («nach Hamburg») يأخذ «sein».",
+        "لا — الفعل يبقى في صيغة Partizip II «gefahren»، و«fahren» ليست Partizip II.",
+        "لا — «fahren» ليست Partizip II، و«haben» غير مناسب مع الاتجاه المحدد.",
+      ],
+      explanation: "مع فعل الحركة واتجاه محدد نستعمل «sein»: Ich bin gestern mit dem Zug nach Hamburg gefahren.",
+      errorType: "conjugation",
+    },
   ];

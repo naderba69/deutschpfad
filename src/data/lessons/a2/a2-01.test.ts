@@ -14,6 +14,7 @@ const expectedMultipleChoiceKeys: Record<string, string> = {
   r1: "bin",
   r2: "nach",
   e1: "habe ... gekauft",
+  r4: "bin … gefahren", // ب7: مراجعة نقطة التبديل A1→A2 (Duden: Bewegung + Richtung → sein)
   e2: "sind ... geflogen",
   e8: "نهضتُ في السابعة",
   e9: "الصيغة ممكنة لنشاط السباحة؛ أما السباحة إلى وجهة فتأخذ sein، مثل Ich bin zur Insel geschwommen.",
@@ -168,7 +169,7 @@ describe("A2-01 audited lesson", () => {
     expect(lessonA201.lernziele.map((goal) => goal.id)).toEqual([
       "z1", "z2", "z3", "z4", "z5", "z6", "z7",
     ]);
-    expect(ids(lessonA201.review ?? [])).toEqual(["r1", "r2", "r3"]);
+    expect(ids(lessonA201.review ?? [])).toEqual(["r1", "r2", "r3", "r4"]); // r4 أُضيفت في §0.31 (ب7)
     expect(ids(lessonA201.practiceBank)).toEqual(
       Array.from({length: 25}, (_, index) => `e${index + 1}`).sort(),
     );
