@@ -471,7 +471,7 @@ export const writing: NonNullable<Lesson["writing"]> = [
       type: "transformation",
       instructionAr: "اكتب جملة واحدة عن الصداع تبدأ بـIch:",
       prompt: "Übersetze: «عندي صداع منذ أمس». Beginne mit „Ich“ und benutze haben + Kopfschmerzen.",
-      acceptedAnswers: ["Ich habe seit gestern Kopfschmerzen."],
+      acceptedAnswers: ["Ich habe seit gestern Kopfschmerzen.", "Ich habe Kopfschmerzen seit gestern."],
       sampleAnswer: "Ich habe seit gestern Kopfschmerzen.",
       explanation: "صيغة الجواب المحددة: Ich habe + seit gestern + Kopfschmerzen.",
       errorType: "grammar",
