@@ -83,7 +83,7 @@ export const reading: NonNullable<Lesson["reading"]> = {
       },
       {
         de: "erholt (sich erholen)",
-        ar: "تعافى، نقِه",
+        ar: "تعافى، تحسّن",
         noteAr: "Ich habe mich gut erholt",
       },
       {
