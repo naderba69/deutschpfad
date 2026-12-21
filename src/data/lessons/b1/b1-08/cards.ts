@@ -75,9 +75,9 @@ export const miniTest: NonNullable<Lesson["miniTest"]> = [
 
 export const flashcards: NonNullable<Lesson["flashcards"]> = [
     { id: "fc1", de: "die Technik", ar: "التقنية", example: "Die Technik entwickelt sich.", exampleAr: "التقنية تتطور.", level: "B1" },
-    { id: "fc2", de: "die Zukunft", ar: "المستقبل", example: "Die Zukunft ist offen.", exampleAr: "المستقبل مفتوح.", level: "B1" },
+    { id: "fc2", de: "die Zukunft", ar: "المستقبل (الفترة القادمة)", example: "Die Zukunft ist offen.", exampleAr: "المستقبل مفتوح.", level: "B1" },
     { id: "fc3", de: "die künstliche Intelligenz", ar: "الذكاء الاصطناعي", example: "KI könnte manche Aufgaben verändern.", exampleAr: "قد يغيّر الذكاء الاصطناعي بعض المهام.", level: "B1" },
-    { id: "fc4", de: "das Futur I", ar: "المستقبل", example: "werden im Präsens + Infinitiv", exampleAr: "werden في المضارع + مصدر الفعل", level: "B1" },
+    { id: "fc4", de: "das Futur I", ar: "زمن المستقبل (Futur I)", example: "werden im Präsens + Infinitiv", exampleAr: "werden في المضارع + مصدر الفعل", level: "B1" },
     { id: "fc5", de: "nicht nur... sondern auch", ar: "ليس فقط بل أيضاً", example: "Nicht nur Deutsch, sondern auch Englisch.", exampleAr: "ليس فقط الألمانية بل الإنجليزية أيضاً.", level: "B1" },
     { id: "fc6", de: "weder... noch", ar: "لا... ولا", example: "Weder Zeit noch Geld.", exampleAr: "لا وقت ولا مال.", level: "B1" },
     { id: "fc7", de: "entweder... oder", ar: "إما... أو", example: "Entweder du oder ich.", exampleAr: "إما أنت أو أنا.", level: "B1" },

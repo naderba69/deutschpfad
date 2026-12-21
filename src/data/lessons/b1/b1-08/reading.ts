@@ -24,7 +24,7 @@ export const readingB108: ReadingText = {
   glossary: [
     { de: "die Digitalisierung", ar: "الرقمنة", noteAr: "مؤنّثة؛ ومنها digital (رقمي)." },
     { de: "das Programm", ar: "البرنامج", noteAr: "محايد، وجمعه die Programme؛ ومنها programmieren (يبرمج)." },
-    { de: "die Aufgabe", ar: "المهمة", noteAr: "مؤنّثة؛ ومنها aufgeben (يتخلّى / يُوكل)." },
+    { de: "die Aufgabe", ar: "المهمة", noteAr: "مؤنّثة؛ ومنها aufgeben (يتخلّى عن شيء، أو يودع شيئاً مثل طرد بريدي)." },
     { de: "bedienen", ar: "يُشغّل، يخدم", noteAr: "فعل منتظم؛ ومنها der Bediener (المُشغّل)." },
     { de: "die Weiterbildung", ar: "التدريب المستمر", noteAr: "مؤنّثة مركّبة من weiter + Bildung؛ ومنها bilden (يُكوّن)." },
     { de: "verbindlich", ar: "ملزم، مُلزِم", noteAr: "صفة؛ ومنها verbinden (يربط) و die Verbindlichkeit (الإلزام)." },
