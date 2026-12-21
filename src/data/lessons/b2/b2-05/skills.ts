@@ -122,13 +122,13 @@ export const pronunciation: Lesson["pronunciation"] = {
     title: "أصوات التواصل: tion، ei، و ö",
     items: [
       { de: "die Kommunikation", ar: "التواصل", note: "tion = تسيون: كومونيكاتسيون" },
-      { de: "das Missverständnis", ar: "سوء الفهم", note: "شديدة: ميس-فِر-شتندنيس" },
+      { de: "das Missverständnis", ar: "سوء الفهم", note: "النبر الرئيسي على الأول: ميس-فير-شتندنيس" },
       { de: "zuhören", ar: "يصغي", note: "z = /ts/، و zu = /tsuː/ تقريباً" },
       { de: "das Verhalten", ar: "السلوك", note: "v = ف + h: فِر-هالتن" },
       { de: "vermeiden", ar: "يتجنب", note: "ei = آي: فِرمايدن" },
       { de: "das Gefühl", ar: "الشعور", note: "ü طويل بصوت أمامي مستدير، لا مقابل دقيقاً له في العربية" },
     ],
-    tip: "التهجئة العربية تقريبية ولا تنقل الأصوات الألمانية بدقة؛ في Missverständnis يظهر المقطع المشدّد في ständ. استمع إلى النموذج ولا تعتبر النقل العربي تقييماً للنطق.",
+    tip: "التهجئة العربية تقريبية ولا تنقل الأصوات الألمانية بدقة؛ في Missverständnis يقع النبر الرئيسي على المقطع الأول Miss (Duden: Mịssverständnis). استمع إلى النموذج ولا تعتبر النقل العربي تقييماً للنطق.",
     shadowing: [
       { de: "Man lernt, indem man übt.", ar: "يتعلم المرء بالممارسة.", tip: "indem man übt" },
       { de: "Anstatt zu schlafen, arbeitete er.", ar: "بدلاً من النوم عمل.", tip: "anstatt zu schlafen" },

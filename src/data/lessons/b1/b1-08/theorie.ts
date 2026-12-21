@@ -38,7 +38,7 @@ export const theory: NonNullable<Lesson["theory"]> = [
       eselsbruecke:
         "في هذا الباب: werden المصرف + مصدر في آخر الجملة؛ وقد يدل Futur I على المستقبل أو التخمين بحسب السياق.",
       commonMistakes: [
-        { wrong: "Ich werde morgen lernen werde. (تضاعف)", right: "Ich werde morgen lernen.", whyAr: "الخطأ خَلْط بين صيغة معربة عند اسمين: صيغة المستقبل تحتاج einmal werden — في المرتبة الثانية مُصرَّفاً — ولا تُكرَّرة في النهاية. والنهاية تحمل المصدر المجرّد lernen لا werde. والسبب في هذا الخطأ أن المتعلّم يحمل صورة «wird … werden» من جملة مثل Der Computer wird immer wichtiger werden (هذا فعلان فيصلحان لأن الأول صفة والثاني مساعد) فينقلها إلى موضع لا يصحّ فيه." },
+        { wrong: "Ich werde morgen lernen werde. (تضاعف)", right: "Ich werde morgen lernen.", whyAr: "الخطأ إضافة المصرَّف werde في آخر الجملة. في المستقبل (Futur I) يأتي المصرّف werden في الموضع الثاني، والمصدر (Infinitiv) في آخر الجملة فقط: lernen. لا يُكرَّر werde في النهاية." },
         { wrong: "Ich werde lerne.", right: "Ich werde lernen.", whyAr: "يأخذ werden علامة الشخص والتصريف، ويبقى الفعل الأساسي مصدراً: lernen. لذلك لا نضيف نهاية الشخص إلى الفعل الأساسي في هذه الصيغة." },
         { wrong: "Ich wirst lernen.", right: "Ich werde lernen.", whyAr: "هذا خطأ تصريف لا خطأ تركيب: صاحبه عرف أن du تأخذ wirst وتذكّرها جيداً لأنها الشاذّة في المجموعة، ثم عمّمها على غير موضعها. والقاعدة أن werden فعل شاذ في المضارع أيضاً مثل كل الأفعال الشاذّة في اللوحة: ich werde بلا نهاية، du wirst، er wird (بالحرف d)، والباقي منتظم (werden · werdet · werden). فانظر إلى الفاعل أولاً دائماً." },
       ],
