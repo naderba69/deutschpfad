@@ -3062,19 +3062,19 @@
    "sha256": "13c6a11bf47b210ea93d62081068171c01cedff69186bca59b5f3137eeb22925"
   },
   "public/audio/lessons/a2-04/ls-a2-04-4-4.mp3": {
-   "lufs": -19.0,
-   "true_peak_dbfs": -1.9,
-   "sha256": "265c21d4c4cd889fd2d9ccd3d5d75ca452c3d60ce9bc5306ca81b7e587545fb2"
+   "lufs": -19.4,
+   "true_peak_dbfs": -1.4,
+   "sha256": "8f84401c9c187341a5c197ad37435ba3dcaa876f3ebe77305e1badec38d25a5f"
   },
   "public/audio/lessons/a2-04/ls-a2-04-4-5.mp3": {
    "lufs": -19.4,
-   "true_peak_dbfs": -5.3,
-   "sha256": "7d05f181c014474b9c8781c803d8fc7a3063b3e98b107c8e0cf382d444b06b22"
+   "true_peak_dbfs": -3.9,
+   "sha256": "1cf8e407a78d7a812bc6f1fa52fab0826d8c6b1ab63dc53f5585a93ec8260015"
   },
   "public/audio/lessons/a2-04/ls-a2-04-4-6.mp3": {
-   "lufs": -19.3,
-   "true_peak_dbfs": -4.6,
-   "sha256": "e668c07df01fc9809e7e87c78b36336a42ce63d85c3a66be28ca95c32e408548"
+   "lufs": -20.3,
+   "true_peak_dbfs": -1.4,
+   "sha256": "e142435ebd95feee8ac2c58014ffec4d7718412897240d23f42c1aa3f5f8268e"
   },
   "public/audio/lessons/a2-05/ls-a2-05-3-1.mp3": {
    "lufs": -19.1,
