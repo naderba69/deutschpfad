@@ -67,3 +67,39 @@ function __BUNDLE__(): { table: boolean; drill: boolean } {
     drill: /verb\.note\b/.test(drill) && /text-destructive/.test(drill),
   };
 }
+
+/**
+ * س65 (Duden: zerstören = schwaches Verb: zerstört / zerstörte / hat zerstört).
+ * القاعدة: فعل منتظم = الماضي البسيط بلاحقة -te على الجذر، والمفعول الثاني بلاحقة -t.
+ * أي مدخل بهذا النمط مكانه ليس جدول الأفعال الشاذة.
+ */
+describe("أفعال شاذة — لا يحوي فعلاً منتظماً (س65)", () => {
+  const isRegular = (v: StarkeVerb) => {
+    const stem = v.infinitiv.replace(/en$/, "");
+    const past = v.präteritum === `${stem}te`;
+    const part = v.partizip2 === `${stem}t` || v.partizip2 === `ge${stem}t`;
+    return past && part;
+  };
+
+  it("قاعدة الكشف تُمسك zerstören إن أُعيد إدخاله", () => {
+    const sample: StarkeVerb = {
+      infinitiv: "zerstören",
+      präsens3: "zerstört",
+      präteritum: "zerstörte",
+      partizip2: "zerstört",
+      ar: "يدمر",
+      hilfsverb: "haben",
+      level: "B2",
+    };
+    expect(isRegular(sample)).toBe(true);
+  });
+
+  it("لا مدخل منتظم في الجدول", () => {
+    const regular = STARK_VERBEN.filter(isRegular).map((v) => v.infinitiv);
+    expect(regular).toEqual([]);
+  });
+
+  it("zerstören غير موجود في الجدول", () => {
+    expect(STARK_VERBEN.some((v) => v.infinitiv === "zerstören")).toBe(false);
+  });
+});

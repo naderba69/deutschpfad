@@ -97,7 +97,6 @@ export const STARK_VERBEN: StarkeVerb[] = [
   { infinitiv: "verbieten", präsens3: "verbietet", präteritum: "verbot", partizip2: "verboten", ar: "يمنع", hilfsverb: "haben", level: "B1" },
   { infinitiv: "erfahren", präsens3: "erfährt", präteritum: "erfuhr", partizip2: "erfahren", ar: "يعلم / يعرف", hilfsverb: "haben", level: "B1" },
   /* ── B2 ── */
-  { infinitiv: "zerstören", präsens3: "zerstört", präteritum: "zerstörte", partizip2: "zerstört", ar: "يدمر", hilfsverb: "haben", level: "B2" },
   { infinitiv: "entstehen", präsens3: "entsteht", präteritum: "entstand", partizip2: "entstanden", ar: "ينشأ", hilfsverb: "sein", level: "B2" },
   { infinitiv: "verbinden", präsens3: "verbindet", präteritum: "verband", partizip2: "verbunden", ar: "يربط/يصل", hilfsverb: "haben", level: "B2" },
   { infinitiv: "schieben", präsens3: "schiebt", präteritum: "schob", partizip2: "geschoben", ar: "يدفع", hilfsverb: "haben", level: "B2" },
