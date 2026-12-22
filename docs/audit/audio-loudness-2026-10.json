@@ -513,8 +513,8 @@
   },
   "public/audio/dialogues-a2/a2-01-arzt-6.mp3": {
    "lufs": -19.4,
-   "true_peak_dbfs": -1.9,
-   "sha256": "ed1a0f5a533be5d8cb80bdd03ecd37d0b6e67a8942be7de8f80a4f7c82b82443"
+   "true_peak_dbfs": -6.0,
+   "sha256": "b89f8097a92777b4a81e69a1478dde879e8a33b51af3c18bb150c1da9d99459d"
   },
   "public/audio/dialogues-a2/a2-02-restaurant-1.mp3": {
    "lufs": -19.4,
@@ -4645,6 +4645,11 @@
    "lufs": -19.3,
    "true_peak_dbfs": -2.0,
    "sha256": "e73e33bc24822c480d160c3546b7b6daf3a14ece5764a16928bcb393a544c0db"
+  },
+  "public/audio/dialogues-a2/a2-01-arzt-7.mp3": {
+   "lufs": -19.4,
+   "true_peak_dbfs": -1.9,
+   "sha256": "ed1a0f5a533be5d8cb80bdd03ecd37d0b6e67a8942be7de8f80a4f7c82b82443"
   }
  }
 }
