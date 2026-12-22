@@ -511,7 +511,7 @@ export const UNITS: Unit[] = [
     level: "B2",
     number: 11,
     titleDe: "Karriereentwicklung",
-    titleAr: "المهن المتقدمة",
+    titleAr: "التطور المهني",
     descDe: "Beförderung, Weiterbildung und Führungskraft werden.",
     descAr: "الترقية، التدريب المستمر، ومهارات القيادة والتطوير المهني.",
   },

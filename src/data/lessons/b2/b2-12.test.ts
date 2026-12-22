@@ -142,7 +142,7 @@ describe("B2-12 lesson content audit", () => {
       level: "B2",
       order: 1,
       titleDe: "Karriereentwicklung",
-      titleAr: "المهن المتقدمة",
+      titleAr: "التطور المهني",
     });
     expect("duration" in lessonB212).toBe(false);
     expect(lessonB212.summary).not.toMatch(/Goethe|CEFR|معتمد|إتقان عام/i);

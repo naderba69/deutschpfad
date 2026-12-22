@@ -34,7 +34,7 @@ export const readingB205: ReadingText = {
     { de: "der Vermittler", ar: "الوسيط", noteAr: "مذكّر؛ die Vermittlerin للمؤنّث." },
     { de: "das Verhalten", ar: "السلوك", noteAr: "محايد؛ sein Verhalten ändern (يغيّر سلوكه)." },
     { de: "die Sitzung", ar: "الجلسة، الاجتماع", noteAr: "مؤنّثة؛ nach vier Sitzungen (بعد أربع جلسات)." },
-    { de: "die Beschwerde", ar: "الشكوى", noteAr: "مؤنّثة؛ eine Beschwerde zurückgehen (تتراجع شكوى)." },
+    { de: "die Beschwerde", ar: "الشكوى", noteAr: "مؤنّثة؛ Die Zahl der Beschwerden geht zurück (يقل عدد الشكاوى)." },
     { de: "in Kraft treten", ar: "يدخل حيز التنفيذ", noteAr: "فعل وظيفي (FVG)؛ tritt in Kraft (يدخل حيز التنفيذ)." },
     { de: "in Betracht ziehen", ar: "يأخذ بعين الاعتبار", noteAr: "فعل وظيفي (FVG)؛ etwas in Betracht ziehen." },
     { de: "in Frage stellen", ar: "يشكّك في", noteAr: "فعل وظيفي (FVG)؛ etwas in Frage stellen." },

@@ -17,7 +17,7 @@ export const lessonB212: Lesson = {
   level: "B2",
   order: 1,
   titleDe: "Karriereentwicklung",
-  titleAr: "المهن المتقدمة",
+  titleAr: "التطور المهني",
   summary: "التقدم المهني والتطوير: الترقية والتدريب المستمر والقيادة، صيغة الشرط (Konjunktiv II) للفرضيات المهنية والتهذيب، والمبني للمجهول في وثائق التقديم والشهادات.",
   lernziele,
   einfuehrung,
