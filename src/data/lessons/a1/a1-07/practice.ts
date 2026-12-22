@@ -126,7 +126,7 @@ export const practiceBank: NonNullable<Lesson["practiceBank"]> = [
       questionDe: "Was ___ die Äpfel?",
       options: ["kosten", "kostet", "kostest"],
       correctIndex: 0,
-      optionExplanations: [undefined, "لا — «kostet» للمفرد: «Was kostet ein Kilo؟»؛ والفاعل هنا جمع «die Äpfel» فيلزم «kosten».", "لا — «kostest» صيغة المخاطب «du»؛ والفاعل «die Äpfel» فيلزم «Was kosten die Äpfel?»."],
+      optionExplanations: [undefined, "لا — «kostet» للمفرد: «Was kostet ein Kilo?»؛ والفاعل هنا جمع «die Äpfel» فيلزم «kosten».", "لا — «kostest» صيغة المخاطب «du»؛ والفاعل «die Äpfel» فيلزم «Was kosten die Äpfel?»."],
       explanation: "السؤال عن فاعل جمع: Was kosten die Äpfel?",
       errorType: "conjugation",
       tags: ["plural", "goal:z2"],

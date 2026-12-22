@@ -15,10 +15,10 @@ export const miniTest: NonNullable<Lesson["miniTest"]> = [
       explanation: "السؤال عن الاسم يستخدم Wie: Wie heißt du? — ما اسمك؟",
       errorType: "vocabulary",
       optionExplanations: [
-        "«Was heißt du؟» تركيبٌ غير مستعمل للسؤال عن الاسم؛ والصحيح «Wie heißt du؟».",
+        "«Was heißt du?» تركيبٌ غير مستعمل للسؤال عن الاسم؛ والصحيح «Wie heißt du?».",
         undefined,
         "«Wo» للسؤال عن المكان؛ والجواب «Ich heiße Karim» اسمٌ لا مكان.",
-        "«Wer heißt du؟» يسأل عن الشخص لا عن اسمه؛ والجواب «Ich heiße …» يستدعي «Wie».",
+        "«Wer heißt du?» يسأل عن الشخص لا عن اسمه؛ والجواب «Ich heiße …» يستدعي «Wie».",
       ],
     },
     {

@@ -110,9 +110,9 @@ export const practiceBank: NonNullable<Lesson["practiceBank"]> = [
       errorType: "vocabulary",
       optionExplanations: [
         undefined,
-        "الاسم يُسأل بـ«Wie heißt du؟»؛ و«von Beruf» عن المهنة.",
-        "مكان العمل «Wo arbeitest du؟»؛ والسؤال عن نوع المهنة لا موضعه.",
-        "العمر «Wie alt bist du؟»؛ ولا ذكر للعمر في «Was bist du von Beruf؟».",
+        "الاسم يُسأل بـ«Wie heißt du?»؛ و«von Beruf» عن المهنة.",
+        "مكان العمل «Wo arbeitest du?»؛ والسؤال عن نوع المهنة لا موضعه.",
+        "العمر «Wie alt bist du?»؛ ولا ذكر للعمر في «Was bist du von Beruf?».",
       ],
     },
     {

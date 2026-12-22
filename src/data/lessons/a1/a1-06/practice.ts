@@ -93,7 +93,7 @@ export const practiceBank: NonNullable<Lesson["practiceBank"]> = [
       questionAr: "ما معنى السؤال؟",
       options: ["هل لديك رغبة في المجيء معنا؟", "هل تحب الطعام الألماني؟", "متى بالضبط تأتي؟", "هل تحب الموسيقى الكلاسيكية؟"],
       correctIndex: 0,
-      optionExplanations: [undefined, "لا — الطعام لم يُذكر في الجملة؛ و«Hast du Lust» تعني «هل لديك رغبة» و«mitzukommen» تعني «في المجيء معنا».", "لا — السؤال ليس عن الوقت؛ فالسؤال عن الوقت «Wann kommst du؟»، وأما «Hast du Lust, mitzukommen؟» فعرضُ مرافقة.", "لا — الموسيقى لم تُذكر؛ و«Lust haben» مع المصدر بحرف «zu»: «mitzukommen» = أن تأتي معنا."],
+      optionExplanations: [undefined, "لا — الطعام لم يُذكر في الجملة؛ و«Hast du Lust» تعني «هل لديك رغبة» و«mitzukommen» تعني «في المجيء معنا».", "لا — السؤال ليس عن الوقت؛ فالسؤال عن الوقت «Wann kommst du?»، وأما «Hast du Lust, mitzukommen?» فعرضُ مرافقة.", "لا — الموسيقى لم تُذكر؛ و«Lust haben» مع المصدر بحرف «zu»: «mitzukommen» = أن تأتي معنا."],
       explanation: "مع الاسم نقول Lust auf + Akkusativ؛ ومع الفعل نقول Lust haben, etwas zu tun: mitzukommen = أن يأتي معنا.",
       errorType: "vocabulary",
     },

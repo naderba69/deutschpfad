@@ -153,7 +153,7 @@ export const reading: NonNullable<Lesson["reading"]> = {
         optionExplanations: [
           undefined,
           "«Doch» تناقض النفي بالإيجاب؛ وهي قالت «sie gefällt mir sehr».",
-          "المال ليس سبب «Doch»؛ والسبب أن سؤال لينا منفيّ: «Gefällt dir die Jacke nicht؟».",
+          "المال ليس سبب «Doch»؛ والسبب أن سؤال لينا منفيّ: «Gefällt dir die Jacke nicht?».",
           "لينا لم تشترِ السترة الزرقاء؛ وأميرة أخذت المعطف الرمادي «Amira nimmt den Mantel».",
         ],
       },

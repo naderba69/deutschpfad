@@ -335,7 +335,7 @@ export const practiceBank: NonNullable<Lesson["practiceBank"]> = [
         "Mein Geburtstag ist am dritten August.",
       ],
       correctIndex: 0,
-      optionExplanations: [undefined, "لا — هذا رفضٌ صريح لا تأكيد؛ والمطلوب قبول الاقتراح: «Ja, … passt es mir gut».", "لا — هذه معلومة عن ساعات العمل وليست جواباً عن الاقتراح؛ والتأكيد يكون بـ«passt es mir gut».", "لا — هذه إجابة عن سؤال آخر («Wann hast du Geburtstag؟») ولا تؤكد الموعد المعروض."],
+      optionExplanations: [undefined, "لا — هذا رفضٌ صريح لا تأكيد؛ والمطلوب قبول الاقتراح: «Ja, … passt es mir gut».", "لا — هذه معلومة عن ساعات العمل وليست جواباً عن الاقتراح؛ والتأكيد يكون بـ«passt es mir gut».", "لا — هذه إجابة عن سؤال آخر («Wann hast du Geburtstag?») ولا تؤكد الموعد المعروض."],
       explanation: "الرد الصحيح يكرر اليوم والساعة ويؤكد ملاءمتهما: Am Donnerstag um zehn Uhr passt es mir gut.",
       errorType: "vocabulary",
     },

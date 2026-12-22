@@ -25,7 +25,7 @@ export const miniTest: NonNullable<Lesson["miniTest"]> = [
       questionDe: "___ heißt deine Schwester? — Sie heißt Mona.",
       options: ["Was", "Wie", "Wo", "Wer"],
       correctIndex: 1,
-      optionExplanations: ["لا — «Was heißt» تسأل عن المعنى لا عن الاسم؛ والسؤال عن الاسم: «Wie heißt deine Schwester؟».", undefined, "لا — «Wo» تسأل عن المكان؛ والجواب «Sie heißt Mona» اسمٌ لا مكان.", "لا — «Wer heißt» تركيبةٌ غير معتادة للسؤال عن اسم أخت المخاطب؛ والصحيح «Wie heißt…؟»."],
+      optionExplanations: ["لا — «Was heißt» تسأل عن المعنى لا عن الاسم؛ والسؤال عن الاسم: «Wie heißt deine Schwester?».", undefined, "لا — «Wo» تسأل عن المكان؛ والجواب «Sie heißt Mona» اسمٌ لا مكان.", "لا — «Wer heißt» تركيبةٌ غير معتادة للسؤال عن اسم أخت المخاطب؛ والصحيح «Wie heißt…؟»."],
       explanation: "السؤال عن الاسم: Wie heißt deine Schwester?",
       errorType: "vocabulary",
     },

@@ -167,9 +167,9 @@ export const practiceBank: NonNullable<Lesson["practiceBank"]> = [
       "errorType": "vocabulary",
       "optionExplanations": [
         undefined,
-        "السكن «Wo wohnst du؟»؛ و«Wohin» عن الوجهة.",
-        "الوقت «Wann gehst du؟»؛ و«Wohin» عن الاتجاه المقصود.",
-        "الأصل «Woher kommst du؟»؛ و«Wohin» عن المقصد.",
+        "السكن «Wo wohnst du?»؛ و«Wohin» عن الوجهة.",
+        "الوقت «Wann gehst du?»؛ و«Wohin» عن الاتجاه المقصود.",
+        "الأصل «Woher kommst du?»؛ و«Wohin» عن المقصد.",
       ],
     },
     {

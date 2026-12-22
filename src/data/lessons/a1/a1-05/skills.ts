@@ -193,7 +193,7 @@ export const reading: NonNullable<Lesson["reading"]> = {
         optionExplanations: [
           "frühstücken فعل غير منفصل أصلاً.",
           undefined,
-          "الجملة خبرية «frühstücke ich» لا استفهامية؛ والسؤال يكون «Wann frühstückst du؟».",
+          "الجملة خبرية «frühstücke ich» لا استفهامية؛ والسؤال يكون «Wann frühstückst du?».",
           "ich مفرد، لذلك لا يطابق وصف الخيار للفاعل الجمع.",
         ],
         errorType: "word-order",

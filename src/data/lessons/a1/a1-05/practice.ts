@@ -122,9 +122,9 @@ export const practiceBank: NonNullable<Lesson["practiceBank"]> = [
       errorType: "vocabulary",
       optionExplanations: [
         undefined,
-        "مكان العمل يُسأل بـ«Wo arbeitest du؟»؛ و«Wann» عن الوقت.",
-        "الأكل يُسأل بـ«Was isst du؟»؛ والفعل هنا «aufstehen».",
-        "الساعة تُسأل بـ«Wie spät ist es؟»؛ والسؤال عن وقت نهوضك أنت.",
+        "مكان العمل يُسأل بـ«Wo arbeitest du?»؛ و«Wann» عن الوقت.",
+        "الأكل يُسأل بـ«Was isst du?»؛ والفعل هنا «aufstehen».",
+        "الساعة تُسأل بـ«Wie spät ist es?»؛ والسؤال عن وقت نهوضك أنت.",
       ],
     },
     {

@@ -190,7 +190,7 @@ export const reading: NonNullable<Lesson["reading"]> = {
           undefined,
           "«Auf Wiedersehen» وداعٌ، لا ردّاً على الشكر في هذا الحوار.",
           "«Eine Fahrkarte» طلب تذكرة في موقف شراء، لا جواباً عن الشكر.",
-          "«Wo ist der Bahnhof؟» سؤال استعلام، لا ردّاً على Dank.",
+          "«Wo ist der Bahnhof?» سؤال استعلام، لا ردّاً على Dank.",
         ],
       }
     ],
