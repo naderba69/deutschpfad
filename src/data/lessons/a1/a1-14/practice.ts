@@ -274,7 +274,7 @@ export const practiceBank: NonNullable<Lesson["practiceBank"]> = [
       ],
       correctIndex: 0,
       optionExplanations: [undefined, "لا — هذا مستقبل صريح بـ«werden» («werde … fahren»)؛ والمطلوب مضارعٌ يدلّ على المستقبل بفضل «morgen».", "لا — هذه جملة في التصريف الثالث عن الماضي («bin … gefahren») مع «gestern».", "لا — «sollte» ماضٍ من «sollen» يفيد النصح؛ والمطلوب مضارعُ الفعل التام مع ظرف مستقبل."],
-      explanation: "Ich fahre morgen nach Berlin verwendet das Präsens des Vollverbs fahren mit der Zeitangabe morgen. Die anderen Optionen verwenden Futur I, Perfekt mit gestern oder die Konjunktiv-II-Form sollte; gefragt ist ausdrücklich das Präsens des Vollverbs.",
+      explanation: "الجملة «Ich fahre morgen nach Berlin» تستخدم مضارع الفعل الرئيسي fahren مع الظرف الزمني morgen. الخيارات الأخرى تستخدم المستقبل بـ werden (Futur I)، أو الماضي المركب (Perfekt) مع gestern، أو صيغة Konjunktiv II «sollte»؛ والمطلوب تحديداً مضارع الفعل الرئيسي.",
       errorType: "grammar",
     },
     {

@@ -80,7 +80,7 @@ export const practiceBank: NonNullable<Lesson["practiceBank"]> = [
         { correct: "was", options: ["wo", "was", "wofür"] },
         { correct: "wofür", options: ["wo", "was", "wofür"] },
       ],
-      explanation: "المكان → wo. بعد alles → was. ومع das Thema + sich interessieren für → wofür.",
+      explanation: "المكان → wo. بعد alles → was. ومع das Thema + sich interessieren für → wofür. ويمكن أيضاً قول «das Thema, für das er sich interessiert» بالمعنى نفسه، لأن المرجع «das Thema» غير شخصي؛ والتدريب هنا على wofür.",
       errorType: "grammar",
     },
     {

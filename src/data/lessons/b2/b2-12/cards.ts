@@ -78,13 +78,13 @@ export const flashcards: NonNullable<Lesson["flashcards"]> = [
   { id: "fc5", de: "der Lebenslauf", ar: "السيرة الذاتية", example: "Den Lebenslauf erstellen.", exampleAr: "إعداد السيرة الذاتية.", level: "B2" },
   { id: "fc6", de: "das Arbeitszeugnis", ar: "شهادة العمل", example: "Ein Arbeitszeugnis erhalten.", exampleAr: "الحصول على شهادة عمل.", level: "B2" },
   { id: "fc7", de: "die Geschäftsführung", ar: "الإدارة", example: "Die Geschäftsführung entscheidet.", exampleAr: "الإدارة تقرر.", level: "B2" },
-  { id: "fc8", de: "die Leistung", ar: "الإنجاز/الأداء", example: "Die Leistung wurde anerkannt.", exampleAr: "اعتُرفت بالإنجاز.", level: "B2" },
+  { id: "fc8", de: "die Leistung", ar: "الإنجاز/الأداء", example: "Die Leistung wurde anerkannt.", exampleAr: "اعتُرف بالإنجاز.", level: "B2" },
   { id: "fc9", de: "die Entwicklungsziele", ar: "أهداف التطوير", example: "Entwicklungsziele besprechen.", exampleAr: "مناقشة أهداف التطوير.", level: "B2" },
   { id: "fc10", de: "die Führungskompetenz", ar: "الكفاءة القيادية", example: "Führungskompetenzen stärken.", exampleAr: "تقوية الكفاءات القيادية.", level: "B2" },
   { id: "fc11", de: "würde gern", ar: "أودّ (رغبة مهذبة)", example: "Ich würde gern arbeiten.", exampleAr: "أودّ العمل.", level: "B2" },
   { id: "fc12", de: "bekäme (Konjunktiv II)", ar: "لو حصلت (صيغة الشرط)", example: "Wenn ich die Stelle bekäme...", exampleAr: "لو حصلت على المنصب...", level: "B2" },
   { id: "fc13", de: "wurden abgeschlossen", ar: "أُنجزت (مبني للمجهول)", example: "Die Projekte wurden abgeschlossen.", exampleAr: "أُنجزت المشاريع.", level: "B2" },
-  { id: "fc14", de: "von der Geschäftsführung anerkannt", ar: "اعتُرفت به من الإدارة", example: "Die Leistung wurde anerkannt.", exampleAr: "اعتُرفت بالإنجاز.", level: "B2" },
+  { id: "fc14", de: "von der Geschäftsführung anerkannt", ar: "اعتُرف به من الإدارة", example: "Die Leistung wurde anerkannt.", exampleAr: "اعتُرف بالإنجاز.", level: "B2" },
 ];
 
 export const mediation: NonNullable<Lesson["mediation"]> = [
