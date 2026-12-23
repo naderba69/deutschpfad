@@ -350,7 +350,7 @@ export const listening: NonNullable<Lesson["listening"]> = {
         questionAr: "كيف الطقس صيفاً في تونس؟",
         options: [
           "oft sehr heiß und sonnig",
-          "kalt und regnerisch",
+          "kalt, und es regnet",
           "windig",
           "es schneit",
         ],
@@ -369,7 +369,7 @@ export const listening: NonNullable<Lesson["listening"]> = {
         id: "q4", itemId: "l3", type: "multiple-choice",
         instructionAr: "اختر الإجابة الصحيحة بعد الاستماع:",
         questionDe: "Wie ist das Wetter am Samstagmorgen?", questionAr: "كيف سيكون الطقس صباح السبت؟",
-        options: ["bewölkt und kühl", "heiß und sonnig", "windig und regnerisch", "es schneit"], correctIndex: 0,
+        options: ["bewölkt und kühl", "heiß und sonnig", "windig, es regnet", "es schneit"], correctIndex: 0,
         explanation: "تذكر النشرة أن الصباح غائم وبارد قليلاً.", errorType: "vocabulary",
       },
       {

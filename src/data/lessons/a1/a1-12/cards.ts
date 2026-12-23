@@ -330,8 +330,8 @@ export const interaction: NonNullable<Lesson["interaction"]> = [
               replyAr: "جميل! هنا تمطر.",
             },
             {
-              de: "Heute ist es kalt und regnerisch.",
-              ar: "اليوم الجو بارد وماطر.",
+              de: "Heute ist es kalt, und es regnet.",
+              ar: "اليوم الجو بارد، وتمطر.",
               best: false,
               replyDe: "Das passt nicht zu den Angaben: Heute ist es sonnig und warm.",
               replyAr: "هذا لا يطابق المعطيات: اليوم الجو مشمس ودافئ.",
