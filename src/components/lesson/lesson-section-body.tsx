@@ -24,7 +24,7 @@ import {OralProductionSection} from "@/components/lesson/sections/oral-productio
 import {buildDefaultOralProductionTask} from "@/lib/lesson/oral-production";
 import {Card, CardContent, CardHeader, CardTitle} from "@/components/ui/card";
 import {useProgress} from "@/components/providers/progress-provider";
-import type {Exercise, Lesson} from "@/types/lesson";
+import type {Exercise, Lesson, ProductionExercise} from "@/types/lesson";
 
 /**
  * عرض قسم واحد من الدرس حسب معرّفه. يُستعمل في وضع الخطوات وفي «عرض الكل» معاً.
@@ -90,7 +90,13 @@ export function LessonSectionBody({
       case "aussprache":
         return <AusspracheSection focus={lesson.pronunciation} />;
       case "schreiben":
-        return <SchreibenSection exercises={lesson.writing} lesson={lesson} />;
+        return (
+          <SchreibenSection
+            exercises={lesson.writing}
+            lesson={lesson}
+            production={lesson.practiceBank.filter((e): e is ProductionExercise => e.type === "production")}
+          />
+        );
       case "uebungen":
         return <InteraktiveUebungenSection bank={lesson.practiceBank} lessonId={lesson.id} />;
       case "fehler":
