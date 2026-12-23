@@ -60,7 +60,7 @@ const expectedErrorCorrections: Record<string, {wrong: string; correct: string}>
 const expectedTransformations: Record<string, string[]> = {
   e7: ["Er soll sich ausruhen", "Er soll sich ausruhen."],
   e22: ["Sie sollten mehr schlafen.", "Sie sollten mehr schlafen"],
-  w1: ["Ich habe seit gestern Kopfschmerzen."],
+  w1: ["Ich habe seit gestern Kopfschmerzen.", "Ich habe Kopfschmerzen seit gestern."],
 };
 
 const expectedDictations: Record<string, string> = {

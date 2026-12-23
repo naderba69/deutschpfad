@@ -13,6 +13,7 @@ import {TransformationExerciseView} from "@/components/lesson/exercises/transfor
 import {TrueFalseExerciseView} from "@/components/lesson/exercises/true-false";
 import {WordOrderingExercise} from "@/components/lesson/exercises/word-ordering";
 import {ZuordnungExerciseView} from "@/components/lesson/exercises/zuordnung";
+import {ProductionExerciseView} from "@/components/lesson/exercises/production";
 import type { Exercise, FeedbackResult } from "@/types/lesson";
 
 const TYPE_LABELS: Record<Exercise["type"], string> = {
@@ -26,6 +27,7 @@ const TYPE_LABELS: Record<Exercise["type"], string> = {
   "true-false": "Richtig / Falsch — صحيح أم خطأ",
   "sentence-gap": "Lückentext — أكمل بالجمل",
   zuordnung: "Zuordnung — المطابقة",
+  production: "Produktion — اكتب ثم قارن",
 };
 
 interface ExerciseRendererProps {
@@ -109,6 +111,7 @@ export function ExerciseRenderer({ exercise, sourceId, lessonId, onResult }: Exe
         {exercise.type === "zuordnung" && (
           <ZuordnungExerciseView exercise={exercise} onResult={handleResult} />
         )}
+        {exercise.type === "production" && <ProductionExerciseView exercise={exercise} />}
       </CardContent>
     </Card>
   );

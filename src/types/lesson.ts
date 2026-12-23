@@ -42,7 +42,8 @@ export type ExerciseType =
   | "dictation"
   | "true-false"
   | "sentence-gap"
-  | "zuordnung";
+  | "zuordnung"
+  | "production";
 
 export interface BaseExercise {
   id: string;
@@ -196,6 +197,17 @@ export interface ZuordnungExercise extends BaseExercise {
   allowRepeat: boolean;
 }
 
+/** تمرين إنتاجي مفتوح (ب1): لا يُصحَّح آلياً؛ يكتب المتعلم ثم يقارن بالنموذج ويقيّم نفسه */
+export interface ProductionExercise extends BaseExercise {
+  type: "production";
+  /** المهمة بالألمانية (ما يكتبه المتعلم) */
+  task: string;
+  /** نموذج إجابة بالألمانية، يُكشف بعد محاولة المتعلم */
+  modelAnswer: string;
+  /** معايير التقييم الذاتي بالعربية (قائمة تحقق) */
+  criteria: string[];
+}
+
 export type Exercise =
   | McqExercise
   | OrderingExercise
@@ -206,12 +218,15 @@ export type Exercise =
   | DictationExercise
   | TrueFalseExercise
   | SentenceGapExercise
-  | ZuordnungExercise;
+  | ZuordnungExercise
+  | ProductionExercise;
 
 /* ═══════════════ نتيجة التصحيح ═══════════════ */
 
 export interface FeedbackResult {
   isCorrect: boolean;
+  /** التمرين لا يُصحَّح آلياً (إنتاج حر): لا يُحسب صحيحاً ولا خاطئاً */
+  ungraded?: boolean;
   /** الخيار الذي اختاره المتعلّم (نصّه) — لمراجعة النتيجة (الدفعة 122) */
   chosen?: string;
   /** هل كانت الإجابة صحيحة جزئياً؟ (مثل ترتيب الكلمات صحيح لكن نقص) */

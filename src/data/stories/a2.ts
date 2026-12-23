@@ -364,7 +364,7 @@ const A2_6: InteractiveStory = {
         { text: "Nein, danke. Die Rechnung, bitte!", ar: "لا شكراً. الفاتورة من فضلك!", next: 6, feedback: "رد مهذب!" },
       ],
     },
-    { id: 6, de: "Sie zahlen. Mark gibt in dieser Szene freiwillig Trinkgeld. Ende.", ar: "يدفعان. ويعطي مارك إكراميةً طوعاً في هذا المشهد. النهاية." },
+    { id: 6, de: "Sie zahlen. Mark gibt dem Kellner freiwillig Trinkgeld.", ar: "يدفعان. ويعطي مارك النادل إكرامية طوعاً." },
   ],
 };
 

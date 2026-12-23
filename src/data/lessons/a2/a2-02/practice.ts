@@ -115,7 +115,7 @@ export const practiceBank: NonNullable<Lesson["practiceBank"]> = [
         undefined,
         "«كم عمرك؟» يقابلها «Wie alt sind Sie?» لا سؤال الشكوى.",
         "«ما اسمك؟» يقابلها «Wie heißen Sie?».",
-        "«أين يؤلمك؟» يقابلها «Wo tut es weh؟» — سؤالٌ عن الموضع لا عن الشكوى.",
+        "«أين يؤلمك؟» يقابلها «Wo tut es weh?» — سؤالٌ عن الموضع لا عن الشكوى.",
       ],
     },
     {

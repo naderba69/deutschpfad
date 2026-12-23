@@ -89,7 +89,7 @@ export const practiceBank: NonNullable<Lesson["practiceBank"]> = [
       prompt: "Der Mann, der arbeitet → (بصفة)",
       acceptedAnswers: ["der arbeitende Mann", "der arbeitende Mann."],
       sampleAnswer: "der arbeitende Mann.",
-      explanation: "في الجملة الموصولة، الاسم هو فاعل lesen → Partizip I.",
+      explanation: "في الجملة الموصولة يصبح الفعل arbeiten بصيغة Partizip I (arbeitend) قبل الاسم: der arbeitende Mann.",
       errorType: "grammar",
     },
     {

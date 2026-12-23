@@ -268,8 +268,8 @@ export const review: NonNullable<Lesson["review"]> = [
       wrongSentence: "Gehst geradeaus!",
       wrongWord: "Gehst",
       correctWord: "Geh",
-      options: ["Geh", "Gehst", "Gehe", "Gehen"],
-      explanation: "في الأمر لشخص واحد (du) نقول: Geh geradeaus!",
+      options: ["Geh", "Gehst", "Gehend", "Gehen"],
+      explanation: "في الأمر لشخص واحد (du) نقول: Geh geradeaus! (وتُقبل أيضاً الصيغة الأطول Gehe geradeaus! في الفصحى). «Gehst» هو المضارع، لا الأمر.",
       errorType: "grammar",
     },
   ];

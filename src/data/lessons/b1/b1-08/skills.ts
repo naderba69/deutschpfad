@@ -153,7 +153,7 @@ export const writing: NonNullable<Lesson["writing"]> = [
       id: "w2",
       type: "fill-blank",
       instructionAr: "أكمل بالرابط المزدوج:",
-      template: "Er spricht ___ Deutsch ___ Englisch. (ليس فقط بل أيضاً) Ich habe ___ Zeit ___ Geld. (لا ولا)",
+      template: "Er spricht ___ Deutsch, ___ Englisch. (ليس فقط بل أيضاً) Ich habe ___ Zeit ___ Geld. (لا ولا)",
       blanks: [
         { correct: "nicht nur", options: ["nicht nur", "weder", "entweder"] },
         { correct: "sondern auch", options: ["sondern auch", "noch", "oder"] },

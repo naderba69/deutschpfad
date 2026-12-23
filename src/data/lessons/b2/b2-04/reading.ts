@@ -121,7 +121,7 @@ export const readingB204: ReadingText = {
     { de: "Im Mittelpunkt steht ein … Erzähler.", ar: "وفي المركز راوٍ…" },
     { de: "Die von vielen Kritikern gerühmte Sprache …", ar: "اللغة التي أشاد بها كثير من النقاد…" },
     { de: "Das Medienecho überrascht die Autorin selbst.", ar: "الصدى الإعلامي يفاجئ الكاتبة نفسها." },
-    { de: "Die spät entdeckte Erzählerin zählt heute zu …", ar: "الكاتبة المكتشفة متأخّرة تُعدّ اليوم من…" },
+    { de: "Die spät entdeckte Autorin zählt heute zu …", ar: "الكاتبة المكتشفة متأخّرة تُعدّ اليوم من…" },
   ],
   discussionAr:
     "اعمل مع زميلك على مراجعة أدبية قصيرة (رواية قرأتماها، أو فيلم، أو مسلسل): اكتبا خمس فقرات بنفس بنية المقال — العمل ومتى ظهر، وحكايته، وأسلوبه، ونقدٌ وردُّه، وصدى الجمهور. وشرط الأسلوب: استعملا صفتين مشتقتين من الفعل في الأقل (على غرار die vergriffene Erstausgabe · die übersetzte Erzählung)، وجملة بـ«zu + Partizip I» (مثل die zu entschlüsselnden Zusammenhänge)، ثم اقرأا المراجعة على مجموعة وراقبا: أي جملة فهمت من النظرة الأولى، وأيّها احتاجت قراءة ثانية.",

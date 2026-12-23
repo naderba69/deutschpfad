@@ -82,7 +82,7 @@ export const review: NonNullable<Lesson["review"]> = [
       questionAr: "أي لغة تتعلم هنا؟",
       options: ["Deutsch", "Englisch", "Spanisch", "Französisch"],
       correctIndex: 0,
-      optionExplanations: [undefined, "لا — «Englisch» لغةٌ أخرى؛ والمنصة هنا لتعليم الألمانية فجواب «Welche Sprache lernst du hier؟» هو «Deutsch».", "لا — «Spanisch» ليست لغة هذه المنصة؛ والجواب «Ich lerne Deutsch».", "لا — «Französisch» لغةٌ أخرى؛ والسؤال عمّا تتعلّمه هنا والجواب «Deutsch»."],
+      optionExplanations: [undefined, "لا — «Englisch» لغةٌ أخرى؛ والمنصة هنا لتعليم الألمانية فجواب «Welche Sprache lernst du hier?» هو «Deutsch».", "لا — «Spanisch» ليست لغة هذه المنصة؛ والجواب «Ich lerne Deutsch».", "لا — «Französisch» لغةٌ أخرى؛ والسؤال عمّا تتعلّمه هنا والجواب «Deutsch»."],
       explanation: "Deutsch = الألمانية — هذه منصة لتعلّمها عبر مستويات A1 إلى B2.",
       errorType: "vocabulary",
     },

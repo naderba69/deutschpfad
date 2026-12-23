@@ -7,7 +7,7 @@ import type { Lesson } from "@/types/lesson";
 export const lernziele: NonNullable<Lesson["lernziele"]> = [
     {
       id: "z1",
-      de: "Ich kann ein Ziel mit „um … zu“ ausdrücken.",
+      de: "Ich kann ein Ziel mit „um … zu“ ausdrücken, wenn das Subjekt gleich bleibt.",
       ar: "أن أعبّر عن هدفي بـ um … zu عندما يكون الفاعل واحداً.",
       evidence: {
         completion: "all-correct",

@@ -118,7 +118,7 @@ export const practiceBank: NonNullable<Lesson["practiceBank"]> = [
       correctWord: "verstehe ich",
       isAlreadyCorrect: true,
       options: ["verstehe ich", "ich verstehe", "verstehen ich", "ich verstehen"],
-      explanation: "je... desto: الفعل بعد desto مباشرة — صحيحة!",
+      explanation: "je ... desto: الجملة الأولى تبدأ بـ je وتنتهي بفعلها، والثانية تبدأ بـ desto ثم الصفة، ثم الفعل المصرّف في الموضع الثاني: Je mehr ich lerne, desto besser verstehe ich.",
       errorType: "grammar",
     },
     {

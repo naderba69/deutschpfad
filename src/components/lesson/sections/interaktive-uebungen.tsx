@@ -8,6 +8,7 @@ import {Button} from "@/components/ui/button";
 import {Progress} from "@/components/ui/progress";
 import {recordEvent} from "@/lib/analytics/events";
 import {markSectionCompleted} from "@/lib/session/section-completion";
+import {isAutoGraded} from "@/lib/lesson/exercise-engine";
 import {
   BATCH_SIZE,
   applyBatchAnswer,
@@ -21,7 +22,9 @@ import type { Exercise, FeedbackResult } from "@/types/lesson";
  * — في كل جلسة تُسحب 5 تمارين عشوائية من البنك (Varied Practice) —
  */
 export function InteraktiveUebungenSection({bank, lessonId}: {bank: Exercise[]; lessonId: string}) {
-  const [round, setRound] = React.useState(() => startBatch(bank));
+  // الإنتاج الحر (ب1) يُعرض في موضعه ولا يدخل دفعة التدريب المُصحَّحة، وإلا تعذّر إكمال القسم
+  const gradedBank = React.useMemo(() => bank.filter(isAutoGraded), [bank]);
+  const [round, setRound] = React.useState(() => startBatch(gradedBank));
   const [index, setIndex] = React.useState(0);
   const [regenerateKey, setRegenerateKey] = React.useState(0);
 
@@ -54,7 +57,7 @@ export function InteraktiveUebungenSection({bank, lessonId}: {bank: Exercise[]; 
   };
 
   const newBatch = () => {
-    setRound(startBatch(bank));
+    setRound(startBatch(gradedBank));
     setIndex(0);
     setRegenerateKey((k) => k + 1);
   };

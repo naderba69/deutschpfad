@@ -91,7 +91,7 @@ export const theory: NonNullable<Lesson["theory"]> = [
     ],
     relatedRuleComparison: {
       title: "الاستدراك أم السبب؟",
-      content: "السبب (b2-06) يفسّر لماذا حدث الشيء: «Weil es teuer ist, kaufen wir es nicht». والاستدراك يعترف بالسبب ثم يذكر نتيجة تعاكسه: «Obwohl es teuer ist, kaufen wir es». انتبه إلى أن الأداة تحدد اتجاه الحجة: من يبدأ بـ«weil» يبرّر، ومن يبدأ بـ«obwohl» يوازن. في مناقشة تقنية، الاستدراك هو ما يميّز التحليل عن الدعاية.",
+      content: "السبب (a2-10) يفسّر لماذا حدث الشيء: «Weil es teuer ist, kaufen wir es nicht». والاستدراك يعترف بالسبب ثم يذكر نتيجة تعاكسه: «Obwohl es teuer ist, kaufen wir es». انتبه إلى أن الأداة تحدد اتجاه الحجة: من يبدأ بـ«weil» يبرّر، ومن يبدأ بـ«obwohl» يوازن. في مناقشة تقنية، الاستدراك هو ما يميّز التحليل عن الدعاية.",
     },
   },
 ];

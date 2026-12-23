@@ -23,7 +23,6 @@ import {LesetextSection} from "@/components/lesson/sections/lesetext";
 import {OralProductionSection} from "@/components/lesson/sections/oral-production";
 import {buildDefaultOralProductionTask} from "@/lib/lesson/oral-production";
 import {Card, CardContent, CardHeader, CardTitle} from "@/components/ui/card";
-import {StarkeVerbenTable} from "@/components/verbs/starke-verben-table";
 import {useProgress} from "@/components/providers/progress-provider";
 import type {Exercise, Lesson} from "@/types/lesson";
 
@@ -61,16 +60,22 @@ export function LessonSectionBody({
       case "theorie":
         return <TheorieSection blocks={lesson.theory} lessonId={lesson.id} />;
       case "verben":
+        // §3.2 (تقرير 6 ديسمبر): الجدول الكامل لم يعد يُكرَّر في كل درس؛ يُعرض رابط إلى المرجع المستقل.
         return (
           <Card className="overflow-hidden">
             <CardHeader className="border-b bg-muted/20">
               <CardTitle className="flex items-center gap-2 text-lg">
                 <TableProperties className="h-5 w-5 text-primary" aria-hidden="true" />
-                جدول الأفعال الشاذة (مرجع سريع)
+                جدول الأفعال الشاذة (مرجع مستقل)
               </CardTitle>
             </CardHeader>
             <CardContent className="p-5">
-              <StarkeVerbenTable compact />
+              <p className="mb-3 text-sm text-muted-foreground">
+                الجدول الكامل للأفعال الشاذة متاح في مرجع مستقل تستطيع فتحه عند الحاجة.
+              </p>
+              <Link href="/verben" className="inline-flex items-center rounded-md border px-3 py-2 text-sm font-semibold hover:bg-muted">
+                فتح جدول الأفعال الشاذة
+              </Link>
             </CardContent>
           </Card>
         );

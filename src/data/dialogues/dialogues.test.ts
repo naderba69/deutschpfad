@@ -242,12 +242,12 @@ describe("مكتبة حوارات الحياة اليومية — 64 حوارا�
 
   it("حوار الطبيب الافتراضي يصرّح بحدود مصدر MP3 ويحافظ على دور الطبيب", () => {
     const dialogue = DAILY_DIALOGUES.find((item) => item.id === "a2-01-arzt");
-    expect(dialogue?.turns).toHaveLength(6);
+    expect(dialogue?.turns).toHaveLength(7);
     expect(dialogue?.situation).toContain("حوار تدريبي افتراضي");
     expect(dialogue?.situation).toContain("لا تشخيص أو نصيحة طبية");
-    expect(dialogue?.audioNoteAr).toContain("مصدر ملفات MP3 غير موثّق");
+    expect(dialogue?.audioNoteAr).toContain("المقاطع الأخرى مصدرها غير موثّق");
     expect(dialogue?.audioNoteAr).toContain("لم تُتحقق مطابقتها للنص أو جودة النطق");
-    expect(dialogue?.turns[5]).toMatchObject({ speaker: "الطبيب", role: "a" });
+    expect(dialogue?.turns[6]).toMatchObject({ speaker: "الطبيب", role: "a" });
   });
 
   it("كل حوار مكتمل: جولات + أسئلة + مفردات", () => {

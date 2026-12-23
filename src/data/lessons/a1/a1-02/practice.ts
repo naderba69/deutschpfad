@@ -31,7 +31,7 @@ export const practiceBank: NonNullable<Lesson["practiceBank"]> = [
       questionAr: "ما معنى السؤال؟",
       options: ["هل لديك إخوة أو أخوات؟", "هل تحب عائلتك الكبيرة؟", "كم عمرك؟", "أين والدك الآن؟"],
       correctIndex: 0,
-      optionExplanations: [undefined, "لا — السؤال ليس عن المحبة ولا عن عدد أفراد العائلة؛ و«Hast du Geschwister؟» تسأل عن وجود الإخوة والأخوات.", "لا — السؤال عن العمر صيغته «Wie alt bist du؟»؛ و«Geschwister» تعني الإخوة والأخوات.", "لا — السؤال عن المكان صيغته «Wo ist dein Vater؟»؛ و«Hast du…؟» تسأل عن وجود شيء عند المخاطب."],
+      optionExplanations: [undefined, "لا — السؤال ليس عن المحبة ولا عن عدد أفراد العائلة؛ و«Hast du Geschwister?» تسأل عن وجود الإخوة والأخوات.", "لا — السؤال عن العمر صيغته «Wie alt bist du?»؛ و«Geschwister» تعني الإخوة والأخوات.", "لا — السؤال عن المكان صيغته «Wo ist dein Vater?»؛ و«Hast du…؟» تسأل عن وجود شيء عند المخاطب."],
       explanation: "Hast du = هل لديك، و Geschwister = الإخوة والأخوات (جمع).",
       errorType: "vocabulary",
     },

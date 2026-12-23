@@ -433,9 +433,9 @@ describe("A2-04 audited lesson", () => {
         ["Mona", "Wohin soll ich den Karton stellen?", "أين أضع الصندوق؟"],
         ["Frau Weber", "Bitte nicht in den Hausflur. Der muss frei bleiben.", "من فضلك ليس في ممر المبنى. يجب أن يبقى خالياً."],
         ["Mona", "Und wo kann ich mein Fahrrad abstellen?", "وأين يمكنني وضع دراجتي؟"],
-        ["Frau Weber", "Im Fahrradkeller, neben der Waschküche.", "في قبو الدراجات، بجانب غرفة الغسيل."],
-        ["Mona", "Ist der Keller gegenüber der Waschküche?", "هل القبو مقابل غرفة الغسيل؟"],
-        ["Frau Weber", "Ja, genau. Die Tür ist gleich gegenüber.", "نعم، تماماً. الباب مقابلها مباشرة."],
+        ["Frau Weber", "Im Fahrradkeller, gegenüber der Waschküche.", "في قبو الدراجات، مقابل غرفة الغسيل."],
+        ["Mona", "Ist der Keller neben dem Aufzug?", "هل القبو بجانب المصعد؟"],
+        ["Frau Weber", "Ja, genau. Er ist gleich daneben.", "نعم، تماماً. إنه بجانبه مباشرة."],
       ]],
     ] as const;
     expect(lessonA204.listening.items.map((item) => [item.id, item.lines.map((line) => [line.speaker, line.de, line.ar])])).toEqual(expectedDialogues);

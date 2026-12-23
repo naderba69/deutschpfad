@@ -123,7 +123,7 @@ export const review: NonNullable<Lesson["review"]> = [
       questionAr: "الحافلة قادمة. هل تراها؟",
       options: ["ihn", "er", "ihm", "es"],
       correctIndex: 0,
-      optionExplanations: [undefined, "لا — «er» صيغة الرفع وهي للفاعل؛ والمطلوب مفعول به منصوب: «Siehst du ihn؟».", "لا — «ihm» صيغة الداتيف؛ والفعل «sehen» ينصب مفعوله فيلزم «ihn».", "لا — «es» للمحايد؛ و«der Bus» مذكر فيلزم الضمير المنصوب «ihn»."],
+      optionExplanations: [undefined, "لا — «er» صيغة الرفع وهي للفاعل؛ والمطلوب مفعول به منصوب: «Siehst du ihn?».", "لا — «ihm» صيغة الداتيف؛ والفعل «sehen» ينصب مفعوله فيلزم «ihn».", "لا — «es» للمحايد؛ و«der Bus» مذكر فيلزم الضمير المنصوب «ihn»."],
       explanation: "der Bus في حالة النصب يصير ihn — من درس a1-11.",
       errorType: "pronoun",
     },

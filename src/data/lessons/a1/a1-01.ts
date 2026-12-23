@@ -22,7 +22,7 @@ const masterA101: Lesson = {
   order: 1,
   titleDe: "Hallo! Ich heiße …",
   titleAr: "التعارف والتحيات",
-  summary: "التحيات والوداع، تقديم النفس، تصريف sein و heißen و kommen، والفرق بين du و Sie، مع أسئلة التعارف الأساسية (Wie heißt du؟ Woher kommst du؟).",
+  summary: "التحيات والوداع، تقديم النفس، تصريف sein و heißen و kommen، والفرق بين du و Sie، مع أسئلة التعارف الأساسية (Wie heißt du? Woher kommst du?).",
   lernziele,
   einfuehrung,
   review,

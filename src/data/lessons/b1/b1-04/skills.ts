@@ -36,7 +36,7 @@ export const listening: Lesson["listening"] = {
         lines: [
           { speaker: "Mira", de: "Ich verbringe jeden Abend zu viel Zeit in sozialen Medien.", ar: "أقضي كل مساء وقتاً طويلاً جداً في وسائل التواصل الاجتماعي.", audioSrc: "/audio/lessons/b1-04/ls-b1-04-3-1.mp3" },
           { speaker: "Jonas", de: "Wenn ich weniger am Handy wäre, hätte ich mehr Zeit für Freunde.", ar: "لو قضيت وقتاً أقل على الهاتف، لكان لدي وقت أكثر للأصدقاء.", audioSrc: "/audio/lessons/b1-04/ls-b1-04-3-2.mp3" },
-          { speaker: "Mira", de: "Was würdest du an deiner Stelle ändern?", ar: "ماذا كنت ستغيّر لو كنت مكاني؟", audioSrc: "/audio/lessons/b1-04/ls-b1-04-3-3.mp3" },
+          { speaker: "Mira", de: "Was würdest du an meiner Stelle ändern?", ar: "ماذا كنت ستغيّر لو كنت مكاني؟", audioSrc: "/audio/lessons/b1-04/ls-b1-04-3-3.mp3" },
           { speaker: "Jonas", de: "Ich würde Benachrichtigungen ausschalten und das Handy beim Lernen weglegen.", ar: "كنت سأوقف الإشعارات وأبعد الهاتف أثناء الدراسة.", audioSrc: "/audio/lessons/b1-04/ls-b1-04-3-4.mp3" },
           { speaker: "Mira", de: "Könnten Schulen auch über einen vernünftigen Umgang mit Medien sprechen?", ar: "هل يمكن للمدارس أيضاً أن تتحدث عن الاستخدام المتوازن للإعلام؟", audioSrc: "/audio/lessons/b1-04/ls-b1-04-3-5.mp3" },
           { speaker: "Jonas", de: "Ja, das wäre hilfreich. Dann könnten Jugendliche bewusster entscheiden.", ar: "نعم، سيكون ذلك مفيداً. عندها يمكن للشباب أن يقرروا بوعي أكبر.", audioSrc: "/audio/lessons/b1-04/ls-b1-04-3-6.mp3" },

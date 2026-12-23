@@ -8,6 +8,7 @@ import type {
   OrderingExercise,
   TransformationExercise,
   DictationExercise,
+  ProductionExercise,
   SentenceGapExercise,
   TrueFalseExercise,
   ZuordnungExercise,
@@ -315,6 +316,22 @@ function evaluateZuordnung(exercise: ZuordnungExercise, answer: Record<string, s
   };
 }
 
+/** الإنتاج الحر لا يُصحَّح آلياً: يُعرض للمقارنة الذاتية فقط، ولا يُحسب صحيحاً ولا خاطئاً */
+function evaluateProduction(_exercise: ProductionExercise): FeedbackResult {
+  return {
+    isCorrect: false,
+    ungraded: true,
+    pointsEarned: 0,
+    explanation: "تمرين إنتاجي: اكتب إجابتك، ثم قارنها بالنموذج وقيّم نفسك بقائمة المعايير.",
+    errorType: "grammar",
+  };
+}
+
+/** هل يدخل التمرين دفعة التدريب المُصحَّحة آلياً؟ (الإنتاج الحر لا يدخلها) */
+export function isAutoGraded(exercise: Exercise): boolean {
+  return exercise.type !== "production";
+}
+
 /** الدالة الرئيسية — توزّع التمرين على مقيّمه */
 export function evaluateExercise(exercise: Exercise, answer: unknown): FeedbackResult {
   switch (exercise.type) {
@@ -338,6 +355,8 @@ export function evaluateExercise(exercise: Exercise, answer: unknown): FeedbackR
       return evaluateSentenceGap(exercise, answer as Record<number, string>);
     case "zuordnung":
       return evaluateZuordnung(exercise, answer as Record<string, string>);
+    case "production":
+      return evaluateProduction(exercise);
     default:
       return {
         isCorrect: false,

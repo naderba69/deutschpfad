@@ -35,8 +35,8 @@ export const practiceBank: NonNullable<Lesson["practiceBank"]> = [
       optionExplanations: [
         "السكن يُسأل بـ«Wo wohnst du?»؛ و«Woher kommst du?» عن الأصل والبلد.",
         undefined,
-        "الاسم يُسأل بـ«Wie heißt du؟» لا بـ«Woher kommst du؟».",
-        "العمر يُسأل بـ«Wie alt bist du؟»؛ ولا ذكر للعمر في السؤال.",
+        "الاسم يُسأل بـ«Wie heißt du?» لا بـ«Woher kommst du?».",
+        "العمر يُسأل بـ«Wie alt bist du?»؛ ولا ذكر للعمر في السؤال.",
       ],
     },
     {
@@ -151,7 +151,7 @@ export const practiceBank: NonNullable<Lesson["practiceBank"]> = [
       questionAr: "ما اسمك؟",
       options: ["heißt", "heiße", "heißen", "hießt"],
       correctIndex: 0,
-      explanation: "السؤال عن الاسم: Wie heißt du؟ — مع du تأخذ heißen النهاية -t وحدها.",
+      explanation: "السؤال عن الاسم: Wie heißt du? — مع du تأخذ heißen النهاية -t وحدها.",
       errorType: "conjugation",
       optionExplanations: [
         undefined,
@@ -164,8 +164,8 @@ export const practiceBank: NonNullable<Lesson["practiceBank"]> = [
       id: "e17",
       type: "multiple-choice",
       instructionAr: "اختر التحية المناسبة لوقت الصباح:",
-      questionDe: "Am Morgen sagt man: ___",
-      questionAr: "في الصباح نقول:",
+      questionDe: "Welche Begrüßung passt um acht Uhr früh?",
+      questionAr: "أي تحية تناسب الساعة الثامنة صباحاً؟",
       options: ["Guten Morgen", "Gute Nacht", "Guten Abend", "Auf Wiedersehen"],
       correctIndex: 0,
       explanation: "Guten Morgen للصباح. Gute Nacht تُقال عند النوم، و Guten Abend للمساء.",
@@ -235,7 +235,7 @@ export const practiceBank: NonNullable<Lesson["practiceBank"]> = [
       prompt: "Sara kommt aus Tunesien. → (اسأل عن aus Tunesien)",
       acceptedAnswers: ["Woher kommt Sara?", "Woher kommt Sara"],
       sampleAnswer: "Woher kommt Sara?",
-      explanation: "السؤال عن الأصل يكون بـWoher، ويأتي الفعل kommt مباشرة بعد الأداة ثم الفاعل Sara: Woher kommt Sara؟ وهذا ترتيب سؤال W الثابت.",
+      explanation: "السؤال عن الأصل يكون بـWoher، ويأتي الفعل kommt مباشرة بعد الأداة ثم الفاعل Sara: Woher kommt Sara? وهذا ترتيب سؤال W الثابت.",
       errorType: "word-order",
     },
     {

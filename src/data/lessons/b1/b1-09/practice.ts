@@ -188,7 +188,7 @@ export const practiceBank: NonNullable<Lesson["practiceBank"]> = [
 export const fehlerUndTipps: Lesson["fehlerUndTipps"] = {
     mistakes: [
       { wrong: "eine Frage machen", right: "eine Frage stellen", whyAr: "السؤال يُطرح." },
-      { wrong: "Ich sehe den Student.", right: "den Studenten", whyAr: "n-Deklination." },
+      { wrong: "Ich sehe den Student.", right: "den Studenten", whyAr: "الاسم الذكري الضعيف (n-Deklination) يأخذ -en في كل الحالات ما عدا المرفوع: den Studenten." },
       { wrong: "mit dem Kollege", right: "mit dem Kollegen", whyAr: "n-Deklination مع الجر." },
     ],
     eselsbruecken: [

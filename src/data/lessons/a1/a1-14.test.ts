@@ -56,6 +56,8 @@ function canonicalAnswer(task: Exercise): unknown {
       return Object.fromEntries(task.gapOrder.map((id, index) => [index, id]));
     case "zuordnung":
       return task.correctMap;
+    case "production":
+      return task.modelAnswer;
     default: {
       const neverTask: never = task;
       return neverTask;

@@ -37,7 +37,7 @@ export const miniTest: NonNullable<Lesson["miniTest"]> = [
       questionAr: "أين تسكن؟ — في تونس.",
       options: ["Wo", "Woher", "Wohin", "Wer"],
       correctIndex: 0,
-      optionExplanations: [undefined, "لا — «Woher» تسأل عن الأصل («Aus Tunesien»)؛ والسؤال عن مكان السكن بـ«Wo wohnst du؟».", "لا — «Wohin» تسأل عن الوجهة؛ والجواب «In Tunis» مكانٌ ثابت فتُستعمل «Wo».", "لا — «Wer» تسأل عن الشخص؛ والجواب «In Tunis» مكان."],
+      optionExplanations: [undefined, "لا — «Woher» تسأل عن الأصل («Aus Tunesien»)؛ والسؤال عن مكان السكن بـ«Wo wohnst du?».", "لا — «Wohin» تسأل عن الوجهة؛ والجواب «In Tunis» مكانٌ ثابت فتُستعمل «Wo».", "لا — «Wer» تسأل عن الشخص؛ والجواب «In Tunis» مكان."],
       explanation: "Wo = أين (مكان السكن).",
       errorType: "vocabulary",
     },

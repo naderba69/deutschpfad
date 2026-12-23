@@ -163,7 +163,7 @@ export const review: NonNullable<Lesson["review"]> = [
       questionAr: "من أين أنت؟ — من تونس.",
       options: ["Woher", "Wo", "Wohin", "Wer"],
       correctIndex: 0,
-      optionExplanations: [undefined, "لا — «Wo» تسأل عن المكان الحالي («Wo wohnst du؟»)؛ والسؤال عن الأصل بـ«Woher».", "لا — «Wohin» تسأل عن الوجهة؛ والجواب «Aus Tunesien» يدلّ على الأصل فتُستعمل «Woher».", "لا — «Wer» تسأل عن الشخص؛ والجواب «Aus Tunesien» مكانٌ لا شخص."],
+      optionExplanations: [undefined, "لا — «Wo» تسأل عن المكان الحالي («Wo wohnst du?»)؛ والسؤال عن الأصل بـ«Woher».", "لا — «Wohin» تسأل عن الوجهة؛ والجواب «Aus Tunesien» يدلّ على الأصل فتُستعمل «Woher».", "لا — «Wer» تسأل عن الشخص؛ والجواب «Aus Tunesien» مكانٌ لا شخص."],
       explanation: "Woher = من أين (أصل). Wo = أين. Wohin = إلى أين.",
       errorType: "vocabulary",
     },

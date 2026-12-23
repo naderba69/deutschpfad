@@ -153,7 +153,7 @@ export const practiceBank: NonNullable<Lesson["practiceBank"]> = [
       prompt: "Ich bleibe zu Hause. + Ich habe Fieber. → (جملة weil)",
       acceptedAnswers: ["Ich bleibe zu Hause, weil ich Fieber habe", "Ich bleibe zu Hause, weil ich Fieber habe."],
       sampleAnswer: "Ich bleibe zu Hause, weil ich Fieber habe.",
-      explanation: "weil جملة ثانوية: الفعل المصرف habe ينتقل إلى آخرها، فيتقدّم الفاعل ich والفعل krank/الفعل المساعد — وهنا: weil ich Fieber habe.",
+      explanation: "weil جملة ثانوية: الفعل المصرّف (habe) ينتقل إلى آخر الجملة، ويتقدّم عليه الفاعل: weil ich Fieber habe.",
       errorType: "word-order",
     },
     {

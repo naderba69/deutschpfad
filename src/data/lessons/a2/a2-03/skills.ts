@@ -37,7 +37,7 @@ export const reading: NonNullable<Lesson["reading"]> = {
       },
       {
         de: "platziert (platzieren)",
-        ar: "يُجلس، يُنزل في مكان",
+        ar: "يُوجَّه إلى مقعد محدد",
         noteAr: "صيغة مبنيّة للمجهول؛ واللافتة في القصة تطلب من الزبائن الانتظار",
       },
       {

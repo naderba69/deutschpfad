@@ -14,13 +14,14 @@ export const A2_DIALOGUES_1: DailyDialogue[] = [
     titleDe: "Beim Arzt",
     emoji: "🩺",
     situation: "حوار تدريبي افتراضي؛ الأعراض والحرارة أرقام في مثال لغوي لا تشخيص أو نصيحة طبية.",
-    audioNoteAr: "مصدر ملفات MP3 غير موثّق؛ لا أجزم بأنها تسجيلات بشرية أو مولّدة آلياً، ولم تُتحقق مطابقتها للنص أو جودة النطق.",
+    audioNoteAr: "المقطع 6 مولَّد آلياً (TTS) ولم يُسمع بشرياً، والمقطع 7 هو المقطع الأصلي نفسه بعد إدراج الدور. المقاطع الأخرى مصدرها غير موثّق؛ لا أجزم بأنها تسجيلات بشرية أو مولّدة آلياً، ولم تُتحقق مطابقتها للنص أو جودة النطق.",
     turns: [
       { speaker: "الطبيب", role: "a", de: "Guten Tag! Was fehlt Ihnen?", ar: "طاب يومك! ماذا تعاني؟" },
       { speaker: "أنت", role: "b", de: "Ich habe seit zwei Tagen Halsschmerzen und Husten.", ar: "عندي منذ يومين ألم في الحلق وسعال." },
       { speaker: "الطبيب", role: "a", de: "Haben Sie auch Fieber?", ar: "هل عندك حرارة أيضاً؟" },
       { speaker: "أنت", role: "b", de: "Ja, gestern hatte ich 38 Grad.", ar: "نعم، أمس كانت عندي 38 درجة." },
       { speaker: "الطبيب", role: "a", de: "Machen Sie den Mund auf. Ja, der Hals ist rot.", ar: "افتح فمك. نعم، الحلق محمر." },
+      { speaker: "أنت", role: "b", de: "Was muss ich jetzt machen?", ar: "ماذا يجب أن أفعل الآن؟" },
       { speaker: "الطبيب", role: "a", de: "Ich verschreibe Ihnen Medikamente. Trinken Sie viel und ruhen Sie sich aus.", ar: "سأصف لك أدوية. اشرب كثيراً واسترح." },
     ],
     questions: [

@@ -110,8 +110,8 @@ export const review: NonNullable<Lesson["review"]> = [
       options: [
         "Ich hätte gern einen Kaffee.",
         "Ich bin einen Kaffee.",
-        "Ich möchte einen Kaffee bin.",
-        "Ich habe gern Kaffee sein.",
+        "Gib mir einen Kaffee!",
+        "Kaffee ich hätte gern.",
       ],
       correctIndex: 0,
       explanation: "Ich hätte gern + نصب (من درس a1-03): الطلب المهذب.",

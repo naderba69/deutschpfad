@@ -127,7 +127,7 @@ export const reading: NonNullable<Lesson["reading"]> = {
           "die Wand مؤنّثة، و der هنا علامة جرّ المؤنّث لا مذكّر.",
           undefined,
           "hängen يعمل في الحالتين بحسب المعنى، لا دائماً بالجرّ.",
-          "حجم الصورة «klein und leicht» لا أثر له في الإعراب؛ والحالة يحدّدها سؤال «Wo؟»."
+          "حجم الصورة «klein und leicht» لا أثر له في الإعراب؛ والحالة يحدّدها سؤال «Wo?»."
         ],
         "errorType": "case",
         "paragraph": 1

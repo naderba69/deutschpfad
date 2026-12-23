@@ -126,7 +126,7 @@ export const practiceBank: NonNullable<Lesson["practiceBank"]> = [
       questionDe: "Was ___ die Äpfel?",
       options: ["kosten", "kostet", "kostest"],
       correctIndex: 0,
-      optionExplanations: [undefined, "لا — «kostet» للمفرد: «Was kostet ein Kilo؟»؛ والفاعل هنا جمع «die Äpfel» فيلزم «kosten».", "لا — «kostest» صيغة المخاطب «du»؛ والفاعل «die Äpfel» فيلزم «Was kosten die Äpfel?»."],
+      optionExplanations: [undefined, "لا — «kostet» للمفرد: «Was kostet ein Kilo?»؛ والفاعل هنا جمع «die Äpfel» فيلزم «kosten».", "لا — «kostest» صيغة المخاطب «du»؛ والفاعل «die Äpfel» فيلزم «Was kosten die Äpfel?»."],
       explanation: "السؤال عن فاعل جمع: Was kosten die Äpfel?",
       errorType: "conjugation",
       tags: ["plural", "goal:z2"],
@@ -295,7 +295,7 @@ export const practiceBank: NonNullable<Lesson["practiceBank"]> = [
       id: "e24",
       type: "multiple-choice",
       instructionAr: "اختر السؤال الذي يطلب من الشخص تهجئة الاسم حرفاً حرفاً.",
-      questionDe: "Wie bittet man jemanden, einen Namen zu buchstabieren?",
+      questionDe: "Wie bittet man jemanden, Buchstabe für Buchstabe zu sagen, wie er heißt?",
       options: [
         "Können Sie den Namen bitte buchstabieren?",
         "Können Sie den Namen bitte wiederholen?",
