@@ -20,7 +20,7 @@ export const B2_VOCAB: Record<string, VocabEntry[]> = {
     { de: "das Experiment", ar: "التجربة", g: "das", ex: "Das Experiment hat das Ergebnis bestätigt.", exAr: "التجربة أكدت النتيجة." },
     { de: "die Entdeckung", ar: "الاكتشاف", g: "die", ex: "Die Entdeckung hat die Medizin verändert.", exAr: "الاكتشاف غيّر الطب." },
     { de: "der Beweis", ar: "البرهان", g: "der", ex: "Er legt einen Beweis für seine These vor.", exAr: "هو يقدم دليلاً على أطروحته." },
-    { de: "der Konjunktiv I", ar: "نقل الكلام غير المباشر", g: "der", ex: "Der Konjunktiv I dient dazu, fremde Aussagen wiederzugeben.", exAr: "صيغة الشرط الأولى تُستعمل لنقل أقوال الآخرين." },
+    { de: "der Konjunktiv I", ar: "نقل الكلام غير المباشر", g: "der", ex: "Der Konjunktiv I dient dazu, fremde Aussagen wiederzugeben.", exAr: "تُستعمل صيغة Konjunktiv I لنقل أقوال الآخرين." },
     { de: "die indirekte Rede", ar: "الكلام غير المباشر", g: "die", ex: "In der indirekten Rede ändert sich oft die Zeitform.", exAr: "في الكلام غير المباشر يتغير الزمن غالباً." },
     { de: "behaupten", ar: "يزعم", g: "v", ex: "Er behauptet, dass er alles weiß.", exAr: "هو يزعم أنه يعرف كل شيء." },
     { de: "der Wissenschaftler", ar: "العالم/الباحث", g: "der", ex: "Der Wissenschaftler veröffentlicht seine Studie.", exAr: "العالم ينشر دراسته." },

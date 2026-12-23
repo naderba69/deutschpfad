@@ -284,6 +284,8 @@
 
 **س49 وس51:** س49 أُغلقت بالفحص: مدخل `der Samstag` صحيح حسب Duden، والوصف الأصلي «ظرف غير قياسي» غير صحيح. س51: «الحركة» في شرح النطق تعني المصوّت، وصيغت العبارة لتوضيح ذلك. الحارس: `closure-batch-2026-12-l.test.ts`.
 
+**س60:** موقع الخطأ الفعلي `vocabulary/b2.ts:23` وليس b2-07. صُحّح مثال Konjunktiv I من «صيغة الشرط الأولى» إلى «صيغة Konjunktiv I». الحارس: `closure-batch-2026-12-m.test.ts`.
+
 **فحص الفهرس الصوتي:** أُعيد توليد `src/lib/audio/audio-manifest.json` (929 ملفاً) فلم يتغيّر شيء؛ البند «قد يكون قديماً» أُغلق.
 
 **المراجعة:** بالنص داخل المستودع. لا يوجد مراجع بشري ألماني، ويُذكر ذلك وفق قرار المالك.
@@ -1097,7 +1099,7 @@
 | س57 | خبير | t1، سطر ~13 — 3. [منخفضة] (جديد) — src/data/lessons/b1/b1-02/theorie.ts t1، سطر ~13- النص: «الأفعال ال | src/data/lessons/b1/b1-02/theorie.ts | P3 | دفعة لاحقة | مفتوح (غير متحقق من الكود) | ⬜ |
 | س58 | خبير | t1، commonMistakes0 — 4. [منخفضة] (جديد) — src/data/lessons/b1/b1-08/theorie.ts t1، commonMistakes[0]- النص: « | src/data/lessons/b1/b1-08/theorie.ts | P3 | دفعة لاحقة | مفتوح (غير متحقق من الكود) | ✅ **أُغلق** (§0.48): الشرح صُحّح في §0.39، والحارس يثبت ذلك |
 | س59 | خبير | t1 — 5. [منخفضة] (جديد) — src/data/lessons/b2/b2-07/theorie.ts t1- النص: «ووتعرض IDS Grammis | src/data/lessons/b2/b2-07/theorie.ts | P3 | دفعة لاحقة | مفتوح (غير متحقق من الكود) | ✅ **أُغلق** (§0.48): الخطأ «ووتعرض» صُحّح إلى «وتعرض». الحارس: `closure-batch-2026-12-b.test.ts` |
-| س60 | خبير | b2-01 vocabulary: انظر البند 15 تسمية عربية خاطئة للـKonjunktiv I في exAr — مذكور في قسم المفردات | src/data/lessons/b2/b2-07/practice.ts | P3 | دفعة لاحقة | مفتوح (غير متحقق من الكود) | ⬜ |
+| س60 | خبير | b2-01 vocabulary: انظر البند 15 تسمية عربية خاطئة للـKonjunktiv I في exAr — مذكور في قسم المفردات | src/data/vocabulary/b2.ts:23 (المكان الفعلي؛ لا يوجد في b2-07) | P3 | دفعة لاحقة | مفتوح (غير متحقق من الكود) | ✅ **أُغلق** (§0.56): مثال «der Konjunktiv I» كان يسمّيه «صيغة الشرط الأولى» (تسمية الشرط لا Konjunktiv I). صُحّح إلى «تُستعمل صيغة Konjunktiv I». الحارس: `src/lib/guards/closure-batch-2026-12-m.test.ts` |
 | س62 | خبير | rd-b2-2 — 8. [منخفضة] (جديد) — src/data/reading/library.ts rd-b2-2- النص: Es ist erwiesen, dass zw | src/data/reading/library.ts | P3 | دفعة لاحقة | مفتوح (غير متحقق من الكود) | ⬜ |
 | س63 | خبير | rd-a2-2، السطر 78 — 9. [منخفضة] (جديد) — src/data/reading/library.ts rd-a2-2، السطر 78- النص: 650 Euro warm | src/data/reading/library.ts | P3 | دفعة لاحقة | مفتوح (غير متحقق من الكود) | ⬜ |
 | س64 | خبير | جديد، يلزم إعادة توثيق — b2x-2 | src/data/reading/b2-exam-library.ts | P3 | دفعة لاحقة | مفتوح (غير متحقق من الكود) | ⬜ |
