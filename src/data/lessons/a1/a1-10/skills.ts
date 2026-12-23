@@ -12,7 +12,7 @@ export const reading: NonNullable<Lesson["reading"]> = {
     paragraphs: [
       "Karim kommt aus Tunesien und wohnt seit zwei Jahren in Köln. Er ist Ingenieur von Beruf. Zurzeit macht er ein Praktikum bei einer kleinen Firma für Solartechnik.",
       "Heute ist sein erster Tag. Um acht Uhr kommt er ins Büro. Eine Frau steht am Kopierer. Karim sagt: „Guten Morgen! Ich bin Karim Ben Salah, der neue Praktikant.“ Frau Grün antwortet: „Herzlich willkommen! Ich bin Frau Grün. Ich bin hier die Chefin.“",
-      "Frau Grün zeigt ihm alles. „Das hier ist unser Büro. Ihr Platz ist am Fenster. Der Computer dort ist für Sie. Hier ist Ihre Telefonnummer.“ Die Abteilung ist klein. Wir sind fünf Personen.",
+      "Frau Grün zeigt ihm alles. „Das hier ist unser Büro. Ihr Platz ist am Fenster. Der Computer dort ist für Sie. Hier ist Ihre Telefonnummer.“ Die Abteilung ist klein. Dort arbeiten fünf Personen.",
       "Dann kommt Tom. Er ist Techniker in der Firma. Tom fragt seine Kolleginnen und Kollegen: „Wo ist eure Kollegin Lena?“ Eine Kollegin antwortet: „Lena ist heute nicht im Büro. Sie ist krank, aber morgen kommt sie wieder.“",
       "Karim hat viele Fragen. Er fragt Frau Grün: „Arbeiten wir auch am Samstag?“ Sie antwortet: „Nein, am Samstag arbeiten wir nicht. Wir arbeiten von Montag bis Freitag, von neun bis siebzehn Uhr. Wir haben keine Kantine, aber neben der Firma gibt es ein Restaurant.“",
       "Am Abend ruft Karim seine Mutter an. Sie fragt: „Wie war dein erster Tag?“ Karim antwortet: „Sehr gut! Unsere Firma ist klein, und meine Chefin ist sehr nett. Von Beruf bin ich Ingenieur, aber hier mache ich ein Praktikum. Das ist kein Problem. Ich lerne jeden Tag Deutsch.“",
@@ -20,7 +20,7 @@ export const reading: NonNullable<Lesson["reading"]> = {
     paragraphsAr: [
       "كريم من تونس ويسكن في كولونيا منذ سنتين. مهنته مهندس. ويؤدي حالياً تدريباً عملياً لدى شركة صغيرة متخصصة في تقنية الطاقة الشمسية.",
       "اليوم يومه الأول. يصل إلى المكتب في الساعة الثامنة. تقف امرأة عند آلة النسخ. يقول كريم: «صباح الخير! أنا كريم بن صالح، المتدرّب الجديد». تجيب السيدة غرون: «أهلاً وسهلاً! أنا السيدة غرون. أنا المديرة هنا».",
-      "تُريه السيدة غرون كل شيء. «هذا مكتبنا. مكان حضرتك عند النافذة. الحاسوب هناك مخصص لك. وهذا رقم هاتف حضرتك». القسم صغير. نحن خمسة أشخاص.",
+      "تُريه السيدة غرون كل شيء. «هذا مكتبنا. مكان حضرتك عند النافذة. الحاسوب هناك مخصص لك. وهذا رقم هاتف حضرتك». القسم صغير. يعمل فيه خمسة أشخاص.",
       "ثم يأتي توم. هو فنيّ في الشركة. يسأل توم زميلاته وزملاءه: «أين زميلتكم لينا؟» تجيب إحدى الزميلات: «لينا ليست في المكتب اليوم. إنها مريضة، لكنها تعود غداً».",
       "لدى كريم أسئلة كثيرة. يسأل السيدة غرون: «هل نعمل يوم السبت أيضاً؟» تجيب: «لا، لا نعمل يوم السبت. نعمل من الاثنين إلى الجمعة، من التاسعة صباحاً إلى الخامسة مساءً. ليس لدينا مقصف، لكن يوجد مطعم بجانب الشركة».",
       "في المساء يتصل كريم بأمه. تسأله: «كيف كان يومك الأول؟» يجيب كريم: «جيد جداً! شركتنا صغيرة، ومديرتي لطيفة جداً. أنا مهندس بالمهنة، لكنني أؤدي تدريباً عملياً هنا. لا مشكلة في ذلك. أتعلم الألمانية كل يوم».",

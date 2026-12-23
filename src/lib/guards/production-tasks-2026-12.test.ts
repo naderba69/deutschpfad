@@ -87,3 +87,18 @@ describe("العرض في قسم الكتابة", () => {
     expect(s).toContain("RAW_LESSONS.map(withProductionTask)");
   });
 });
+
+/**
+ * §0.64/§0.65 — مفردات تمارين A1 الإنتاجية تُراجع بقائمة Goethe الرسمية A1 (Start Deutsch 1، PDF من المالك).
+ * الكلمات التالية غير موجودة في القائمة، ولها بديل فيها؛ الحارس يمنع عودتها في تمارين A1.
+ */
+describe("مفردات تمارين A1 الإنتاجية (قائمة Goethe A1)", () => {
+  const a1 = [...PRODUCTION_TASKS.values()].filter((t) => t.id.startsWith("prod-a1-"));
+  const forbidden = ["Pullover", "Hose", "Ingenieur", "Wohnzimmer", "sonnig", "Lieblingsjahreszeit"];
+  it("لا تظهر الكلمات المستبدلة في مهمة أو نموذج إجابة", () => {
+    for (const t of a1) {
+      const text = `${t.task} ${t.modelAnswer}`;
+      for (const w of forbidden) expect(text, t.id).not.toContain(w);
+    }
+  });
+});
