@@ -35,7 +35,7 @@ export const practiceBank: NonNullable<Lesson["practiceBank"]> = [
       undefined,
       "«die» خطأ؛ فالجنس يأتي من Schutz المذكر لا من Daten الجمع.",
       "«das» خطأ؛ فالجنس من الجزء الأخير Schutz.",
-      "«den» حالة اتهام وليست جنساً للمرفوع.",
+      "«den» حالة المفعول به (Akkusativ)، وليست جنساً للمرفوع.",
     ],
   },
   {
