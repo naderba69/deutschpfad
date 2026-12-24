@@ -23,6 +23,7 @@ const QUICK_EXERCISES: Exercise[] = [
   {
     id: "q1", type: "multiple-choice",
     instructionAr: "كبسولة سريعة:",
+    instructionDe: "Kurze Übung:",
     questionDe: "Das ist ___ Mutter.",
     options: ["meine", "mein", "meinen", "meinem"],
     correctIndex: 0, explanation: "Mutter مؤنثة → meine.",
@@ -31,6 +32,7 @@ const QUICK_EXERCISES: Exercise[] = [
   {
     id: "q2", type: "multiple-choice",
     instructionAr: "كبسولة سريعة:",
+    instructionDe: "Kurze Übung:",
     questionDe: "Ich esse ___ Apfel.",
     options: ["einen", "ein", "eine", "der"],
     correctIndex: 0, explanation: "نصب مذكر: einen.",
@@ -39,6 +41,7 @@ const QUICK_EXERCISES: Exercise[] = [
   {
     id: "q3", type: "multiple-choice",
     instructionAr: "كبسولة سريعة:",
+    instructionDe: "Kurze Übung:",
     questionDe: "Der Zug ist ___ als der Bus.",
     options: ["schneller", "schnell", "am schnellsten", "schnelle"],
     correctIndex: 0, explanation: "مقارنة: schneller als.",
@@ -47,6 +50,7 @@ const QUICK_EXERCISES: Exercise[] = [
   {
     id: "q4", type: "multiple-choice",
     instructionAr: "كبسولة سريعة:",
+    instructionDe: "Kurze Übung:",
     questionDe: "Ich ___ gestern nach Berlin ___.",
     options: ["bin ... geflogen", "habe ... geflogen", "bin ... gefliegen", "habe ... gefliegen"],
     correctIndex: 0, explanation: "fliegen حركة → bin geflogen.",
@@ -55,6 +59,7 @@ const QUICK_EXERCISES: Exercise[] = [
   {
     id: "q5", type: "multiple-choice",
     instructionAr: "كبسولة سريعة:",
+    instructionDe: "Kurze Übung:",
     questionDe: "Er sagt, er ___ Zeit.",
     options: ["habe", "hat", "hätte", "haben"],
     correctIndex: 0, explanation: "Konjunktiv I: habe.",
@@ -63,6 +68,7 @@ const QUICK_EXERCISES: Exercise[] = [
   {
     id: "q6", type: "multiple-choice",
     instructionAr: "كبسولة سريعة:",
+    instructionDe: "Kurze Übung:",
     questionDe: "___ du Hunger? — Ja, ich habe Hunger.",
     options: ["Hast", "Habe", "Hat", "Habt"],
     correctIndex: 0, explanation: "مع du: Hast.",
