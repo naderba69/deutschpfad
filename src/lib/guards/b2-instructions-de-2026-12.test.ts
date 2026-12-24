@@ -5,7 +5,7 @@
  */
 import { describe, it, expect } from "vitest";
 
-import { LESSONS } from "@/data/lessons";
+import { LESSONS, RAW_LESSONS } from "@/data/lessons";
 import { B2_INSTRUCTIONS_DE, withGermanInstructions } from "@/data/lessons/b2-instructions-de";
 import { loadLessonsByLevel } from "@/data/lessons/level-loaders";
 import type { Lesson } from "@/types/lesson";
@@ -40,12 +40,22 @@ describe("ب5: تعليمات B2 بالألمانية", () => {
     expect(dead).toEqual([]);
   });
 
-  it("كل تمرين B2 تطابق تعليمته مفتاحاً يحمل ترجمته الألمانية المعتمدة", () => {
+  it("كل تمرين B2 تطابق تعليمته ترجمته: المكتوبة أصلاً في البيانات، أو المفتاح المعتمد", () => {
+    // ترجمة مكتوبة أصلاً في بيانات B2 تبقى كما هي (التحويل لا يكتب فوقها)،
+    // وما عداها يجب أن يساوي الخريطة.
+    const authored = new Map<string, string>();
+    for (const raw of RAW_LESSONS) {
+      if (!raw.id.toLowerCase().startsWith("b2-")) continue;
+      for (const ex of collectExercises(raw)) {
+        if (typeof ex.instructionDe === "string") authored.set(`${raw.id}|${ex.id}`, ex.instructionDe);
+      }
+    }
     const bad: string[] = [];
     for (const lesson of b2Lessons) {
       for (const ex of collectExercises(lesson)) {
         const ar = ex.instructionAr as string;
-        const expected = B2_INSTRUCTIONS_DE.get(ar);
+        const key = `${lesson.id}|${ex.id}`;
+        const expected = authored.has(key) ? authored.get(key) : B2_INSTRUCTIONS_DE.get(ar);
         if (expected !== undefined && ex.instructionDe !== expected) {
           bad.push(`${lesson.id}: ${ar}`);
         }
