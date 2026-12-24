@@ -1,6 +1,7 @@
 import type { Lesson } from "@/types/lesson";
 import { applyDialogueIpa } from "@/data/lessons/dialogue-ipa";
 import { withProductionTask } from "@/data/lessons/production-tasks";
+import { withGermanInstructions } from "@/data/lessons/b2-instructions-de";
 import { lessonA100 } from "@/data/lessons/a1/a1-00";
 import { lessonA101, lessonA101b } from "@/data/lessons/a1/a1-01";
 import { lessonA102 } from "@/data/lessons/a1/a1-02";
@@ -88,7 +89,9 @@ export const RAW_LESSONS: Lesson[] = RAW_LESSONS_SOURCE.map(applyDialogueIpa);
  * تستورده الحرّاس للقياس والمقارنة) ولا يستهلكه أي مكوّن إنتاجي.
  * التحويل لا يغيّر نصّ خيار ولا نصّ الصحيحة ولا شرحها — فقط الموضع.
  */
-export const LESSONS: Lesson[] = RAW_LESSONS.map(withProductionTask).map((item, index) => balanceChoiceTree(item, index + 1));
+export const LESSONS: Lesson[] = RAW_LESSONS.map(withProductionTask)
+  .map(withGermanInstructions)
+  .map((item, index) => balanceChoiceTree(item, index + 1));
 
 
 /** إيجاد درس بمعرّفه */
