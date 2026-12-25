@@ -17,6 +17,10 @@
  *  - الموضع الدقيق للنبر والطول لا يُستنتج من النص؛ التوجيه يصف الصوت فقط.
  *  - -ig في آخر الكلمة تُنطق [ç] (König، richtig) فتُعامَل كـ ich-Laut؛ أما -ige/-igen
  *    فتُنطق بـ[g] فلا تُعطى هنا. (في الجنوب الألماني والنمسا قد تُنطق [ɪk]؛ لا يُعمَّم ذلك.)
+ *    مصدر القاعدة: GfdS (gfds.de/ig): -ig في آخر الكلمة [ç] في الألمانية المعيارية.
+ *  - -steig (Bahnsteig) تُنطق نهايتها [k] (Duden/DWDS: [ˈbaːnʃtaɪ̯k]) فلا تُعامَل كـ -ig.
+ *  - eu في Museum وFriseur وIngenieur ليست المزدوجة [ɔʏ̯] بل مقطع طويل ([uː]/[øː])
+ *    كما في Duden/Wiktionary: Museum [muˈzeːʊm]، Friseur [fʁiˈzøːɐ̯]؛ تُتخطّى هذه الكلمات.
  */
 
 export type GermanSoundKey = "ü" | "ö" | "eu" | "ei" | "ich" | "ach";
@@ -58,6 +62,9 @@ const HINT_BY_SOUND: Record<GermanSoundKey, Omit<GermanSoundHint, "sound">> = {
 
 /** كلمات معروفة يخالف نطقها القاعدة الحرفية؛ تُتخطّى كلها. */
 const SKIP_WORDS = new Set(["euro"]);
+
+/** كلمات اقتراض تُنطق فيها eu طويلةً ([uː]/[øː]) لا مزدوجةً؛ تُتخطّى eu فيها فقط. */
+const EU_LOAN_PREFIXES = ["museum", "friseur", "ingenieur"];
 
 /** الكلمات التي تحوي ch في موضع لا يصلح للتعميم (أصل يوناني/لاتيني أو chs). */
 function isChAmbiguous(word: string, index: number): boolean {
@@ -102,7 +109,8 @@ export function getGermanSoundHints(text: string): GermanSoundHint[] {
     if (SKIP_WORDS.has(word)) continue;
     if (word.includes("ü")) found.add("ü");
     if (word.includes("ö")) found.add("ö");
-    if (word.includes("eu") || word.includes("äu")) found.add("eu");
+    const isEuLoan = EU_LOAN_PREFIXES.some((p) => word.startsWith(p));
+    if (word.includes("äu") || (word.includes("eu") && !isEuLoan)) found.add("eu");
     if (word.includes("ei")) found.add("ei");
 
     let i = word.indexOf("ch");
@@ -114,7 +122,8 @@ export function getGermanSoundHints(text: string): GermanSoundHint[] {
 
     // -ig في آخر الكلمة تُنطق [ç] (König، richtig، billig) فتُعامَل كـ ich-Laut.
     // -ige وإن كانت -igen لا تنتهي بـ ig فتبقى [g] فلا تُعطى هنا.
-    if (word.length > 2 && word.endsWith("ig")) found.add("ich");
+    // -steig (Bahnsteig) تُنطق نهايتها [k]؛ لذا تُستثنى.
+    if (word.length > 2 && word.endsWith("ig") && !word.endsWith("steig")) found.add("ich");
   }
 
   const order: GermanSoundKey[] = ["ü", "ö", "eu", "ei", "ich", "ach"];

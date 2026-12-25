@@ -84,3 +84,19 @@ describe("-ig في آخر الكلمة → [ç] (ich-Laut)", () => {
     expect(keys(w)).toEqual([]);
   });
 });
+
+describe("مراجعة Duden: استثناءات eu وBahnsteig", () => {
+  it.each(["Museum", "Museen", "Friseur", "Friseurin", "Ingenieur", "Ingenieurin"])(
+    "%s: eu طويلة وليست مزدوجة فلا تُعطى eu",
+    (w) => expect(keys(w)).not.toContain("eu"),
+  );
+  it.each(["Verkäuferin", "Deutsch", "heute"])("%s: eu/äu مزدوجة تُعطى", (w) => {
+    expect(keys(w)).toEqual(["eu"]);
+  });
+  it("Bahnsteig: -steig تُنطق [k] فلا تُعطى ich", () => {
+    expect(keys("Bahnsteig")).toEqual(["ei"]);
+  });
+  it("-ig المجاورة لـ-steig لا تؤثر على -ig العادية", () => {
+    expect(chKeys("richtig")).toEqual(["ich"]);
+  });
+});
