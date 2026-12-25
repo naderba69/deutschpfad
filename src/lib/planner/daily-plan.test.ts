@@ -1,6 +1,6 @@
 import {describe, expect, it} from "vitest";
 
-import {MAX_PLAN_TRAINING, buildDailyPlan, targetedActivities} from "@/lib/planner/daily-plan";
+import {MAX_PLAN_TRAINING, buildDailyPlan, targetedActivities, type DailyPlan} from "@/lib/planner/daily-plan";
 import type {TrainingItem} from "@/lib/learning-path/adaptive-training";
 
 const item = (over: Partial<TrainingItem> & Pick<TrainingItem, "id" | "kind" | "href">): TrainingItem => ({
@@ -71,5 +71,55 @@ describe("محطات التدريب في خطة اليوم", () => {
   it("يحمل سبب الاقتراح إلى نص النشاط", () => {
     const [act] = targetedActivities([item({id: "s", kind: "skill", href: "/hoeren", reason: "سبب واضح"})], []);
     expect(act.sub).toBe("سبب واضح");
+  });
+});
+
+describe("تذكير قاعدة آخر درس أُنجز (ب6)", () => {
+  const LAST = {id: "a1-01", titleDe: "Lektion 1", titleAr: "الدرس 1"};
+  const onLast = (plan: DailyPlan) => plan.activities.filter((a) => a.href === "/lesson/a1-01");
+
+  it("بلا آخر درس: لا تذكير", async () => {
+    const plan = await buildDailyPlan({level: "A1", completedLessons: 1, nextLesson: NEXT, dueCards: 0});
+    expect(onLast(plan)).toHaveLength(0);
+  });
+
+  it("مع آخر درس: تذكير بقاعدته بالعنوان الألماني والعربي", async () => {
+    const plan = await buildDailyPlan({
+      level: "A1",
+      completedLessons: 1,
+      nextLesson: NEXT,
+      lastCompletedLesson: LAST,
+      dueCards: 0,
+    });
+    const [r] = onLast(plan);
+    expect(r).toBeDefined();
+    expect(r.title).toContain("Lektion 1");
+    expect(r.sub).toContain("الدرس 1");
+    expect(r.kind).toBe("review");
+    expect(r.minutes).toBe(5);
+  });
+
+  it("إن كان آخر درس هو الدرس التالي لا يتكرر", async () => {
+    const plan = await buildDailyPlan({
+      level: "A1",
+      completedLessons: 1,
+      nextLesson: LAST,
+      lastCompletedLesson: LAST,
+      dueCards: 0,
+    });
+    expect(onLast(plan)).toHaveLength(1);
+    expect(onLast(plan)[0]).toMatchObject({kind: "lesson"});
+  });
+
+  it("يُضاف وقته إلى مجموع الدقائق", async () => {
+    const without = await buildDailyPlan({level: "A1", completedLessons: 1, nextLesson: NEXT, dueCards: 0});
+    const withLast = await buildDailyPlan({
+      level: "A1",
+      completedLessons: 1,
+      nextLesson: NEXT,
+      lastCompletedLesson: LAST,
+      dueCards: 0,
+    });
+    expect(withLast.totalMinutes - without.totalMinutes).toBe(5);
   });
 });
