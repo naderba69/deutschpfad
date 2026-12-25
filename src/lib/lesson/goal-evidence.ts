@@ -11,8 +11,11 @@ export type GoalEvidenceStatus = "unmapped" | "pending" | "evidenced";
  * Viewing/opening an exercise is deliberately not considered evidence.
  * When taskIds are supplied, only correct results from those exact task contexts count.
  */
+/** الهدف وقت التشغيل: الدليل إلزامي في بيانات الدروس، لكن الدالة تتعامل مع غيابه بحالة "unmapped". */
+export type GoalLike = Omit<Lernziel, "evidence"> & {evidence?: Lernziel["evidence"]};
+
 export function getGoalEvidenceStatus(
-  goal: Lernziel,
+  goal: GoalLike,
   lessonId: string,
   events: readonly AnalyticsEvent[],
 ): GoalEvidenceStatus {
