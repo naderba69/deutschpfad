@@ -12,7 +12,7 @@ export const miniTest: NonNullable<Lesson["miniTest"]> = [
       questionDe: "Im Perfekt: Am Sonntag ___ wir im Park spazieren gegangen.",
       options: ["sind", "haben", "waren", "werden"],
       correctIndex: 0,
-      optionExplanations: [undefined, "لا — «spazieren gehen» حركة فتأخذ «sein»: «wir sind … gegangen».", "لا — «waren» ماضٍ بسيط ولا يرافق التصريف الثالث «gegangen»؛ والصحيح «sind».", "لا — «werden» تبني المستقبل؛ والجملة في التصريف الثالث فتحتاج «sind»."],
+      optionExplanations: [undefined, "لا — «spazieren gehen» حركة فتأخذ «sein»: «wir sind … gegangen».", "لا — «waren» ماضٍ بسيط ولا يرافق التصريف الثالث «gegangen»، والصحيح «sind».", "لا — «werden» تبني المستقبل، والجملة في التصريف الثالث فتحتاج «sind»."],
       explanation: "في spazieren gehen بمعنى التمشّي، يُستعمل sein: Am Sonntag sind wir spazieren gegangen.",
       errorType: "grammar",
     },
@@ -32,7 +32,7 @@ export const miniTest: NonNullable<Lesson["miniTest"]> = [
       questionDe: "Welches Verb bildet das Partizip II ohne ge-?",
       options: ["reparieren", "kaufen", "hören", "spielen"],
       correctIndex: 0,
-      optionExplanations: [undefined, "لا — «kaufen» يصير «gekauft» أي بـ«ge-»؛ والمطلوب فعلٌ على «-ieren».", "لا — «hören» يصير «gehört»؛ وأفعال «-ieren» وحدها بلا «ge-» مثل «studiert».", "لا — «spielen» يصير «gespielt»؛ والصحيح «reparieren» ← «repariert»."],
+      optionExplanations: [undefined, "لا — «kaufen» يصير «gekauft» أي بـ«ge-»، والمطلوب فعلٌ على «-ieren».", "لا — «hören» يصير «gehört»، وأفعال «-ieren» وحدها بلا «ge-» مثل «studiert».", "لا — «spielen» يصير «gespielt»، والصحيح «reparieren» ← «repariert»."],
       explanation: "reparieren ينتهي بـ-ieren ⟵ repariert بلا ge-. والثلاثة الأخرى ضعيفة عادية: gekauft, gehört, gespielt.",
       errorType: "grammar",
     },
@@ -52,8 +52,8 @@ export const miniTest: NonNullable<Lesson["miniTest"]> = [
       questionDe: "Meine Eltern raten mir: „Du ___ mehr für die Prüfung lernen.“",
       options: ["sollst", "willst", "darfst", "kannst"],
       correctIndex: 0,
-      optionExplanations: [undefined, "لا — «willst» رغبةُ المخاطب نفسه؛ والنصيحة من الوالدين فتُستعمل «sollst».", "لا — «darfst» تعني الإذن؛ والوالدان ينصحان لا يأذنان فيلزم «sollst».", "لا — «kannst» تفيد القدرة؛ والمطلوب نقل نصح: «Du sollst mehr … lernen»."],
-      explanation: "الفعل raten يضع العبارة في سياق نصيحة؛ لذلك تناسب الصيغة Du sollst. أما wollen و dürfen و können فتعبر هنا عن نية أو إذن أو قدرة لا عن النصيحة المطلوبة.",
+      optionExplanations: [undefined, "لا — «willst» رغبةُ المخاطب نفسه، والنصيحة من الوالدين فتُستعمل «sollst».", "لا — «darfst» تعني الإذن، والوالدان ينصحان لا يأذنان فيلزم «sollst».", "لا — «kannst» تفيد القدرة، والمطلوب نقل نصح: «Du sollst mehr … lernen»."],
+      explanation: "الفعل raten يضع العبارة في سياق نصيحة، لذلك تناسب الصيغة Du sollst. أما wollen و dürfen و können فتعبر هنا عن نية أو إذن أو قدرة لا عن النصيحة المطلوبة.",
       errorType: "vocabulary",
     },
   ];
@@ -84,6 +84,9 @@ export const flashcards: NonNullable<Lesson["flashcards"]> = [
     { id: "fc23", de: "schmecken", ar: "يكون مذاقه (طيباً أو غير ذلك بحسب السياق)", example: "Es hat mir gut geschmeckt.", exampleAr: "كان مذاقه طيباً بالنسبة إليّ.", level: "A1" },
     { id: "fc24", de: "deshalb", ar: "لذلك، لهذا السبب", example: "Es hat geregnet, deshalb sind wir ins Museum gegangen.", exampleAr: "أمطرت، لذلك ذهبنا إلى المتحف.", level: "A1" },
     { id: "fc25", de: "das Museum", ar: "المتحف", example: "Im Museum habe ich viel gelernt.", exampleAr: "في المتحف تعلّمتُ كثيراً.", level: "A1" },
+    { id: "gr1", de: "ich habe … gemacht (haben-Perfekt)", ar: "haben: das Hilfsverb an Position 2، das Partizip am Ende.", example: "Gestern habe ich viel gemacht.", exampleAr: "أمس فعلتُ الكثير.", level: "A1" },
+    { id: "gr2", de: "ich bin … gekommen (sein-Perfekt)", ar: "sein: Bewegung أو تغيّر الحالة (kommen، gehen، werden).", example: "Er ist spät nach Hause gekommen.", exampleAr: "عاد إلى البيت متأخراً.", level: "A1" },
+    { id: "gr3", de: "anrufen → angerufen", ar: "منفصل: ge- بين البادئة والجذر.", example: "Ich habe meine Mutter angerufen.", exampleAr: "اتصلتُ بأمي.", level: "A1" },
   ];
 
 export const mediation: NonNullable<Lesson["mediation"]> = [

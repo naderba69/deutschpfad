@@ -360,7 +360,8 @@ describe("A1-14 audited lesson content", () => {
       expect(listeningItemIds.has(question.itemId), `${question.id} audio item`).toBe(true);
     }
 
-    expect(lessonA114.flashcards).toHaveLength(25);
+    // 25 بطاقة مفردات + 3 بطاقات قواعد (gr1–gr3، ب6)
+    expect(lessonA114.flashcards).toHaveLength(28);
     const flashcardIds = lessonA114.flashcards.map((card) => card.id);
     expect(new Set(flashcardIds).size).toBe(flashcardIds.length);
     expect(lessonA114.pronunciation.items).toHaveLength(8);
