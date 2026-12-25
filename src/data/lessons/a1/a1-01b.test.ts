@@ -94,11 +94,11 @@ describe("A1-01b — أسئلة W وتصريف الأفعال المنتظمة",
     expect(lesson.reading?.paragraphsAr).toHaveLength(4);
     for (const question of lesson.reading?.questions ?? []) {
       expect(question.paragraph).toBeDefined();
-      expect(question.paragraph).toBeGreaterThanOrEqual(0);
+      expect(question.paragraph).toBeGreaterThanOrEqual(1);
       expect(question.paragraph).toBeLessThan(lesson.reading?.paragraphs.length ?? 0);
     }
-    expect(lesson.reading?.paragraphsAr[0]).toContain("وهي تريد الدراسة هنا");
-    expect(lesson.reading?.paragraphsAr[3]).toContain("أتعلّم الألمانية كثيراً");
+    expect(lesson.reading?.paragraphsAr[0]).toContain("تسكن في كرويتسبرغ");
+    expect(lesson.reading?.paragraphsAr[3]).toContain("أسئلة بحرف W");
   });
 
   it("أجوبة القراءة وتفسيرات المشتتات تتفق مع نص القراءة الحالي", () => {
@@ -110,9 +110,9 @@ describe("A1-01b — أسئلة W وتصريف الأفعال المنتظمة",
     }
     const rq3 = reading?.questions.find((question) => question.id === "rq3");
     expect(rq3?.options[rq3.correctIndex]).toBe("Er arbeitet in einem Café");
-    expect(rq3?.optionExplanations?.[0]).toContain("ميلان");
+    expect(rq3?.optionExplanations?.[1]).toContain("مقهى");
     const rq4 = reading?.questions.find((question) => question.id === "rq4");
-    expect(rq4?.explanation).toContain("ثلاثة أصدقاء");
+    expect(rq4?.explanation).toContain("الفقرة الثالثة");
   });
 
   it("لا يصف beginnen بأنه منتظم على إطلاقه، ويشرح صيغة الحاضر والماضي", () => {

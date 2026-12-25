@@ -5,231 +5,235 @@
 import type { Lesson } from "@/types/lesson";
 
 export const reading: NonNullable<Lesson["reading"]> = {
-    "id": "read-a1-03",
-    "titleDe": "Im Café Sonnenblume",
-    "titleAr": "في مقهى عبّاد الشمس",
-    "textType": "dialog",
-    "paragraphs": [
-      "Kellner: Guten Tag! Was möchten Sie trinken?\nAmira: Guten Tag. Ich möchte einen Kaffee, bitte. Mit Milch, aber ohne Zucker.\nKellner: Gern. Und Sie?\nYoussef: Ich nehme einen Tee. Haben Sie auch Mineralwasser?\nKellner: Ja, natürlich.\nYoussef: Dann ein Mineralwasser, bitte.",
-      "Kellner: Möchten Sie auch etwas essen? Wir haben heute Suppe, Salat und Käsebrötchen.\nAmira: Ich habe großen Hunger! Ich nehme die Suppe und ein Käsebrötchen.\nYoussef: Für mich nur einen Salat, bitte. Ich bin nicht sehr hungrig.",
-      "Kellner: Sie möchten also einen Kaffee mit Milch, einen Tee, ein Mineralwasser, die Suppe, ein Käsebrötchen und einen Salat. Ist das richtig?\nAmira: Ja, das ist richtig. Vielen Dank!\nKellner: Einen Moment bitte, das Essen kommt gleich.",
-      "Youssef: Der Salat ist wirklich frisch. Wie ist deine Suppe?\nAmira: Sie ist sehr gut, aber ein bisschen heiß. Möchtest du probieren?\nYoussef: Nein, danke. Ich habe keinen Hunger mehr, aber noch Durst. Entschuldigung, noch ein Glas Wasser bitte!",
-      "Amira: Entschuldigung, die Rechnung bitte! Wie viel macht das?\nKellner: Das macht zusammen zwanzig Euro fünfzig.\nAmira: Hier sind zweiundzwanzig Euro fünfzig. Stimmt so.\nKellner: Vielen Dank und einen schönen Tag noch!"
-    ],
-    "paragraphsAr": [
-      "النادل: مرحباً! ماذا تودّان أن تشربا؟\nأميرة: مرحباً. أريد قهوةً من فضلك، مع الحليب ومن دون سكر.\nالنادل: بكل سرور. وماذا عنك؟\nيوسف: سأطلب شايًا. هل لديكم ماء معدني أيضاً؟\nالنادل: نعم، بالطبع.\nيوسف: إذن ماءً معدنياً أيضاً، من فضلك.",
-      "النادل: هل تودّان تناول شيء أيضاً؟ لدينا اليوم حساء وسلطة وخبز صغير بالجبن.\nأميرة: أنا جائعة جداً! سأطلب الحساء وخبزةً صغيرة بالجبن.\nيوسف: أريد سلطةً فقط من فضلك. لست جائعاً جداً.",
-      "النادل: إذن ستطلبان قهوةً بالحليب، وشاياً، وماءً معدنياً، والحساء، وخبزةً صغيرة بالجبن، وسلطةً. أهذا صحيح؟\nأميرة: نعم، هذا صحيح. شكراً جزيلاً!\nالنادل: لحظة من فضلكما، سيأتي الطعام بعد قليل.",
-      "يوسف: السلطة طازجة حقاً. كيف حساؤك؟\nأميرة: إنها لذيذة جداً، لكنها ساخنة قليلاً. هل تريد أن تتذوق؟\nيوسف: لا، شكراً. لم أعد جائعاً، لكنني ما زلت عطشان. عفواً، كأس ماء آخر من فضلك!",
-      "أميرة: عفواً، الفاتورة من فضلك! كم الحساب؟\nالنادل: المجموع عشرون يورو وخمسون سنتاً.\nأميرة: تفضّل اثنين وعشرين يورو وخمسين سنتاً، واحتفظ بالباقي.\nالنادل: شكراً جزيلاً، وأتمنى لكما يوماً سعيداً!"
-    ],
-    "glossary": [
-      {
-        "de": "der Kellner",
-        "ar": "النادل",
-        "noteAr": "للمؤنث نقول die Kellnerin. ويمكن لفت انتباه النادل بقول Entschuldigung!؛ وهي عبارة مهذبة شائعة في الخدمة."
-      },
-      {
-        "de": "möchten",
-        "ar": "يودّ / يريد",
-        "noteAr": "تُستعمل كثيراً في الطلب المهذب: Ich möchte … / Möchten Sie …? تعلّمها في هذه العبارات؛ أما will فهي صيغة أخرى أكثر مباشرة بحسب السياق."
-      },
-      {
-        "de": "ohne Zucker",
-        "ar": "بلا سكّر",
-        "noteAr": "الحرف ohne ينصب ما بعده دائماً: ohne den Kaffee. وضدّه mit الذي يجرّ (Dativ): mit Milch."
-      },
-      {
-        "de": "das Mineralwasser",
-        "ar": "الماء المعدني",
-        "noteAr": "اسم مركّب محايد؛ في Mineralwasser يحدّد الاسم الأخير Wasser جنس المركّب. ولتمييز النوعين يقال مثلاً Mineralwasser mit Kohlensäure (فوّار) أو stilles Wasser (غير فوّار)."
-      },
-      {
-        "de": "das Brötchen",
-        "ar": "خبزة صغيرة",
-        "noteAr": "Brötchen تعني خبزة صغيرة، وهي تصغير لـBrot. الأسماء المصغّرة المنتهية بـ‑chen محايدة في الألمانية القياسية؛ وجمع Brötchen لا يغيّر شكل الاسم."
-      },
-      {
-        "de": "hungrig / satt",
-        "ar": "جائع / شبعان",
-        "noteAr": "صفتان تُبنيان بـsein: Ich bin hungrig / satt. وقارن بالاسم: Ich habe Hunger — اسمٌ مع haben وصفةٌ مع sein."
-      },
-      {
-        "de": "frisch",
-        "ar": "طازج",
-        "noteAr": "صفة تعني طازج؛ وقارن بها alt: عند وصف الطعام تعني أنه قديم أو لم يعد طازجاً، بحسب السياق."
-      },
-      {
-        "de": "probieren",
-        "ar": "يذوق / يجرّب",
-        "noteAr": "في هذا المثال يأخذ الفعل مفعولاً به: Ich probiere die Suppe (أتذوق الحساء)."
-      },
-      {
-        "de": "die Rechnung",
-        "ar": "الفاتورة",
-        "noteAr": "Rechnung مؤنثة: die Rechnung. اللاحقة الاشتقاقية ‑ung علامة قوية على التأنيث؛ والعبارة الجاهزة: Die Rechnung, bitte!"
-      },
-      {
-        "de": "zusammen / getrennt",
-        "ar": "معاً / منفصلين",
-        "noteAr": "قد يسأل النادل عند الدفع: Zusammen oder getrennt? أي: هل تدفعون معاً أم كلٌّ على حدة؟"
-      },
-      {
-        "de": "Stimmt so.",
-        "ar": "احتفظ بالباقي.",
-        "noteAr": "يقولها الزبون عند الدفع إذا أراد من النادل الاحتفاظ بالباقي؛ معناها التقريبي «هكذا مناسب». لا توجد نسبة بقشيش واحدة تلزم كل موقف."
-      },
-      {
-        "de": "gleich",
-        "ar": "حالاً / بعد قليل",
-        "noteAr": "ظرف زمان يفيد القرب الشديد. وله معنىً آخر صفةً: مساوٍ، متماثل (gleich groß = متساويان في الطول)."
-      }
-    ],
-    "questions": [
-      {
-        "id": "r1",
-        "type": "multiple-choice",
-        "instructionAr": "الفقرة الأولى — ماذا طلبت أميرة؟",
-        "questionDe": "Was bestellt Amira zum Trinken?",
-        "questionAr": "ماذا طلبت أميرة لتشربه؟",
-        "options": [
-          "Einen Tee ohne Milch und Zucker",
-          "Einen Kaffee mit Milch und ohne Zucker",
-          "Ein Mineralwasser mit Zitrone",
-          "Eine warme Suppe mit Brot"
-        ],
-        "correctIndex": 1,
-        "explanation": "النصّ: «Ich möchte einen Kaffee, bitte. Mit Milch, aber ohne Zucker». والشاي والماء المعدني طلبهما يوسف، والشوربة طعام لا شراب.",
-        "optionExplanations": [
-          "الشاي «einen Tee» طلبه يوسف؛ وأميرة قالت «Ich möchte einen Kaffee, bitte».",
-          undefined,
-          "الماء المعدني «Ein Mineralwasser mit Zitrone» سأل عنه يوسف، لا أميرة.",
-          "الشوربة «Eine warme Suppe mit Brot» طعام؛ والسؤال عن الشراب «zum Trinken»."
-        ],
-        "errorType": "vocabulary",
-        "paragraph": 0
-      },
-      {
-        "id": "r2",
-        "type": "multiple-choice",
-        "instructionAr": "الفقرة الثانية — لماذا اختلف الطلبان؟",
-        "questionDe": "Warum nimmt Youssef nur einen Salat?",
-        "questionAr": "لماذا اكتفى يوسف بسلطة؟",
-        "options": [
-          "Weil der Salat billig ist",
-          "Weil er nicht sehr hungrig ist",
-          "Weil er kein Geld hat",
-          "Weil die Suppe zu heiß ist"
-        ],
-        "correctIndex": 1,
-        "explanation": "النصّ: «Ich bin nicht sehr hungrig». ولاحظ البناء: hungrig **صفة** فتُبنى بـsein وتُنفى بـnicht — لا بـkein. ولو قال الاسم لقال: Ich habe keinen Hunger.",
-        "optionExplanations": [
-          "السعر «billig» لم يُذكر عند الطلب؛ والسبب «Ich bin nicht sehr hungrig».",
-          undefined,
-          "لم يُذكر مال «kein Geld»؛ وأميرة دفعت الحساب في النهاية.",
-          "حرارة الشوربة «zu heiß» ذُكرت لاحقاً وتخصّ أميرة، لا سبب طلب يوسف «nur einen Salat»."
-        ],
-        "errorType": "grammar",
-        "paragraph": 1
-      },
-      {
-        "id": "r3",
-        "type": "multiple-choice",
-        "instructionAr": "الفقرة الرابعة — اختر الصيغة المناسبة:",
-        "questionDe": "Welche Ergänzung passt? „Ich habe ___ Hunger mehr.“",
-        "questionAr": "ما الكلمة المناسبة لإكمال الجملة؟",
-        "options": [
-          "keinen",
-          "nicht",
-          "keine",
-          "kein"
-        ],
-        "correctIndex": 0,
-        "explanation": "في هذا التعبير نقول Ich habe keinen Hunger mehr؛ Hunger مذكّر في النصب بعد haben، فتأتي صيغة kein على صورة keinen. لا تعمم أن nicht لا يأتي مطلقاً مع الأسماء؛ فقد ينفي عبارة محددة بحسب السياق.",
-        "optionExplanations": [
-          undefined,
-          "في هذه الجملة المحايدة لا تناسب nicht؛ النفي المعتاد للاسم غير المحدد هو kein.",
-          "keine لا توافق Hunger المذكر في هذه الجملة.",
-          "kein بصيغتها هذه لا توافق المذكر في النصب؛ الصواب keinen."
-        ],
-        "errorType": "negation",
-        "paragraph": 3
-      },
-      {
-        "id": "r4",
-        "type": "multiple-choice",
-        "instructionAr": "الفقرة الخامسة — الحساب:",
-        "questionDe": "Wie viel Trinkgeld gibt Amira?",
-        "questionAr": "كم تركت أميرة بقشيشاً؟",
-        "options": [
-          "Zwanzig Euro fünfzig",
-          "Zwei Euro",
-          "Zweiundzwanzig Euro fünfzig",
-          "Nichts"
-        ],
-        "correctIndex": 1,
-        "explanation": "الحساب ٢٠٫٥٠ يورو، وأعطت أميرة ٢٢٫٥٠ يورو وقالت Stimmt so (احتفظ بالباقي)؛ فالفرق يوروَان. هذا مثال حسابي، وليس قاعدةً تحدد مقدار Trinkgeld المعتاد.",
-        "optionExplanations": [
-          "هذا مبلغ الفاتورة «20,50 Euro» نفسه، لا البقشيش «Trinkgeld».",
-          undefined,
-          "هذا ما دفعته أميرة إجمالاً، لا الفرق الذي تركته.",
-          "قولها Stimmt so يعني أنها تركت الباقي، لا أنها استردته."
-        ],
-        "errorType": "vocabulary",
-        "paragraph": 4
-      },
-      {
-        "id": "r5",
-        "type": "multiple-choice",
-        "instructionAr": "قارن صيغة المذكر والمؤنث في النصب:",
-        "questionDe": "Was stimmt über den Akkusativ in diesen Bestellungen?",
-        "questionAr": "ما الصحيح عن النصب في هذين الطلبين؟",
-        "options": [
-          "Beim maskulinen Salat wird die unbestimmte Form „ein“ im Akkusativ zu „einen“; bei der femininen Suppe bleibt „die“ gleich.",
-          "Suppe ist maskulin und bekommt im Akkusativ die Endung -en.",
-          "Salat steht im Nominativ, weil er nach nehmen kommt.",
-          "Suppe kann man nicht zählen."
-        ],
-        "correctIndex": 0,
-        "explanation": "بعد nehmen يأتي الصنفان هنا في Akkusativ. Salat مذكر؛ فإذا استُعمل نكرةً تتحول أداة ein من الرفع إلى einen في النصب. Suppe مؤنثة، وأداة التعريف die لا تتغير هنا. أمّا اختيار المعرفة أو التنكير فيعتمد على السياق، لا على الجنس وحده.",
-        "optionExplanations": [
-          undefined,
-          "Suppe مؤنثة، وليس فيها نهاية -en في هذا التركيب.",
-          "بعد nehmen يأتي المفعول به هنا في النصب.",
-          "Suppe اسم معدود في سياق المطعم، ويمكن طلب eine Suppe."
-        ],
-        "errorType": "case",
-        "paragraph": 1
-      }
-    ],
-    "redemittel": [
-      {
-        "de": "Ich möchte einen Kaffee, bitte. / Ich nehme die Suppe.",
-        "ar": "أريد قهوة من فضلك. / آخذ الشوربة."
-      },
-      {
-        "de": "Mit Milch, aber ohne Zucker.",
-        "ar": "بحليب لكن بلا سكّر."
-      },
-      {
-        "de": "Haben Sie auch …? / Was haben Sie heute?",
-        "ar": "أعندكم أيضاً…؟ / ماذا لديكم اليوم؟"
-      },
-      {
-        "de": "Ich habe Hunger. / Ich habe keinen Hunger mehr.",
-        "ar": "أنا جائع. / لم أعد جائعاً."
-      },
-      {
-        "de": "Die Rechnung, bitte! Wie viel macht das?",
-        "ar": "الفاتورة من فضلك! كم الحساب؟"
-      },
-      {
-        "de": "Zusammen oder getrennt? — Zusammen, bitte. Stimmt so.",
-        "ar": "معاً أم منفصلين؟ — معاً من فضلك. احتفظ بالباقي."
-      }
-    ],
-    "discussionAr": "مثّل الحوار مرّتين: مرّةً نادلاً ومرّةً زبوناً. اطلب في كلّ دور زبون أربعة أصناف مختلفة: صنفين مذكّرين مع einen، وصنفاً مؤنثاً مع eine أو die، وصنفاً محايداً مع أداته المناسبة. ثمّ أضف جملةً واحدة بـ Ich habe Hunger أو Ich habe Durst، وجملةً بالنفي بـ kein. وفي الختام راجع: هل نصبتَ المذكّر وحده وتركتَ الباقي؟"
-  };
+  id: "read-a1-03",
+  titleDe: "Im Café Sonnenblume",
+  titleAr: "في مقهى عبّاد الشمس",
+  textType: "dialog",
+  paragraphs: [
+    "Café Sonne – Speisekarte: Kaffee mit Milch, Tee, Mineralwasser, frische Brötchen mit Käse, Suppe und Salat. Das Café ist klein und gemütlich.",
+    "Amira: Ich möchte einen Kaffee mit Milch, aber ohne Zucker. Und ich nehme ein Brötchen mit Käse.",
+    "Youssef: Ich habe keinen Hunger mehr. Ich nehme nur einen Salat und ein Mineralwasser.",
+    "Amira: Die Suppe ist heiß. Ich nehme die Suppe und ein Glas Wasser. Ich warte kurz, bis sie kalt ist.",
+    "Die Rechnung, bitte! Zusammen oder getrennt? Zusammen, bitte. Das macht 14 Euro. Stimmt so! Natürlich ist das kein Problem. Der Kellner ist sehr freundlich.",
+  ],
+  paragraphsAr: [
+    "مقهى الشمس – قائمة الطعام: قهوة بالحليب، شاي، ماء معدني، خبز صغير طازج بالجبن، حساء وسلطة. المقهى صغير ومريح.",
+    "أميرة: أريد قهوة بالحليب بدون سكر، وآخذ خبزاً صغيراً بالجبن.",
+    "يوسف: لم أعد جائعاً. آخذ سلطة فقط وقارورة ماء معدني.",
+    "أميرة: الحساء ساخن. آخذ الحساء وكوب ماء. أنتظر قليلاً حتى تبرد.",
+    "الحساب من فضلك! مجتمعاً أم منفصلاً؟ مجتمعاً من فضلك. المجموع 14 يورو. خذ الباقي! بالطبع هذا ليس مشكلة. النادل لطيف جداً.",
+  ],
+  glossary: [
+    {
+      de: "möchten",
+      ar: "يودّ / يريد",
+      noteAr: "تُستعمل كثيراً في الطلب المهذب: Ich möchte … / Möchten Sie …? تعلّمها في هذه العبارات؛ أما will فهي صيغة أخرى أكثر مباشرة بحسب السياق.",
+    },
+    {
+      de: "ohne Zucker",
+      ar: "بلا سكّر",
+      noteAr: "الحرف ohne ينصب ما بعده دائماً: ohne den Kaffee. وضدّه mit الذي يجرّ (Dativ): mit Milch.",
+    },
+    {
+      de: "das Mineralwasser",
+      ar: "الماء المعدني",
+      noteAr: "اسم مركّب محايد؛ في Mineralwasser يحدّد الاسم الأخير Wasser جنس المركّب. ولتمييز النوعين يقال مثلاً Mineralwasser mit Kohlensäure (فوّار) أو stilles Wasser (غير فوّار).",
+    },
+    {
+      de: "das Brötchen",
+      ar: "خبزة صغيرة",
+      noteAr: "Brötchen تعني خبزة صغيرة، وهي تصغير لـBrot. الأسماء المصغّرة المنتهية بـ‑chen محايدة في الألمانية القياسية؛ وجمع Brötchen لا يغيّر شكل الاسم.",
+    },
+    {
+      de: "die Rechnung",
+      ar: "الفاتورة",
+      noteAr: "Rechnung مؤنثة: die Rechnung. اللاحقة الاشتقاقية ‑ung علامة قوية على التأنيث؛ والعبارة الجاهزة: Die Rechnung, bitte!",
+    },
+    {
+      de: "zusammen / getrennt",
+      ar: "معاً / منفصلين",
+      noteAr: "قد يسأل النادل عند الدفع: Zusammen oder getrennt? أي: هل تدفعون معاً أم كلٌّ على حدة؟",
+    },
+    {
+      de: "Stimmt so.",
+      ar: "احتفظ بالباقي.",
+      noteAr: "يقولها الزبون عند الدفع إذا أراد من النادل الاحتفاظ بالباقي؛ معناها التقريبي «هكذا مناسب». لا توجد نسبة بقشيش واحدة تلزم كل موقف.",
+    },
+    {
+      de: "der Hunger",
+      ar: "الجوع",
+      noteAr: "مذكّر: der Hunger؛ ومنه hungrig (جائع)؛ وفي النص: Ich habe keinen Hunger mehr.",
+    },
+    {
+      de: "die Suppe",
+      ar: "الحساء",
+      noteAr: "مؤنّثة: die Suppe، والجمع die Suppen.",
+    },
+    {
+      de: "das Glas",
+      ar: "الكوب / الكأس",
+      noteAr: "محايد: das Glas، والجمع die Gläser؛ وفي النص: ein Glas Wasser.",
+    },
+    {
+      de: "der Salat",
+      ar: "السلطة",
+      noteAr: "مذكّر: der Salat؛ وفي النص: einen Salat.",
+    },
+    {
+      de: "frisch",
+      ar: "طازج",
+      noteAr: "صفة تعني طازج؛ وقارن بها alt: عند وصف الطعام تعني أنه قديم أو لم يعد طازجاً، بحسب السياق.",
+    },
+  ],
+  questions: [
+    {
+      id: "r1",
+      type: "multiple-choice",
+      instructionAr: "اقرأ الفقرة الثانية ثم اختر:",
+      questionDe: "Was bestellt Amira zum Trinken?",
+      questionAr: "ماذا تطلب أميرة للشراب؟",
+      options: [
+        "Einen Tee mit Zucker und viel Milch",
+        "Ein Mineralwasser",
+        "Einen Kaffee mit Milch und ohne Zucker",
+        "Eine Suppe",
+      ],
+      correctIndex: 2,
+      explanation: "الفقرة الثانية: «Ich möchte einen Kaffee mit Milch, aber ohne Zucker» (einen: Akkusativ maskulin).",
+      errorType: "case",
+      paragraph: 2,
+      optionExplanations: [
+        "لا — أميرة تطلب قهوة لا شاياً: «einen Kaffee mit Milch, aber ohne Zucker».",
+        "لا — الماء المعدني طلبه يوسف في الفقرة الثالثة: «ein Mineralwasser»، لا أميرة.",
+        undefined,
+        "لا — الحساء طلبته أميرة للأكل لا للشرب: «Ich nehme die Suppe».",
+      ],
+    },
+    {
+      id: "r2",
+      type: "multiple-choice",
+      instructionAr: "اقرأ الفقرة الثالثة ثم اختر:",
+      questionDe: "Warum nimmt Youssef nur einen Salat?",
+      questionAr: "لماذا يأخذ يوسف سلطة فقط؟",
+      options: [
+        "Weil der Salat teuer ist",
+        "Weil er keinen Zucker mag",
+        "Weil er Kaffee bestellt",
+        "Weil er keinen Hunger mehr hat",
+      ],
+      correctIndex: 3,
+      explanation: "الفقرة الثالثة: «Ich habe keinen Hunger mehr».",
+      errorType: "comprehension",
+      paragraph: 3,
+      optionExplanations: [
+        "لا — النصّ لا يذكر سعر السلطة؛ «Ich habe keinen Hunger mehr».",
+        "لا — أميرة هي التي تضع السكر؛ النصّ: «Ich habe keinen Hunger mehr».",
+        "لا — يوسف لم يطلب قهوة؛ «Ich nehme nur einen Salat».",
+        undefined,
+      ],
+    },
+    {
+      id: "r3",
+      type: "multiple-choice",
+      instructionAr: "اقرأ الفقرة الثالثة ثم اختر:",
+      questionDe: "Welche Ergänzung passt? „Ich habe ___ Hunger mehr.“",
+      questionAr: "أي كلمة تكمل الجملة؟",
+      options: [
+        "keinen",
+        "keine",
+        "kein",
+        "nicht",
+      ],
+      correctIndex: 0,
+      explanation: "«Hunger» مذكر، وفي الأكوساتيف يصبح kein → keinen.",
+      errorType: "case",
+      paragraph: 3,
+      optionExplanations: [
+        undefined,
+        "لا — «Hunger» مذكّر، والأداة معه في Akkusativ هي «keinen»: «keinen Hunger mehr».",
+        "لا — «kein» هنا تأتي مع الاسم في Nominativ، أما النصّ فيقول «keinen Hunger mehr».",
+        "لا — «nicht» لا تأتي بعد «Ich habe»؛ النصّ: «Ich habe keinen Hunger mehr».",
+      ],
+    },
+    {
+      id: "r4",
+      type: "multiple-choice",
+      instructionAr: "اقرأ الفقرة الخامسة ثم اختر:",
+      questionDe: "Wie viel bezahlen die Gäste zusammen?",
+      questionAr: "كم يدفع الضيوف معاً؟",
+      options: [
+        "12 Euro",
+        "14 Euro",
+        "4 Euro",
+        "41 Euro",
+      ],
+      correctIndex: 1,
+      explanation: "الفقرة الخامسة: «Das macht 14 Euro».",
+      errorType: "comprehension",
+      paragraph: 5,
+      optionExplanations: [
+        "لا — المجموع في النصّ «Das macht 14 Euro».",
+        undefined,
+        "لا — النصّ يذكر «Das macht 14 Euro»، و4 غير مذكور.",
+        "لا — الرقم في النصّ «14 Euro»، لا «41».",
+      ],
+    },
+    {
+      id: "r5",
+      type: "multiple-choice",
+      instructionAr: "اقرأ الفقرة الرابعة ثم اختر:",
+      questionDe: "Welcher Satz zeigt den Akkusativ mit „die“?",
+      questionAr: "أي جملة تُظهر الأكوساتيف مع «die»؟",
+      options: [
+        "Ich habe einen Hunger.",
+        "Das Wasser ist gut.",
+        "Ich nehme die Suppe.",
+        "Ich nehme ein Brötchen.",
+      ],
+      correctIndex: 2,
+      explanation: "«die Suppe» مؤنث، وفي الأكوساتيف تبقى die كما هي.",
+      errorType: "case",
+      paragraph: 4,
+      optionExplanations: [
+        "لا — «einen Hunger» غير صحيحة؛ النصّ: «Ich habe keinen Hunger mehr».",
+        "لا — هذه الجملة غير واردة في النصّ؛ «das Wasser» فيه مع «ein Glas Wasser».",
+        undefined,
+        "لا — «ein Brötchen» طلب أميرة في الفقرة الثانية، والجملة الصحيحة «Ich nehme die Suppe».",
+      ],
+    },
+  ],
+  redemittel: [
+    {
+      de: "Ich möchte einen Kaffee mit Milch, aber ohne Zucker.",
+      ar: "أريد قهوة بالحليب، لكن بلا سكر.",
+    },
+    {
+      de: "Ich nehme die Suppe.",
+      ar: "آخذ الحساء.",
+    },
+    {
+      de: "Ich habe keinen Hunger mehr.",
+      ar: "لم أعد جائعاً.",
+    },
+    {
+      de: "Die Rechnung, bitte!",
+      ar: "الحساب من فضلك!",
+    },
+    {
+      de: "Zusammen oder getrennt?",
+      ar: "معاً أم منفصلاً؟",
+    },
+    {
+      de: "Zusammen, bitte.",
+      ar: "معاً من فضلك.",
+    },
+    {
+      de: "Stimmt so!",
+      ar: "احتفظ بالباقي!",
+    },
+  ],
+  discussionAr: "مثّل الحوار مرّتين: مرّةً نادلاً ومرّةً زبوناً. اطلب في كلّ دور زبون أربعة أصناف مختلفة: صنفين مذكّرين مع einen، وصنفاً مؤنثاً مع eine أو die، وصنفاً محايداً مع أداته المناسبة. ثمّ أضف جملةً واحدة بـ Ich habe Hunger أو Ich habe Durst، وجملةً بالنفي بـ kein. وفي الختام راجع: هل نصبتَ المذكّر وحده وتركتَ الباقي؟",
+};
 
 export const listening: NonNullable<Lesson["listening"]> = {
     items: [

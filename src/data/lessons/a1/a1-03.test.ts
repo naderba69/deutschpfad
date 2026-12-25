@@ -55,12 +55,12 @@ describe("A1-03 — الطعام والشراب", () => {
     if (!reading) return;
     expect(reading.paragraphsAr).toHaveLength(reading.paragraphs.length);
     for (const question of reading.questions) {
-      expect(question.paragraph).toBeGreaterThanOrEqual(0);
-      expect(question.paragraph).toBeLessThan(reading.paragraphs.length);
+      expect(question.paragraph).toBeGreaterThanOrEqual(1);
+      expect(question.paragraph).toBeLessThanOrEqual(reading.paragraphs.length);
     }
     const tipQuestion = reading.questions.find((question) => question.id === "r4");
-    expect(tipQuestion?.options[tipQuestion.correctIndex]).toBe("Zwei Euro");
-    expect(reading.paragraphs[4]).toContain("zweiundzwanzig Euro fünfzig");
+    expect(tipQuestion?.options[tipQuestion.correctIndex]).toBe("14 Euro");
+    expect(reading.paragraphs[4]).toContain("Das macht 14 Euro");
   });
 
   it("كل هدف مرتبط بمهام موجودة فعلاً ويحمل وصف أداء", () => {

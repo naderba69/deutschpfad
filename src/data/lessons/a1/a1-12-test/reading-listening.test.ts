@@ -22,11 +22,11 @@ describe("A1-12 audited lesson content", () => {
     const joined = text.paragraphs.join(" ").toLowerCase();
     expect(joined).not.toContain(" soll ");
     expect(joined).not.toContain("habe ich nie eine dicke jacke gebraucht");
-    expect(text.paragraphs[1]).toContain("Für mich ist der Sommer hier kurz");
-    expect(text.paragraphs[3]).toContain("mir ist immer kalt");
-    expect(text.paragraphs[5]).toContain("Morgen regnet es hier");
+    expect(text.paragraphs[1]).toContain("schön, aber kurz");
+    expect(text.paragraphs[3]).toContain("Mir ist kalt");
+    expect(text.paragraphs[5]).toContain("Morgen regnet es");
 
-    expect(text.glossary).toHaveLength(12);
+    expect(text.glossary).toHaveLength(13);
     for (const entry of text.glossary) {
       expect(entry.de.trim()).toBeTruthy();
       expect(entry.ar.trim()).toBeTruthy();
@@ -47,8 +47,8 @@ describe("A1-12 audited lesson content", () => {
 
     expect(text.questions).toHaveLength(5);
     for (const question of text.questions) {
-      expect(question.paragraph).toBeGreaterThanOrEqual(0);
-      expect(question.paragraph).toBeLessThan(text.paragraphs.length);
+      expect(question.paragraph).toBeGreaterThanOrEqual(1);
+      expect(question.paragraph).toBeLessThanOrEqual(text.paragraphs.length);
       expect(question.correctIndex).toBeGreaterThanOrEqual(0);
       expect(question.correctIndex).toBeLessThan(question.options.length);
       expect(question.explanation.trim().length).toBeGreaterThanOrEqual(20);

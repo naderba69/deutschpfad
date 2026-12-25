@@ -5,231 +5,227 @@
 import type { Lesson } from "@/types/lesson";
 
 export const reading: NonNullable<Lesson["reading"]> = {
-    "id": "read-a1-04",
-    "titleDe": "Die neue Wohnung",
-    "titleAr": "الشقّة الجديدة",
-    "textType": "email",
-    "paragraphs": [
-      "Liebe Sonia,\nwie geht es dir? Ich habe endlich eine Wohnung gefunden! Sie ist nicht sehr groß, aber sie ist hell und ruhig. Ich wohne jetzt in der Gartenstraße 14, im dritten Stock. Die Miete ist nicht billig, aber die Lage ist sehr gut.",
-      "Die Wohnung hat zwei Zimmer, eine Küche und ein Bad. Das Wohnzimmer ist mein Lieblingsraum. Dort stehen ein Sofa, ein kleiner Tisch und ein Regal mit meinen Büchern. An der Wand hängt ein Bild aus Tunesien. Auf dem Balkon habe ich drei Pflanzen.",
-      "Die Küche ist sehr klein, aber praktisch. Der Kühlschrank steht neben dem Fenster und der Herd ist ziemlich neu. Im Schlafzimmer gibt es nur ein Bett und einen Schrank. Das ist genug für mich. Unter dem Bett habe ich meine Koffer.",
-      "Es gibt aber auch Regeln. In unserem Haus darf man nach 22 Uhr nicht laut sein, denn dann beginnt die Ruhezeit. Laut Hausordnung darf ich am Sonntag keine Wäsche waschen. Und ich muss den Müll trennen: Papier, Glas, Verpackungen, Bio- und Restmüll. Am Anfang war das kompliziert!",
-      "Meine Nachbarn sind sehr freundlich. Frau Berger wohnt unter mir und sie hat einen kleinen Hund. Sie sagt immer: Du musst nicht klingeln, die Tür ist offen. Kommst du mich bald besuchen? Du darfst gern eine Woche bleiben.\nViele Grüße,\ndeine Amira"
-    ],
-    "paragraphsAr": [
-      "عزيزتي سونيا،\nكيف حالك؟ وجدتُ أخيراً شقّة! ليست كبيرة جداً لكنّها مضيئة وهادئة. أسكن الآن في شارع غارتن شتراسه رقم ١٤، في الطابق الثالث فوق الطابق الأرضي. الإيجار ليس رخيصاً لكنّ الموقع جيد جداً.",
-      "الشقّة فيها غرفتان ومطبخ وحمّام. غرفة المعيشة هي غرفتي المفضّلة. فيها أريكة وطاولة صغيرة ورفّ عليه كتبي. وعلى الجدار صورة معلّقة من تونس. وعلى الشرفة عندي ثلاث نبتات.",
-      "المطبخ صغير جداً لكنّه عمليّ. الثلّاجة بجانب النافذة والموقد جديد نسبياً. وفي غرفة النوم سرير وخزانة فقط. وهذا يكفيني. وتحت السرير حقائبي.",
-      "لكن هناك قواعد أيضاً. في مبنانا لا يُسمح بإحداث الضجيج بعد العاشرة مساءً، إذ يبدأ حينها وقت الهدوء. ووفق لائحة المبنى لا يُسمح لي بغسل الملابس يوم الأحد. وعليّ أن أفرز النفايات: الورق والزجاج ومواد التغليف والنفايات العضوية والمتبقية. كان ذلك معقّداً في البداية!",
-      "جيراني ودودون جداً. السيّدة بيرغر تسكن في الطابق الذي أسكن فوقه، ولها كلب صغير. تقول لي دائماً: لستِ مضطرّة إلى قرع الجرس، الباب مفتوح. أتأتين لزيارتي قريباً؟ يسعدني أن تبقي أسبوعاً كاملاً.\nتحيّاتي،\nأميرة"
-    ],
-    "glossary": [
-      {
-        "de": "die Miete",
-        "ar": "الإيجار",
-        "noteAr": "مؤنّثة. ومنها der Mieter (المستأجر) و der Vermieter (المؤجّر) و der Mietvertrag (عقد الإيجار). يُستعمل Kaltmiete عادةً للإيجار الأساسي قبل التكاليف الجانبية، و Warmmiete للمبلغ الذي يضمّ تكاليف تشغيلية وتدفئة بحسب تفاصيل العرض؛ وقد تُحسب بعض التكاليف، مثل الكهرباء المنزلية أو التدفئة المنفصلة، خارجها. تحقّق من الإعلان والعقد."
-      },
-      {
-        "de": "die Lage",
-        "ar": "الموقع",
-        "noteAr": "اسم مؤنث؛ ومعناه هنا موقع الشقة بالنسبة إلى محيطها، لا الحالة. من التراكيب الشائعة: ruhige Lage (موقع هادئ) و gute Lage (موقع جيد)."
-      },
-      {
-        "de": "der Stock",
-        "ar": "الطابق",
-        "noteAr": "في الترقيم الشائع، Erdgeschoss هو الطابق الأرضي و im ersten Stock هو الطابق الذي فوقه؛ لكن تسميات الطوابق قد تختلف محلياً أو بين المباني، فتحقّق عند الحاجة. في النص: im dritten Stock = الطابق الثالث فوق الأرضي."
-      },
-      {
-        "de": "hängen",
-        "ar": "يُعلَّق / معلّق",
-        "noteAr": "من أفعال الموقع مع Dativ: Das Bild hängt an der Wand. ويُستعمل أيضاً للحركة مع Akkusativ: Ich hänge das Bild an die Wand."
-      },
-      {
-        "de": "der Kühlschrank",
-        "ar": "الثلّاجة",
-        "noteAr": "مركّب من kühl (بارد) + Schrank (خزانة) — حرفياً «خزانة باردة». ومذكّر لأنّ der Schrank مذكّر."
-      },
-      {
-        "de": "neben",
-        "ar": "بجانب",
-        "noteAr": "من حروف التبديل التسعة: Wo? ⟵ Dativ (neben dem Fenster)، و Wohin? ⟵ Akkusativ (Ich stelle es neben das Fenster)."
-      },
-      {
-        "de": "genug",
-        "ar": "كافٍ",
-        "noteAr": "ظرف لا يُصرَّف. يشيع قبل الاسم: genug Geld (مال كافٍ)، وبعد الصفة: groß genug (كبير بما يكفي)؛ وقد يأتي بعد الاسم في سياقات مخصوصة."
-      },
-      {
-        "de": "die Ruhezeit",
-        "ar": "وقت الهدوء",
-        "noteAr": "فترة للحدّ من الضجيج، لكن مواعيدها وتفاصيلها تعتمد على القواعد المحلية و Hausordnung؛ لا تعمّم وقتاً واحداً على كل ألمانيا."
-      },
-      {
-        "de": "den Müll trennen",
-        "ar": "يفرز النفايات",
-        "noteAr": "يستعمل النص فئات تدريبية شائعة: الورق والزجاج ومواد التغليف والنفايات العضوية والمتبقية. تختلف تفاصيل ما يُجمع وكيفية فرزه بين البلديات؛ راجع إرشادات الجهة المحلية، ولا تضع كل أنواع البلاستيك في حاوية واحدة تلقائياً."
-      },
-      {
-        "de": "die Wäsche waschen",
-        "ar": "يغسل الملابس",
-        "noteAr": "die Wäsche اسمٌ جمعيّ للملابس المعدّة للغسل أو المغسولة. وقاعدة الغسل يوم الأحد في الرسالة تخصّ Hausordnung هذا المبنى؛ لا تُفهم منها قاعدة عامة على ألمانيا."
-      },
-      {
-        "de": "der Nachbar",
-        "ar": "الجار",
-        "noteAr": "مذكّر من صنف n‑Deklination: der Nachbar لكن den Nachbarn في النصب. والمؤنّث die Nachbarin."
-      },
-      {
-        "de": "klingeln",
-        "ar": "يقرع الجرس",
-        "noteAr": "فعل منتظم؛ ومنه die Klingel (الجرس). طريقة الدخول إلى المبنى تختلف بحسب المكان."
-      }
-    ],
-    "questions": [
-      {
-        "id": "r1",
-        "type": "multiple-choice",
-        "instructionAr": "الفقرة الأولى — أين تسكن أميرة؟",
-        "questionDe": "Wo liegt Amiras neue Wohnung?",
-        "questionAr": "أين تقع شقّة أميرة الجديدة؟",
-        "options": [
-          "Im Erdgeschoss",
-          "Im dritten Stock",
-          "Im ersten Stock",
-          "In einem Haus mit Garten"
-        ],
-        "correctIndex": 1,
-        "explanation": "النصّ: «in der Gartenstraße 14, im dritten Stock». وانتبه إلى أنّ اسم الشارع Gartenstraße فيه كلمة «حديقة» لكنّه لا يعني أنّ للشقّة حديقة.",
-        "optionExplanations": [
-          "الطابق الأرضي «Im Erdgeschoss» لم يُذكر؛ والسكن «im dritten Stock».",
-          undefined,
-          "النصّ يقول «im dritten Stock» أي الثالث، لا «im ersten Stock».",
-          "اسم الشارع Gartenstraße مضلّل؛ الشقّة في عمارة."
-        ],
-        "errorType": "vocabulary",
-        "paragraph": 0
-      },
-      {
-        "id": "r2",
-        "type": "multiple-choice",
-        "instructionAr": "الفقرة الثانية — دقّق في الحالة الإعرابية:",
-        "questionDe": "Warum heißt es «an der Wand» und nicht «an die Wand»?",
-        "questionAr": "لماذا an der Wand لا an die Wand؟",
-        "options": [
-          "Weil das Wort Wand maskulin ist und bleibt",
-          "Weil die Frage Wo? ist und es keine Bewegung gibt",
-          "Weil das Verb hängen immer den Dativ braucht",
-          "Weil das Bild klein und leicht ist"
-        ],
-        "correctIndex": 1,
-        "explanation": "الجملة تصف موقعاً ثابتاً وتجيب عن Wo? ⟵ فالجرّ واجب، و die Wand مؤنّثة فتصير der. ولو كانت حركةً لقلنا: Ich hänge das Bild an die Wand (نصب).",
-        "optionExplanations": [
-          "die Wand مؤنّثة، و der هنا علامة جرّ المؤنّث لا مذكّر.",
-          undefined,
-          "hängen يعمل في الحالتين بحسب المعنى، لا دائماً بالجرّ.",
-          "حجم الصورة «klein und leicht» لا أثر له في الإعراب؛ والحالة يحدّدها سؤال «Wo?»."
-        ],
-        "errorType": "case",
-        "paragraph": 1
-      },
-      {
-        "id": "r3",
-        "type": "multiple-choice",
-        "instructionAr": "الفقرة الرابعة — القواعد المنزلية:",
-        "questionDe": "Was ist am Sonntag verboten?",
-        "questionAr": "ما الممنوع يوم الأحد؟",
-        "options": [
-          "Den Müll trennen",
-          "Wäsche waschen",
-          "Auf dem Balkon sitzen",
-          "Nachbarn besuchen"
-        ],
-        "correctIndex": 1,
-        "explanation": "النصّ: «Laut Hausordnung darf ich am Sonntag keine Wäsche waschen». ويعبّر dürfen مع النفي عن عدم السماح في هذا السياق، خلافاً لـ müssen مع النفي التي ترفع الإلزام فقط.",
-        "optionExplanations": [
-          "فرز النفايات واجب لا ممنوع: ich muss den Müll trennen.",
-          undefined,
-          "الجلوس في الشرفة «Auf dem Balkon sitzen» لم يُمنع؛ والمنع «keine Wäsche waschen».",
-          "زيارة الجيران «Nachbarn besuchen» مرحَّب بها في آخر الرسالة، لا ممنوعة «verboten»."
-        ],
-        "errorType": "negation",
-        "paragraph": 3
-      },
-      {
-        "id": "r4",
-        "type": "multiple-choice",
-        "instructionAr": "الفقرة الخامسة — افهم قصد الجارة:",
-        "questionDe": "Was meint Frau Berger mit «Du musst nicht klingeln»?",
-        "questionAr": "ماذا تقصد السيّدة بيرغر بقولها Du musst nicht klingeln؟",
-        "options": [
-          "Klingeln ist verboten",
-          "Klingeln ist nicht nötig",
-          "Sie hört die Klingel nicht",
-          "Die Klingel ist kaputt"
-        ],
-        "correctIndex": 1,
-        "explanation": "nicht müssen ترفع الإلزام ولا تمنع: أي «لستِ مضطرّة، الباب مفتوح أصلاً». ولو أرادت منع قرع الجرس لقالت Du darfst nicht klingeln؛ وهذه صيغة منع، مختلفة عن رفع الإلزام في Du musst nicht klingeln.",
-        "optionExplanations": [
-          "المنع يُصاغ بـ darf nicht لا musst nicht.",
-          undefined,
-          "لم تُذكر مشكلة سمع «Sie hört die Klingel nicht»؛ بل «nicht müssen» ترفع الإلزام.",
-          "لم يُذكر عطب «Die Klingel ist kaputt»؛ والمعنى أن الباب مفتوح فلا حاجة إلى «klingeln»."
-        ],
-        "errorType": "negation",
-        "paragraph": 4
-      },
-      {
-        "id": "r5",
-        "type": "multiple-choice",
-        "instructionAr": "الفقرة الثانية — أين عُلّقت الصورة؟",
-        "questionDe": "Was hängt an der Wand?",
-        "questionAr": "ماذا عُلّق على الجدار؟",
-        "options": [
-          "Ein Bild aus Tunesien",
-          "Ein Regal mit Büchern",
-          "Ein großer Spiegel",
-          "Eine Lampe"
-        ],
-        "correctIndex": 0,
-        "explanation": "يقول النص: «An der Wand hängt ein Bild aus Tunesien». الرفّ موجود في غرفة المعيشة، لكنه لم يُذكر على أنه معلّق على الجدار.",
-        "optionExplanations": [
-          undefined,
-          "الرفّ مع الكتب مذكور في غرفة المعيشة، لكن النص لا يقول إنه معلّق على الجدار.",
-          "لم يذكر النص مرآة كبيرة؛ بل صورة من تونس.",
-          "لم يذكر مصباحاً معلّقاً؛ والشيء المعلّق صورة من تونس."
-        ],
-        "errorType": "vocabulary",
-        "paragraph": 1
-      }
-    ],
-    "redemittel": [
-      {
-        "de": "Meine Wohnung hat zwei Zimmer, eine Küche und ein Bad.",
-        "ar": "شقّتي فيها غرفتان ومطبخ وحمّام."
-      },
-      {
-        "de": "Ich wohne in der Gartenstraße 14, im dritten Stock.",
-        "ar": "أسكن في شارع غارتن شتراسه ١٤، في الطابق الثالث فوق الأرضي."
-      },
-      {
-        "de": "Die Wohnung ist hell und ruhig, aber nicht billig.",
-        "ar": "الشقّة مضيئة وهادئة لكنّها ليست رخيصة."
-      },
-      {
-        "de": "Der Kühlschrank steht neben dem Fenster.",
-        "ar": "الثلّاجة بجانب النافذة."
-      },
-      {
-        "de": "In dieser Hausordnung steht: Nach 22 Uhr darf man nicht laut sein.",
-        "ar": "بعد العاشرة مساءً يُمنع الضجيج."
-      },
-      {
-        "de": "Ich muss den Müll trennen.",
-        "ar": "عليّ أن أفرز النفايات."
-      }
-    ],
-    "discussionAr": "اكتب رسالةً قصيرة على منوال رسالة أميرة تصف فيها سكنك الحالي: ابدأ بعدد الغرف، ثمّ صِف غرفتك المفضّلة وما فيها من أثاث مستعملاً حرفي جرّ مكانيّين أو ثلاثةً مع Dativ، ثمّ اذكر قاعدتين منزليتين: واحدة بـ ich muss وأخرى بـ man darf nicht. وفي المراجعة اسأل عن جمل المكان: هل تجيب عن Wo? وتستعمل Dativ؟"
-  };
+  id: "read-a1-04",
+  titleDe: "Die neue Wohnung",
+  titleAr: "الشقّة الجديدة",
+  textType: "email",
+  paragraphs: [
+    "Wohnungsanzeige: Helle Wohnung mit zwei Zimmern, Küche und Bad. Die Küche ist nicht sehr groß, aber der Herd ist neu. Gartenstraße 14, im dritten Stock. Miete: 650 Euro.",
+    "Im Wohnzimmer steht ein Sofa. An der Wand hängt ein Bild aus Tunesien. Der Kühlschrank steht neben dem Fenster.",
+    "Unter dem Bett liegen meine Koffer. Frau Berger wohnt unter mir. Ich habe endlich eine Wohnung gefunden.",
+    "Hausordnung: Den Müll muss man trennen. Nach 22 Uhr darf man nicht laut sein. Am Sonntag darf man keine Wäsche waschen. Die Ruhezeit ist von 22 bis 7 Uhr.",
+    "Frau Berger: Hallo, Amira! Du musst nicht klingeln. Komm einfach rein! Hier ist es sehr ruhig.",
+  ],
+  paragraphsAr: [
+    "إعلان سكن: شقة مضيئة بغرفتين ومطبخ وحمام. المطبخ ليس كبيراً جداً، لكن الموقد جديد. شارع غارتن رقم 14، في الطابق الثالث. الإيجار: 650 يورو.",
+    "في غرفة الجلوس أريكة. على الحائط صورة معلّقة من تونس. الثلاجة بجانب النافذة.",
+    "تحت السرير حقائبي. والسيدة بيرغر تسكن تحتي. أخيراً وجدت شقة.",
+    "نظام البيت: يجب فرز القمامة. بعد الساعة 22 ممنوع الإزعاج بصوت عالٍ. يوم الأحد لا يُسمح بغسل الملابس. ساعات الهدوء من 22 إلى 7 صباحاً.",
+    "السيدة بيرغر: مرحباً أميرة! لا داعي أن ترنّي الجرس. تفضّلي مباشرة! هنا الجو هادئ جداً.",
+  ],
+  glossary: [
+    {
+      de: "die Miete",
+      ar: "الإيجار",
+      noteAr: "مؤنّثة. ومنها der Mieter (المستأجر) و der Vermieter (المؤجّر) و der Mietvertrag (عقد الإيجار). يُستعمل Kaltmiete عادةً للإيجار الأساسي قبل التكاليف الجانبية، و Warmmiete للمبلغ الذي يضمّ تكاليف تشغيلية وتدفئة بحسب تفاصيل العرض؛ وقد تُحسب بعض التكاليف، مثل الكهرباء المنزلية أو التدفئة المنفصلة، خارجها. تحقّق من الإعلان والعقد.",
+    },
+    {
+      de: "der Stock",
+      ar: "الطابق",
+      noteAr: "في الترقيم الشائع، Erdgeschoss هو الطابق الأرضي و im ersten Stock هو الطابق الذي فوقه؛ لكن تسميات الطوابق قد تختلف محلياً أو بين المباني، فتحقّق عند الحاجة. في النص: im dritten Stock = الطابق الثالث فوق الأرضي.",
+    },
+    {
+      de: "hängen",
+      ar: "يُعلَّق / معلّق",
+      noteAr: "من أفعال الموقع مع Dativ: Das Bild hängt an der Wand. ويُستعمل أيضاً للحركة مع Akkusativ: Ich hänge das Bild an die Wand.",
+    },
+    {
+      de: "der Kühlschrank",
+      ar: "الثلّاجة",
+      noteAr: "مركّب من kühl (بارد) + Schrank (خزانة) — حرفياً «خزانة باردة». ومذكّر لأنّ der Schrank مذكّر.",
+    },
+    {
+      de: "neben",
+      ar: "بجانب",
+      noteAr: "من حروف التبديل التسعة: Wo? ⟵ Dativ (neben dem Fenster)، و Wohin? ⟵ Akkusativ (Ich stelle es neben das Fenster).",
+    },
+    {
+      de: "den Müll trennen",
+      ar: "يفرز النفايات",
+      noteAr: "يستعمل النص فئات تدريبية شائعة: الورق والزجاج ومواد التغليف والنفايات العضوية والمتبقية. تختلف تفاصيل ما يُجمع وكيفية فرزه بين البلديات؛ راجع إرشادات الجهة المحلية، ولا تضع كل أنواع البلاستيك في حاوية واحدة تلقائياً.",
+    },
+    {
+      de: "die Wäsche waschen",
+      ar: "يغسل الملابس",
+      noteAr: "die Wäsche اسمٌ جمعيّ للملابس المعدّة للغسل أو المغسولة. وقاعدة الغسل يوم الأحد في الرسالة تخصّ Hausordnung هذا المبنى؛ لا تُفهم منها قاعدة عامة على ألمانيا.",
+    },
+    {
+      de: "klingeln",
+      ar: "يقرع الجرس",
+      noteAr: "فعل منتظم؛ ومنه die Klingel (الجرس). طريقة الدخول إلى المبنى تختلف بحسب المكان.",
+    },
+    {
+      de: "unter",
+      ar: "تحت / أسفل",
+      noteAr: "حرف مكان: unter dem Bett (تحت السرير)؛ وفي النص: Frau Berger wohnt unter mir.",
+    },
+    {
+      de: "laut",
+      ar: "بصوت عالٍ",
+      noteAr: "صفة وظرف: nicht laut sein (ألّا يكون الصوت عالياً).",
+    },
+    {
+      de: "die Hausordnung",
+      ar: "نظام البيت",
+      noteAr: "مؤنّثة؛ وفيها قواعد السكن مثل فرز القمامة.",
+    },
+    {
+      de: "hell",
+      ar: "مضيء / فاتح",
+      noteAr: "صفة: helle Wohnung (شقة مضيئة).",
+    },
+  ],
+  questions: [
+    {
+      id: "r1",
+      type: "multiple-choice",
+      instructionAr: "اقرأ الإعلان ثم اختر:",
+      questionDe: "Wo liegt Amiras neue Wohnung?",
+      questionAr: "أين تقع شقة أميرة الجديدة؟",
+      options: [
+        "Im Keller",
+        "Im Erdgeschoss",
+        "Im dritten Stock",
+        "Im Garten",
+      ],
+      correctIndex: 2,
+      explanation: "الإعلان: «im dritten Stock».",
+      errorType: "vocabulary",
+      paragraph: 1,
+      optionExplanations: [
+        "لا — النصّ: «im dritten Stock»، لا في القبو.",
+        "لا — الشقة «im dritten Stock»، لا في الطابق الأرضي.",
+        undefined,
+        "لا — «Gartenstraße 14» اسم الشارع، لا موقع الشقة؛ النصّ: «im dritten Stock».",
+      ],
+    },
+    {
+      id: "r2",
+      type: "multiple-choice",
+      instructionAr: "اقرأ الفقرة الثانية ثم اختر:",
+      questionDe: "Wo steht der Kühlschrank?",
+      questionAr: "أين توجد الثلاجة؟",
+      options: [
+        "Unter dem Bett",
+        "An der Wand",
+        "Im Bad",
+        "Neben dem Fenster",
+      ],
+      correctIndex: 3,
+      explanation: "«neben dem Fenster»: حرف المكان neben يأخذ الداتيف، والسؤال Wo؟ بلا حركة.",
+      errorType: "case",
+      paragraph: 2,
+      optionExplanations: [
+        "لا — «Unter dem Bett liegen meine Koffer»، لا الثلاجة.",
+        "لا — «An der Wand hängt ein Bild aus Tunesien»، لا الثلاجة.",
+        "لا — لم يُذكر الحمّام؛ النصّ: «Der Kühlschrank steht neben dem Fenster».",
+        undefined,
+      ],
+    },
+    {
+      id: "r3",
+      type: "multiple-choice",
+      instructionAr: "اقرأ الفقرة الرابعة ثم اختر:",
+      questionDe: "Was ist am Sonntag verboten?",
+      questionAr: "ما الممنوع يوم الأحد؟",
+      options: [
+        "Wäsche waschen",
+        "Den Müll trennen",
+        "Ein Bild aufhängen",
+        "Frühstücken",
+      ],
+      correctIndex: 0,
+      explanation: "الفقرة الرابعة: «Am Sonntag darf man keine Wäsche waschen».",
+      errorType: "grammar",
+      paragraph: 4,
+      optionExplanations: [
+        undefined,
+        "لا — الفصل بين القمامة قاعدة دائمة: «Den Müll muss man trennen»، لا ممنوعة يوم الأحد.",
+        "لا — لا منع لتعليق صورة؛ النصّ: «An der Wand hängt ein Bild aus Tunesien».",
+        "لا — «Frühstücken» لم يُذكر منعه؛ النصّ: «Am Sonntag darf man keine Wäsche waschen».",
+      ],
+    },
+    {
+      id: "r4",
+      type: "multiple-choice",
+      instructionAr: "اقرأ الفقرة الخامسة ثم اختر:",
+      questionDe: "Was meint Frau Berger mit „Du musst nicht klingeln“?",
+      questionAr: "ماذا تقصد السيدة بيرغر بـ«لا داعي أن ترنّي»؟",
+      options: [
+        "Klingeln ist verboten",
+        "Klingeln ist nicht nötig",
+        "Man muss laut klingeln",
+        "Die Tür ist kaputt",
+      ],
+      correctIndex: 1,
+      explanation: "الفقرة الخامسة: «Du musst nicht klingeln» أي أنه لا داعي للجرس.",
+      errorType: "grammar",
+      paragraph: 5,
+      optionExplanations: [
+        "لا — العكس: «Du musst nicht klingeln» أي لا حاجة للجرس، لا أنه ممنوع.",
+        undefined,
+        "لا — المعنى المعاكس: «laut klingeln» غير مطلوب؛ النصّ: «Du musst nicht klingeln».",
+        "لا — لم يُذكر باب معطل؛ النصّ: «Komm einfach rein!».",
+      ],
+    },
+    {
+      id: "r5",
+      type: "multiple-choice",
+      instructionAr: "اقرأ الفقرة الثانية ثم اختر:",
+      questionDe: "Was hängt an der Wand?",
+      questionAr: "ما المعلّق على الحائط؟",
+      options: [
+        "Eine Lampe",
+        "Ein großer Kühlschrank",
+        "Ein Bild aus Tunesien",
+        "Ein Schrank",
+      ],
+      correctIndex: 2,
+      explanation: "الفقرة الثانية: «An der Wand hängt ein Bild aus Tunesien».",
+      errorType: "article",
+      paragraph: 2,
+      optionExplanations: [
+        "لا — «Eine Lampe» لم تُذكر؛ النصّ: «An der Wand hängt ein Bild aus Tunesien».",
+        "لا — الثلاجة «steht neben dem Fenster»، لا معلّقة على الحائط.",
+        undefined,
+        "لا — «Ein Schrank» لم يُذكر؛ الذي على الحائط «ein Bild aus Tunesien».",
+      ],
+    },
+  ],
+  redemittel: [
+    {
+      de: "Helle Wohnung mit zwei Zimmern, Küche und Bad.",
+      ar: "شقة مضيئة فيها غرفتان ومطبخ وحمّام.",
+    },
+    {
+      de: "Gartenstraße 14, im dritten Stock.",
+      ar: "شارع غارتن 14، في الطابق الثالث.",
+    },
+    {
+      de: "Der Kühlschrank steht neben dem Fenster.",
+      ar: "الثلاجة بجانب النافذة.",
+    },
+    {
+      de: "Den Müll muss man trennen.",
+      ar: "يجب فرز القمامة.",
+    },
+    {
+      de: "Du musst nicht klingeln.",
+      ar: "لا داعي أن تقرع الجرس.",
+    },
+  ],
+  discussionAr: "اكتب رسالةً قصيرة على منوال رسالة أميرة تصف فيها سكنك الحالي: ابدأ بعدد الغرف، ثمّ صِف غرفتك المفضّلة وما فيها من أثاث مستعملاً حرفي جرّ مكانيّين أو ثلاثةً مع Dativ، ثمّ اذكر قاعدتين منزليتين: واحدة بـ ich muss وأخرى بـ man darf nicht. وفي المراجعة اسأل عن جمل المكان: هل تجيب عن Wo? وتستعمل Dativ؟",
+};
 
 export const listening: NonNullable<Lesson["listening"]> = {
     items: [

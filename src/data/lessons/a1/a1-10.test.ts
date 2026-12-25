@@ -65,9 +65,9 @@ const writingAnswers: Record<string, unknown> = {
 const readingAnswers: Record<string, string> = {
   rq1: "Ingenieur",
   rq2: "Bei einer kleinen Firma für Solartechnik",
-  rq3: "Sie ist krank.",
-  rq4: "Nein, am Samstag arbeitet das Team nicht.",
-  rq5: "Sehr gut",
+  rq3: "Sie ist krank",
+  rq4: "Nein, am Samstag arbeitet das Team nicht",
+  rq5: "kein",
 };
 
 const listeningAnswers: Record<string, string> = {
@@ -371,8 +371,8 @@ describe("A1-10 audited lesson content", () => {
       expect(phrase.ar.trim()).toBeTruthy();
     }
     for (const question of readingText.questions) {
-      expect(question.paragraph).toBeGreaterThanOrEqual(0);
-      expect(question.paragraph).toBeLessThan(readingText.paragraphs.length);
+      expect(question.paragraph).toBeGreaterThanOrEqual(1);
+      expect(question.paragraph).toBeLessThanOrEqual(readingText.paragraphs.length);
       expect(question.correctIndex).toBeGreaterThanOrEqual(0);
       expect(question.correctIndex).toBeLessThan(question.options.length);
     }
@@ -541,11 +541,11 @@ describe("حراسة معنى arbeiten في سياق المهنة والتدري
     const reading = lessonA110.reading;
     expect(reading).toBeDefined();
     if (!reading) throw new Error("A1-10 reading is required");
-    expect(reading.paragraphs[0]).toContain("Er ist Ingenieur von Beruf");
-    expect(reading.paragraphs[0]).toContain("macht er ein Praktikum bei einer kleinen Firma");
-    expect(reading.paragraphsAr[0]).toContain("مهنته مهندس");
-    expect(reading.paragraphsAr[0]).toContain("يؤدي حالياً تدريباً عملياً لدى شركة صغيرة");
-    expect(reading.paragraphs[4]).toContain("Wir arbeiten von Montag bis Freitag");
-    expect(reading.paragraphsAr[4]).toContain("نعمل من الاثنين إلى الجمعة");
+    expect(reading.paragraphs[0]).toContain("Karim ist Ingenieur von Beruf");
+    expect(reading.paragraphs[0]).toContain("Er macht ein Praktikum bei einer kleinen Firma");
+    expect(reading.paragraphsAr[0]).toContain("مهندس بالمهنة");
+    expect(reading.paragraphsAr[0]).toContain("يتدرّب في شركة صغيرة");
+    expect(reading.paragraphs[1]).toContain("Wir arbeiten von Montag bis Freitag");
+    expect(reading.paragraphsAr[1]).toContain("نعمل من الاثنين حتى الجمعة");
   });
 });

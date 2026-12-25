@@ -126,8 +126,8 @@ describe("A1-11 audited lesson content", () => {
     }
     expect(text.questions).toHaveLength(5);
     for (const question of text.questions) {
-      expect(question.paragraph).toBeGreaterThanOrEqual(0);
-      expect(question.paragraph).toBeLessThan(text.paragraphs.length);
+      expect(question.paragraph).toBeGreaterThanOrEqual(1);
+      expect(question.paragraph).toBeLessThanOrEqual(text.paragraphs.length);
       expect(question.correctIndex).toBeGreaterThanOrEqual(0);
       expect(question.correctIndex).toBeLessThan(question.options.length);
       expect(question.explanation.trim().length).toBeGreaterThanOrEqual(20);

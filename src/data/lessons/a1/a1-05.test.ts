@@ -74,14 +74,14 @@ describe("A1-05 — الروتين اليومي والوقت", () => {
 
   it("عنوان القراءة عن الثلاثاء مسنود ببداية النص وترجمتها", () => {
     expect(lesson.reading?.paragraphs[0]).toContain("Heute ist Dienstag.");
-    expect(lesson.reading?.paragraphsAr[0]).toContain("اليوم يوم الثلاثاء.");
+    expect(lesson.reading?.paragraphsAr[0]).toContain("اليوم الثلاثاء.");
   });
 
   it("سؤال القراءة عن يوم الاثنين لا يستنتج سبباً لم يذكره النص", () => {
     const question = lesson.reading?.questions.find((item) => item.id === "r3");
     expect(question?.questionDe).toBe("Wie fühlt sich Tarek montags?");
-    expect(question?.options[question.correctIndex]).toBe("Er ist immer zu müde.");
-    expect(lesson.reading?.paragraphs[3]).toContain("montags bin ich immer zu müde");
+    expect(question?.options[question.correctIndex]).toBe("Immer müde");
+    expect(lesson.reading?.paragraphs[3]).toContain("Montags bin ich immer müde");
   });
 
   it("كل هدف مرتبط بمهام موجودة فعلاً ويحمل وصف أداء", () => {
@@ -113,10 +113,10 @@ describe("حراسة arbeiten في الروتين المهني", () => {
   it("يطابق جهة العمل ووقت النوبة في قراءة طارق", () => {
     const reading = lesson.reading;
     expect(reading?.paragraphs[0]).toContain("ich arbeite als Krankenpfleger");
-    expect(reading?.paragraphsAr[0]).toContain("أعمل ممرّضاً في مستشفى");
-    expect(reading?.paragraphs[2]).toContain("Von sieben bis zwölf arbeite ich auf der Station");
-    expect(reading?.paragraphsAr[2]).toContain("أعمل في القسم من السابعة إلى الثانية عشرة");
-    expect(reading?.paragraphs[3]).toContain("Um sechzehn Uhr ist meine Schicht zu Ende");
-    expect(reading?.paragraphsAr[3]).toContain("في الرابعة عصراً تنتهي نوبتي");
+    expect(reading?.paragraphsAr[0]).toContain("أعمل ممرضاً");
+    expect(reading?.paragraphs[1]).toContain("Meine Schicht fängt um sieben Uhr an");
+    expect(reading?.paragraphsAr[1]).toContain("تبدأ نوبتي في السابعة");
+    expect(reading?.paragraphs[1]).toContain("ist um sechzehn Uhr zu Ende");
+    expect(reading?.paragraphsAr[1]).toContain("تنتهي في الرابعة عصراً");
   });
 });

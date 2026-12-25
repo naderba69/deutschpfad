@@ -5,232 +5,247 @@
 import type { Lesson } from "@/types/lesson";
 
 export const reading: NonNullable<Lesson["reading"]> = {
-    "id": "read-a1-11",
-    "titleDe": "Der Weg zur Sprachschule",
-    "titleAr": "الطريق إلى مدرسة اللغة",
-    "textType": "erzaehlung",
-    "paragraphs": [
-      "Yasmin ist neu in München. Heute besucht sie zum ersten Mal einen Deutschkurs in einer Sprachschule. Der Kurs beginnt um neun Uhr, aber sie kennt den Weg nicht. Sie fährt zuerst mit der U-Bahn bis zum Hauptbahnhof.",
-      "Am Hauptbahnhof steigt sie aus. Vor dem Bahnhof sieht sie eine Frau mit einem Hund. „Entschuldigung, wie komme ich zur Sprachschule?“ — „Die Sprachschule kenne ich gut. Sie ist nicht weit von hier.“",
-      "„Gehen Sie hier geradeaus bis zur Ampel. An der Ampel gehen Sie links. Dann sehen Sie eine Kirche. Gehen Sie an ihr vorbei und nehmen Sie die erste Straße rechts.“",
-      "Yasmin versteht nicht alles. Sie fragt: „Können Sie das bitte wiederholen? Ich bin neu hier.“ — „Natürlich! Also: geradeaus, an der Ampel links, dann die erste Straße rechts. Die Sprachschule liegt gegenüber der Apotheke. Sie können sie nicht verpassen.“",
-      "„Wie lange dauert der Weg zu Fuß?“ — „Ungefähr zehn Minuten. Sie können auch mit dem Bus fahren, aber zu Fuß ist es heute schneller. Der Bus kommt erst in einer Viertelstunde.“",
-      "„Vielen Dank!“ — „Nichts zu danken. Viel Erfolg im Kurs!“ Yasmin geht zu Fuß. Nach zehn Minuten kommt sie an. Auf dem Schild steht: „Sprachschule München“. Es ist erst fünf vor neun."
-    ],
-    "paragraphsAr": [
-      "ياسمين جديدة في ميونخ. اليوم تزور للمرة الأولى دورة ألمانية في مدرسة لغة. تبدأ الدورة في التاسعة، لكنها لا تعرف الطريق. تستقل أولاً المترو حتى المحطة المركزية.",
-      "تنزل في المحطة المركزية. أمام المحطة ترى امرأةً مع كلب. «عذراً، كيف أصل إلى مدرسة اللغة؟» — «أعرف المدرسة جيداً. إنها ليست بعيدة من هنا.»",
-      "«اتجهي من هنا مباشرةً حتى إشارة المرور. عند الإشارة اتجهي يساراً. ثم سترين كنيسة. مرّي بجانبها وخذي أول شارع يميناً.»",
-      "لا تفهم ياسمين كل شيء. تسأل: «هل يمكنك إعادة ذلك من فضلك؟ أنا جديدة هنا.» — «بالطبع! إذاً: مباشرةً، عند الإشارة يساراً، ثم أول شارع يميناً. تقع مدرسة اللغة مقابل الصيدلية. لن يصعب عليك العثور عليها.»",
-      "«كم يستغرق الطريق مشياً؟» — «نحو عشر دقائق. يمكنك أيضاً الذهاب بالحافلة، لكن المشي أسرع اليوم. لن تأتي الحافلة إلا بعد ربع ساعة.»",
-      "«شكراً جزيلاً!» — «لا شكر على واجب. بالتوفيق في الدورة!» تتابع ياسمين سيرها على قدميها. تصل بعد عشر دقائق. وعلى اللافتة مكتوب: «مدرسة لغة ميونخ». ما زال الوقت التاسعة إلا خمس دقائق."
-    ],
-    "glossary": [
-      {
-        "de": "der Hauptbahnhof",
-        "ar": "المحطة المركزية",
-        "noteAr": "مركّب من Haupt (رئيسي) و Bahnhof."
-      },
-      {
-        "de": "steigt … aus (aussteigen)",
-        "ar": "تنزل من وسيلة النقل",
-        "noteAr": "فعل منفصل؛ في الجملة الرئيسية: Sie steigt aus."
-      },
-      {
-        "de": "die Ampel",
-        "ar": "إشارة المرور",
-        "noteAr": "an der Ampel = عند إشارة المرور."
-      },
-      {
-        "de": "geradeaus",
-        "ar": "مباشرةً إلى الأمام",
-        "noteAr": "ظرف اتجاه لا يتغير هنا."
-      },
-      {
-        "de": "an ihr vorbei",
-        "ar": "بجانبها/متجاوزاً إياها",
-        "noteAr": "يعود الضمير إلى Kirche؛ والتركيب an … vorbei يأتي في هذا النمط مع Dativ."
-      },
-      {
-        "de": "die erste Straße rechts",
-        "ar": "أول شارع يميناً",
-        "noteAr": "ترتيبٌ واتجاه في تعليمات الطريق."
-      },
-      {
-        "de": "gegenüber",
-        "ar": "مقابل",
-        "noteAr": "في المثال: gegenüber der Apotheke؛ ويأتي Dativ بعد gegenüber."
-      },
-      {
-        "de": "wiederholen",
-        "ar": "يعيد، يكرر",
-        "noteAr": "Können Sie das bitte wiederholen? = هل يمكنك إعادة ذلك؟"
-      },
-      {
-        "de": "zu Fuß",
-        "ar": "مشياً على الأقدام",
-        "noteAr": "تعبير شائع للمشي: zu Fuß gehen."
-      },
-      {
-        "de": "die Viertelstunde",
-        "ar": "ربع ساعة",
-        "noteAr": "Viertel (ربع) + Stunde (ساعة)."
-      },
-      {
-        "de": "Nichts zu danken.",
-        "ar": "لا شكر على واجب.",
-        "noteAr": "رد ممكن على الشكر، وليس الرد الوحيد."
-      }
-    ],
-    "questions": [
-      {
-        "id": "rq1",
-        "type": "multiple-choice",
-        "instructionAr": "أجب عن السؤال بحسب نص القراءة:",
-        "questionDe": "Womit fährt Yasmin zum Hauptbahnhof?",
-        "errorType": "vocabulary",
-        "options": [
-          "Mit der U-Bahn",
-          "Mit dem Bus",
-          "Mit dem Auto",
-          "Zu Fuß"
-        ],
-        "correctIndex": 0,
-        "paragraph": 0,
-        "explanation": "تذكر الفقرة الأولى وسيلة واحدة تستقلها ياسمين إلى المحطة المركزية؛ أما الحافلة فتظهر لاحقاً كخيار آخر.",
-        "optionExplanations": [
-          undefined,
-          "الحافلة ذُكرت خياراً لاحقاً «Sie können auch mit dem Bus fahren»؛ لكنها استقلت المترو أولاً.",
-          "لم تُذكر سيارة «Auto» في النصّ؛ والفقرة الأولى «Sie fährt zuerst mit der U-Bahn».",
-          "المشي مقترحٌ لبقية الطريق «zu Fuß ist es heute schneller»، لا للوصول إلى المحطة المركزية.",
-        ],
-      },
-      {
-        "id": "rq2",
-        "type": "multiple-choice",
-        "instructionAr": "استخرج أول اتجاه عند إشارة المرور:",
-        "questionDe": "Welche Richtung nennt die Frau an der Ampel zuerst?",
-        "errorType": "vocabulary",
-        "options": [
-          "links",
-          "rechts",
-          "geradeaus",
-          "zurück"
-        ],
-        "correctIndex": 0,
-        "paragraph": 2,
-        "explanation": "بعد الوصول إلى الإشارة، تطلب المرأة منها الاتجاه يساراً؛ ثم يأتي شارع يميناً بعد الكنيسة.",
-        "optionExplanations": [
-          undefined,
-          "اليمين يأتي بعد الكنيسة «die erste Straße rechts»، لا عند الإشارة أولاً.",
-          "«geradeaus» قبل الوصول إلى الإشارة «bis zur Ampel»، لا الاتجاه عندها.",
-          "لم يُطلب منها الرجوع «zurück» في أيّ خطوة من الطريق.",
-        ],
-      },
-      {
-        "id": "rq3",
-        "type": "multiple-choice",
-        "instructionAr": "أجب عن السؤال بحسب نص القراءة:",
-        "questionDe": "Wo liegt die Sprachschule?",
-        "errorType": "preposition",
-        "options": [
-          "Gegenüber der Apotheke",
-          "Neben dem Bahnhof",
-          "In der Kirche",
-          "Hinter der Ampel"
-        ],
-        "correctIndex": 0,
-        "paragraph": 3,
-        "explanation": "تحدد المرأة موقع المدرسة بالنسبة إلى الصيدلية؛ الصياغة هنا gegenüber + Dativ.",
-        "optionExplanations": [
-          undefined,
-          "لم يُذكر أن المدرسة بجانب المحطة «neben dem Bahnhof».",
-          "الكنيسة علامة طريق «Dann sehen Sie eine Kirche»، لا موقع المدرسة.",
-          "الإشارة نقطة انطلاق «An der Ampel gehen Sie links»؛ والموقع «gegenüber der Apotheke».",
-        ],
-      },
-      {
-        "id": "rq4",
-        "type": "multiple-choice",
-        "instructionAr": "اختر السبب الذي يجمع قرينتي النص:",
-        "questionDe": "Warum wartet Yasmin nicht auf den Bus?",
-        "errorType": "vocabulary",
-        "options": [
-          "Zu Fuß kommt sie eher an; der Bus fährt erst später.",
-          "Sie hat heute kein Geld für ein Ticket.",
-          "Der Bus fährt nicht direkt zur Sprachschule.",
-          "Sie mag den Bus nicht und fährt lieber zu Fuß."
-        ],
-        "correctIndex": 0,
-        "paragraph": 4,
-        "explanation": "المشي يستغرق نحو عشر دقائق، والحافلة لن تصل إلا بعد ربع ساعة؛ لذلك تتوقع أن تصل مشياً قبلها.",
-        "optionExplanations": [
-          undefined,
-          "لم يُذكر مالٌ ولا تذكرة «kein Geld für ein Ticket»؛ والسبب الوقت.",
-          "لم يُذكر أن الخط غير مباشر؛ بل «Der Bus kommt erst in einer Viertelstunde».",
-          "لم تُذكر تفضيلات شخصية؛ والقرينتان زمنيتان: «Ungefähr zehn Minuten» و«in einer Viertelstunde».",
-        ],
-      },
-      {
-        "id": "rq5",
-        "type": "multiple-choice",
-        "instructionAr": "ما الرد الذي تقوله المرأة في هذا الحوار بعد الشكر؟",
-        "questionDe": "Wie antwortet die Frau auf den Dank?",
-        "errorType": "vocabulary",
-        "options": [
-          "Nichts zu danken.",
-          "Auf Wiedersehen.",
-          "Eine Fahrkarte, bitte.",
-          "Wo ist der Bahnhof?"
-        ],
-        "correctIndex": 0,
-        "paragraph": 5,
-        "explanation": "في هذا الحوار تحديداً تختار المرأة Nichts zu danken؛ توجد ردود أخرى ممكنة في مواقف أخرى.",
-        "optionExplanations": [
-          undefined,
-          "«Auf Wiedersehen» وداعٌ، لا ردّاً على الشكر في هذا الحوار.",
-          "«Eine Fahrkarte» طلب تذكرة في موقف شراء، لا جواباً عن الشكر.",
-          "«Wo ist der Bahnhof?» سؤال استعلام، لا ردّاً على Dank.",
-        ],
-      }
-    ],
-    "redemittel": [
-      {
-        "de": "Entschuldigung, wie komme ich zum / zur …?",
-        "ar": "عذراً، كيف أصل إلى …؟"
-      },
-      {
-        "de": "Gehen Sie geradeaus bis zur Ampel.",
-        "ar": "اتجه مباشرةً حتى إشارة المرور."
-      },
-      {
-        "de": "An der Ampel gehen Sie links / rechts.",
-        "ar": "عند الإشارة اتجه يساراً / يميناً."
-      },
-      {
-        "de": "Nehmen Sie die erste Straße rechts.",
-        "ar": "خذ أول شارع يميناً."
-      },
-      {
-        "de": "Die Sprachschule liegt gegenüber der Apotheke.",
-        "ar": "تقع مدرسة اللغة مقابل الصيدلية."
-      },
-      {
-        "de": "Können Sie das bitte wiederholen?",
-        "ar": "هل يمكنك إعادة ذلك من فضلك؟"
-      },
-      {
-        "de": "Wie lange dauert das zu Fuß?",
-        "ar": "كم يستغرق ذلك مشياً؟"
-      },
-      {
-        "de": "Vielen Dank! — Nichts zu danken.",
-        "ar": "شكراً جزيلاً! — لا شكر على واجب."
-      }
-    ],
-    "discussionAr": "ناقش أو اكتب وصفاً قصيراً لطريق تعرفه: ما المعلم الذي تراه أولاً، وأين تنعطف، وهل تذهب مشياً أم بوسيلة نقل؟ هذا سؤال مفتوح للممارسة، ولا يسجل وحده دليلاً على كلام منطوق أو إتقان عام."
-  };
-
+  id: "read-a1-11",
+  titleDe: "Der Weg zur Sprachschule",
+  titleAr: "الطريق إلى مدرسة اللغة",
+  textType: "erzaehlung",
+  paragraphs: [
+    "Yasmin fragt: Wie komme ich zum Hauptbahnhof? Die Frau sagt: Fahren Sie mit der U-Bahn. Ein Mann mit einem Hund hilft Yasmin.",
+    "Gehen Sie geradeaus bis zur Ampel. An der Ampel gehen Sie links.",
+    "Nehmen Sie die erste Straße rechts. Die Sprachschule liegt gegenüber der Apotheke.",
+    "Yasmin: Wie lange dauert das zu Fuß? Zu Fuß sind es fünfzehn Minuten. Der Bus kommt erst in einer halben Stunde. Es ist erst fünf vor neun.",
+    "Yasmin: Können Sie das bitte wiederholen? Vielen Dank! – Nichts zu danken. Zuerst hat sie den Weg nicht verstanden.",
+    "Wo ist die Sprachschule? Sie ist in der Stadt. Wohin geht Yasmin? In die Sprachschule. Am Hauptbahnhof steigt Yasmin aus. Am Hauptbahnhof kauft sie eine Fahrkarte.",
+  ],
+  paragraphsAr: [
+    "تسأل ياسمين: كيف أصل إلى المحطة الرئيسية؟ تقول المرأة: اركبي المترو. رجلٌ مع كلب يساعد ياسمين.",
+    "امشِ مستقيماً حتى إشارة المرور. عند الإشارة انعطف يساراً.",
+    "خذي الشارع الأول على اليمين. مدرسة اللغات تقع مقابل الصيدلية.",
+    "ياسمين: كم يستغرق ذلك مشياً على الأقدام؟ مشياً خمس عشرة دقيقة. الحافلة تأتي بعد نصف ساعة فقط. ما زال الوقت التاسعة إلا خمس دقائق.",
+    "ياسمين: هل يمكنك إعادة ذلك من فضلك؟ شكراً جزيلاً! – لا شكر على واجب. أولاً لم تفهم الطريق.",
+    "أين مدرسة اللغات؟ إنها في المدينة. إلى أين تذهب ياسمين؟ إلى مدرسة اللغات. تنزل ياسمين في المحطة الرئيسية. وفي المحطة الرئيسية تشتري تذكرة.",
+  ],
+  glossary: [
+    {
+      de: "der Hauptbahnhof",
+      ar: "المحطة المركزية",
+      noteAr: "مركّب من Haupt (رئيسي) و Bahnhof.",
+    },
+    {
+      de: "steigt … aus (aussteigen)",
+      ar: "تنزل من وسيلة النقل",
+      noteAr: "فعل منفصل؛ في الجملة الرئيسية: Sie steigt aus.",
+    },
+    {
+      de: "die Ampel",
+      ar: "إشارة المرور",
+      noteAr: "an der Ampel = عند إشارة المرور.",
+    },
+    {
+      de: "geradeaus",
+      ar: "مباشرةً إلى الأمام",
+      noteAr: "ظرف اتجاه لا يتغير هنا.",
+    },
+    {
+      de: "die erste Straße rechts",
+      ar: "أول شارع يميناً",
+      noteAr: "ترتيبٌ واتجاه في تعليمات الطريق.",
+    },
+    {
+      de: "gegenüber",
+      ar: "مقابل",
+      noteAr: "في المثال: gegenüber der Apotheke؛ ويأتي Dativ بعد gegenüber.",
+    },
+    {
+      de: "wiederholen",
+      ar: "يعيد، يكرر",
+      noteAr: "Können Sie das bitte wiederholen? = هل يمكنك إعادة ذلك؟",
+    },
+    {
+      de: "zu Fuß",
+      ar: "مشياً على الأقدام",
+      noteAr: "تعبير شائع للمشي: zu Fuß gehen.",
+    },
+    {
+      de: "Nichts zu danken.",
+      ar: "لا شكر على واجب.",
+      noteAr: "رد ممكن على الشكر، وليس الرد الوحيد.",
+    },
+    {
+      de: "die Minute",
+      ar: "الدقيقة",
+      noteAr: "مؤنّثة، والجمع die Minuten؛ وفي النص: fünfzehn Minuten.",
+    },
+    {
+      de: "die U-Bahn",
+      ar: "مترو الأنفاق",
+      noteAr: "مؤنّثة؛ وفي النص: Fahren Sie mit der U-Bahn.",
+    },
+    {
+      de: "die Apotheke",
+      ar: "الصيدلية",
+      noteAr: "مؤنّثة؛ وفي النص: gegenüber der Apotheke.",
+    },
+    {
+      de: "links",
+      ar: "إلى اليسار",
+      noteAr: "ظرف اتجاه؛ ومقابله rechts (إلى اليمين).",
+    },
+    {
+      de: "der Bus",
+      ar: "الحافلة",
+      noteAr: "مذكّر، والجمع die Busse؛ وفي النص: Der Bus kommt erst in einer halben Stunde.",
+    },
+  ],
+  questions: [
+    {
+      id: "rq1",
+      type: "multiple-choice",
+      instructionAr: "اقرأ الفقرة الأولى ثم اختر:",
+      questionDe: "Womit fährt Yasmin zum Hauptbahnhof?",
+      questionAr: "بماذا تسافر ياسمين إلى المحطة الرئيسية؟",
+      options: [
+        "Mit dem Fahrrad",
+        "Mit dem Taxi",
+        "Mit der U-Bahn",
+        "Zu Fuß",
+      ],
+      correctIndex: 2,
+      explanation: "الفقرة الأولى: «Fahren Sie mit der U-Bahn».",
+      errorType: "preposition",
+      paragraph: 1,
+      optionExplanations: [
+        "لا — النصّ: «Fahren Sie mit der U-Bahn».",
+        "لا — لم يُذكر «Taxi» في النصّ؛ النصّ: «Fahren Sie mit der U-Bahn».",
+        undefined,
+        "لا — المشي ذُكر وقتاً، لا وسيلة الإرشاد: «Fahren Sie mit der U-Bahn».",
+      ],
+    },
+    {
+      id: "rq2",
+      type: "multiple-choice",
+      instructionAr: "اقرأ الفقرة الثانية ثم اختر:",
+      questionDe: "Welche Richtung nennt die Frau nach der Ampel?",
+      questionAr: "أي اتجاه تذكره المرأة بعد الإشارة؟",
+      options: [
+        "rechts",
+        "geradeaus",
+        "zurück",
+        "links",
+      ],
+      correctIndex: 3,
+      explanation: "الفقرة الثانية: «An der Ampel gehen Sie links».",
+      errorType: "comprehension",
+      paragraph: 2,
+      optionExplanations: [
+        "لا — «rechts» لم تُذكر؛ عند الإشارة: «gehen Sie links».",
+        "لا — «geradeaus» تعني حتى الإشارة، لا عند الإشارة.",
+        "لا — «zurück» تعني العودة، ولم تُذكر.",
+        undefined,
+      ],
+    },
+    {
+      id: "rq3",
+      type: "multiple-choice",
+      instructionAr: "اقرأ الفقرة الثالثة ثم اختر:",
+      questionDe: "Wo liegt die Sprachschule?",
+      questionAr: "أين تقع مدرسة اللغات؟",
+      options: [
+        "Gegenüber der Apotheke",
+        "Neben dem Bahnhof",
+        "Hinter der Ampel",
+        "Im Hauptbahnhof",
+      ],
+      correctIndex: 0,
+      explanation: "الفقرة الثالثة: «gegenüber der Apotheke».",
+      errorType: "preposition",
+      paragraph: 3,
+      optionExplanations: [
+        undefined,
+        "لا — لا تقع المدرسة «neben dem Bahnhof»؛ النص يقول «gegenüber der Apotheke» في الفقرة الثالثة.",
+        "لا — «Ampel» تُذكر لتحديد الاتجاه (عند الإشارة انعطفي يساراً)، لا لموقع المدرسة؛ المدرسة «gegenüber der Apotheke».",
+        "لا — المحطة الرئيسية هي مكان نزول ياسمين، لا موقع مدرسة اللغات؛ المدرسة «gegenüber der Apotheke».",
+      ],
+    },
+    {
+      id: "rq4",
+      type: "multiple-choice",
+      instructionAr: "اقرأ الفقرة الرابعة ثم اختر:",
+      questionDe: "Warum wartet Yasmin nicht auf den Bus?",
+      questionAr: "لماذا لا تنتظر ياسمين الحافلة؟",
+      options: [
+        "Der Bus ist kaputt",
+        "Zu Fuß kommt sie eher an; der Bus fährt erst später.",
+        "Sie hat kein Geld",
+        "Die Sprachschule ist heute am Nachmittag geschlossen",
+      ],
+      correctIndex: 1,
+      explanation: "الفقرة الرابعة: المشي يستغرق خمس عشرة دقيقة، والحافلة بعد نصف ساعة.",
+      errorType: "comprehension",
+      paragraph: 4,
+      optionExplanations: [
+        "لا — لا يذكر النصّ عطلاً في الحافلة؛ «Der Bus kommt erst in einer halben Stunde».",
+        undefined,
+        "لا — لم يُذكر «kein Geld»؛ النصّ: «Zu Fuß sind es fünfzehn Minuten».",
+        "لا — لم يُذكر إغلاق المدرسة؛ «geschlossen» غير واردة في النصّ.",
+      ],
+    },
+    {
+      id: "rq5",
+      type: "multiple-choice",
+      instructionAr: "اقرأ الفقرة الخامسة ثم اختر:",
+      questionDe: "Wie antwortet die Frau auf den Dank?",
+      questionAr: "كيف ترد المرأة على الشكر؟",
+      options: [
+        "Ich habe keine Zeit.",
+        "Auf Wiedersehen.",
+        "Nichts zu danken.",
+        "Das kostet Geld.",
+      ],
+      correctIndex: 2,
+      explanation: "الفقرة الخامسة: «Nichts zu danken».",
+      errorType: "vocabulary",
+      paragraph: 5,
+      optionExplanations: [
+        "لا — لم يُذكر أن لدى المتحدث وقتاً قليلاً؛ الرد على الشكر: «Nichts zu danken».",
+        "لا — «Auf Wiedersehen» وداع، لا ردّ على الشكر.",
+        undefined,
+        "لا — لم يُذكر ثمن.",
+      ],
+    },
+  ],
+  redemittel: [
+    {
+      de: "Wie komme ich zum Hauptbahnhof?",
+      ar: "كيف أصل إلى المحطة الرئيسية؟",
+    },
+    {
+      de: "Gehen Sie geradeaus bis zur Ampel.",
+      ar: "امشِ مستقيماً حتى إشارة المرور.",
+    },
+    {
+      de: "An der Ampel gehen Sie links.",
+      ar: "عند الإشارة انعطف يساراً.",
+    },
+    {
+      de: "Nehmen Sie die erste Straße rechts.",
+      ar: "خذ أول شارع على اليمين.",
+    },
+    {
+      de: "Die Sprachschule liegt gegenüber der Apotheke.",
+      ar: "مدرسة اللغات تقع مقابل الصيدلية.",
+    },
+    {
+      de: "Wie lange dauert das zu Fuß?",
+      ar: "كم يستغرق ذلك مشياً على الأقدام؟",
+    },
+    {
+      de: "Nichts zu danken.",
+      ar: "لا شكر على واجب.",
+    },
+  ],
+  discussionAr: "ناقش أو اكتب وصفاً قصيراً لطريق تعرفه: ما المعلم الذي تراه أولاً، وأين تنعطف، وهل تذهب مشياً أم بوسيلة نقل؟ هذا سؤال مفتوح للممارسة، ولا يسجل وحده دليلاً على كلام منطوق أو إتقان عام.",
+};
 
 export const listening: NonNullable<Lesson["listening"]> = {
     "items": [

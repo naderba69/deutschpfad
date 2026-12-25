@@ -468,8 +468,8 @@ describe("A1-14 audited lesson content", () => {
       "bin", "gefahren", "habe", "getroffen", "sind", "gelaufen", "haben", "gegessen",
     ]);
     const rq6 = reading().questions.find((question) => question.id === "rq6");
-    expect(rq6?.optionExplanations?.[3]).toContain("المرض والإنهاك لم يردا في هذا النص");
-    expect(rq6?.optionExplanations?.[3]).not.toContain("Ich war krank");
+    expect(rq6?.optionExplanations?.[1]).toContain("المرض والإنهاك لم يردا في هذا النص");
+    expect(rq6?.optionExplanations?.[1]).not.toContain("Ich war krank");
     expect(lessonA114.listening.questions.find((question) => question.id === "lsq-a1-14-6")?.questionDe)
       .toContain("Wie hat sich Nadia");
 

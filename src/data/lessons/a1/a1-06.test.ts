@@ -37,11 +37,9 @@ describe("A1-06 — أوقات الفراغ والهوايات", () => {
     }
   });
 
-  it("ترجمة القراءة تحفظ معنى interessant وKlingt gut وتفضيل am liebsten", () => {
+  it("ترجمة القراءة تحفظ معنى interessant وتفضيل am liebsten", () => {
     expect(lesson.reading?.paragraphsAr[1]).toContain("أكثر ما أحبّه");
-    expect(lesson.reading?.paragraphsAr[5]).toContain("مثيراً للاهتمام");
-    expect(lesson.reading?.paragraphsAr[6]).toContain("هذا يبدو جيداً");
-    expect(lesson.reading?.glossary.find((item) => item.de === "Klingt gut!")?.ar).toBe("هذا يبدو جيداً!");
+    expect(lesson.reading?.paragraphsAr[6]).toContain("مثيراً للاهتمام");
   });
 
   it("كل هدف مرتبط بمهام موجودة فعلاً ويحمل وصف أداء", () => {

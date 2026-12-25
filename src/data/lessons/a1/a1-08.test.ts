@@ -85,9 +85,9 @@ const miniTestAnswers: Record<string, unknown> = {
 };
 
 const readingAnswers: Record<string, string> = {
-  rq1: "Sie ist zu teuer.",
-  rq2: "Sie ist zu klein.",
-  rq3: "Weil die Frage negativ war und die Jacke ihr gefällt.",
+  rq1: "Sie ist zu teuer",
+  rq2: "Sie ist zu klein",
+  rq3: "Weil die Frage negativ war und die Jacke ihr gefällt",
   rq4: "Fünf Euro",
   rq5: "passen",
 };
@@ -406,9 +406,9 @@ describe("A1-08 audited lesson content", () => {
       expect(item.noteAr?.trim()).toBeTruthy();
     }
     expect(reading.paragraphs[2]).toContain("zu klein");
-    expect(reading.paragraphs[3]).toContain("Doch, sie gefällt mir");
-    expect(reading.paragraphs[3]).toContain("89 Euro sind zu viel für mich");
-    expect(reading.paragraphs[5]).toContain("fünf Euro zurück");
+    expect(reading.paragraphs[4]).toContain("Doch, die grüne Jacke gefällt mir");
+    expect(reading.paragraphs[1]).toContain("Das ist zu teuer");
+    expect(reading.paragraphs[5]).toContain("5 Euro zurück");
     expect(reading.redemittel?.length).toBeGreaterThanOrEqual(6);
     expect(reading.discussionAr?.trim()).toBeTruthy();
     for (const question of reading.questions) {

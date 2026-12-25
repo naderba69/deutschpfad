@@ -5,242 +5,236 @@
 import type { Lesson } from "@/types/lesson";
 
 export const reading: NonNullable<Lesson["reading"]> = {
-    "id": "read-a1-06",
-    "titleDe": "Was machst du am Wochenende?",
-    "titleAr": "ماذا تفعل في نهاية الأسبوع؟",
-    "textType": "dialog",
-    "paragraphs": [
-      "Lena: Hallo Youssef! Sag mal, was machst du eigentlich gern in deiner Freizeit?",
-      "Youssef: Ich koche sehr gern. Am liebsten koche ich für Freunde. Und ich lese viel — jeden Abend eine halbe Stunde. Und du? Hast du ein Hobby?",
-      "Lena: Ich spiele Volleyball, zweimal pro Woche. Ich mag Mannschaftssport. Aber ich kann leider nicht schwimmen. Das finde ich schade.",
-      "Youssef: Wirklich? Ich kann ganz gut schwimmen. Komm doch mal mit ins Schwimmbad! Ich kann dir beim Schwimmen helfen. Fang einfach an, es ist nicht schwer.",
-      "Lena: Vielleicht. Was hast du denn am Wochenende gemacht? Warst du zu Hause?",
-      "Youssef: Nein, am Samstag war ich im Museum. Es war interessant, aber ich hatte wenig Zeit. Am Sonntag war das Wetter schlecht, also habe ich gekocht und ferngesehen.",
-      "Lena: Klingt gut! Hast du Lust auf einen Kaffee? Dann erzählst du mir mehr.",
-      "Youssef: Sehr gern! Ich möchte aber lieber einen Tee. Kaffee trinke ich nur am Morgen."
-    ],
-    "paragraphsAr": [
-      "لينا: أهلاً يوسف! قل لي، ماذا تحبّ أن تفعل في وقت فراغك؟",
-      "يوسف: أحبّ الطبخ كثيراً. وأكثر ما أحبّه أن أطبخ للأصدقاء. وأقرأ كثيراً — نصف ساعة كلّ مساء. وأنتِ؟ ألديك هواية؟",
-      "لينا: ألعب الكرة الطائرة مرّتين أسبوعياً. أحبّ الرياضات الجماعية. لكنّني للأسف لا أستطيع السباحة. أجد ذلك مؤسفاً.",
-      "يوسف: حقّاً؟ أُحسن السباحة. تعالي معي إلى المسبح! أستطيع مساعدتك في السباحة. ابدئي فقط، فالأمر ليس صعباً.",
-      "لينا: ربّما. وماذا فعلتَ في نهاية الأسبوع؟ أكنتَ في البيت؟",
-      "يوسف: لا، يوم السبت كنت في المتحف. كان مثيراً للاهتمام، لكن لم يكن لديّ وقت كافٍ. ويوم الأحد كان الجوّ سيّئاً، فطبختُ وشاهدت التلفاز.",
-      "لينا: هذا يبدو جيداً! ألديك رغبة في قهوة؟ فتحكي لي المزيد.",
-      "يوسف: بكلّ سرور! لكنّني أفضّل شاياً. القهوة لا أشربها إلا صباحاً."
-    ],
-    "glossary": [
-      {
-        "de": "eigentlich",
-        "ar": "في الحقيقة / بالمناسبة",
-        "noteAr": "تعمل هنا غالباً بوصفها أداةً حوارية تجعل السؤال أقرب إلى الاستفسار العابر؛ ويتوقف أثرها على السياق والنبرة."
-      },
-      {
-        "de": "am liebsten",
-        "ar": "أكثر ما أحبّ",
-        "noteAr": "أعلى درجات سُلَّم gern ← lieber ← am liebsten. وهي صيغٌ شاذّة لا تُقاس على أصلها."
-      },
-      {
-        "de": "der Mannschaftssport",
-        "ar": "الرياضة الجماعية",
-        "noteAr": "مركّب من die Mannschaft (الفريق) + der Sport، وجنسه من الجزء الأخير فهو مذكّر."
-      },
-      {
-        "de": "schade",
-        "ar": "مؤسف / يا للأسف",
-        "noteAr": "صفة لا تُصرَّف، وتُستعمل وحدها تعجّباً: Schade! ومنها Wie schade! = يا للأسف الشديد."
-      },
-      {
-        "de": "das Schwimmbad",
-        "ar": "المسبح",
-        "noteAr": "محايد لأنّ das Bad محايد. والحركة إليه بـins: ins Schwimmbad gehen."
-      },
-      {
-        "de": "helfen",
-        "ar": "يساعد",
-        "noteAr": "يأخذ مفعولاً غير مباشر بصيغة الجر (Dativ): Ich kann dir helfen."
-      },
-      {
-        "de": "Fang an!",
-        "ar": "ابدأ!",
-        "noteAr": "أمر من anfangen: في المضارع du fängst an، وفي أمر du نقول Fang an! من دون الإمالة ä."
-      },
-      {
-        "de": "das Museum",
-        "ar": "المتحف",
-        "noteAr": "محايد، وجمعه شاذّ لاتينيّ: die Museen. والحركة إليه بـins Museum."
-      },
-      {
-        "de": "interessant",
-        "ar": "ممتع / مثير للاهتمام",
-        "noteAr": "صفة، والنبر على المقطع الأخير: interess‑ÁNT. وضدّها langweilig (مملّ)."
-      },
-      {
-        "de": "also",
-        "ar": "إذن / لذلك",
-        "noteAr": "حذارِ من الصديق الكاذب: ليست «also» الإنجليزية (= أيضاً) بل تعني «إذن». و«أيضاً» هي auch."
-      },
-      {
-        "de": "Klingt gut!",
-        "ar": "هذا يبدو جيداً!",
-        "noteAr": "تعبير محكيّ شائع من الفعل klingen (يبدو صوتُه). والفاعل «das» محذوف اختصاراً."
-      },
-      {
-        "de": "erzählen",
-        "ar": "يحكي / يروي",
-        "noteAr": "في «Erzähl mir davon!» يأتي الضمير mir في Dativ، و davon تعني «عن ذلك». وقد يختلف تركيب erzählen بحسب المتمّمات في الجملة."
-      },
-      {
-        "de": "habe gekocht / ferngesehen",
-        "ar": "طبخت / شاهدت التلفاز",
-        "noteAr": "صيغة Perfekt ظاهرة هنا لفهم الحوار: haben في الحاضر مع Partizip II. نركز في هذا الدرس على war و hatte؛ لا تخلط بين عرض الصيغة في القراءة وجعلها هدف الإتقان هنا."
-      },
-    ],
-    "questions": [
-      {
-        "id": "r1",
-        "type": "multiple-choice",
-        "instructionAr": "هوايات يوسف:",
-        "questionDe": "Was macht Youssef am liebsten?",
-        "questionAr": "ما أكثر نشاط يحبّ يوسف أن يفعله؟",
-        "options": [
-          "Volleyball spielen",
-          "Für Freunde kochen",
-          "Ins Museum gehen",
-          "Schwimmen"
-        ],
-        "correctIndex": 1,
-        "explanation": "قال: «Am liebsten koche ich für Freunde». وصيغة am liebsten هي أعلى درجات التفضيل، فوق gern و lieber.",
-        "optionExplanations": [
-          "الكرة الطائرة «Volleyball spielen» هواية لينا؛ ويوسف قال «Am liebsten koche ich für Freunde».",
-          undefined,
-          "ذهب إلى المتحف «im Museum» مرّةً يوم السبت، وليست هوايته «am liebsten».",
-          "السباحة «Schwimmen» مما يُحسنه، لكنه لم يجعلها «am liebsten»."
-        ],
-        "errorType": "vocabulary",
-        "paragraph": 1
-      },
-      {
-        "id": "r2",
-        "type": "multiple-choice",
-        "instructionAr": "قدرات لينا:",
-        "questionDe": "Was kann Lena nicht?",
-        "questionAr": "ما الذي لا تستطيعه لينا؟",
-        "options": [
-          "Volleyball spielen",
-          "Kochen",
-          "Schwimmen",
-          "Deutsch sprechen"
-        ],
-        "correctIndex": 2,
-        "explanation": "قالت: «ich kann leider nicht schwimmen». ولاحظ البنية: können مصرَّفاً ثانياً، و nicht قبل المصدر، والمصدر في الآخر.",
-        "optionExplanations": [
-          "بل تلعبها «Volleyball» مرتين أسبوعياً؛ والعجز عن «nicht schwimmen».",
-          "لم يُذكر عجزها عن الطبخ «Kochen»؛ والمنفيّ في النصّ «ich kann leider nicht schwimmen».",
-          undefined,
-          "هي تتحدّث الألمانية «Deutsch sprechen» في الحوار نفسه، فلا ينطبق عليها النفي."
-        ],
-        "errorType": "vocabulary",
-        "paragraph": 2
-      },
-      {
-        "id": "r3",
-        "type": "multiple-choice",
-        "instructionAr": "عطلة يوسف — انتبه إلى صيغ الماضي:",
-        "questionDe": "Wo war Youssef am Samstag?",
-        "questionAr": "أين كان يوسف يوم السبت؟",
-        "options": [
-          "Im Schwimmbad",
-          "Im Museum",
-          "Zu Hause",
-          "Im Café"
-        ],
-        "correctIndex": 1,
-        "explanation": "قال: «am Samstag war ich im Museum». ولاحظ ترتيب V2: ظرف الزمان أوّلاً ثمّ الفعل war ثمّ الفاعل ich.",
-        "optionExplanations": [
-          "المسبح «Schwimmbad» دعوةٌ للمستقبل؛ والماضي «am Samstag war ich im Museum».",
-          undefined,
-          "بل نفى ذلك صراحةً بقوله Nein.",
-          "القهوة «Café» اقتراحٌ في نهاية الحوار، لا حدثاً وقع السبت «am Samstag war ich»."
-        ],
-        "errorType": "vocabulary",
-        "paragraph": 5
-      },
-      {
-        "id": "r4",
-        "type": "multiple-choice",
-        "instructionAr": "بنية الجملة — لماذا هذه الصيغة؟",
-        "questionDe": "Wo steht die trennbare Vorsilbe an im Imperativsatz?",
-        "questionAr": "أين تأتي البادئة المنفصلة an في جملة الأمر؟",
-        "options": [
-          "Am Satzanfang vor dem Verb",
-          "Am Satzende",
-          "Zwischen Verb und Subjekt",
-          "Sie bleibt immer direkt beim Infinitiv"
-        ],
-        "correctIndex": 1,
-        "explanation": "anfangen فعل منفصل، وفي صيغة الأمر Fang einfach an! تأتي البادئة an في نهاية الجملة بعد بقية الكلمات.",
-        "optionExplanations": [
-          "في «Fang einfach an!» تأتي «an» في الآخر، لا قبل الفعل في أول الجملة.",
-          undefined,
-          "لا موضع للبادئة بين الفعل والفاعل؛ وفي الأمر «Fang einfach an!» تسبقها «einfach».",
-          "«anfangen» ينفصل في الجملة المصرفة ⇒ «Fang … an»؛ ولا يبقى ملتصقاً بالمصدر «Infinitiv»."
-        ],
-        "errorType": "word-order",
-        "paragraph": 3
-      },
-      {
-        "id": "r5",
-        "type": "multiple-choice",
-        "instructionAr": "الطلب المهذّب في النهاية:",
-        "questionDe": "Was möchte Youssef trinken?",
-        "questionAr": "ماذا يودّ يوسف أن يشرب؟",
-        "options": [
-          "Einen Kaffee",
-          "Einen Tee",
-          "Ein Wasser",
-          "Nichts"
-        ],
-        "correctIndex": 1,
-        "explanation": "قال: «Ich möchte aber lieber einen Tee»؛ أي إنه يفضّل الشاي على القهوة في هذا السياق.",
-        "optionExplanations": [
-          "القهوة «Einen Kaffee» اقتراح لينا؛ ويوسف قال «Ich möchte aber lieber einen Tee».",
-          undefined,
-          "لم يُذكر ماء «Ein Wasser» في هذا الحوار.",
-          "بل قَبِل الدعوة بقوله Sehr gern."
-        ],
-        "errorType": "vocabulary",
-        "paragraph": 7
-      }
-    ],
-    "redemittel": [
-      {
-        "de": "Was machst du gern in deiner Freizeit?",
-        "ar": "ماذا تحبّ أن تفعل في وقت فراغك؟"
-      },
-      {
-        "de": "Ich koche gern, am liebsten für Freunde.",
-        "ar": "أحبّ الطبخ، وأكثر ما أحبّه أن أطبخ للأصدقاء."
-      },
-      {
-        "de": "Ich kann leider nicht schwimmen. Das finde ich schade.",
-        "ar": "لا أستطيع السباحة للأسف. أجد ذلك مؤسفاً."
-      },
-      {
-        "de": "Hast du Lust auf einen Kaffee?",
-        "ar": "ألديك رغبة في قهوة؟"
-      },
-      {
-        "de": "Wie war dein Wochenende? — Es war sehr schön!",
-        "ar": "كيف كانت عطلتك؟ — كانت جميلةً جدّاً!"
-      },
-      {
-        "de": "Ich möchte lieber einen Tee, bitte.",
-        "ar": "أفضّل شاياً من فضلك."
-      }
-    ],
-    "discussionAr": "اكتب حواراً من ثماني تبادلات عن وقت الفراغ مع صديق. أدرج ثلاث جمل بـgern أو lieber أو am liebsten، وجملتين بـkönnen (إحداهما منفية)، وطلباً بـmöchte، وأمراً موجهاً إلى الصديق بصيغة du. ثم اكتب الصيغة الرسمية المقابلة بـSie منفصلةً عن الحوار، واسأل عن عطلة سابقة وأجب باستخدام war و hatte. راجع تصريف الأفعال في كل جملة.",
-  };
+  id: "read-a1-06",
+  titleDe: "Was machst du am Wochenende?",
+  titleAr: "ماذا تفعل في نهاية الأسبوع؟",
+  textType: "dialog",
+  paragraphs: [
+    "Lena: Was machst du gern in deiner Freizeit? Ich koche gern, am liebsten für Freunde.",
+    "Youssef: Ich spiele gern Fußball. Am liebsten spiele ich im Park mit meinen Freunden.",
+    "Lena: Ich kann leider nicht schwimmen. Das finde ich schade. Im Schwimmbad bin ich nie.",
+    "Aushang: Komm am Samstag ins Museum! Kommt bitte pünktlich! Kommen Sie bitte mit Ihrem Ausweis!",
+    "Amine: Hast du Lust auf einen Kaffee? – Ich möchte lieber einen Tee, bitte.",
+    "Nadia: Ich esse gern Fisch. Mein Bruder isst auch gern Fisch und liest oft Krimis.",
+    "Am Wochenende waren wir im Museum. Es war sehr interessant! Youssef war auch dabei.",
+    "Lena: Am Samstag habe ich gekocht und ferngesehen. Das war schön!",
+  ],
+  paragraphsAr: [
+    "لينا: ماذا تحب أن تفعل في وقت فراغك؟ أحب الطبخ، وأحبه أكثر للأصدقاء.",
+    "يوسف: أحب لعب كرة القدم. أكثر ما أحبّه أن ألعبها في الحديقة مع أصدقائي.",
+    "لينا: للأسف لا أستطيع السباحة. وهذا يؤسفني. في المسبح لا أكون أبداً.",
+    "إعلان: تعال يوم السبت إلى المتحف! تعالوا في الموعد من فضلكم! تفضّلوا بإحضار هويتكم!",
+    "أمين: هل لديك رغبة في قهوة؟ – أفضّل شاياً، من فضلك.",
+    "نادية: أحب السمك. أخي يأكل السمك أيضاً بشغف، ويقرأ الروايات البوليسية كثيراً.",
+    "في عطلة نهاية الأسبوع كنا في المتحف. كان مثيراً للاهتمام جداً! ويوسف كان معنا أيضاً.",
+    "لينا: يوم السبت طبختُ وشاهدتُ التلفاز. كان ذلك جميلاً!",
+  ],
+  glossary: [
+    {
+      de: "am liebsten",
+      ar: "أكثر ما أحبّ",
+      noteAr: "أعلى درجات سُلَّم gern ← lieber ← am liebsten. وهي صيغٌ شاذّة لا تُقاس على أصلها.",
+    },
+    {
+      de: "schade",
+      ar: "مؤسف / يا للأسف",
+      noteAr: "صفة لا تُصرَّف، وتُستعمل وحدها تعجّباً: Schade! ومنها Wie schade! = يا للأسف الشديد.",
+    },
+    {
+      de: "das Schwimmbad",
+      ar: "المسبح",
+      noteAr: "محايد لأنّ das Bad محايد. والحركة إليه بـins: ins Schwimmbad gehen.",
+    },
+    {
+      de: "das Museum",
+      ar: "المتحف",
+      noteAr: "محايد، وجمعه شاذّ لاتينيّ: die Museen. والحركة إليه بـins Museum.",
+    },
+    {
+      de: "interessant",
+      ar: "ممتع / مثير للاهتمام",
+      noteAr: "صفة، والنبر على المقطع الأخير: interess‑ÁNT. وضدّها langweilig (مملّ).",
+    },
+    {
+      de: "habe gekocht / ferngesehen",
+      ar: "طبخت / شاهدت التلفاز",
+      noteAr: "صيغة Perfekt ظاهرة هنا لفهم الحوار: haben في الحاضر مع Partizip II. نركز في هذا الدرس على war و hatte؛ لا تخلط بين عرض الصيغة في القراءة وجعلها هدف الإتقان هنا.",
+    },
+    {
+      de: "der Aushang",
+      ar: "الإعلان المعلّق",
+      noteAr: "مذكّر: der Aushang، والجمع die Aushänge.",
+    },
+    {
+      de: "pünktlich",
+      ar: "في الموعد",
+      noteAr: "صفة وظرف: Kommt bitte pünktlich!",
+    },
+    {
+      de: "der Ausweis",
+      ar: "بطاقة الهوية",
+      noteAr: "مذكّر: der Ausweis؛ وفي النص: mit Ihrem Ausweis.",
+    },
+    {
+      de: "lieber",
+      ar: "بالأحرى / يفضّل",
+      noteAr: "مقارنة من gern: Ich möchte lieber einen Tee.",
+    },
+    {
+      de: "die Freizeit",
+      ar: "وقت الفراغ",
+      noteAr: "مؤنّثة؛ وفي النص: in deiner Freizeit.",
+    },
+  ],
+  questions: [
+    {
+      id: "r1",
+      type: "multiple-choice",
+      instructionAr: "اقرأ الفقرة الثانية ثم اختر:",
+      questionDe: "Was macht Youssef am liebsten?",
+      questionAr: "ماذا يحب يوسف أكثر من أي شيء؟",
+      options: [
+        "Im Museum Bücher lesen",
+        "Tee trinken",
+        "Im Park Fußball spielen",
+        "Schwimmen",
+      ],
+      correctIndex: 2,
+      explanation: "الفقرة الثانية: «Am liebsten spiele ich im Park».",
+      errorType: "comprehension",
+      paragraph: 2,
+      optionExplanations: [
+        "لا — يوسف يحبّ الملعب: «Am liebsten spiele ich im Park»، لا القراءة في المتحف.",
+        "لا — الشاي ورد في حوار أمين: «einen Tee»، لا في نشاطات يوسف.",
+        undefined,
+        "لا — السباحة ذكرتها لينا أنها لا تستطيعها: «Ich kann leider nicht schwimmen».",
+      ],
+    },
+    {
+      id: "r2",
+      type: "multiple-choice",
+      instructionAr: "اقرأ الفقرة الثالثة ثم اختر:",
+      questionDe: "Was kann Lena nicht?",
+      questionAr: "ماذا لا تستطيع لينا؟",
+      options: [
+        "Kochen",
+        "Fußball spielen",
+        "Lesen",
+        "Schwimmen",
+      ],
+      correctIndex: 3,
+      explanation: "الفقرة الثالثة: «Ich kann leider nicht schwimmen».",
+      errorType: "comprehension",
+      paragraph: 3,
+      optionExplanations: [
+        "لا — لينا تحبّ الطبخ: «Ich koche gern».",
+        "لا — «Ich spiele gern Fußball» جملة يوسف، لا لينا.",
+        "لا — القراءة لم تُذكر عن لينا؛ النصّ: «Ich kann leider nicht schwimmen».",
+        undefined,
+      ],
+    },
+    {
+      id: "r3",
+      type: "multiple-choice",
+      instructionAr: "اقرأ الإعلان ثم اختر:",
+      questionDe: "Welcher Satz im Aushang richtet sich an mehrere Personen (ihr)?",
+      questionAr: "أي جملة في الإعلان موجهة لعدة أشخاص بصيغة ihr؟",
+      options: [
+        "Kommt bitte pünktlich!",
+        "Komm am Samstag!",
+        "Kommen Sie mit!",
+        "Ich komme pünktlich.",
+      ],
+      correctIndex: 0,
+      explanation: "الأمر مع ihr: «Kommt» (فعل kommen مع ihr).",
+      errorType: "conjugation",
+      paragraph: 4,
+      optionExplanations: [
+        undefined,
+        "لا — «Komm» للمفرد المألوف، والسؤال عن الجمع: «Kommt bitte pünktlich!».",
+        "لا — «Kommen Sie» للمخاطبة المهذّبة (Sie)، لا للجمع المألوف.",
+        "لا — «Ich komme pünktlich» جملة للمتكلم، لا خطاب للجمع: «Kommt bitte pünktlich!».",
+      ],
+    },
+    {
+      id: "r4",
+      type: "multiple-choice",
+      instructionAr: "اقرأ الفقرة الخامسة ثم اختر:",
+      questionDe: "Was möchte Amine lieber trinken?",
+      questionAr: "ماذا يفضّل أمين أن يشرب؟",
+      options: [
+        "Einen Kaffee",
+        "Einen Tee",
+        "Ein Glas Wasser",
+        "Eine Cola",
+      ],
+      correctIndex: 1,
+      explanation: "الفقرة الخامسة: «Ich möchte lieber einen Tee, bitte».",
+      errorType: "comprehension",
+      paragraph: 5,
+      optionExplanations: [
+        "لا — «Hast du Lust auf einen Kaffee?» عرض أولي، وأمين يفضّل «lieber einen Tee».",
+        undefined,
+        "لا — «Ein Glas Wasser» لم يُذكر في الحوار.",
+        "لا — «Eine Cola» لم تُذكر في النصّ.",
+      ],
+    },
+    {
+      id: "r5",
+      type: "multiple-choice",
+      instructionAr: "اقرأ الفقرة السادسة ثم اختر:",
+      questionDe: "Welches Verb ändert den Stammvokal bei „er“?",
+      questionAr: "أي فعل يغيّر حرف الجذر مع er؟",
+      options: [
+        "kochen – kocht",
+        "spielen – spielt",
+        "essen – isst",
+        "gern – gerne",
+      ],
+      correctIndex: 2,
+      explanation: "essen → er isst: الحرف e في الجذر يتحول إلى i.",
+      errorType: "conjugation",
+      paragraph: 6,
+      optionExplanations: [
+        "لا — «kochen – kocht» بلا تغيير في حرف الجذر، والتغيير في «isst» فقط.",
+        "لا — «spielen – spielt» بلا تغيير في حرف الجذر؛ النصّ يذكر «isst».",
+        undefined,
+        "لا — «gern – gerne» ليس فعلاً؛ لا تغيير فيه.",
+      ],
+    },
+  ],
+  redemittel: [
+    {
+      de: "Was machst du gern in deiner Freizeit?",
+      ar: "ما الذي تفعله بحب في وقت فراغك؟",
+    },
+    {
+      de: "Ich koche gern, am liebsten für Freunde.",
+      ar: "أطبخ بحب، وأحب أكثر أن أطبخ للأصدقاء.",
+    },
+    {
+      de: "Ich kann leider nicht schwimmen. Das finde ich schade.",
+      ar: "للأسف لا أستطيع السباحة. وأجد ذلك مؤسفاً.",
+    },
+    {
+      de: "Hast du Lust auf einen Kaffee?",
+      ar: "هل لديك رغبة في فنجان قهوة؟",
+    },
+    {
+      de: "Ich möchte lieber einen Tee, bitte.",
+      ar: "أفضّل كوب شاي، من فضلك.",
+    },
+    {
+      de: "Am Wochenende waren wir im Museum.",
+      ar: "في نهاية الأسبوع كنا في المتحف.",
+    },
+    {
+      de: "Das war schön!",
+      ar: "كان ذلك جميلاً!",
+    },
+  ],
+  discussionAr: "اكتب حواراً من ثماني تبادلات عن وقت الفراغ مع صديق. أدرج ثلاث جمل بـgern أو lieber أو am liebsten، وجملتين بـkönnen (إحداهما منفية)، وطلباً بـmöchte، وأمراً موجهاً إلى الصديق بصيغة du. ثم اكتب الصيغة الرسمية المقابلة بـSie منفصلةً عن الحوار، واسأل عن عطلة سابقة وأجب باستخدام war و hatte. راجع تصريف الأفعال في كل جملة.",
+};
 
 export const listening: NonNullable<Lesson["listening"]> = {
     items: [

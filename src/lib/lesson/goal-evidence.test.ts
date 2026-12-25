@@ -177,11 +177,11 @@ describe("lesson goal evidence", () => {
     expect(evaluateFillBlank(w5, ["Um", "Am", "Am"]).isCorrect).toBe(false);
 
     const readingAnswers: Record<string, string> = {
-      r1: "Um 5:30 Uhr",
+      r1: "Um halb sechs",
       r2: "Fast jeden Tag",
-      r3: "Er ist immer zu müde.",
-      r4: "Weil die Zeitangabe auf Position 1 steht",
-      r5: "Anstrengend, aber er mag seinen Beruf",
+      r3: "Immer müde",
+      r4: "auf",
+      r5: "Zwanzig Minuten",
     };
     for (const [id, expectedAnswer] of Object.entries(readingAnswers)) {
       const question = lessonA105.reading?.questions.find((task) => task.id === id);
@@ -361,11 +361,11 @@ describe("lesson goal evidence", () => {
     expect(evaluateFillBlank(w5, ["hatte", "war", "hatte"]).isCorrect).toBe(false);
 
     const readingAnswers: Record<string, string> = {
-      r1: "Für Freunde kochen",
+      r1: "Im Park Fußball spielen",
       r2: "Schwimmen",
-      r3: "Im Museum",
-      r4: "Am Satzende",
-      r5: "Einen Tee",
+      r3: "Kommt bitte pünktlich!",
+      r4: "Einen Tee",
+      r5: "essen – isst",
     };
     for (const [id, expectedAnswer] of Object.entries(readingAnswers)) {
       const question = lessonA106.reading?.questions.find((task) => task.id === id);

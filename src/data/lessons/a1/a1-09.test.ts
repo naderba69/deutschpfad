@@ -79,9 +79,9 @@ const writingAnswers: Record<string, unknown> = {
 };
 
 const readingAnswers: Record<string, string> = {
-  rq1: "Sie hat Zahnschmerzen.",
+  rq1: "Sie hat Zahnschmerzen",
   rq2: "Von acht bis achtzehn Uhr",
-  rq3: "Ein Techniker kommt zu ihr nach Hause.",
+  rq3: "Ein Techniker kommt zu ihr nach Hause",
   rq4: "Am neunten April um vierzehn Uhr",
   rq5: "Einen Tag vorher anrufen",
 };
@@ -424,8 +424,8 @@ describe("A1-09 audited lesson content", () => {
       expect(item.noteAr?.trim()).toBeTruthy();
     }
     expect(text.paragraphs[0]).toContain("Heute ist Dienstag, der siebte April 2026.");
-    expect(text.paragraphs[3]).toContain("am neunten April um zehn Uhr");
-    expect(text.paragraphs[4]).toContain("am neunten April um vierzehn Uhr");
+    expect(text.paragraphs[3]).toContain("am neunten April um vierzehn Uhr");
+    expect(text.paragraphs[4]).toContain("rufen Sie einen Tag vorher an");
     expect(text.paragraphsAr).toHaveLength(6);
     expect(text.questions).toHaveLength(5);
     expect(text.redemittel?.length).toBeGreaterThanOrEqual(6);
