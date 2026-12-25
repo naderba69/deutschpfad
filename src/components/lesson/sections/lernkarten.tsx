@@ -10,6 +10,7 @@ import {SpeakAndScore} from "@/components/lesson/speech/speak-and-score";
 import {getAllCards, addLessonFlashcards} from "@/lib/srs/flashcard-service";
 import {addLessonSentences, extractSentencesFromCards} from "@/lib/srs/sentence-service";
 import {speakGerman} from "@/lib/speech/voices";
+import {getGermanSoundHints} from "@/lib/pronunciation/de-sound-hints";
 import {cn} from "@/lib/utils";
 import type { Flashcard } from "@/types/lesson";
 
@@ -116,6 +117,7 @@ export function LernkartenSection({ lessonId, flashcards: sourceCards }: { lesso
       <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
         {flashcards.map((card) => {
           const isFlipped = flipped.has(card.id);
+          const soundHints = getGermanSoundHints(card.de);
           return (
             <Card
               key={card.id}
@@ -160,6 +162,18 @@ export function LernkartenSection({ lessonId, flashcards: sourceCards }: { lesso
                       {card.de}
                     </LangDe>
                     <span className="text-lg font-bold">{card.ar}</span>
+                    {soundHints.length > 0 && (
+                      <ul
+                        aria-label="توجيه النطق"
+                        className="w-full space-y-1 rounded-lg border border-primary/20 bg-primary/5 p-2 text-start text-xs"
+                      >
+                        {soundHints.map((h) => (
+                          <li key={h.sound}>
+                            <span dir="ltr" className="font-mono font-bold">{h.ipa}</span> {h.ar}
+                          </li>
+                        ))}
+                      </ul>
+                    )}
                     {card.example && (
                       <div className="rounded-lg bg-muted/40 p-2 text-xs">
                         <p>

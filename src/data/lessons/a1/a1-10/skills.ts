@@ -5,266 +5,243 @@
 import type { Lesson } from "@/types/lesson";
 
 export const reading: NonNullable<Lesson["reading"]> = {
-    id: "read-a1-10",
-    titleDe: "Ein neuer Job im Büro",
-    titleAr: "بداية جديدة في المكتب",
-    textType: "erzaehlung",
-    paragraphs: [
-      "Karim kommt aus Tunesien und wohnt seit zwei Jahren in Köln. Er ist Ingenieur von Beruf. Zurzeit macht er ein Praktikum bei einer kleinen Firma für Solartechnik.",
-      "Heute ist sein erster Tag. Um acht Uhr kommt er ins Büro. Eine Frau steht am Kopierer. Karim sagt: „Guten Morgen! Ich bin Karim Ben Salah, der neue Praktikant.“ Frau Grün antwortet: „Herzlich willkommen! Ich bin Frau Grün. Ich bin hier die Chefin.“",
-      "Frau Grün zeigt ihm alles. „Das hier ist unser Büro. Ihr Platz ist am Fenster. Der Computer dort ist für Sie. Hier ist Ihre Telefonnummer.“ Die Abteilung ist klein. Wir sind fünf Personen.",
-      "Dann kommt Tom. Er ist Techniker in der Firma. Tom fragt seine Kolleginnen und Kollegen: „Wo ist eure Kollegin Lena?“ Eine Kollegin antwortet: „Lena ist heute nicht im Büro. Sie ist krank, aber morgen kommt sie wieder.“",
-      "Karim hat viele Fragen. Er fragt Frau Grün: „Arbeiten wir auch am Samstag?“ Sie antwortet: „Nein, am Samstag arbeiten wir nicht. Wir arbeiten von Montag bis Freitag, von neun bis siebzehn Uhr. Wir haben keine Kantine, aber neben der Firma gibt es ein Restaurant.“",
-      "Am Abend ruft Karim seine Mutter an. Sie fragt: „Wie war dein erster Tag?“ Karim antwortet: „Sehr gut! Unsere Firma ist klein, und meine Chefin ist sehr nett. Von Beruf bin ich Ingenieur, aber hier mache ich ein Praktikum. Das ist kein Problem. Ich lerne jeden Tag Deutsch.“",
-    ],
-    paragraphsAr: [
-      "كريم من تونس ويسكن في كولونيا منذ سنتين. مهنته مهندس. ويؤدي حالياً تدريباً عملياً لدى شركة صغيرة متخصصة في تقنية الطاقة الشمسية.",
-      "اليوم يومه الأول. يصل إلى المكتب في الساعة الثامنة. تقف امرأة عند آلة النسخ. يقول كريم: «صباح الخير! أنا كريم بن صالح، المتدرّب الجديد». تجيب السيدة غرون: «أهلاً وسهلاً! أنا السيدة غرون. أنا المديرة هنا».",
-      "تُريه السيدة غرون كل شيء. «هذا مكتبنا. مكان حضرتك عند النافذة. الحاسوب هناك مخصص لك. وهذا رقم هاتف حضرتك». القسم صغير. نحن خمسة أشخاص.",
-      "ثم يأتي توم. هو فنيّ في الشركة. يسأل توم زميلاته وزملاءه: «أين زميلتكم لينا؟» تجيب إحدى الزميلات: «لينا ليست في المكتب اليوم. إنها مريضة، لكنها تعود غداً».",
-      "لدى كريم أسئلة كثيرة. يسأل السيدة غرون: «هل نعمل يوم السبت أيضاً؟» تجيب: «لا، لا نعمل يوم السبت. نعمل من الاثنين إلى الجمعة، من التاسعة صباحاً إلى الخامسة مساءً. ليس لدينا مقصف، لكن يوجد مطعم بجانب الشركة».",
-      "في المساء يتصل كريم بأمه. تسأله: «كيف كان يومك الأول؟» يجيب كريم: «جيد جداً! شركتنا صغيرة، ومديرتي لطيفة جداً. أنا مهندس بالمهنة، لكنني أؤدي تدريباً عملياً هنا. لا مشكلة في ذلك. أتعلم الألمانية كل يوم».",
-    ],
-    glossary: [
-      {
-        de: "der Praktikant / die Praktikantin",
-        ar: "متدرّب / متدرّبة",
-        noteAr: "من أمثلة الصياغة بـ-in؛ لا تتحول كل أسماء المهن بإضافة اللاحقة وحدها.",
-      },
-      {
-        de: "das Praktikum",
-        ar: "تدريب عملي",
-        noteAr: "من التعبيرات: ein Praktikum machen.",
-      },
-      {
-        de: "die Solartechnik",
-        ar: "تقنية الطاقة الشمسية",
-        noteAr: "اسم مجال يرد في وصف الشركة في هذا النص.",
-      },
-      {
-        de: "die Chefin",
-        ar: "المديرة",
-        noteAr: "صيغة مؤنثة من Chef.",
-      },
-      {
-        de: "die Abteilung",
-        ar: "القسم",
-        noteAr: "قسم في شركة أو مؤسسة.",
-      },
-      {
-        de: "der Techniker",
-        ar: "الفنيّ",
-        noteAr: "وجمعها في هذا الاستعمال die Techniker.",
-      },
-      {
-        de: "die Kollegin",
-        ar: "الزميلة",
-        noteAr: "المذكر: der Kollege.",
-      },
-      {
-        de: "unsere Firma",
-        ar: "شركتنا",
-        noteAr: "في الرفع: unsere Firma؛ تتغير النهاية بحسب الاسم والحالة.",
-      },
-      {
-        de: "eure Kollegin",
-        ar: "زميلتكم (غير رسمي، للجمع)",
-        noteAr: "eure هي الصيغة الشائعة هنا؛ وتوجد أيضاً الصيغة euere.",
-      },
-      {
-        de: "Ihr Platz / Ihre Telefonnummer",
-        ar: "مكان حضرتك / رقم هاتف حضرتك",
-        noteAr: "Ihr بحرف كبير في المخاطبة الرسمية؛ والسياق يحدد المفرد أو الجمع.",
-      },
-      {
-        de: "die Kantine",
-        ar: "مقصف الشركة",
-        noteAr: "مطعم أو مكان للطعام في مقر العمل.",
-      },
-      {
-        de: "ruft … an (anrufen)",
-        ar: "يتصل هاتفياً بـ…",
-        noteAr: "فعل منفصل: Karim ruft seine Mutter an.",
-      },
-      {
-        de: "krank",
-        ar: "مريض / مريضة",
-        noteAr: "Lena ist krank.",
-      },
-      {
-        de: "der Kopierer",
-        ar: "آلة النسخ",
-        noteAr: "Eine Frau steht am Kopierer.",
-      },
-      {
-        de: "von Beruf",
-        ar: "من حيث المهنة / بالمهنة",
-        noteAr: "Ich bin Ingenieur von Beruf؛ واسم المهنة اسم خبري لا صفة.",
-      },
-      {
-        de: "Wie war dein erster Tag?",
-        ar: "كيف كان يومك الأول؟",
-        noteAr: "سؤال عن يوم مضى؛ war هي صيغة Präteritum من sein التي سبق التدرب عليها.",
-      },
-      {
-        de: "neben der Firma",
-        ar: "بجانب الشركة",
-        noteAr: "neben يصف الموقع في هذا السياق.",
-      },
-      {
-        de: "kein Problem",
-        ar: "لا مشكلة",
-        noteAr: "صيغة نفي مع الاسم في هذا التعبير.",
-      },
-    ],
-    questions: [
-      {
-        id: "rq1",
-        type: "multiple-choice",
-        instructionAr: "أجب بحسب المعلومة الواردة في النص:",
-        questionDe: "Was ist Karim von Beruf?",
-        errorType: "vocabulary",
-        options: ["Ingenieur", "Techniker", "Lehrer", "Arzt"],
-        correctIndex: 0,
-        paragraph: 0,
-        explanation:
-          "يذكر النص أن Karim Ingenieur von Beruf ist؛ ويذكر في الوقت نفسه أنه يؤدي حالياً تدريباً عملياً.",
-        optionExplanations: [
-          undefined,
-          "لم يُذكر «Techniker» في النصّ؛ والمذكور «Karim ist Ingenieur von Beruf».",
-          "لم تُذكر مهنة التعليم «Lehrer» عن كريم في النصّ.",
-          "لم يُذكر «Arzt» مهنةً لكريم؛ والتدريب لدى شركة تقنية شمسية.",
-        ],
-      },
-      {
-        id: "rq2",
-        type: "multiple-choice",
-        instructionAr: "أجب بحسب المعلومة الواردة في النص:",
-        questionDe: "Wo macht Karim sein Praktikum?",
-        errorType: "preposition",
-        options: [
-          "Bei einer kleinen Firma für Solartechnik",
-          "In einem großen Krankenhaus in Berlin",
-          "Bei einem Anwalt in der Stadt",
-          "In einer Schule",
-        ],
-        correctIndex: 0,
-        paragraph: 0,
-        explanation:
-          "يقول النص إنه يؤدي تدريباً لدى شركة صغيرة لتقنية الطاقة الشمسية: bei einer kleinen Firma für Solartechnik.",
-        optionExplanations: [
-          undefined,
-          "لم يُذكر مستشفى «Krankenhaus» ولا برلين؛ والتدريب «bei einer kleinen Firma für Solartechnik».",
-          "لم يُذكر محامٍ «Anwalt» في النصّ.",
-          "لم تُذكر مدرسة «Schule» مكاناً لتدريبه.",
-        ],
-      },
-      {
-        id: "rq3",
-        type: "multiple-choice",
-        instructionAr: "أجب بحسب المعلومة الواردة في النص:",
-        questionDe: "Warum ist Lena heute nicht im Büro?",
-        errorType: "vocabulary",
-        options: [
-          "Sie ist krank.",
-          "Sie hat Urlaub.",
-          "Sie arbeitet zu Hause.",
-          "Sie ist die Chefin.",
-        ],
-        correctIndex: 0,
-        paragraph: 3,
-        explanation: "تقول زميلتها إن Lena مريضة اليوم وإنها ستعود غداً.",
-        optionExplanations: [
-          undefined,
-          "لم تُذكر عطلة «Urlaub»؛ والسبب المرض «krank».",
-          "لم يُذكر عملٌ من البيت «zu Hause» في النصّ.",
-          "المديرة «die Chefin» شخصٌ آخر في النصّ، لا سبب غياب لينا.",
-        ],
-      },
-      {
-        id: "rq4",
-        type: "multiple-choice",
-        instructionAr: "أجب بحسب رد السيدة غرون في النص:",
-        questionDe: "Arbeitet das Team am Samstag?",
-        errorType: "negation",
-        options: [
-          "Nein, am Samstag arbeitet das Team nicht.",
-          "Ja, das Team arbeitet jeden Samstag.",
-          "Nein, das Team arbeitet nur am Wochenende.",
-          "Ja, am Samstag gibt es eine Kantine.",
-        ],
-        correctIndex: 0,
-        paragraph: 4,
-        explanation:
-          "تجيب السيدة غرون: Nein, am Samstag arbeiten wir nicht؛ ثم تحدد أيام العمل من الاثنين إلى الجمعة.",
-        optionExplanations: [
-          undefined,
-          "عكس الجواب المنطوق: «Nein, am Samstag arbeiten wir nicht».",
-          "النفي صحيح لكن التعليل مقلوب؛ وأيام العمل «von Montag bis Freitag».",
-          "الكافتيريا «die Kantine» ليست جواباً عن العمل يوم السبت.",
-        ],
-      },
-      {
-        id: "rq5",
-        type: "multiple-choice",
-        instructionAr: "أجب بحسب المعلومة الواردة في النص:",
-        questionDe: "Wie findet Karim seinen ersten Tag?",
-        errorType: "vocabulary",
-        options: ["Sehr gut", "Sehr schwer", "Langweilig", "Zu lang"],
-        correctIndex: 0,
-        paragraph: 5,
-        explanation:
-          "يصف كريم يومه بأنه Sehr gut، ويقول إن مديرته لطيفة وإن التدريب ليس مشكلة.",
-        optionExplanations: [
-          undefined,
-          "لم يصفه بالصعوبة «Sehr schwer»؛ بل قال «Sehr gut» وإن التدريب ليس مشكلة.",
-          "لم يقل «Langweilig»؛ والتقييم المذكور «Sehr gut».",
-          "لم يُذكر طول اليوم «zu lang» في وصفه لليوم الأول.",
-        ],
-      },
-    ],
-    redemittel: [
-      {
-        de: "Was sind Sie von Beruf?",
-        ar: "ما مهنتك؟ (بصيغة رسمية، للمفرد أو الجمع)",
-      },
-      {
-        de: "Ich bin Ingenieur. / Ich mache ein Praktikum.",
-        ar: "أنا مهندس بالمهنة. / أؤدي تدريباً عملياً.",
-      },
-      {
-        de: "Ich mache ein Praktikum bei …",
-        ar: "أؤدي تدريباً عملياً لدى …",
-      },
-      {
-        de: "Wo arbeiten Sie? — In einem Büro / bei einer Firma.",
-        ar: "أين تعمل/تعملون؟ — في مكتب / لدى شركة، بحسب المقصود.",
-      },
-      {
-        de: "Unsere Abteilung ist klein.",
-        ar: "قسمنا صغير.",
-      },
-      {
-        de: "Ist das Ihr Platz?",
-        ar: "هل هذا مكان حضرتك؟ (خطاب رسمي)",
-      },
-      {
-        de: "Wir arbeiten von Montag bis Freitag.",
-        ar: "نعمل من الاثنين إلى الجمعة.",
-      },
-      {
-        de: "Das ist kein Problem.",
-        ar: "لا مشكلة في ذلك.",
-      },
-      {
-        de: "Einen Moment, bitte!",
-        ar: "لحظة من فضلك! (عبارة مهذبة للرد على طلب أو مكالمة)",
-      },
-    ],
-    discussionAr:
-      "تدرّب شفهياً مع زميل: اذكر مهنة شخص تختاره، واسأل عن جهة عمله أو موقعها، ثم اذكر يوماً لا يعمل فيه. جرّب sein و arbeiten als، واختر بين bei و in وفق المقصود، واستعمل unser و nicht و kein. هذا تدريب مفتوح؛ لا يسجل النظام دليلاً على أداء الكلام ما لم توجد آلية تقييم مستقلة.",
-  };
-
+  id: "read-a1-10",
+  titleDe: "Ein neuer Job im Büro",
+  titleAr: "بداية جديدة في المكتب",
+  textType: "erzaehlung",
+  paragraphs: [
+    "Karim ist Ingenieur von Beruf. Er macht ein Praktikum bei einer kleinen Firma für Solartechnik. Er ist seit einem Monat hier.",
+    "Die Chefin: Unsere Abteilung ist klein. Das ist kein Problem! Wir arbeiten von Montag bis Freitag.",
+    "Am Samstag arbeitet das Team nicht. Die Firma ist dann geschlossen. Karim lernt dort viel und fragt oft nach. Dort arbeiten fünf Personen.",
+    "Lena ist heute nicht im Büro. Sie ist krank und ruft ihre Kollegin an.",
+    "Karim: Mein erster Tag war sehr gut. Ich habe keinen Stress und der Kopierer funktioniert! Auch der Computer funktioniert.",
+    "Ist das Ihr Platz? Nein, das ist kein Platz für Besucher. Bitte warten Sie einen Moment.",
+  ],
+  paragraphsAr: [
+    "كريم مهندس بالمهنة. يتدرّب في شركة صغيرة لتقنيات الطاقة الشمسية. وهو هنا منذ شهر.",
+    "المديرة: قسمنا صغير. وهذه ليست مشكلة! نعمل من الاثنين حتى الجمعة.",
+    "لا يعمل الفريق يوم السبت. الشركة مغلقة حينها. كارِم يتعلم هناك كثيراً ويسأل كثيراً. يعمل فيه خمسة أشخاص.",
+    "لينا ليست في المكتب اليوم. هي مريضة وتتصل بزميلتها.",
+    "كريم: كان يومي الأول جيداً جداً. ليس عندي توتر، وآلة النسخ تعمل! والحاسوب يعمل أيضاً.",
+    "هل هذا مكانك؟ لا، هذا ليس مكاناً للزوار. انتظر لحظة من فضلك.",
+  ],
+  glossary: [
+    {
+      de: "das Praktikum",
+      ar: "تدريب عملي",
+      noteAr: "من التعبيرات: ein Praktikum machen.",
+    },
+    {
+      de: "die Solartechnik",
+      ar: "تقنية الطاقة الشمسية",
+      noteAr: "اسم مجال يرد في وصف الشركة في هذا النص.",
+    },
+    {
+      de: "die Chefin",
+      ar: "المديرة",
+      noteAr: "صيغة مؤنثة من Chef.",
+    },
+    {
+      de: "die Abteilung",
+      ar: "القسم",
+      noteAr: "قسم في شركة أو مؤسسة.",
+    },
+    {
+      de: "die Kollegin",
+      ar: "الزميلة",
+      noteAr: "المذكر: der Kollege.",
+    },
+    {
+      de: "ruft … an (anrufen)",
+      ar: "يتصل هاتفياً بـ…",
+      noteAr: "فعل منفصل: Karim ruft seine Mutter an.",
+    },
+    {
+      de: "krank",
+      ar: "مريض / مريضة",
+      noteAr: "Lena ist krank.",
+    },
+    {
+      de: "der Kopierer",
+      ar: "آلة النسخ",
+      noteAr: "Eine Frau steht am Kopierer.",
+    },
+    {
+      de: "von Beruf",
+      ar: "من حيث المهنة / بالمهنة",
+      noteAr: "Ich bin Ingenieur von Beruf؛ واسم المهنة اسم خبري لا صفة.",
+    },
+    {
+      de: "kein Problem",
+      ar: "لا مشكلة",
+      noteAr: "صيغة نفي مع الاسم في هذا التعبير.",
+    },
+    {
+      de: "die Firma",
+      ar: "الشركة",
+      noteAr: "مؤنّثة؛ وفي النص: bei einer kleinen Firma.",
+    },
+    {
+      de: "das Büro",
+      ar: "المكتب",
+      noteAr: "محايد؛ وفي النص: im Büro.",
+    },
+    {
+      de: "der Besucher",
+      ar: "الزائر",
+      noteAr: "مذكّر؛ والمؤنّث die Besucherin؛ وفي النص: für Besucher.",
+    },
+    {
+      de: "der Platz",
+      ar: "المكان / المقعد",
+      noteAr: "مذكّر، والجمع die Plätze؛ وفي النص: Ist das Ihr Platz?",
+    },
+  ],
+  questions: [
+    {
+      id: "rq1",
+      type: "multiple-choice",
+      instructionAr: "اقرأ الفقرة الأولى ثم اختر:",
+      questionDe: "Was ist Karim von Beruf?",
+      questionAr: "ما مهنة كريم؟",
+      options: [
+        "Lehrerin",
+        "Koch",
+        "Ingenieur",
+        "Arzt",
+      ],
+      correctIndex: 2,
+      explanation: "الفقرة الأولى: «Karim ist Ingenieur von Beruf».",
+      errorType: "vocabulary",
+      paragraph: 1,
+      optionExplanations: [
+        "لا — «Lehrerin» تعني معلمة، وكارِم مهندس: «Karim ist Ingenieur von Beruf».",
+        "لا — «Koch» (طبّاخ) لم يُذكر في النصّ.",
+        undefined,
+        "لا — «Arzt» (طبيب) لم يُذكر؛ النصّ: «Ingenieur von Beruf».",
+      ],
+    },
+    {
+      id: "rq2",
+      type: "multiple-choice",
+      instructionAr: "اقرأ الفقرة الأولى ثم اختر:",
+      questionDe: "Wo macht Karim sein Praktikum?",
+      questionAr: "أين يتدرّب كريم؟",
+      options: [
+        "In einer großen Schule für Sprachen",
+        "Im Krankenhaus",
+        "In einem Café",
+        "Bei einer kleinen Firma für Solartechnik",
+      ],
+      correctIndex: 3,
+      explanation: "الفقرة الأولى: «bei einer kleinen Firma für Solartechnik».",
+      errorType: "preposition",
+      paragraph: 1,
+      optionExplanations: [
+        "لا — المدرسة لم تُذكر؛ النصّ: «bei einer kleinen Firma».",
+        "لا — المستشفى لم يُذكر.",
+        "لا — لا يذكر النصّ «In einem Café» مكاناً لعمل كارِم؛ النصّ: «bei einer kleinen Firma».",
+        undefined,
+      ],
+    },
+    {
+      id: "rq3",
+      type: "multiple-choice",
+      instructionAr: "اقرأ الفقرة الرابعة ثم اختر:",
+      questionDe: "Warum ist Lena heute nicht im Büro?",
+      questionAr: "لماذا ليست لينا في المكتب اليوم؟",
+      options: [
+        "Sie ist krank",
+        "Sie hat Urlaub in Tunesien",
+        "Sie arbeitet im Café",
+        "Sie hat frei",
+      ],
+      correctIndex: 0,
+      explanation: "الفقرة الرابعة: «Sie ist krank».",
+      errorType: "comprehension",
+      paragraph: 4,
+      optionExplanations: [
+        undefined,
+        "لا — لم يُذكر «Urlaub» في النصّ؛ النصّ: «Sie ist krank».",
+        "لا — لم يُذكر أنها تعمل في مقهى.",
+        "لا — «Sie hat frei» تعني أنها في عطلة، والنصّ: «Sie ist krank».",
+      ],
+    },
+    {
+      id: "rq4",
+      type: "multiple-choice",
+      instructionAr: "اقرأ الفقرة الثالثة ثم اختر:",
+      questionDe: "Arbeitet das Team am Samstag?",
+      questionAr: "هل يعمل الفريق يوم السبت؟",
+      options: [
+        "Ja, von Montag bis Samstag",
+        "Nein, am Samstag arbeitet das Team nicht",
+        "Ja, am Samstag um acht Uhr",
+        "Nein, das Team arbeitet nur am Sonntag",
+      ],
+      correctIndex: 1,
+      explanation: "الفقرة الثالثة: «Am Samstag arbeitet das Team nicht» (نفي بـ nicht).",
+      errorType: "negation",
+      paragraph: 3,
+      optionExplanations: [
+        "لا — الفريق لا يعمل السبت: «Am Samstag arbeitet das Team nicht».",
+        undefined,
+        "لا — لا يعمل السبت أصلاً؛ لا موعد الثامنة.",
+        "لا — لم يُذكر عمل يوم الأحد.",
+      ],
+    },
+    {
+      id: "rq5",
+      type: "multiple-choice",
+      instructionAr: "اقرأ الفقرة الثانية ثم اختر:",
+      questionDe: "Welche Verneinung passt? „Das ist ___ Problem.“",
+      questionAr: "أي نفي يناسب الجملة؟",
+      options: [
+        "nicht",
+        "keine",
+        "kein",
+        "keinen",
+      ],
+      correctIndex: 2,
+      explanation: "«Problem» مذكر محايد هنا: kein Problem (نفي الاسم بـ kein).",
+      errorType: "negation",
+      paragraph: 2,
+      optionExplanations: [
+        "لا — «nicht» لا تنفي اسماً هنا؛ النصّ: «kein Problem».",
+        "لا — «keine» لا تناسب «Problem» المذكّر.",
+        undefined,
+        "لا — «keinen» للمفعول به، والجملة هنا بالرفع: «Das ist kein Problem».",
+      ],
+    },
+  ],
+  redemittel: [
+    {
+      de: "Karim ist Ingenieur von Beruf.",
+      ar: "كريم مهندس بالمهنة.",
+    },
+    {
+      de: "Er macht ein Praktikum bei einer kleinen Firma für Solartechnik.",
+      ar: "يقوم كريم بتدريب عملي عند شركة صغيرة للطاقة الشمسية.",
+    },
+    {
+      de: "Unsere Abteilung ist klein.",
+      ar: "قسمنا صغير.",
+    },
+    {
+      de: "Das ist kein Problem!",
+      ar: "لا توجد مشكلة في ذلك!",
+    },
+    {
+      de: "Ist das Ihr Platz?",
+      ar: "هل هذا مكانك؟",
+    },
+    {
+      de: "Bitte warten Sie einen Moment.",
+      ar: "من فضلك انتظر لحظة.",
+    },
+  ],
+  discussionAr: "تدرّب شفهياً مع زميل: اذكر مهنة شخص تختاره، واسأل عن جهة عمله أو موقعها، ثم اذكر يوماً لا يعمل فيه. جرّب sein و arbeiten als، واختر بين bei و in وفق المقصود، واستعمل unser و nicht و kein. هذا تدريب مفتوح؛ لا يسجل النظام دليلاً على أداء الكلام ما لم توجد آلية تقييم مستقلة.",
+};
 
 export const listening: NonNullable<Lesson["listening"]> = {
     items: [

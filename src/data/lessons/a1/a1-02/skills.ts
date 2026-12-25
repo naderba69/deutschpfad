@@ -6,239 +6,227 @@ import type { Lesson } from "@/types/lesson";
 
 /* 4) القراءة */
 export const reading: NonNullable<Lesson["reading"]> = {
-    id: "read-a1-02",
-    titleDe: "Ein Foto aus Kairouan",
-    titleAr: "صورة من القيروان",
-    textType: "erzaehlung",
-    paragraphs: [
-      "Hallo, ich bin Amira. Hier ist ein Foto von meiner Familie. Das Foto ist alt, aber ich mag es sehr. Wir sind bei meinen Großeltern in Kairouan. Meine Familie ist groß und wir sind oft zusammen.",
-      "Links steht mein Vater. Er heißt Karim und er ist Lehrer. Neben ihm sitzt meine Mutter Leila. Sie ist Ärztin und sie arbeitet in einem Krankenhaus. Meine Eltern sind seit fünfundzwanzig Jahren verheiratet und sie sind immer sehr freundlich.",
-      "Ich habe zwei Geschwister: einen Bruder und eine Schwester. Mein Bruder heißt Youssef. Er ist neunzehn Jahre alt und studiert in Tunis. Seine Freundin Sonia studiert auch dort. Meine Schwester Nour ist noch klein. Sie ist sieben Jahre alt und geht in die Schule.",
-      "Rechts auf dem Foto sind meine Großeltern. Mein Opa ist achtzig Jahre alt, aber er arbeitet immer noch im Garten. Seine Frau, meine Oma, kocht sehr gut. Ihr Couscous ist sehr gut. Auch meine Tante ist da. Ihr Mann, mein Onkel, ist nicht auf dem Foto, denn er fotografiert.",
-      "Und ich? Ich stehe in der Mitte und lächle. Heute wohne ich in Deutschland und meine Familie ist weit weg. Aber jeden Sonntag telefoniere ich mit meinen Eltern. Dann fragt meine Mutter immer: Wie geht es dir, mein Kind?",
-    ],
-    paragraphsAr: [
-      "مرحباً، أنا أميرة. هذه صورة لعائلتي. الصورة قديمة لكنّها تعجبني كثيراً. نحن عند جدّيّ في القيروان. عائلتي كبيرة ونكون معاً كثيراً.",
-      "على اليسار يقف أبي. اسمه كريم وهو معلّم. بجانبه تجلس أمّي ليلى. هي طبيبة وتعمل في مستشفى. والداي متزوّجان منذ خمس وعشرين سنة وهما ودودان دائماً.",
-      "لديّ أخ وأخت. أخي اسمه يوسف. عمره تسعة عشر عاماً ويدرس في تونس. صديقته سونيا تدرس هناك أيضاً. أختي نور ما زالت صغيرة. عمرها سبع سنوات وتذهب إلى المدرسة.",
-      "على يمين الصورة جدّاي. جدّي عمره ثمانون سنة، ومع ذلك ما زال يعمل في الحديقة. زوجته، جدّتي، تطبخ طبخاً ممتازاً. كسكسيها لذيذ جداً. وعمّتي/خالتي حاضرة أيضاً. زوجها، عمي/خالي، ليس في الصورة لأنه يصوّر.",
-      "وأنا؟ أقف في الوسط وأبتسم. أسكن اليوم في ألمانيا وعائلتي بعيدة. لكنّني أتّصل بوالديّ كلّ يوم أحد. وحينها تسألني أمّي دائماً: كيف حالك يا ابنتي؟",
-    ],
-    glossary: [
-      {
-        de: "das Foto",
-        ar: "الصورة",
-        noteAr:
-          "محايدة، وجمعها الشائع die Fotos.",
-      },
-      {
-        de: "die Großeltern",
-        ar: "الجدّان",
-        noteAr:
-          "تُستعمل بصيغة الجمع للجدّين؛ والمفردان: der Großvater و die Großmutter.",
-      },
-      {
-        de: "der Lehrer / die Ärztin",
-        ar: "المعلّم / الطبيبة",
-        noteAr:
-          "المهن تأتي بعد sein بلا أداة: Er ist Lehrer. والمؤنّث بالنهاية ‑in: der Arzt ⟵ die Ärztin (مع إمالة).",
-      },
-      {
-        de: "verheiratet",
-        ar: "متزوّج",
-        noteAr:
-          "صفة تُستعمل مع sein: Sie sind verheiratet. ومن أضدادها ledig (غير متزوج)؛ وتُستعملان لوصف الحالة الاجتماعية.",
-      },
-      {
-        de: "studieren",
-        ar: "يدرس (في الجامعة)",
-        noteAr:
-          "يخصّ الدراسة الجامعية. أمّا التلميذ في المدرسة فيقال عنه: Er geht in die Schule أو er lernt.",
-      },
-      {
-        de: "immer noch",
-        ar: "ما زال / لا يزال",
-        noteAr:
-          "تعبير من كلمتين يفيد استمرار الحال. في هذا المثال يأتي بعد الفعل المصرف: Er arbeitet immer noch. وقد يتغير الموضع بحسب تركيب الجملة والتركيز.",
-      },
-      {
-        de: "in der Mitte",
-        ar: "في الوسط",
-        noteAr:
-          "تعبير مكاني ثابت. وأخواته: links (يسار)، rechts (يمين)، oben (أعلى)، unten (أسفل) — وكلّها مفيدة لوصف الصور.",
-      },
-      {
-        de: "weit weg",
-        ar: "بعيد",
-        noteAr:
-          "تعبير من كلمتين، وضدّه in der Nähe (قريب). وتُستعمل مع sein: Die Familie ist weit weg.",
-      },
-      {
-        de: "telefonieren mit",
-        ar: "يتّصل هاتفياً بـ",
-        noteAr:
-          "الحرف mit يجرّ ما بعده حتماً: mit meinen Eltern. وستدرس هذا في باب الجرّ (Dativ).",
-      },
-      {
-        de: "jeden Sonntag",
-        ar: "كلّ يوم أحد",
-        noteAr:
-          "ظرف زمان في حالة النصب. والنمط عامّ: jeden Tag, jeden Montag, jede Woche.",
-      },
-      {
-        de: "die Freundin",
-        ar: "الصديقة / الشريكة العاطفية (بحسب السياق)",
-        noteAr:
-          "قد تعني صديقةً أو شريكةً عاطفية، سواء وردت مع eine أو meine؛ الأداة وحدها لا تحسم العلاقة. في هذه القصة لا يحدَّد نوع العلاقة، فاختر ترجمة محايدة أو اذكر الاحتمالين.",
-      },
-    ],
-    questions: [
-      {
-        id: "r1",
-        type: "multiple-choice",
-        instructionAr: "اقرأ الفقرة الثانية واختر:",
-        questionDe: "Was ist Amiras Mutter von Beruf?",
-        questionAr: "ما مهنة أمّ أميرة؟",
-        options: [
-          "Sie ist Lehrerin",
-          "Sie ist Ärztin",
-          "Sie ist Studentin",
-          "Sie arbeitet im Garten",
-        ],
-        correctIndex: 1,
-        explanation:
-          "النصّ: «meine Mutter Leila. Sie ist Ärztin». والفخّ أنّ مهنة المعلّم ذُكرت في الجملة السابقة مباشرةً لكنّها للأب كريم، والعمل في الحديقة للجدّ. فتتبّع الضمير sie لا الكلمة الأقرب.",
-        optionExplanations: [
-          "التعليم مهنة الأب كريم «Er ist Lehrer»؛ والأمّ «Sie ist Ärztin».",
-          undefined,
-          "النص يذكر أن يوسف وسونيا يدرسان في تونس، لكنه لا يقول إن الأم طالبة. مهنة الأم مذكورة صراحةً: «Sie ist Ärztin».",
-          "العمل في الحديقة «im Garten» للجدّ في الفقرة الرابعة، لا للأمّ «Sie ist Ärztin».",
-        ],
-        errorType: "vocabulary",
-        paragraph: 1,
-      },
-      {
-        id: "r2",
-        type: "multiple-choice",
-        instructionAr: "الفقرة الثالثة — انتبه لأداة الملكية:",
-        questionDe:
-          "Warum heißt es «seine Freundin» und nicht «ihre Freundin»?",
-        questionAr: "لماذا قيل seine Freundin لا ihre Freundin؟",
-        options: [
-          "Weil das Wort Freundin feminin ist",
-          "Weil der Besitzer Youssef ist, also maskulin",
-          "Weil Sonia an der Universität studiert",
-          "Weil Sonia eine Frau ist",
-        ],
-        correctIndex: 1,
-        explanation:
-          "الجذر يُختار بحسب المالك، ومالك الصديقة هو يوسف وهو مذكّر ⟵ الجذر sein. أمّا النهاية ‑e فهي التي جاءت من تأنيث Freundin. فالكلمة تحمل رسالتين: جذرها يقول «مالكها رجل»، ونهايتها تقول «المملوك مؤنّث».",
-        optionExplanations: [
-          "تأنيث Freundin يفسّر النهاية ‑e لا الجذر sein.",
-          undefined,
-          "دراسة سونيا في تونس لا أثر لها في اختيار الأداة؛ المالك المذكور هو يوسف.",
-          "كون سونيا امرأة يحدد جنس الاسم Freundin، لا جذر أداة الملكية؛ المالك في النص هو Youssef، لذلك يُستعمل sein.",
-        ],
-        errorType: "pronoun",
-        paragraph: 2,
-      },
-      {
-        id: "r3",
-        type: "multiple-choice",
-        instructionAr: "الفقرة الرابعة — من غير موجود في الصورة؟",
-        questionDe: "Wer von den genannten Personen ist nicht auf dem Foto?",
-        questionAr: "من من الأشخاص المذكورين ليس في الصورة؟",
-        options: ["Der Vater", "Die Mutter", "Die Oma", "Der Onkel"],
-        correctIndex: 3,
-        explanation:
-          "النصّ يقول: «Ihr Mann, mein Onkel, ist nicht auf dem Foto». هنا ihr أداة ملكية تعود على الخالة/العمة، والعبارة التوضيحية mein Onkel تؤكد أن زوجها هو العم/الخال. السياق يحدد المرجع؛ لا تعتمد على الكلمة التالية وحدها في كل استعمالات ihr.",
-        optionExplanations: [
-          "الأب ظاهر في الصورة: يقف على اليسار، «Links steht mein Vater».",
-          "الأم ظاهرة في الصورة: تجلس بجانب الأب، «Neben ihm sitzt meine Mutter».",
-          "الجدّة ظاهرة في الصورة: النص يذكر أنها تطبخ، كما أن الجدّين موجودان فيها.",
-          undefined,
-        ],
-        errorType: "vocabulary",
-        paragraph: 3,
-      },
-      {
-        id: "r4",
-        type: "multiple-choice",
-        instructionAr: "احسب من الفقرة الثالثة:",
-        questionDe: "Wie viele Geschwister hat Amira?",
-        questionAr: "كم أخاً وأختاً لأميرة؟",
-        options: [
-          "Ein Geschwister",
-          "Zwei Geschwister",
-          "Drei Geschwister",
-          "Keine Geschwister",
-        ],
-        correctIndex: 1,
-        explanation:
-          "النصّ: «Ich habe zwei Geschwister: einen Bruder und eine Schwester». يذكر النص اثنين صراحةً؛ أما المفرد ein Geschwister فنادر ومتخصص أو سويسري، لذا يتعلم المبتدئ عادة Bruder أو Schwester للفرد.",
-        optionExplanations: [
-          "صيغة مفردة نادرة، والنصّ يذكر عدداً صريحاً: «Ich habe zwei Geschwister».",
-          undefined,
-          "النص يذكر اثنين صراحةً: أخاً وأختاً. لا تُحسب أميرة ضمن Geschwister؛ فالكلمة هنا تعني إخوتها لا جميع الأبناء معها.",
-          "لها أخٌ وأخت صراحةً: «einen Bruder und eine Schwester»، لا «keine Geschwister».",
-        ],
-        errorType: "plural",
-        paragraph: 2,
-      },
-      {
-        id: "r5",
-        type: "multiple-choice",
-        instructionAr: "الفقرة الأخيرة — اختر الطريقة المذكورة صراحةً لبقاء أميرة على تواصل مع عائلتها:",
-        questionDe: "Wie hält Amira Kontakt zu ihrer Familie?",
-        questionAr: "كيف تبقى أميرة على تواصل مع عائلتها؟",
-        options: [
-          "Sie besucht sie jeden Monat in Tunis",
-          "Sie schreibt jeden Tag lange Briefe",
-          "Sie telefoniert jeden Sonntag mit ihren Eltern",
-          "Sie wohnt bei ihren Großeltern in Kairouan",
-        ],
-        correctIndex: 2,
-        explanation:
-          "النصّ يقول: «jeden Sonntag telefoniere ich mit meinen Eltern»؛ ومنه نعرف أنها تتصل بوالديها كل يوم أحد. هذا بند فهم قرائي؛ وورود ترتيب الكلمات في الجملة ليس ما يقيسه السؤال.",
-        optionExplanations: [
-          "لم تُذكر زيارات؛ العائلة weit weg.",
-          "لم تُذكر رسائل «Briefe schreiben»؛ بل «jeden Sonntag telefoniere ich mit meinen Eltern».",
-          undefined,
-          "أميرة تسكن اليوم في ألمانيا؛ لا يقول النص إنها تسكن مع جدّيها في القيروان.",
-        ],
-        errorType: "vocabulary",
-        paragraph: 4,
-      },
-    ],
-    redemittel: [
-      {
-        de: "Das ist ein Foto von meiner Familie.",
-        ar: "هذه صورة لعائلتي.",
-      },
-      {
-        de: "Links steht … / Rechts sitzt … / In der Mitte bin ich.",
-        ar: "على اليسار يقف… / على اليمين يجلس… / في الوسط أنا.",
-      },
-      {
-        de: "Ich habe zwei Geschwister: einen Bruder und eine Schwester.",
-        ar: "لديّ أخ وأخت.",
-      },
-      {
-        de: "Meine Mutter ist Ärztin und mein Vater ist Lehrer.",
-        ar: "أمّي طبيبة وأبي معلّم.",
-      },
-      {
-        de: "Meine Eltern sind seit … Jahren verheiratet.",
-        ar: "والداي متزوّجان منذ … سنة.",
-      },
-      {
-        de: "Jeden Sonntag telefoniere ich mit meiner Familie.",
-        ar: "أتّصل بعائلتي كلّ يوم أحد.",
-      },
-    ],
-    discussionAr:
-      "اكتب أو قل وصفاً لصورة حقيقية أو متخيّلة على منوال أميرة؛ لا حاجة إلى مشاركة صورة شخصية أو معلومات خاصة. ابدأ بـ Das ist ein Foto von …، ثم استخدم links / rechts / in der Mitte، واذكر ما تعرفه عن الأشخاص وصلتهم بك. جرّب mein/meine و sein/ihr في سياق مناسب، ثم راجع: من المالك؟ وما الاسم المملوك؟ وهل الصيغة في حالة الرفع؟",
-  };
+  id: "read-a1-02",
+  titleDe: "Ein Foto aus Kairouan",
+  titleAr: "صورة من القيروان",
+  textType: "erzaehlung",
+  paragraphs: [
+    "Foto von meiner Familie: Links steht meine Mutter, rechts sitzt mein Vater. In der Mitte bin ich. Meine Familie ist groß. Das Foto ist alt.",
+    "Meine Mutter ist Ärztin und mein Vater ist Lehrer. Meine Eltern sind seit 25 Jahren verheiratet.",
+    "Ich habe zwei Geschwister: einen Bruder und eine Schwester. Meine Schwester Nour ist noch klein. Sie ist sieben Jahre alt.",
+    "Der Onkel wohnt weit weg in Tunesien. Er ist nicht auf dem Foto.",
+    "Jeden Sonntag telefoniere ich mit meiner Familie. Ich vermisse sie sehr. Am Wochenende besuche ich sie manchmal.",
+  ],
+  paragraphsAr: [
+    "صورة من عائلتي: إلى اليسار أمي، وإلى اليمين أبي. وفي الوسط أنا. عائلتي كبيرة. الصورة قديمة.",
+    "أمي طبيبة وأبي معلم. والداي متزوجان منذ 25 سنة.",
+    "عندي أخ وأخت. أختي نور ما زالت صغيرة. عمرها سبع سنوات.",
+    "العم يسكن بعيداً في تونس. وهو ليس في الصورة.",
+    "كل يوم أحد أتصل بعائلتي هاتفياً. أشتاق إليهم كثيراً. في عطلة نهاية الأسبوع أزورهم أحياناً.",
+  ],
+  glossary: [
+    {
+      de: "das Foto",
+      ar: "الصورة",
+      noteAr: "محايدة، وجمعها الشائع die Fotos.",
+    },
+    {
+      de: "der Lehrer / die Ärztin",
+      ar: "المعلّم / الطبيبة",
+      noteAr: "المهن تأتي بعد sein بلا أداة: Er ist Lehrer. والمؤنّث بالنهاية ‑in: der Arzt ⟵ die Ärztin (مع إمالة).",
+    },
+    {
+      de: "verheiratet",
+      ar: "متزوّج",
+      noteAr: "صفة تُستعمل مع sein: Sie sind verheiratet. ومن أضدادها ledig (غير متزوج)؛ وتُستعملان لوصف الحالة الاجتماعية.",
+    },
+    {
+      de: "in der Mitte",
+      ar: "في الوسط",
+      noteAr: "تعبير مكاني ثابت. وأخواته: links (يسار)، rechts (يمين)، oben (أعلى)، unten (أسفل) — وكلّها مفيدة لوصف الصور.",
+    },
+    {
+      de: "weit weg",
+      ar: "بعيد",
+      noteAr: "تعبير من كلمتين، وضدّه in der Nähe (قريب). وتُستعمل مع sein: Die Familie ist weit weg.",
+    },
+    {
+      de: "telefonieren mit",
+      ar: "يتّصل هاتفياً بـ",
+      noteAr: "الحرف mit يجرّ ما بعده حتماً: mit meinen Eltern. وستدرس هذا في باب الجرّ (Dativ).",
+    },
+    {
+      de: "jeden Sonntag",
+      ar: "كلّ يوم أحد",
+      noteAr: "ظرف زمان في حالة النصب. والنمط عامّ: jeden Tag, jeden Montag, jede Woche.",
+    },
+    {
+      de: "die Geschwister",
+      ar: "الإخوة والأخوات",
+      noteAr: "جمع فقط؛ والمفرد der Bruder أو die Schwester.",
+    },
+    {
+      de: "vermissen",
+      ar: "يشتاق إلى / يفتقد",
+      noteAr: "يأخذ مفعوله مباشرة: Ich vermisse sie.",
+    },
+    {
+      de: "alt",
+      ar: "قديم / كبير في السن",
+      noteAr: "للأشياء قديم، وللأشخاص كبير السن؛ ومقابله neu وjung. وتُستعمل مع Jahre: Sie ist sieben Jahre alt.",
+    },
+    {
+      de: "klein",
+      ar: "صغير",
+      noteAr: "ومقابله groß؛ وفي النص: Meine Schwester Nour ist noch klein.",
+    },
+    {
+      de: "der Onkel",
+      ar: "العم",
+      noteAr: "أخو الأب أو الأم؛ والمؤنّث die Tante.",
+    },
+  ],
+  questions: [
+    {
+      id: "r1",
+      type: "multiple-choice",
+      instructionAr: "اقرأ الفقرة الثانية ثم اختر:",
+      questionDe: "Was ist die Mutter von Beruf?",
+      questionAr: "ما مهنة الأم؟",
+      options: [
+        "Lehrerin",
+        "Studentin",
+        "Ärztin",
+        "Köchin",
+      ],
+      correctIndex: 2,
+      explanation: "الفقرة الثانية: «Meine Mutter ist Ärztin».",
+      errorType: "vocabulary",
+      paragraph: 2,
+      optionExplanations: [
+        "لا — «Meine Mutter ist Ärztin und mein Vater ist Lehrer»؛ المعلّم هو الأب.",
+        "لا — النصّ لا يذكر أن الأم طالبة؛ «Meine Mutter ist Ärztin».",
+        undefined,
+        "لا — لم يُذكر الطبخ؛ «Meine Mutter ist Ärztin».",
+      ],
+    },
+    {
+      id: "r2",
+      type: "multiple-choice",
+      instructionAr: "اقرأ الفقرة الرابعة ثم اختر:",
+      questionDe: "Wer ist nicht auf dem Foto?",
+      questionAr: "من ليس في الصورة؟",
+      options: [
+        "Die Mutter",
+        "Der Vater",
+        "Ich",
+        "Der Onkel",
+      ],
+      correctIndex: 3,
+      explanation: "الفقرة الرابعة: «Er ist nicht auf dem Foto».",
+      errorType: "comprehension",
+      paragraph: 4,
+      optionExplanations: [
+        "لا — الأم في الصورة: «Links steht meine Mutter».",
+        "لا — الأب على اليمين في الصورة: «rechts sitzt mein Vater».",
+        "لا — المتحدث في الوسط: «In der Mitte bin ich».",
+        undefined,
+      ],
+    },
+    {
+      id: "r3",
+      type: "multiple-choice",
+      instructionAr: "اقرأ الفقرة الثالثة ثم اختر:",
+      questionDe: "Wie viele Geschwister hat die Person?",
+      questionAr: "كم أخاً أو أختاً لدى الشخص؟",
+      options: [
+        "Zwei",
+        "Drei",
+        "Eins",
+        "Keine",
+      ],
+      correctIndex: 0,
+      explanation: "الفقرة الثالثة: «zwei Geschwister».",
+      errorType: "vocabulary",
+      paragraph: 3,
+      optionExplanations: [
+        undefined,
+        "لا — «Ich habe zwei Geschwister: einen Bruder und eine Schwester».",
+        "لا — النصّ يقول «zwei Geschwister»، أي أخ وأخت.",
+        "لا — النصّ: «Ich habe zwei Geschwister».",
+      ],
+    },
+    {
+      id: "r4",
+      type: "multiple-choice",
+      instructionAr: "اقرأ الفقرة الثالثة ثم اختر:",
+      questionDe: "Wie alt ist die Schwester Nour?",
+      questionAr: "كم عمر الأخت نور؟",
+      options: [
+        "Zwei Jahre",
+        "Sieben Jahre",
+        "Siebzehn Jahre",
+        "Neun Jahre",
+      ],
+      correctIndex: 1,
+      explanation: "الفقرة الثالثة: «Sie ist sieben Jahre alt».",
+      errorType: "comprehension",
+      paragraph: 3,
+      optionExplanations: [
+        "لا — «Sie ist sieben Jahre alt»، لا سنتان.",
+        undefined,
+        "لا — النصّ يقول «sieben Jahre alt».",
+        "لا — الرقم في النصّ «sieben Jahre alt».",
+      ],
+    },
+    {
+      id: "r5",
+      type: "multiple-choice",
+      instructionAr: "اقرأ الفقرة الخامسة ثم اختر:",
+      questionDe: "Wie hält die Person Kontakt zur Familie?",
+      questionAr: "كيف يبقى الشخص على اتصال بعائلته؟",
+      options: [
+        "Sie schreibt nie",
+        "Sie besucht sie jeden Tag",
+        "Sie telefoniert jeden Sonntag",
+        "Sie wohnt bei ihr",
+      ],
+      correctIndex: 2,
+      explanation: "الفقرة الخامسة: «Jeden Sonntag telefoniere ich mit meiner Familie».",
+      errorType: "comprehension",
+      paragraph: 5,
+      optionExplanations: [
+        "لا — النصّ: «Jeden Sonntag telefoniere ich mit meiner Familie»، لا كتابة.",
+        "لا — النصّ يذكر الهاتف يوم الأحد: «Jeden Sonntag telefoniere ich»، لا زيارة يومية.",
+        undefined,
+        "لا — النصّ لا يذكر السكن معهم؛ «Jeden Sonntag telefoniere ich».",
+      ],
+    },
+  ],
+  redemittel: [
+    {
+      de: "Links steht meine Mutter, rechts sitzt mein Vater.",
+      ar: "على اليسار تقف أمي، وعلى اليمين يجلس أبي.",
+    },
+    {
+      de: "Ich habe zwei Geschwister: einen Bruder und eine Schwester.",
+      ar: "لديّ أخ وأخت.",
+    },
+    {
+      de: "Meine Mutter ist Ärztin und mein Vater ist Lehrer.",
+      ar: "أمي طبيبة وأبي معلّم.",
+    },
+    {
+      de: "Meine Eltern sind seit 25 Jahren verheiratet.",
+      ar: "والداي متزوجان منذ 25 سنة.",
+    },
+    {
+      de: "Jeden Sonntag telefoniere ich mit meiner Familie.",
+      ar: "أتّصل بعائلتي كلّ يوم أحد.",
+    },
+  ],
+  discussionAr: "اكتب أو قل وصفاً لصورة حقيقية أو متخيّلة على منوال أميرة؛ لا حاجة إلى مشاركة صورة شخصية أو معلومات خاصة. ابدأ بـ Das ist ein Foto von …، ثم استخدم links / rechts / in der Mitte، واذكر ما تعرفه عن الأشخاص وصلتهم بك. جرّب mein/meine و sein/ihr في سياق مناسب، ثم راجع: من المالك؟ وما الاسم المملوك؟ وهل الصيغة في حالة الرفع؟",
+};
 
 /* 5) الاستماع */
 export const listening: NonNullable<Lesson["listening"]> = {

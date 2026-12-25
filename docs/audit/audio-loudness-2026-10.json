@@ -3627,9 +3627,9 @@
    "sha256": "b6d9b9cc0aef128fb28777973b12cad9bc2b89c9f1c6df128768578a5faf23ee"
   },
   "public/audio/lessons/b1-04/ls-b1-04-3-3.mp3": {
-   "lufs": -19.3,
-   "true_peak_dbfs": -5.5,
-   "sha256": "9b782a9d7f1fd95e7255e7751b47f440b64ce3d560aa421f8d4385030e031278"
+   "lufs": -20.8,
+   "true_peak_dbfs": -1.2,
+   "sha256": "f8da45b9f70ad72d3354cad20511a78a0bdcf0a5fdfec4b3125350f441d6edef"
   },
   "public/audio/lessons/b1-04/ls-b1-04-3-4.mp3": {
    "lufs": -19.1,

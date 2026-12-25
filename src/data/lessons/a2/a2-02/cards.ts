@@ -158,7 +158,7 @@ export const flashcards: NonNullable<Lesson["flashcards"]> = [
     {
       id: "fc11",
       de: "sich erholen",
-      ar: "يتعافى، ينقه",
+      ar: "يتعافى",
       example: "Ich habe mich gut erholt.",
       exampleAr: "تعافيتُ جيداً.",
       level: "A2",

@@ -5,255 +5,230 @@
 import type { Lesson } from "@/types/lesson";
 
 export const reading: NonNullable<Lesson["reading"]> = {
-    id: "read-a1-05",
-    titleDe: "Ein ganz normaler Dienstag",
-    titleAr: "ثلاثاء عادي جداً",
-    textType: "blog",
-    paragraphs: [
-      "Heute ist Dienstag. Mein Name ist Tarek und ich arbeite als Krankenpfleger in einem Krankenhaus in Hamburg. Mein Tag beginnt sehr früh. Ich stehe immer um halb sechs auf, denn meine Schicht fängt um sieben Uhr an. Ich dusche schnell und ziehe mich an.",
-      "Um Viertel vor sechs frühstücke ich. Meistens esse ich nur ein Brötchen mit Käse und trinke einen starken Kaffee. Manchmal habe ich keine Zeit und nehme das Brötchen einfach mit. Dann fahre ich mit der U-Bahn zur Arbeit. Die Fahrt dauert zwanzig Minuten.",
-      "Im Krankenhaus ist immer viel los. Von sieben bis zwölf arbeite ich auf der Station. Um halb eins mache ich Mittagspause. Dann esse ich in der Kantine und rufe kurz meine Mutter an. Sie wohnt in Tunis und wir telefonieren fast jeden Tag.",
-      "Am Nachmittag habe ich oft Besprechungen. Um sechzehn Uhr ist meine Schicht zu Ende. Ich kaufe schnell im Supermarkt ein und fahre nach Hause. Zweimal pro Woche gehe ich noch ins Fitnessstudio, aber montags bin ich immer zu müde.",
-      "Am Abend koche ich und sehe ein bisschen fern. Um zehn Uhr räume ich die Küche auf und lese noch zwanzig Minuten. Ich gehe selten nach Mitternacht ins Bett, denn morgen früh klingelt der Wecker wieder um halb sechs. So ist mein Leben: anstrengend, aber ich mag meinen Beruf.",
-    ],
-    paragraphsAr: [
-      "اليوم يوم الثلاثاء. اسمي طارق وأعمل ممرّضاً في مستشفى بهامبورغ. يبدأ يومي باكراً جداً. أنهض دائماً في الخامسة والنصف، لأنّ نوبتي تبدأ في السابعة. أستحمّ سريعاً وأرتدي ملابسي.",
-      "أفطر في السادسة إلا ربعاً. غالباً آكل خبزةً صغيرة مع الجبن وأشرب قهوةً قوية. وأحياناً لا يكون عندي وقت، فأخذ الخبزة معي. ثم أذهب إلى العمل بقطار الأنفاق. تستغرق الرحلة عشرين دقيقة.",
-      "في المستشفى الحركة دائمة. أعمل في القسم من السابعة إلى الثانية عشرة. وفي الثانية عشرة والنصف آخذ استراحة الغداء. حينها آكل في المقصف وأتّصل بأمّي قليلاً. هي تسكن في تونس ونتحدّث هاتفياً كلّ يوم تقريباً.",
-      "بعد الظهر عندي اجتماعات كثيرة. وفي الرابعة عصراً تنتهي نوبتي. أتسوّق سريعاً من السوبرماركت وأعود إلى البيت. وأذهب إلى النادي مرّتين أسبوعياً، لكنّني يوم الاثنين أكون متعباً جداً دائماً.",
-      "في المساء أطبخ وأشاهد التلفاز قليلاً. وفي العاشرة أرتّب المطبخ وأقرأ عشرين دقيقة أخرى. نادراً ما أذهب إلى الفراش بعد منتصف الليل، لأنّ المنبّه سيرنّ غداً صباحاً في الخامسة والنصف من جديد. هكذا هي حياتي: متعبة، لكنّني أحبّ مهنتي.",
-    ],
-    glossary: [
-      {
-        de: "der Krankenpfleger",
-        ar: "الممرّض",
-        noteAr:
-          "مركّب من krank (مريض) و Pfleger (مقدّم رعاية)، والمؤنّث Krankenpflegerin. وتُستعمل أيضاً die Pflegefachkraft؛ وهي مؤنثة نحوياً، ويورد Duden أن المسمّى المهني في ألمانيا منذ 2020 هو Pflegefachfrau أو Pflegefachmann.",
-      },
-      {
-        de: "die Schicht",
-        ar: "نوبة العمل",
-        noteAr:
-          "مؤنّثة. من مركّباتها Frühschicht (نوبة صباحية) و Spätschicht (مسائية) و Nachtschicht (ليلية). وتشيع المناوبات في بعض وظائف التمريض، لكن طبيعة الدوام تختلف بحسب الوظيفة ومكان العمل.",
-      },
-      {
-        de: "das Brötchen",
-        ar: "خبزة صغيرة",
-        noteAr:
-          "تعني قطعة خبز صغيرة لا كعكة. وهي محايدة بسبب اللاحقة ‑chen، ويبقى شكل الجمع Brötchen نفسه.",
-      },
-      {
-        de: "die U-Bahn",
-        ar: "المترو / قطار الأنفاق",
-        noteAr:
-          "اختصار Untergrundbahn، ومؤنّثة لأنّ die Bahn مؤنّثة. ويصحبها mit + Dativ: mit der U-Bahn fahren.",
-      },
-      {
-        de: "die Fahrt dauert …",
-        ar: "تستغرق الرحلة…",
-        noteAr:
-          "يصف مدّة الرحلة أو الحدث: Die Fahrt dauert 20 Minuten. ولذكر الوقت الذي يحتاجه شخص، نقول غالباً: Ich brauche 20 Minuten.",
-      },
-      {
-        de: "Es ist viel los.",
-        ar: "الحركة كثيرة / المكان مزدحم",
-        noteAr:
-          "تعبير ثابت شديد الشيوع. ويُسأل به أيضاً: Was ist los? = ما الأمر؟ ما الخطب؟",
-      },
-      {
-        de: "die Station",
-        ar: "قسم / جناح في المستشفى",
-        noteAr: "في سياق المستشفى تعني وحدةً أو جناحاً يعمل فيه الطاقم؛ والمعنى يتحدد بالسياق.",
-      },
-      {
-        de: "das Fitnessstudio",
-        ar: "النادي الرياضي / صالة اللياقة البدنية",
-        noteAr: "المكان الذي تُمارَس فيه تمارين اللياقة؛ ويستعمل Duden أيضاً Fitnesscenter مرادفاً.",
-      },
-      {
-        de: "die Mittagspause",
-        ar: "استراحة الغداء",
-        noteAr:
-          "مؤنّثة. من التراكيب الشائعة eine Pause machen و eine Pause einlegen؛ احفظ التركيب الكامل ولا تنقل صياغة تعبير إنجليزي إلى الألمانية حرفياً.",
-      },
-      {
-        de: "die Kantine",
-        ar: "المقصف / مطعم المؤسّسة",
-        noteAr:
-          "تعني مطعم المؤسسة أو المقصف؛ ولا تدل الكلمة وحدها على أن الطعام مدعوم السعر.",
-      },
-      {
-        de: "die Besprechung",
-        ar: "الاجتماع",
-        noteAr:
-          "مؤنّثة بـ‑ung كعادة كلّ ما ينتهي بها. ومرادفها das Meeting و die Sitzung (أكثر رسمية).",
-      },
-      {
-        de: "zu Ende sein",
-        ar: "ينتهي",
-        noteAr:
-          "تعبير ثابت: Die Schicht ist zu Ende. ومرادفه الفعل enden أو aufhören (وهو منفصل: Es hört auf).",
-      },
-      {
-        de: "der Wecker",
-        ar: "المنبّه",
-        noteAr:
-          "مذكّر، من الفعل wecken (يوقظ). والفعل المصاحب: Der Wecker klingelt (يرنّ المنبّه).",
-      },
-      {
-        de: "anstrengend",
-        ar: "متعِب / مرهِق",
-        noteAr:
-          "صفة من الفعل sich anstrengen (يجهد نفسه). وضدّها entspannend (مريح).",
-      },
-    ],
-    questions: [
-      {
-        id: "r1",
-        type: "multiple-choice",
-        instructionAr: "الفقرة الأولى — دقّق في الساعة:",
-        questionDe: "Wann steht Tarek auf?",
-        questionAr: "متى ينهض طارق؟",
-        options: ["Um 6:30 Uhr", "Um 5:30 Uhr", "Um 7:00 Uhr", "Um 5:45 Uhr"],
-        correctIndex: 1,
-        explanation:
-          "النصّ يقول Ich stehe … um halb sechs auf: اسم halb هو الساعة التالية، لذلك halb sechs تعني الخامسة والنصف (5:30).",
-        optionExplanations: [
-          "هذا خطأ halb الشهير: العدّ نحو الأمام لا الخلف.",
-          undefined,
-          "السابعة «7:00» موعد بدء النوبة؛ والنهوض «Ich stehe … um halb sechs auf» = 5:30.",
-          "«halb sechs» تعني 5:30 لا 5:45؛ والفطور «Um Viertel vor sechs frühstücke ich».",
-        ],
-        errorType: "vocabulary",
-        paragraph: 0,
-      },
-      {
-        id: "r2",
-        type: "multiple-choice",
-        instructionAr: "الفقرة الثالثة — التواصل مع العائلة:",
-        questionDe: "Wie oft telefoniert Tarek mit seiner Mutter?",
-        questionAr: "كم مرّة يتّصل طارق بأمّه؟",
-        options: [
-          "Einmal pro Woche",
-          "Fast jeden Tag",
-          "Nie",
-          "Zweimal im Monat",
-        ],
-        correctIndex: 1,
-        explanation:
-          "النصّ: «wir telefonieren fast jeden Tag». وكلمة fast (تقريباً) تخفّف المطلق، فليست كلّ يوم حرفياً بل قريباً من ذلك.",
-        optionExplanations: [
-          "«zweimal pro Woche» تخصّ النادي الرياضي؛ والمكالمات «wir telefonieren fast jeden Tag».",
-          undefined,
-          "عكس النصّ: «wir telefonieren fast jeden Tag»، لا «nie».",
-          "لم يُذكر ترددٌ شهري «Zweimal im Monat»؛ والمذكور «fast jeden Tag».",
-        ],
-        errorType: "vocabulary",
-        paragraph: 2,
-      },
-      {
-        id: "r3",
-        type: "multiple-choice",
-        instructionAr: "الفقرة الرابعة — انتبه للاستثناء:",
-        questionDe: "Wie fühlt sich Tarek montags?",
-        questionAr: "كيف يشعر طارق أيام الاثنين؟",
-        options: [
-          "Er ist immer zu müde.",
-          "Er ist immer sehr hungrig.",
-          "Er ist nie müde.",
-          "Er ist sehr entspannt.",
-        ],
-        correctIndex: 0,
-        explanation:
-          "النصّ يقول حرفياً: «montags bin ich immer zu müde» — يكون متعباً جداً كل يوم اثنين. ولاحظ montags بحرفٍ صغير و‑s، أي كل اثنين عادةً.",
-        optionExplanations: [
-          undefined,
-          "لم يذكر النصّ الجوع؛ بل قال إنه يكون متعباً جداً يوم الاثنين.",
-          "هذا عكس «montags bin ich immer zu müde».",
-          "لم يصف الاثنين بأنه مريح؛ بل قال إنه يكون متعباً جداً.",
-        ],
-        errorType: "vocabulary",
-        paragraph: 3,
-      },
-      {
-        id: "r4",
-        type: "multiple-choice",
-        instructionAr: "انظر في بناء الجمل عبر النصّ:",
-        questionDe: "Warum heißt es «Um Viertel vor sechs frühstücke ich»?",
-        questionAr: "لماذا جاء الفاعل ich بعد الفعل في هذه الجملة؟",
-        options: [
-          "Weil frühstücken trennbar ist",
-          "Weil die Zeitangabe auf Position 1 steht",
-          "Weil es eine Frage ist",
-          "Weil das Subjekt im Plural steht",
-        ],
-        correctIndex: 1,
-        explanation:
-          "بدأت الجملة بعبارة الزمن Um Viertel vor sechs، ثم جاء الفعل المصرف frühstücke؛ وهذه قاعدة V2 في الجملة الرئيسية الخبرية.",
-        optionExplanations: [
-          "frühstücken فعل غير منفصل أصلاً.",
-          undefined,
-          "الجملة خبرية «frühstücke ich» لا استفهامية؛ والسؤال يكون «Wann frühstückst du?».",
-          "ich مفرد، لذلك لا يطابق وصف الخيار للفاعل الجمع.",
-        ],
-        errorType: "word-order",
-        paragraph: 1,
-      },
-      {
-        id: "r5",
-        type: "multiple-choice",
-        instructionAr: "الفقرة الخامسة — كيف يقيّم طارق حياته؟",
-        questionDe: "Wie findet Tarek sein Leben?",
-        questionAr: "كيف يرى طارق حياته؟",
-        options: [
-          "Langweilig und viel zu einfach",
-          "Anstrengend, aber er mag seinen Beruf",
-          "Er möchte bald den Beruf wechseln",
-          "Er hat viel zu wenig Freizeit",
-        ],
-        correctIndex: 1,
-        explanation:
-          "الجملة الأخيرة: «anstrengend, aber ich mag meinen Beruf». والرابط aber يقيم توازناً بين الجهد والرضا — وهو نمطٌ تعبيري مفيد لوصف أيّ عمل.",
-        optionExplanations: [
-          "وصفه بالمتعب «anstrengend» لا بالرتيب «langweilig und viel zu einfach».",
-          undefined,
-          "لم يذكر تغيير المهنة «den Beruf wechseln»؛ بل «ich mag meinen Beruf».",
-          "لم يشتكِ قلّة وقت الفراغ «zu wenig Freizeit»؛ والتقييم «anstrengend, aber ich mag meinen Beruf».",
-        ],
-        errorType: "vocabulary",
-        paragraph: 4,
-      },
-    ],
-    redemittel: [
-      {
-        de: "Mein Tag beginnt um halb sechs. Ich stehe immer früh auf.",
-        ar: "يبدأ يومي في الخامسة والنصف. أنهض دائماً باكراً.",
-      },
-      {
-        de: "Meine Schicht fängt um sieben Uhr an und ist um sechzehn Uhr zu Ende.",
-        ar: "تبدأ نوبتي في السابعة وتنتهي في الرابعة.",
-      },
-      {
-        de: "Ich fahre mit der U-Bahn zur Arbeit. Die Fahrt dauert zwanzig Minuten.",
-        ar: "أذهب إلى العمل بالمترو. تستغرق الرحلة عشرين دقيقة.",
-      },
-      {
-        de: "Meistens frühstücke ich, aber manchmal habe ich keine Zeit.",
-        ar: "غالباً أفطر، لكن أحياناً لا وقت لديّ.",
-      },
-      {
-        de: "Zweimal pro Woche gehe ich ins Fitnessstudio.",
-        ar: "أذهب إلى النادي مرّتين أسبوعياً.",
-      },
-      {
-        de: "Am Abend sehe ich fern und gehe selten nach Mitternacht ins Bett.",
-        ar: "في المساء أشاهد التلفاز ونادراً ما أذهب إلى الفراش بعد منتصف الليل.",
-      },
-    ],
-    discussionAr:
-      "اكتب أو قل ثلاثاً أو أربع جمل قصيرة عن يوم عادي: اذكر نشاطاً صباحاً وآخر مساءً، واستعمل فعلاً منفصلاً ووقتاً أو ظرف تكرار. يمكنك اختيار الأوقات والأنشطة التي تناسبك.",
-  };
-
+  id: "read-a1-05",
+  titleDe: "Ein ganz normaler Dienstag",
+  titleAr: "ثلاثاء عادي جداً",
+  textType: "blog",
+  paragraphs: [
+    "Ich heiße Tarek. Heute ist Dienstag. Mein Tag beginnt um halb sechs, denn ich arbeite als Krankenpfleger. Ich stehe früh auf. Der Wecker klingelt um halb sechs. Zuerst dusche ich.",
+    "Meine Schicht fängt um sieben Uhr an und ist um sechzehn Uhr zu Ende. Ich fahre mit der U-Bahn zur Arbeit. Die Fahrt dauert zwanzig Minuten. Das Krankenhaus ist groß. Um Viertel vor sechs frühstücke ich schnell.",
+    "In der Mittagspause esse ich in der Kantine. Am Abend sehe ich fern. Am Wochenende möchte ich lange fernsehen.",
+    "Zweimal pro Woche gehe ich ins Fitnessstudio. Montags bin ich immer müde, weil die Woche lang ist.",
+    "Ich rufe meine Mutter fast jeden Tag an. Um Mitternacht gehe ich selten ins Bett.",
+  ],
+  paragraphsAr: [
+    "اسمي طارق. اليوم الثلاثاء. يبدأ يومي في الخامسة والنصف، لأني أعمل ممرضاً. أستيقظ مبكراً. يرنّ المنبّه في الخامسة والنصف. أستحم أولاً.",
+    "تبدأ نوبتي في السابعة وتنتهي في الرابعة عصراً. أذهب إلى العمل بالمترو. الرحلة تستغرق عشرين دقيقة. المستشفى كبير. أفطر في السادسة إلا ربعاً بسرعة.",
+    "في استراحة الظهر آكل في المقصف. في المساء أشاهد التلفاز. في عطلة نهاية الأسبوع أريد أن أشاهد التلفاز طويلاً.",
+    "مرتين في الأسبوع أذهب إلى النادي الرياضي. أكون دائماً متعباً أيام الإثنين لأن الأسبوع طويل.",
+    "أتصل بأمي تقريباً كل يوم. نادراً ما أذهب إلى السرير بعد منتصف الليل.",
+  ],
+  glossary: [
+    {
+      de: "der Krankenpfleger",
+      ar: "الممرّض",
+      noteAr: "مركّب من krank (مريض) و Pfleger (مقدّم رعاية)، والمؤنّث Krankenpflegerin. وتُستعمل أيضاً die Pflegefachkraft؛ وهي مؤنثة نحوياً، ويورد Duden أن المسمّى المهني في ألمانيا منذ 2020 هو Pflegefachfrau أو Pflegefachmann.",
+    },
+    {
+      de: "die Schicht",
+      ar: "نوبة العمل",
+      noteAr: "مؤنّثة. من مركّباتها Frühschicht (نوبة صباحية) و Spätschicht (مسائية) و Nachtschicht (ليلية). وتشيع المناوبات في بعض وظائف التمريض، لكن طبيعة الدوام تختلف بحسب الوظيفة ومكان العمل.",
+    },
+    {
+      de: "die U-Bahn",
+      ar: "المترو / قطار الأنفاق",
+      noteAr: "اختصار Untergrundbahn، ومؤنّثة لأنّ die Bahn مؤنّثة. ويصحبها mit + Dativ: mit der U-Bahn fahren.",
+    },
+    {
+      de: "die Fahrt dauert …",
+      ar: "تستغرق الرحلة…",
+      noteAr: "يصف مدّة الرحلة أو الحدث: Die Fahrt dauert 20 Minuten. ولذكر الوقت الذي يحتاجه شخص، نقول غالباً: Ich brauche 20 Minuten.",
+    },
+    {
+      de: "das Fitnessstudio",
+      ar: "النادي الرياضي / صالة اللياقة البدنية",
+      noteAr: "المكان الذي تُمارَس فيه تمارين اللياقة؛ ويستعمل Duden أيضاً Fitnesscenter مرادفاً.",
+    },
+    {
+      de: "die Mittagspause",
+      ar: "استراحة الغداء",
+      noteAr: "مؤنّثة. من التراكيب الشائعة eine Pause machen و eine Pause einlegen؛ احفظ التركيب الكامل ولا تنقل صياغة تعبير إنجليزي إلى الألمانية حرفياً.",
+    },
+    {
+      de: "die Kantine",
+      ar: "المقصف / مطعم المؤسّسة",
+      noteAr: "تعني مطعم المؤسسة أو المقصف؛ ولا تدل الكلمة وحدها على أن الطعام مدعوم السعر.",
+    },
+    {
+      de: "zu Ende sein",
+      ar: "ينتهي",
+      noteAr: "تعبير ثابت: Die Schicht ist zu Ende. ومرادفه الفعل enden أو aufhören (وهو منفصل: Es hört auf).",
+    },
+    {
+      de: "fernsehen",
+      ar: "يشاهد التلفاز",
+      noteAr: "فعل قابل للفصل: ich sehe fern؛ وهنا: Am Abend sehe ich fern.",
+    },
+    {
+      de: "die Mitternacht",
+      ar: "منتصف الليل",
+      noteAr: "مؤنّثة؛ وفي النص: Um Mitternacht gehe ich selten ins Bett.",
+    },
+    {
+      de: "früh",
+      ar: "مبكراً / في الصباح الباكر",
+      noteAr: "ظرف زمان؛ وفي النص: Ich stehe früh auf.",
+    },
+  ],
+  questions: [
+    {
+      id: "r1",
+      type: "multiple-choice",
+      instructionAr: "اقرأ الفقرة الأولى ثم اختر:",
+      questionDe: "Wann steht Tarek auf?",
+      questionAr: "متى يستيقظ طارق؟",
+      options: [
+        "Um sieben Uhr",
+        "Um Mitternacht",
+        "Um halb sechs",
+        "Um sechzehn Uhr",
+      ],
+      correctIndex: 2,
+      explanation: "الفقرة الأولى: «Mein Tag beginnt um halb sechs» (halb sechs = 5:30).",
+      errorType: "vocabulary",
+      paragraph: 1,
+      optionExplanations: [
+        "لا — «Um sieben Uhr» بداية النوبة لا الاستيقاظ: «Meine Schicht fängt um sieben Uhr an».",
+        "لا — «Um Mitternacht gehe ich selten ins Bett»، وقت النوم لا الاستيقاظ.",
+        undefined,
+        "لا — «Um sechzehn Uhr» نهاية النوبة: «ist um sechzehn Uhr zu Ende».",
+      ],
+    },
+    {
+      id: "r2",
+      type: "multiple-choice",
+      instructionAr: "اقرأ الفقرة الخامسة ثم اختر:",
+      questionDe: "Wie oft telefoniert Tarek mit seiner Mutter?",
+      questionAr: "كم مرة يتصل طارق بأمه؟",
+      options: [
+        "Nie",
+        "Einmal im Jahr",
+        "Zweimal pro Woche",
+        "Fast jeden Tag",
+      ],
+      correctIndex: 3,
+      explanation: "الفقرة الخامسة: «Ich rufe meine Mutter fast jeden Tag an».",
+      errorType: "comprehension",
+      paragraph: 5,
+      optionExplanations: [
+        "لا — النصّ: «Ich rufe meine Mutter fast jeden Tag an».",
+        "لا — «Einmal im Jahr» لم يُذكر؛ النصّ: «fast jeden Tag».",
+        "لا — «Zweimal pro Woche» يخص النادي الرياضي: «Zweimal pro Woche gehe ich ins Fitnessstudio».",
+        undefined,
+      ],
+    },
+    {
+      id: "r3",
+      type: "multiple-choice",
+      instructionAr: "اقرأ الفقرة الرابعة ثم اختر:",
+      questionDe: "Wie fühlt sich Tarek montags?",
+      questionAr: "كيف يشعر طارق أيام الإثنين؟",
+      options: [
+        "Immer müde",
+        "Immer glücklich",
+        "Sehr nervös",
+        "Krank",
+      ],
+      correctIndex: 0,
+      explanation: "الفقرة الرابعة: «Montags bin ich immer müde».",
+      errorType: "comprehension",
+      paragraph: 4,
+      optionExplanations: [
+        undefined,
+        "لا — النصّ: «Montags bin ich immer müde»، لا سعيداً.",
+        "لا — «Sehr nervös» لم يُذكر؛ النصّ: «Montags bin ich immer müde».",
+        "لا — «Krank» لم يُذكر؛ النصّ: «Montags bin ich immer müde, weil die Woche lang ist».",
+      ],
+    },
+    {
+      id: "r4",
+      type: "multiple-choice",
+      instructionAr: "اقرأ الفقرة الأولى ثم اختر:",
+      questionDe: "Welcher Teil des Verbs steht am Satzende in „Ich stehe früh auf“?",
+      questionAr: "أي جزء من الفعل يقع في آخر الجملة؟",
+      options: [
+        "stehe",
+        "auf",
+        "früh",
+        "Ich",
+      ],
+      correctIndex: 1,
+      explanation: "الفعل المنفصل aufstehen: الجزء auf يقع في آخر الجملة.",
+      errorType: "word-order",
+      paragraph: 1,
+      optionExplanations: [
+        "لا — «stehe» الفعل المصرّف في الوسط، لا الجزء الأخير.",
+        undefined,
+        "لا — «früh» ظرف في وسط الجملة: «Ich stehe früh auf».",
+        "لا — «Ich» الفاعل في أول الجملة، لا في آخرها.",
+      ],
+    },
+    {
+      id: "r5",
+      type: "multiple-choice",
+      instructionAr: "اقرأ الفقرة الثانية ثم اختر:",
+      questionDe: "Wie lange dauert die Fahrt zur Arbeit?",
+      questionAr: "كم تستغرق الرحلة إلى العمل؟",
+      options: [
+        "Zehn Minuten",
+        "Eine Stunde",
+        "Zwanzig Minuten",
+        "Sechzehn Minuten",
+      ],
+      correctIndex: 2,
+      explanation: "الفقرة الثانية: «Die Fahrt dauert zwanzig Minuten».",
+      errorType: "comprehension",
+      paragraph: 2,
+      optionExplanations: [
+        "لا — النصّ: «Die Fahrt dauert zwanzig Minuten»، لا عشر دقائق.",
+        "لا — الرحلة «zwanzig Minuten»، لا ساعة.",
+        undefined,
+        "لا — «sechzehn» وقت نهاية النوبة، لا مدة الرحلة: «Die Fahrt dauert zwanzig Minuten».",
+      ],
+    },
+  ],
+  redemittel: [
+    {
+      de: "Mein Tag beginnt um halb sechs.",
+      ar: "يبدأ يومي في الخامسة والنصف.",
+    },
+    {
+      de: "Ich stehe früh auf.",
+      ar: "أستيقظ مبكراً.",
+    },
+    {
+      de: "Meine Schicht fängt um sieben Uhr an und ist um sechzehn Uhr zu Ende.",
+      ar: "تبدأ نوبتي في السابعة وتنتهي في الرابعة عصراً.",
+    },
+    {
+      de: "Ich fahre mit der U-Bahn zur Arbeit.",
+      ar: "أذهب إلى العمل بمترو الأنفاق.",
+    },
+    {
+      de: "Die Fahrt dauert zwanzig Minuten.",
+      ar: "الرحلة تستغرق عشرين دقيقة.",
+    },
+    {
+      de: "Zweimal pro Woche gehe ich ins Fitnessstudio.",
+      ar: "مرتين في الأسبوع أذهب إلى النادي الرياضي.",
+    },
+    {
+      de: "Um Mitternacht gehe ich selten ins Bett.",
+      ar: "نادراً ما أذهب إلى السرير عند منتصف الليل.",
+    },
+  ],
+  discussionAr: "اكتب أو قل ثلاثاً أو أربع جمل قصيرة عن يوم عادي: اذكر نشاطاً صباحاً وآخر مساءً، واستعمل فعلاً منفصلاً ووقتاً أو ظرف تكرار. يمكنك اختيار الأوقات والأنشطة التي تناسبك.",
+};
 
 export const listening: NonNullable<Lesson["listening"]> = {
     items: [

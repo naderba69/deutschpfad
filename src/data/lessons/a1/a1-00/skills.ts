@@ -6,241 +6,224 @@ import type { Lesson } from "@/types/lesson";
 
 /* 4) القراءة */
 export const reading: NonNullable<Lesson["reading"]> = {
-    id: "read-a1-00",
-    titleDe: "Im Sprachenzentrum: Wie schreibt man das?",
-    titleAr: "في مركز اللغات: كيف يُكتب هذا؟",
-    textType: "dialog",
-    paragraphs: [
-      "Frau Weber arbeitet im Sprachenzentrum in Leipzig. Heute kommt ein neuer Student. Er möchte einen Deutschkurs machen. Frau Weber nimmt ein Formular und einen Stift. Sie fragt freundlich: Guten Tag! Wie heißen Sie bitte?",
-      "Der Student antwortet: Guten Tag! Ich heiße Youssef Chaabane. Frau Weber schreibt und fragt dann: Chaabane? Wie schreibt man das? Buchstabieren Sie bitte! Der Student buchstabiert langsam: C wie Cäsar, H wie Heinrich, A wie Anton, A wie Anton, B wie Berta, A wie Anton, N wie Nordpol, E wie Emil.",
-      "Danke schön, sagt Frau Weber. Und woher kommen Sie? Ich komme aus Tunesien, antwortet Youssef. Und wo wohnen Sie jetzt? Ich wohne in der Goethestraße, Nummer zwölf. Frau Weber lächelt: Die Goethestraße kenne ich gut. Sie schreiben das mit ß, nicht mit ss.",
-      "Zum Schluss fragt Frau Weber: Und Ihre Telefonnummer? Youssef sagt die Nummer langsam: null, drei, vier, eins, sieben, neun. Sehr gut, sagt Frau Weber. Ihr Kurs beginnt am Montag um neun Uhr, Raum vier. Auf Wiedersehen und bis Montag! Youssef sagt: Vielen Dank! Auf Wiedersehen!",
-    ],
-    paragraphsAr: [
-      "تعمل السيدة فيبر في مركز اللغات بمدينة لايبتسيغ. اليوم يأتي طالب جديد يودّ الالتحاق بدورة ألمانية. تأخذ السيدة فيبر استمارة وقلماً وتسأل بلطف: طاب يومك! ما اسمك من فضلك؟",
-      "يجيب الطالب: طاب يومك! اسمي يوسف شعبان. تكتب السيدة فيبر ثمّ تسأل: شعبان؟ كيف يُكتب هذا؟ تهجَّ من فضلك! فيتهجّى الطالب ببطء: C كما في تسيزار، H كما في هاينريش، A كما في أنطون، A كما في أنطون، B كما في بيرتا، A كما في أنطون، N كما في نوردبول، E كما في إميل.",
-      "تقول السيدة فيبر: شكراً جزيلاً. ومن أين أنت؟ فيجيب يوسف: أنا من تونس. وأين تسكن الآن؟ أسكن في شارع غوته، رقم اثني عشر. تبتسم السيدة فيبر: أعرف شارع غوته جيداً. تكتبونه بـ ß لا بـ ss.",
-      "وفي الختام تسأل السيدة فيبر: ورقم هاتفك؟ فيقول يوسف الرقم ببطء: صفر، ثلاثة، أربعة، واحد، سبعة، تسعة. تقول السيدة فيبر: ممتاز. تبدأ دورتك يوم الاثنين في التاسعة، القاعة رقم أربعة. إلى اللقاء وإلى يوم الاثنين! فيقول يوسف: شكراً جزيلاً! إلى اللقاء!",
-    ],
-    glossary: [
-      {
-        de: "das Sprachenzentrum",
-        ar: "مركز اللغات",
-        noteAr:
-          "كلمة مركّبة: Sprachen (لغات) + Zentrum (مركز). وجنس المركّب من جزئه الأخير: das Zentrum ⟵ das Sprachenzentrum.",
-      },
-      {
-        de: "buchstabieren",
-        ar: "يتهجّى",
-        noteAr:
-          "من der Buchstabe (الحرف). فعلٌ منتظم، وهو أهمّ فعل في هذا الدرس عملياً.",
-      },
-      {
-        de: "das Formular",
-        ar: "الاستمارة",
-        noteAr:
-          "كلمة شائعة في الاستمارات والمعاملات. الجمع: die Formulare."
-      },
-      {
-        de: "wie schreibt man das?",
-        ar: "كيف يُكتب هذا؟",
-        noteAr:
-          "man ضمير عامّ لا يُترجم («المرء/يُفعَل»)، ويأخذ الفعل معه صيغة الغائب المفرد: man schreibt.",
-      },
-      {
-        de: "langsam",
-        ar: "ببطء / بطيء",
-        noteAr:
-          "ضدّه schnell. وتُستعمل ظرفاً بلا أيّ نهاية: Sprechen Sie bitte langsam!",
-      },
-      {
-        de: "freundlich",
-        ar: "ودود / بلطف",
-        noteAr:
-          "من der Freund (الصديق) + النهاية ‑lich التي تصنع الصفات، كما في herzlich و täglich.",
-      },
-      {
-        de: "die Telefonnummer",
-        ar: "رقم الهاتف",
-        noteAr:
-          "مركّبة أيضاً، وجنسها من die Nummer. يمكن قراءة أرقام الهاتف فرادى أو في مجموعات بحسب العرف والموقف؛ يعرضها هذا الحوار فرادى للتدريب."
-      },
-      {
-        de: "der Raum",
-        ar: "القاعة / الغرفة",
-        noteAr:
-          "الجمع بالإمالة: die Räume — مثالٌ حيّ على أنّ ä علامة جمع لا زخرفة.",
-      },
-      {
-        de: "zum Schluss",
-        ar: "في الختام / أخيراً",
-        noteAr: "تعبير رابط يُستعمل في الكلام والكتابة معاً لإنهاء سلسلة.",
-      },
-      {
-        de: "lächeln",
-        ar: "يبتسم",
-        noteAr:
-          "لاحظ ä فيه. ولا تخلطه بـ lachen (يضحك): في lachen يأتي ach-Laut [x] بعد a، وفي lächeln يظهر ich-Laut [ç] بعد ä؛ لا يطابقه حرف عربي تماماً."
-      },
-      {
-        de: "kennen",
-        ar: "يعرف (شخصاً أو مكاناً)",
-        noteAr:
-          "يُستعمل kennen غالباً لمعرفة شخص أو مكان أو شيء، و wissen لمعرفة معلومة أو حقيقة. هذا فرق إرشادي بين الفعلين، ولا يطابق تقسيماً عربياً ثابتاً في كل السياقات."
-      },
-      {
-        de: "Vielen Dank!",
-        ar: "شكراً جزيلاً!",
-        noteAr:
-          "تعبير شائع للشكر. من الردود المناسبة بحسب السياق: Bitte schön! أو Gern geschehen!",
-      },
-    ],
-    questions: [
-      {
-        id: "r1",
-        type: "multiple-choice",
-        instructionAr: "اقرأ الفقرة الأولى ثمّ اختر:",
-        questionDe: "Wo arbeitet Frau Weber?",
-        questionAr: "أين تعمل السيدة فيبر؟",
-        options: [
-          "In einer Schule",
-          "Im Sprachenzentrum",
-          "In einem Büro in Tunesien",
-          "An der Universität",
-        ],
-        correctIndex: 1,
-        explanation:
-          "الجملة الأولى تنصّ: «Frau Weber arbeitet im Sprachenzentrum in Leipzig». وانتبه إلى أنّ Leipzig هي المدينة، أما مكان العمل الأدقّ فهو Sprachenzentrum.",
-        optionExplanations: [
-          "لم تُذكر مدرسة «eine Schule»؛ والنصّ «arbeitet im Sprachenzentrum in Leipzig».",
-          undefined,
-          "تونس بلد يوسف «Youssef» لا مكان عملها؛ ومكتبها ليس «in einem Büro in Tunesien».",
-          "لم تُذكر جامعة «an der Universität» في النصّ؛ والمكان «Sprachenzentrum».",
-        ],
-        errorType: "vocabulary",
-        paragraph: 0,
-      },
-      {
-        id: "r2",
-        type: "multiple-choice",
-        instructionAr: "انتبه لطريقة التهجّي في الفقرة الثانية:",
-        questionDe: "Warum sagt Youssef: A wie Anton?",
-        questionAr: "لماذا يقول يوسف: A كما في أنطون؟",
-        options: [
-          "Weil Anton sein Freund ist und sie sich kennen",
-          "Weil er die traditionelle Buchstabiertafel benutzt",
-          "Weil er den Buchstaben vergessen hat und nachfragt",
-          "Weil Anton auch im Kurs ist und dort wartet",
-        ],
-        correctIndex: 1,
-        explanation:
-          "تُستخدم كلمات وأسماء توضيحية لتمييز الحروف عند التهجّي. Anton و Berta و Emil من جدول تهجٍّ ألماني تقليدي؛ لا نقدّم هذه القائمة على أنها معيار DIN 5009 الحالي، الذي يعتمد أسماء مدن. الغرض توضيح الحرف لا ذكر أشخاص بأعيانهم.",
-        optionExplanations: [
-          "Anton كلمة توضيحية من جدول تهجٍّ تقليدي، وليس صديقاً مذكوراً في النصّ.",
-          undefined,
-          "لم ينسَ الحرف «den Buchstaben vergessen»؛ بل يتهجّى بدقّة: «A wie Anton».",
-          "لا يذكر النصّ صديقاً اسمه Anton؛ هو اسمٌ توضيحي من جدول تهجٍّ تقليدي.",
-        ],
-        errorType: "vocabulary",
-        paragraph: 1,
-      },
-      {
-        id: "r3",
-        type: "multiple-choice",
-        instructionAr: "الفقرة الثالثة — ركّز على الإملاء:",
-        questionDe: "Wie schreibt man den Straßennamen richtig?",
-        questionAr: "كيف يُكتب اسم الشارع كتابةً صحيحة؟",
-        options: [
-          "Goethestrasse",
-          "Goethestraße",
-          "Göthestraße",
-          "Goetestrasse",
-        ],
-        correctIndex: 1,
-        explanation:
-          "النصّ يصرّح: «Sie schreiben das mit ß, nicht mit ss». والقاعدة تؤيّده: حرف a في Straße طويل، والعلّة الطويلة يليها ß لا ss. أمّا Goethe فتُكتب oe لأنّه اسم علم تاريخي حُفظ رسمه القديم.",
-        optionExplanations: [
-          "الكتابة بـ«ss» سويسرية؛ والنصّ ينصّ «Sie schreiben das mit ß, nicht mit ss».",
-          undefined,
-          "لا إمالة في اسم غوته؛ بل يُكتب «oe» كما في «Goethestraße».",
-          "خطآن معاً: نقص «h» في «Goetestrasse» و«ss» بدل «ß».",
-        ],
-        errorType: "spelling",
-        paragraph: 2,
-      },
-      {
-        id: "r4",
-        type: "multiple-choice",
-        instructionAr: "الفقرة الرابعة — المعلومة الزمنية:",
-        questionDe: "Wann beginnt der Kurs?",
-        questionAr: "متى تبدأ الدورة؟",
-        options: [
-          "Am Montag um neun Uhr",
-          "Am Sonntag um vier Uhr",
-          "Am Montag um zwölf Uhr",
-          "Heute um neun Uhr",
-        ],
-        correctIndex: 0,
-        explanation:
-          "النصّ: «Ihr Kurs beginnt am Montag um neun Uhr, Raum vier». والفخّ أنّ العدد أربعة وردَ فعلاً لكنّه رقم القاعة لا الساعة، والعدد اثنا عشر ورد لكنّه رقم البيت — فقراءة العدد وحده دون سياقه تُوقع في الخطأ.",
-        optionExplanations: [
-          undefined,
-          "لم يُذكر الأحد «am Sonntag»؛ و«vier» في النصّ رقم القاعة «Raum vier».",
-          "اليوم صحيح لكن الساعة لا؛ و«zwölf» في النصّ رقم البيت لا الساعة «neun Uhr».",
-          "الساعة صحيحة لكن اليوم لا؛ والبداية «am Montag» لا «heute».",
-        ],
-        errorType: "vocabulary",
-        paragraph: 3,
-      },
-      {
-        id: "r5",
-        type: "multiple-choice",
-        instructionAr: "سؤال نطق مبني على النصّ:",
-        questionDe: "Welches Wort spricht man mit dem harten ach-Laut?",
-        questionAr: "أيّ كلمة تُنطق فيها ch خاءً غليظة؟",
-        options: ["nicht", "ich", "Buchstabe", "lächelt"],
-        correctIndex: 2,
-        explanation:
-          "في Buchstabe يأتي ch بعد u، فيظهر ach-Laut [x]. أمّا nicht و ich و lächelt ففيها ich-Laut [ç]، وهو ليس الشين العربية؛ التقريب الكتابي لا يعلّم النطق وحده، فاستمع إلى أمثلة موثوقة.",
-        optionExplanations: [
-          "في «nicht» يظهر ich-Laut [ç]، وهو ليس الشين العربية ولا الخاء الغليظة.",
-          "في «ich» يظهر ich-Laut [ç]؛ لا يطابق الشين العربية. أمّا ach-Laut [x] فيظهر في «Buch».",
-          undefined,
-          "في «lächelt» يظهر ich-Laut [ç]، لا ach-Laut [x]؛ ولا تمثل «ش» العربية الصوتين بدقة.",
-        ],
-        errorType: "spelling",
-        paragraph: 1,
-      },
-    ],
-    redemittel: [
-      {
-        de: "Wie heißen Sie bitte? — Ich heiße …",
-        ar: "ما اسمك من فضلك؟ — اسمي …",
-      },
-      {
-        de: "Wie schreibt man das? — Buchstabieren Sie bitte!",
-        ar: "كيف يُكتب هذا؟ — تهجَّ من فضلك!",
-      },
-      {
-        de: "A wie Anton, B wie Berta, E wie Emil.",
-        ar: "أ كما في أنطون، ب كما في بيرتا… (أمثلة تقليدية؛ أما جدول DIN 5009 الحالي فيستخدم أسماء مدن)"
-      },
-      {
-        de: "Können Sie das bitte langsam wiederholen?",
-        ar: "هل يمكنك إعادته ببطء من فضلك؟",
-      },
-      {
-        de: "Ich wohne in der …straße, Nummer …",
-        ar: "أسكن في شارع …، رقم …",
-      },
-      {
-        de: "Vielen Dank! — Auf Wiedersehen!",
-        ar: "شكراً جزيلاً! — إلى اللقاء!",
-      },
-    ],
-    discussionAr:
-      "تخيّل أنّك في مكتب التسجيل: تهجَّ اسمك الكامل بالألمانية مستعملاً جدول التهجّي (X wie …)، ثمّ اذكر شارعك ورقم هاتفك رقماً رقماً. سجّل نفسك بالهاتف واستمع: هل نطقتَ W ڤاءً؟ وهل جعلتَ ei آيَ؟ وهل همستَ آخر Tag؟ أعد المحاولة حتى تسلم الثلاثة.",
-  };
+  id: "read-a1-00",
+  titleDe: "Im Sprachenzentrum: Wie schreibt man das?",
+  titleAr: "في مركز اللغات: كيف يُكتب هذا؟",
+  textType: "dialog",
+  paragraphs: [
+    "Sprachenzentrum Leipzig – neuer Kurs: Deutsch A1, Montag um neun Uhr, Raum vier. Der Kurs ist für Studenten und Berufstätige.",
+    "Name: Youssef Chaabane. Buchstabieren: C wie Cäsar, H wie Heinrich, A wie Anton, A wie Anton, B wie Berta, A wie Anton, N wie Nordpol, E wie Emil.",
+    "Adresse: Goethestraße 12, Leipzig. Telefon: null, drei, vier, eins, sieben, neun.",
+    "Hinweis: In Buchstabe spricht man ch wie in Buch (der harte ach-Laut). Bitte buchstabieren Sie langsam! Sie dürfen fragen, und der Lehrer antwortet langsam. Bringen Sie bitte einen Stift mit. Kennen Sie das Wort? Ihre Telefonnummer brauchen wir auch.",
+  ],
+  paragraphsAr: [
+    "مركز اللغات بلايبتسيغ – دورة جديدة: ألماني A1، الاثنين الساعة التاسعة، القاعة الرابعة. الدورة للطلاب والعاملين.",
+    "الاسم: يوسف شعبان. التهجئة: C كما في Cäsar، H كما في Heinrich، A كما في Anton، A كما في Anton، B كما في Berta، A كما في Anton، N كما في Nordpol، E كما في Emil.",
+    "العنوان: شارع غوته رقم 12، لايبتسيغ. الهاتف: صفر، ثلاثة، أربعة، واحد، سبعة، تسعة.",
+    "ملاحظة: في Buchstabe يُنطق ch كما في Buch (صوت ach الخلفي). من فضلك تهجَّ ببطء! يمكنكم أن تسألوا، والمعلم يجيب ببطء. أحضروا قلماً من فضلكم. هل تعرفون هذه الكلمة؟ ونحتاج أيضاً إلى رقم هاتفكم.",
+  ],
+  glossary: [
+    {
+      de: "das Sprachenzentrum",
+      ar: "مركز اللغات",
+      noteAr: "كلمة مركّبة من Sprache (لغة) و Zentrum (مركز)؛ محايدة: das Sprachenzentrum.",
+    },
+    {
+      de: "der Kurs",
+      ar: "الدورة",
+      noteAr: "مذكّر: der Kurs، والجمع die Kurse.",
+    },
+    {
+      de: "buchstabieren",
+      ar: "يهجّئ (يكتب الكلمة حرفاً حرفاً)",
+      noteAr: "فعل منتظم: ich buchstabiere · er buchstabiert؛ وتُستعمل في الطلب: Buchstabieren Sie bitte!",
+    },
+    {
+      de: "langsam",
+      ar: "ببطء",
+      noteAr: "صفة وظرف: Bitte buchstabieren Sie langsam!",
+    },
+    {
+      de: "die Adresse",
+      ar: "العنوان",
+      noteAr: "مؤنّثة، والجمع die Adressen. في النص: Goethestraße 12, Leipzig.",
+    },
+    {
+      de: "das Telefon",
+      ar: "الهاتف",
+      noteAr: "محايدة: das Telefon؛ وأرقامه تُقرأ فرادى: null, drei, vier.",
+    },
+    {
+      de: "der Raum",
+      ar: "القاعة / الغرفة",
+      noteAr: "الجمع بالإمالة: die Räume — مثال على أن ä علامة جمع لا زخرفة.",
+    },
+    {
+      de: "der Buchstabe",
+      ar: "الحرف",
+      noteAr: "مذكّر: der Buchstabe؛ وفيه ch بعد u فيُنطق [x] كما في Buch.",
+    },
+    {
+      de: "der Hinweis",
+      ar: "التنبيه / الملاحظة",
+      noteAr: "مذكّر: der Hinweis، والجمع die Hinweise؛ يُكتب في الإعلانات.",
+    },
+    {
+      de: "die Telefonnummer",
+      ar: "رقم الهاتف",
+      noteAr: "مركّبة أيضاً، وجنسها من die Nummer. يمكن قراءة أرقام الهاتف فرادى أو في مجموعات بحسب العرف والموقف؛ يعرضها هذا الحوار فرادى للتدريب.",
+    },
+    {
+      de: "kennen",
+      ar: "يعرف (شخصاً أو مكاناً)",
+      noteAr: "يُستعمل kennen غالباً لمعرفة شخص أو مكان أو شيء، و wissen لمعرفة معلومة أو حقيقة. هذا فرق إرشادي بين الفعلين، ولا يطابق تقسيماً عربياً ثابتاً في كل السياقات.",
+    },
+  ],
+  questions: [
+    {
+      id: "r1",
+      type: "multiple-choice",
+      instructionAr: "اقرأ الإعلان ثم اختر:",
+      questionDe: "Wo findet der Kurs statt?",
+      questionAr: "أين تُعقد الدورة؟",
+      options: [
+        "In einer Schule",
+        "In einem Büro in Tunesien",
+        "Im Sprachenzentrum",
+        "An der Universität",
+      ],
+      correctIndex: 2,
+      explanation: "الإعلان الأول: «Sprachenzentrum Leipzig»، أي مركز اللغات في لايبتسيغ.",
+      errorType: "comprehension",
+      paragraph: 1,
+      optionExplanations: [
+        "لا — النصّ يذكر «Sprachenzentrum Leipzig»، أي مركز لغات، لا مدرسة.",
+        "لا — الدورة في «Sprachenzentrum Leipzig» بليبتسيغ، لا في مكتب في تونس.",
+        undefined,
+        "لا — لم يُذكر أي تعبير عن جامعة؛ المكان في النصّ «Im Sprachenzentrum».",
+      ],
+    },
+    {
+      id: "r2",
+      type: "multiple-choice",
+      instructionAr: "انتبه لطريقة التهجّي في الفقرة الثانية:",
+      questionDe: "Warum buchstabiert man den Namen?",
+      questionAr: "لماذا يُهجّى الاسم؟",
+      options: [
+        "Weil der Name sehr lang ist",
+        "Weil der Kurs in Leipzig ist",
+        "Weil es ein Formular gibt",
+        "Damit die Schreibweise klar ist",
+      ],
+      correctIndex: 3,
+      explanation: "التهجئة حرفاً بحرف تضمن كتابة الاسم بشكل صحيح. أسماء التهجئة في الحوار تقليدية (A wie Anton…)، وليست الجدول المعياري الحالي في DIN 5009.",
+      errorType: "spelling",
+      paragraph: 2,
+      optionExplanations: [
+        "لا — لم يذكر النصّ طول الاسم؛ الغاية في «Buchstabieren: C wie Cäsar».",
+        "لا — مدينة الدورة لا تفسّر التهجّي؛ النصّ يذكر «Buchstabieren» للاسم.",
+        "لا — لا يذكر النصّ استمارة؛ يذكر «Buchstabieren: C wie Cäsar».",
+        undefined,
+      ],
+    },
+    {
+      id: "r3",
+      type: "multiple-choice",
+      instructionAr: "اقرأ الفقرة الثالثة ثم اختر:",
+      questionDe: "Welche Adresse steht im Text?",
+      questionAr: "ما العنوان المذكور في النص؟",
+      options: [
+        "Goethestraße 12",
+        "Goethestraße 21",
+        "Gartenstraße 12",
+        "Goethestraße 1",
+      ],
+      correctIndex: 0,
+      explanation: "العنوان المكتوب: «Goethestraße 12, Leipzig».",
+      errorType: "vocabulary",
+      paragraph: 3,
+      optionExplanations: [
+        undefined,
+        "لا — في النصّ «Adresse: Goethestraße 12»، فالرقم 21 غير صحيح.",
+        "لا — الشارع في النصّ «Goethestraße»، لا «Gartenstraße».",
+        "لا — الرقم في النصّ «Goethestraße 12»، لا «1» وحده.",
+      ],
+    },
+    {
+      id: "r4",
+      type: "multiple-choice",
+      instructionAr: "اقرأ الفقرة الرابعة ثم اختر:",
+      questionDe: "Welches Wort spricht man mit dem harten ach-Laut?",
+      questionAr: "أي كلمة تُنطق فيها ch بصوت ach الخلفي؟",
+      options: [
+        "Kurs",
+        "Buchstabe",
+        "Montag",
+        "Leipzig",
+      ],
+      correctIndex: 1,
+      explanation: "بعد u يُنطق ch في Buchstabe كما في Buch: [x] (ach-Laut).",
+      errorType: "spelling",
+      paragraph: 4,
+      optionExplanations: [
+        "لا — «Kurs» لا تحتوي ch؛ النصّ يذكر ch في «Buchstabe».",
+        undefined,
+        "لا — «Montag» لا تحتوي ch؛ الكلمة في النصّ «In Buchstabe spricht man ch wie in Buch».",
+        "لا — «Leipzig» لا تحتوي ch؛ الكلمة المقصودة «Buchstabe».",
+      ],
+    },
+    {
+      id: "r5",
+      type: "multiple-choice",
+      instructionAr: "اقرأ الإعلان ثم اختر:",
+      questionDe: "Wann beginnt der Kurs?",
+      questionAr: "متى تبدأ الدورة؟",
+      options: [
+        "Am Dienstag um neun Uhr",
+        "Am Montag um zehn Uhr",
+        "Am Montag um neun Uhr",
+        "Am Freitag um neun Uhr",
+      ],
+      correctIndex: 2,
+      explanation: "الإعلان: «Montag um neun Uhr».",
+      errorType: "comprehension",
+      paragraph: 1,
+      optionExplanations: [
+        "لا — النصّ: «Deutsch A1, Montag um neun Uhr»، فالدورة الاثنين لا الثلاثاء.",
+        "لا — الساعة في النصّ «Montag um neun Uhr»، لا العاشرة.",
+        undefined,
+        "لا — اليوم في النصّ «Montag um neun Uhr»، لا الجمعة.",
+      ],
+    },
+  ],
+  redemittel: [
+    {
+      de: "C wie Cäsar, H wie Heinrich",
+      ar: "حرف C مثل Cäsar، وحرف H مثل Heinrich (طريقة تهجّي الحروف)",
+    },
+    {
+      de: "A wie Anton, B wie Berta, E wie Emil.",
+      ar: "أمثلة تقليدية للتهجّي: A كما في Anton، وB كما في Berta، وE كما في Emil؛ وهي غير الجدول الحالي في DIN 5009.",
+    },
+    {
+      de: "Bitte buchstabieren Sie langsam!",
+      ar: "من فضلك هجّئ ببطء!",
+    },
+    {
+      de: "null, drei, vier, eins, sieben, neun",
+      ar: "صفر، ثلاثة، أربعة، واحد، سبعة، تسعة",
+    },
+    {
+      de: "Goethestraße 12, Leipzig",
+      ar: "شارع غوته 12، لايبتسيغ",
+    },
+    {
+      de: "Montag um neun Uhr",
+      ar: "يوم الاثنين الساعة التاسعة",
+    },
+  ],
+  discussionAr: "تخيّل أنّك في مكتب التسجيل: تهجَّ اسمك الكامل بالألمانية مستعملاً جدول التهجّي (X wie …)، ثمّ اذكر شارعك ورقم هاتفك رقماً رقماً. سجّل نفسك بالهاتف واستمع: هل نطقتَ W ڤاءً؟ وهل جعلتَ ei آيَ؟ وهل همستَ آخر Tag؟ أعد المحاولة حتى تسلم الثلاثة.",
+};
 
 /* 5) الاستماع */
 export const listening: NonNullable<Lesson["listening"]> = {

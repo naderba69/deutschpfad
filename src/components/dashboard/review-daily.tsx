@@ -16,6 +16,7 @@ const REVIEW_EXERCISES: Exercise[] = [
   {
     id: "rev-1", type: "multiple-choice",
     instructionAr: "مراجعة سريعة:",
+    instructionDe: "Kurze Wiederholung:",
     questionDe: "Ich ___ aus Tunesien.",
     options: ["bin", "bist", "ist", "sind"],
     correctIndex: 0, explanation: "مع ich: bin.",
@@ -24,6 +25,7 @@ const REVIEW_EXERCISES: Exercise[] = [
   {
     id: "rev-2", type: "multiple-choice",
     instructionAr: "مراجعة سريعة:",
+    instructionDe: "Kurze Wiederholung:",
     questionDe: "Das Buch liegt auf ___ Tisch.",
     options: ["dem", "den", "der", "das"],
     correctIndex: 0, explanation: "سكون مذكر: auf dem.",
@@ -32,6 +34,7 @@ const REVIEW_EXERCISES: Exercise[] = [
   {
     id: "rev-3", type: "multiple-choice",
     instructionAr: "مراجعة سريعة:",
+    instructionDe: "Kurze Wiederholung:",
     questionDe: "Ich habe gestern ein Buch ___.",
     options: ["gelesen", "lesen", "gelest", "liest"],
     correctIndex: 0, explanation: "lesen → gelesen (Perfekt).",
@@ -40,6 +43,7 @@ const REVIEW_EXERCISES: Exercise[] = [
   {
     id: "rev-4", type: "multiple-choice",
     instructionAr: "مراجعة سريعة:",
+    instructionDe: "Kurze Wiederholung:",
     questionDe: "Wenn ich Zeit ___, würde ich kommen.",
     options: ["hätte", "habe", "hatte", "haben"],
     correctIndex: 0, explanation: "Konjunktiv II: hätte.",
@@ -48,6 +52,7 @@ const REVIEW_EXERCISES: Exercise[] = [
   {
     id: "rev-5", type: "multiple-choice",
     instructionAr: "مراجعة سريعة:",
+    instructionDe: "Kurze Wiederholung:",
     questionDe: "Er sagt, er ___ Zeit. (نقل كلام)",
     options: ["habe", "hat", "hätte", "haben"],
     correctIndex: 0, explanation: "Konjunktiv I: habe.",
@@ -56,6 +61,7 @@ const REVIEW_EXERCISES: Exercise[] = [
   {
     id: "rev-6", type: "multiple-choice",
     instructionAr: "مراجعة سريعة:",
+    instructionDe: "Kurze Wiederholung:",
     questionDe: "Ich interessiere mich ___ Musik.",
     options: ["für", "auf", "von", "um"],
     correctIndex: 0, explanation: "sich interessieren für.",

@@ -102,10 +102,10 @@ describe("A1-02 — العائلة والأصدقاء", () => {
     if (!reading) return;
     expect(reading.paragraphsAr).toHaveLength(reading.paragraphs.length);
     for (const question of reading.questions) {
-      expect(question.paragraph).toBeGreaterThanOrEqual(0);
-      expect(question.paragraph).toBeLessThan(reading.paragraphs.length);
+      expect(question.paragraph).toBeGreaterThanOrEqual(1);
+      expect(question.paragraph).toBeLessThanOrEqual(reading.paragraphs.length);
     }
-    const missingPerson = reading.questions.find((question) => question.id === "r3");
+    const missingPerson = reading.questions.find((question) => question.id === "r2");
     expect(missingPerson?.options[missingPerson.correctIndex]).toBe("Der Onkel");
   });
 });

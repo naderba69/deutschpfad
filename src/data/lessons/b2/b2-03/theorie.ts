@@ -16,7 +16,7 @@ export const theory: NonNullable<Lesson["theory"]> = [
         { label: "حرف جر + ضمير نسبي", cells: ["حرف الجر يسبق الضمير؛ والحالة بحسب حرف الجر", "Der Mann, auf den ich warte"] },
         { label: "wo المكانية", cells: ["إحالة إلى مكان؛ وقد تقابل حرف جر + ضمير", "Das Land, wo ich lebe"] },
         { label: "was بعد مرجع عام", cells: ["مثل alles/nichts أو das Beste", "Alles, was ich weiß"] },
-        { label: "wofür في جملة نسبية", cells: ["عن شيء، بحسب حرف الفعل", "Das Thema, wofür er sich interessiert"] },
+        { label: "wofür في جملة نسبية", cells: ["عن شيء (لغير الأشخاص)، بحسب حرف الفعل؛ ويمكن أن تقابلها الصيغة الكاملة حرف الجر + ضمير مثل «für das»", "Das Thema, wofür er sich interessiert"] },
       ],
     },
     examples: [

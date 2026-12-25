@@ -5,216 +5,254 @@
 import type { Lesson } from "@/types/lesson";
 
 export const reading: NonNullable<Lesson["reading"]> = {
-    "id": "read-a1-14",
-    "titleDe": "Ein Wochenende in Berlin",
-    "titleAr": "عطلة أسبوع في برلين",
-    "textType": "email",
-    "paragraphs": [
-      "Liebe Salma,\n\nwie geht es dir? Mir geht es sehr gut! Ich habe dir lange nicht geschrieben, denn ich hatte viel Arbeit. Aber jetzt muss ich dir von meinem Wochenende erzählen. Ich bin nämlich zum ersten Mal in Berlin gewesen!",
-      "Am Freitag bin ich um fünf Uhr aufgestanden. Das war sehr früh! Ich habe schnell gefrühstückt und bin dann mit dem Zug nach Berlin gefahren. Die Fahrt hat vier Stunden gedauert. Im Zug habe ich ein Buch gelesen und viel aus dem Fenster geschaut.",
-      "In Berlin habe ich meine Freundin Nadia getroffen. Sie hat drei Jahre in Deutschland studiert und spricht sehr gut Deutsch. Wir sind zusammen durch die Stadt gelaufen und haben das Brandenburger Tor fotografiert. Danach haben wir in einem kleinen Restaurant gegessen. Ich habe eine Currywurst probiert — sie hat mir sehr gut geschmeckt!",
-      "Am Samstag hat es leider den ganzen Tag geregnet. Wir sind deshalb nicht spazieren gegangen, sondern wir sind ins Museum gegangen. Dort habe ich viel über die Geschichte der Stadt gelernt. Am Abend habe ich mit meiner Familie telefoniert, und danach haben Nadia und ich Tee getrunken. Um Mitternacht bin ich endlich eingeschlafen.",
-      "Am Sonntag bin ich wieder nach Hause gefahren. Ich bin sehr müde gewesen, aber auch sehr glücklich. Berlin hat mir wirklich gefallen.",
-      "Und du? Was hast du am Wochenende gemacht? Bist du auch gereist? Schreib mir bitte bald!\n\nViele Grüße\nAmine"
-    ],
-    "paragraphsAr": [
-      "عزيزتي سلمى،\n\nكيف حالك؟ أنا بخير جداً! لم أكتب لك منذ مدّة طويلة لأنّه كان لديّ عملٌ كثير. لكن عليّ الآن أن أحدّثك عن عطلة أسبوعي. فقد كنتُ في برلين لأوّل مرّة!",
-      "يوم الجمعة نهضتُ في الساعة الخامسة. كان ذلك مبكّراً جداً! تناولتُ الفطور بسرعة ثمّ سافرتُ بالقطار إلى برلين. استغرقت الرحلة أربع ساعات. في القطار قرأتُ كتاباً ونظرتُ كثيراً من النافذة.",
-      "في برلين قابلتُ صديقتي نادية. درست نادية ثلاث سنوات في ألمانيا وتتكلّم الألمانية جيداً جداً. مشينا معاً في المدينة وصوّرنا بوّابة براندنبورغ. بعد ذلك أكلنا في مطعمٍ صغير. جرّبتُ الكاري فورست — وقد أعجبني كثيراً!",
-      "يوم السبت أمطرت للأسف طوال النهار. فلم نذهب للتنزّه بل ذهبنا إلى المتحف. هناك تعلّمتُ كثيراً عن تاريخ المدينة. في المساء تحدّثتُ هاتفياً مع عائلتي، وبعد ذلك شربنا أنا ونادية الشاي. في منتصف الليل غفوتُ أخيراً.",
-      "يوم الأحد عدتُ إلى البيت. كنتُ متعباً جداً لكنّي كنتُ سعيداً جداً أيضاً. أعجبتني برلين حقاً.",
-      "وأنتِ؟ ماذا فعلتِ في عطلة الأسبوع؟ هل سافرتِ أيضاً؟ اكتبي لي قريباً من فضلك!\n\nتحيّاتي الكثيرة\nأمين"
-    ],
-    "glossary": [
-      {
-        "de": "erzählen (hat erzählt)",
-        "ar": "يحكي، يروي",
-        "noteAr": "غير منفصل بـer- ⟵ بلا ge-"
-      },
-      {
-        "de": "zum ersten Mal",
-        "ar": "لأوّل مرّة"
-      },
-      {
-        "de": "die Fahrt",
-        "ar": "الرحلة، السفرة"
-      },
-      {
-        "de": "dauern (hat gedauert)",
-        "ar": "يستغرق (من الوقت)",
-        "noteAr": "Die Fahrt hat vier Stunden gedauert."
-      },
-      {
-        "de": "getroffen (treffen)",
-        "ar": "قابَل، التقى",
-        "noteAr": "فعلٌ قويّ: treffen ⟵ getroffen (e ⟵ o)"
-      },
-      {
-        "de": "probieren (hat probiert)",
-        "ar": "يجرّب، يذوق",
-        "noteAr": "‎-ieren ⟵ بلا ge-"
-      },
-      {
-        "de": "schmecken (hat geschmeckt)",
-        "ar": "يكون طعمه (طيّباً)",
-        "noteAr": "Es hat mir gut geschmeckt = أعجبني طعمه"
-      },
-      {
-        "de": "deshalb",
-        "ar": "لذلك، لهذا السبب"
-      },
-      {
-        "de": "die Geschichte",
-        "ar": "التاريخ / القصّة"
-      },
-      {
-        "de": "eingeschlafen (einschlafen)",
-        "ar": "غفا، استغرق في النوم",
-        "noteAr": "تغيّرُ حال ⟵ sein، و ge- في وسط الفعل المنفصل"
-      },
-      {
-        "de": "gefallen (hat gefallen)",
-        "ar": "يعجب",
-        "noteAr": "Berlin hat mir gefallen = أعجبتني برلين"
-      },
-      {
-        "de": "reisen (ist gereist)",
-        "ar": "يسافر",
-        "noteAr": "تعلّم هذا الفعل مع sein: ist gereist."
-      }
-    ],
-    "questions": [
-      {
-        "id": "rq1",
-        "type": "multiple-choice",
-        "paragraph": 2,
-        "questionDe": "Wie ist Amine nach Berlin gefahren?",
-        "instructionAr": "اقرأ الفقرة الثانية واختر الإجابة الصحيحة",
-        "options": [
-          "Mit dem Zug",
-          "Mit dem Auto",
-          "Mit dem Flugzeug",
-          "Mit dem Bus"
-        ],
-        "correctIndex": 0,
-        "optionExplanations": [undefined, "لا — السيارة لم تُذكر في الرحلة؛ وأمينة كتب: «bin dann mit dem Zug nach Berlin gefahren».", "لا — لم يسافر بالطائرة؛ والمذكور في الرسالة: «mit dem Zug» وأن الرحلة استغرقت «vier Stunden».", "لا — الحافلة لم تُذكر وسيلةً لرحلته؛ والمكتوب: «mit dem Zug nach Berlin gefahren»."],
-        "explanation": "في الفقرة الثانية: «bin dann mit dem Zug nach Berlin gefahren» — بالقطار.",
-        "errorType": "vocabulary"
-      },
-      {
-        "id": "rq2",
-        "type": "multiple-choice",
-        "paragraph": 3,
-        "questionDe": "Was haben Amine und Nadia in Berlin zusammen gemacht?",
-        "instructionAr": "اقرأ الفقرة الثالثة واختر الإجابة الصحيحة",
-        "options": [
-          "Sie sind durch die Stadt gelaufen und haben gegessen",
-          "Sie sind zusammen ins Museum gegangen",
-          "Sie sind den ganzen Tag zu Hause geblieben",
-          "Sie haben nur lange miteinander telefoniert"
-        ],
-        "correctIndex": 0,
-        "optionExplanations": [undefined, "لا — المتحف ذهبوا إليه السبت بسبب المطر لا معاً يوم الوصول؛ والمذكور عن الجمعة: «Wir sind zusammen durch die Stadt gelaufen und haben … gegessen».", "لا — لم يبقيا في البيت؛ فقد خرجا: «durch die Stadt gelaufen» ثم «in einem kleinen Restaurant gegessen».", "لا — الهاتف جاء مساء السبت مع العائلة: «Am Abend habe ich mit meiner Familie telefoniert»؛ وليس نشاطهما المشترك في المدينة."],
-        "explanation": "تذكر الفقرة: «Wir sind zusammen durch die Stadt gelaufen» و«Danach haben wir … gegessen». أمّا الذهاب إلى المتحف فورد في الفقرة التالية عن يوم السبت.",
-        "errorType": "vocabulary"
-      },
-      {
-        "id": "rq3",
-        "type": "multiple-choice",
-        "paragraph": 4,
-        "questionDe": "Warum sind sie am Samstag ins Museum gegangen?",
-        "instructionAr": "اقرأ الفقرة الرابعة: ما السبب؟",
-        "options": [
-          "Weil es geregnet hat",
-          "Weil das Museum billig war",
-          "Weil Nadia dort gearbeitet hat",
-          "Weil sie müde waren"
-        ],
-        "correctIndex": 0,
-        "optionExplanations": [undefined, "لا — سعر المتحف لم يُذكر سبباً؛ والسبب صريح: «Am Samstag hat es leider den ganzen Tag geregnet».", "لا — نادية لم تعمل في المتحف؛ بل درست في ألمانيا: «Sie hat drei Jahre in Deutschland studiert».", "لا — التعب ذُكر في آخر الرحلة («Ich bin sehr müde gewesen»)؛ والسبب هنا المطر: «deshalb … ins Museum gegangen»."],
-        "explanation": "تقول الفقرة إن المطر استمرّ طوال السبت: «Am Samstag hat es … geregnet». ثم تذكر «Wir sind deshalb nicht spazieren gegangen, sondern wir sind ins Museum gegangen»؛ فالمطر سبب اختيار المتحف بدلاً من التنزّه.",
-        "errorType": "vocabulary"
-      },
-      {
-        "id": "rq4",
-        "type": "multiple-choice",
-        "paragraph": 2,
-        "questionDe": "Welches Hilfsverb steht bei „aufstehen“ im Text?",
-        "instructionAr": "انتبه إلى الفعل المساعد: أيّ مساعدٍ استُعمل مع aufstehen في النصّ؟",
-        "options": [
-          "sein — ich bin aufgestanden",
-          "haben — ich habe aufgestanden",
-          "werden — ich werde aufgestanden",
-          "kein Hilfsverb — nur aufgestanden"
-        ],
-        "correctIndex": 0,
-        "optionExplanations": [undefined, "لا — «aufstehen» من أفعال الحركة/تغيّر الحال فيأخذ «sein»؛ والنصّ: «Ich bin um fünf Uhr aufgestanden» لا «habe aufgestanden».", "لا — «werden» تبني المستقبل أو المبني للمجهول لا التصريف الثالث؛ والمكتوب «bin … aufgestanden».", "لا — التصريف الثالث يحتاج فعلاً مساعداً؛ والنصّ ذكره: «bin … aufgestanden»."],
-        "explanation": "يذكر النص صراحةً: «bin ich um fünf Uhr aufgestanden». ويأتي aufstehen مع sein في هذا الاستعمال الشائع.",
-        "errorType": "grammar"
-      },
-      {
-        "id": "rq5",
-        "type": "multiple-choice",
-        "paragraph": 3,
-        "questionDe": "Warum heißt es „probiert“ und nicht „geprobiert“?",
-        "instructionAr": "لماذا probiert بلا ge-؟",
-        "options": [
-          "Weil das Verb auf -ieren endet",
-          "Weil es ein starkes Verb ist",
-          "Weil es trennbar ist",
-          "Weil es mit sein steht"
-        ],
-        "correctIndex": 0,
-        "optionExplanations": [undefined, "لا — «probieren» فعلٌ منتظم لا شديد؛ والشذوذ ليس سبب غياب «ge-» هنا.", "لا — الانفصال يضيف «ge-» بين الجزأين (wie «aufgestanden»)؛ و«probieren» غير منفصل.", "لا — الاقتران بـ«sein» لا يحذف «ge-»؛ والسبب صوتي: الأفعال المنتهية بـ«-ieren» بلا «ge-» كما في «probiert»."],
-        "explanation": "probieren ينتهي بـ-ieren، وصيغة Partizip II هي probiert بلا ge-. لا يحتاج التفسير إلى قاعدة نبر شاملة.",
-        "errorType": "grammar"
-      },
-      {
-        "id": "rq6",
-        "type": "multiple-choice",
-        "paragraph": 5,
-        "questionDe": "Wie hat Amine sich am Sonntag gefühlt?",
-        "instructionAr": "اقرأ الفقرة الخامسة: كيف كان شعوره؟",
-        "options": [
-          "Müde, aber glücklich",
-          "Nur sehr müde",
-          "Traurig und enttäuscht",
-          "Krank und erschöpft"
-        ],
-        "correctIndex": 0,
-        "optionExplanations": [undefined, "لا — التعب وحده ناقص؛ فالجملة تذكر شعورين: «Ich bin sehr müde gewesen, aber auch sehr glücklich».", "لا — الحزن وخيبة الأمل عكسُ المكتوب: «Berlin hat mir wirklich gefallen».", "لا — المرض والإنهاك لم يردا في هذا النص؛ يذكر أمين أنه كان متعباً لكنه سعيد: «Ich bin sehr müde gewesen, aber auch sehr glücklich»."],
-        "explanation": "«Ich bin sehr müde gewesen, aber auch sehr glücklich.»",
-        "errorType": "vocabulary"
-      }
-    ],
-    "redemittel": [
-      {
-        "de": "Was hast du am Wochenende gemacht?",
-        "ar": "ماذا فعلتَ في عطلة الأسبوع؟ — سؤال للتدرب على الحديث عن تجربة سابقة"
-      },
-      {
-        "de": "Ich bin zum ersten Mal in … gewesen.",
-        "ar": "كنتُ في … لأوّل مرّة"
-      },
-      {
-        "de": "Die Fahrt hat … Stunden gedauert.",
-        "ar": "استغرقت الرحلة … ساعات"
-      },
-      {
-        "de": "Es hat mir sehr gut gefallen.",
-        "ar": "أعجبني كثيراً — مثال على استعمال gefallen في Perfekt"
-      },
-      {
-        "de": "Leider hat es den ganzen Tag geregnet.",
-        "ar": "للأسف أمطرت طوال النهار"
-      },
-      {
-        "de": "Und du? Was hast du gemacht?",
-        "ar": "وأنت؟ ماذا فعلتَ؟ — تُعيد الكلمة لمحدّثك"
-      }
-    ],
-    "discussionAr": "تدريب إنتاجي اختياري: تحدث أو اكتب مسودة قصيرة عن عطلة سابقة مستخدماً جمل Perfekt بسيطة، ثم راجع كل فعل ومساعده بحسب الفعل والمعنى. هذا السؤال المفتوح لا يُصحح ولا يُسجل آلياً، ولا يثبت هدفاً بمجرد فتحه أو كتابة نص فيه. لا تعتمد على وجود Akkusativ وحده لاختيار المساعد."
-  };
+  id: "read-a1-14",
+  titleDe: "Ein Wochenende in Berlin",
+  titleAr: "عطلة أسبوع في برلين",
+  textType: "email",
+  paragraphs: [
+    "Am Wochenende bin ich zum ersten Mal nach Berlin gefahren. Ich bin mit dem Zug gefahren. Die Fahrt hat zwei Stunden gedauert. Berlin hat mir sehr gefallen.",
+    "In Berlin sind Nadia und ich durch die Stadt gelaufen und haben viel gegessen. Wir wollten auch Freunde treffen. Am Morgen war ich in Eile und habe schnell gefrühstückt.",
+    "Am Samstag sind wir ins Museum gegangen, weil es den ganzen Tag geregnet hat.",
+    "Am Sonntag bin ich früh aufgestanden. Ich war müde, aber sehr glücklich. Deshalb war ich am Abend früh im Bett.",
+    "Im Café haben wir einen Kuchen probiert. Er hat mir sehr gut geschmeckt.",
+    "Und du? Was hast du am Wochenende gemacht? Schreib mir bitte! Erzähl mir auch von deinem Sonntag.",
+  ],
+  paragraphsAr: [
+    "في عطلة نهاية الأسبوع سافرت إلى برلين لأول مرة. ركبت القطار. استغرقت الرحلة ساعتين. أعجبتني برلين كثيراً.",
+    "في برلين تجولنا أنا ونادية في المدينة وأكلنا كثيراً. وأردنا أيضاً أن نلتقي بأصدقاء. في الصباح كنت مستعجلاً وتناولتُ الفطور بسرعة.",
+    "يوم السبت ذهبنا إلى المتحف، لأن المطر هطل طوال النهار.",
+    "يوم الأحد استيقظت مبكراً. كنت متعباً، لكنني سعيد جداً. لذلك كنتُ في المساء في الفراش مبكراً.",
+    "في المقهى جرّبنا كعكة. وقد أعجبتني كثيراً.",
+    "وأنت؟ ماذا فعلت في عطلة نهاية الأسبوع؟ اكتب لي من فضلك! وحدّثني أيضاً عن يوم أحدك.",
+  ],
+  glossary: [
+    {
+      de: "zum ersten Mal",
+      ar: "لأوّل مرّة",
+    },
+    {
+      de: "die Fahrt",
+      ar: "الرحلة، السفرة",
+    },
+    {
+      de: "dauern (hat gedauert)",
+      ar: "يستغرق (من الوقت)",
+      noteAr: "Die Fahrt hat vier Stunden gedauert.",
+    },
+    {
+      de: "probieren (hat probiert)",
+      ar: "يجرّب، يذوق",
+      noteAr: "‎-ieren ⟵ بلا ge-",
+    },
+    {
+      de: "schmecken (hat geschmeckt)",
+      ar: "يكون طعمه (طيّباً)",
+      noteAr: "Es hat mir gut geschmeckt = أعجبني طعمه",
+    },
+    {
+      de: "das Wochenende",
+      ar: "عطلة نهاية الأسبوع",
+      noteAr: "محايد؛ وفي النص: am Wochenende.",
+    },
+    {
+      de: "der Zug",
+      ar: "القطار",
+      noteAr: "مذكّر، والجمع die Züge؛ وفي النص: mit dem Zug.",
+    },
+    {
+      de: "das Museum",
+      ar: "المتحف",
+      noteAr: "محايد، والجمع die Museen؛ وفي النص: ins Museum.",
+    },
+    {
+      de: "das Café",
+      ar: "المقهى",
+      noteAr: "محايد؛ وفي النص: Im Café haben wir einen Kuchen probiert.",
+    },
+    {
+      de: "der Kuchen",
+      ar: "الكعكة",
+      noteAr: "مذكّر؛ وفي النص: einen Kuchen.",
+    },
+    {
+      de: "gegangen (gehen)",
+      ar: "يذهب",
+      noteAr: "فعل قوي؛ وفي الماضي يأخذ sein: sind ... gegangen.",
+    },
+    {
+      de: "aufgestanden (aufstehen)",
+      ar: "يستيقظ / ينهض",
+      noteAr: "فعل قابل للفصل يأخذ sein في الماضي: bin aufgestanden.",
+    },
+  ],
+  questions: [
+    {
+      id: "rq1",
+      type: "multiple-choice",
+      instructionAr: "اقرأ الفقرة الأولى ثم اختر:",
+      questionDe: "Wie ist Amine nach Berlin gefahren?",
+      questionAr: "كيف سافر أمين إلى برلين؟",
+      options: [
+        "Mit dem Auto",
+        "Mit dem Flugzeug",
+        "Mit dem Zug",
+        "Zu Fuß",
+      ],
+      correctIndex: 2,
+      explanation: "الفقرة الأولى: «Ich bin mit dem Zug gefahren».",
+      errorType: "vocabulary",
+      paragraph: 1,
+      optionExplanations: [
+        "لا — النصّ: «Ich bin mit dem Zug gefahren».",
+        "لا — الطائرة لم تُذكر؛ النصّ: «Ich bin mit dem Zug gefahren».",
+        undefined,
+        "لا — لم يُذكر السفر سيراً على الأقدام.",
+      ],
+    },
+    {
+      id: "rq2",
+      type: "multiple-choice",
+      instructionAr: "اقرأ الفقرة الثانية ثم اختر:",
+      questionDe: "Was haben Amine und Nadia in Berlin zusammen gemacht?",
+      questionAr: "ماذا فعل أمين ونادية معاً في برلين؟",
+      options: [
+        "Sie sind den ganzen Tag zu Hause geblieben",
+        "Sie haben gearbeitet",
+        "Sie sind geschwommen",
+        "Sie sind durch die Stadt gelaufen und haben gegessen",
+      ],
+      correctIndex: 3,
+      explanation: "الفقرة الثانية: «sind … gelaufen» و«haben … gegessen».",
+      errorType: "conjugation",
+      paragraph: 2,
+      optionExplanations: [
+        "لا — النصّ: «durch die Stadt gelaufen»، لا بقوا في البيت.",
+        "لا — العمل لم يُذكر.",
+        "لا — السباحة لم تُذكر.",
+        undefined,
+      ],
+    },
+    {
+      id: "rq3",
+      type: "multiple-choice",
+      instructionAr: "اقرأ الفقرة الثالثة ثم اختر:",
+      questionDe: "Warum sind sie am Samstag ins Museum gegangen?",
+      questionAr: "لماذا ذهبوا إلى المتحف يوم السبت؟",
+      options: [
+        "Weil es geregnet hat",
+        "Weil das Museum billig war",
+        "Weil sie Hunger hatten",
+        "Weil Nadia müde war",
+      ],
+      correctIndex: 0,
+      explanation: "الفقرة الثالثة: «weil es den ganzen Tag geregnet hat».",
+      errorType: "grammar",
+      paragraph: 3,
+      optionExplanations: [
+        undefined,
+        "لا — سعر المتحف لم يُذكر.",
+        "لا — الجوع لم يُذكر.",
+        "لا — التعب ذُكر يوم الأحد، أما الذهاب إلى المتحف فكان بسبب المطر.",
+      ],
+    },
+    {
+      id: "rq4",
+      type: "multiple-choice",
+      instructionAr: "اقرأ الفقرة الرابعة ثم اختر:",
+      questionDe: "Welches Hilfsverb steht bei „aufstehen“ im Text?",
+      questionAr: "أي فعل مساعد يُستعمل مع aufstehen في النص؟",
+      options: [
+        "haben – ich habe aufgestanden",
+        "sein – ich bin aufgestanden",
+        "sein – ich habe aufgestanden",
+        "haben – ich bin aufgestanden",
+      ],
+      correctIndex: 1,
+      explanation: "الفقرة الرابعة: «ich bin … aufgestanden» (فعل حركة وتغيّر مكان يأخذ sein).",
+      errorType: "conjugation",
+      paragraph: 4,
+      optionExplanations: [
+        "لا — «aufstehen» يأخذ sein في الماضي المركّب، لا haben.",
+        undefined,
+        "لا — «ich habe aufgestanden» صيغة خاطئة؛ الصحيح «ich bin aufgestanden».",
+        "لا — المساعد «haben» غير متّسق مع «ich bin».",
+      ],
+    },
+    {
+      id: "rq5",
+      type: "multiple-choice",
+      instructionAr: "اقرأ الفقرة الخامسة ثم اختر:",
+      questionDe: "Warum heißt es „probiert“ und nicht „geprobiert“?",
+      questionAr: "لماذا نقول «probiert» وليس «geprobiert»؟",
+      options: [
+        "Weil das Verb trennbar ist",
+        "Weil es im Präsens steht",
+        "Weil das Verb auf -ieren endet",
+        "Weil es ein Substantiv ist",
+      ],
+      correctIndex: 2,
+      explanation: "الأفعال المنتهية بـ -ieren لا تأخذ ge- في Partizip II.",
+      errorType: "conjugation",
+      paragraph: 5,
+      optionExplanations: [
+        "لا — «probieren» ليس فعلاً منفصلاً.",
+        "لا — الفعل في الماضي المركّب «hat probiert»، لا في المضارع.",
+        undefined,
+        "لا — «probieren» فعل لا اسم.",
+      ],
+    },
+    {
+      id: "rq6",
+      type: "multiple-choice",
+      instructionAr: "اقرأ الفقرة الرابعة ثم اختر:",
+      questionDe: "Wie hat Amine sich am Sonntag gefühlt?",
+      questionAr: "كيف شعر أمين يوم الأحد؟",
+      options: [
+        "Wütend und hungrig",
+        "Krank im Bett",
+        "Sehr einsam",
+        "Müde, aber glücklich",
+      ],
+      correctIndex: 3,
+      explanation: "الفقرة الرابعة: «Ich war müde, aber sehr glücklich».",
+      errorType: "comprehension",
+      paragraph: 4,
+      optionExplanations: [
+        "لا — لم يذكر النص الغضب أو الجوع.",
+        "لا — المرض والإنهاك لم يردا في هذا النص؛ النص يذكر التعب مع السعادة فقط.",
+        "لا — لم يُذكر الشعور بالوحدة في هذا النص.",
+        undefined,
+      ],
+    },
+  ],
+  redemittel: [
+    {
+      de: "Was hast du am Wochenende gemacht?",
+      ar: "ماذا فعلت في عطلة نهاية الأسبوع؟",
+    },
+    {
+      de: "Am Wochenende bin ich zum ersten Mal nach Berlin gefahren.",
+      ar: "في عطلة نهاية الأسبوع سافرت إلى برلين لأول مرة.",
+    },
+    {
+      de: "Die Fahrt hat zwei Stunden gedauert.",
+      ar: "استغرقت الرحلة ساعتين.",
+    },
+    {
+      de: "Er hat mir sehr gut geschmeckt.",
+      ar: "وقد أعجبتني كثيراً.",
+    },
+    {
+      de: "weil es den ganzen Tag geregnet hat.",
+      ar: "لأن المطر هطل طوال النهار.",
+    },
+    {
+      de: "Und du? Was hast du am Wochenende gemacht? Schreib mir bitte!",
+      ar: "وأنت؟ ماذا فعلت في عطلة نهاية الأسبوع؟ اكتب لي من فضلك!",
+    },
+  ],
+  discussionAr: "تدريب إنتاجي اختياري: تحدث أو اكتب مسودة قصيرة عن عطلة سابقة مستخدماً جمل Perfekt بسيطة، ثم راجع كل فعل ومساعده بحسب الفعل والمعنى. هذا السؤال المفتوح لا يُصحح ولا يُسجل آلياً، ولا يثبت هدفاً بمجرد فتحه أو كتابة نص فيه. لا تعتمد على وجود Akkusativ وحده لاختيار المساعد.",
+};
 
 export const listening: NonNullable<Lesson["listening"]> = {
     items: [

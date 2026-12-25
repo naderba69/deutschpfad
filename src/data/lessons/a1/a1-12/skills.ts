@@ -5,233 +5,238 @@
 import type { Lesson } from "@/types/lesson";
 
 export const reading: NonNullable<Lesson["reading"]> = {
-    id: "read-a1-12",
-    titleDe: "Wetter in den vier Jahreszeiten",
-    titleAr: "الطقس في الفصول الأربعة",
-    textType: "blog",
-    paragraphs: [
-      "Hallo! Ich heiße Amine und ich komme aus Tunis. Seit einem Jahr wohne ich in Hamburg und studiere hier. In meinem Blog schreibe ich heute über das deutsche Wetter, denn es ist wirklich anders als zu Hause.",
-      "Im Sommer ist es in Hamburg oft schön. Die Sonne scheint, es sind fünfundzwanzig Grad und die Tage sind sehr lang. Um zweiundzwanzig Uhr ist es noch hell! Für mich ist der Sommer hier kurz, und manchmal regnet es auch im Juli.",
-      "Im Herbst wird es schnell kalt. Die Blätter werden bunt und der Wind weht stark. Am Morgen ist es oft neblig, aber am Nachmittag scheint manchmal die Sonne. Ich nehme jetzt immer einen Regenschirm mit, denn das Wetter ändert sich sehr schnell.",
-      "Der Winter ist für mich am schwersten. Es ist kalt und dunkel, und in der Nacht sind es minus fünf Grad. Manchmal schneit es. Das ist schön, aber mir ist immer kalt! In Tunis trage ich im Winter keine dicke Jacke, hier trage ich eine.",
-      "Und dann kommt der Frühling. Ab März wird es wärmer, die Tage werden länger und alles wird grün. Das ist meine Lieblingsjahreszeit, denn nach dem langen Winter ist jeder Sonnentag ein kleines Fest.",
-      "Und wie ist das Wetter bei euch? Schreibt mir bitte in den Kommentaren! Morgen regnet es hier übrigens. In einer Woche fahre ich nach Tunis, und dort sind es dreißig Grad. Ich freue mich schon!",
-    ],
-    paragraphsAr: [
-      "أهلاً! اسمي أمين وأنا من تونس. أسكن في هامبورغ منذ سنة وأدرس هنا. في مدوّنتي أكتب اليوم عن الطقس الألمانيّ، لأنّه مختلف حقاً عمّا في بلدي.",
-      "في الصيف يكون الجوّ في هامبورغ جميلاً غالباً. الشمس مشرقة، والحرارة خمس وعشرون درجة، والأيّام طويلة جداً. في العاشرة مساءً ما زال النهار! لكن صيف هامبورغ يبدو لي قصيراً، وأحياناً تمطر حتى في يوليو.",
-      "في الخريف يصير الجوّ بارداً بسرعة. تصير الأوراق ملوّنة وتهبّ الريح بقوّة. في الصباح يكون الجوّ ضبابياً غالباً، لكن بعد الظهر تشرق الشمس أحياناً. صرت آخذ المظلّة معي دائماً، لأنّ الطقس يتبدّل بسرعة شديدة.",
-      "الشتاء هو الأصعب عليّ. الجوّ بارد ومظلم، وفي الليل تكون الحرارة خمس درجات تحت الصفر. أحياناً تثلج. هذا جميل، لكنّي أشعر بالبرد دائماً! في تونس لا أرتدي سترة سميكة في الشتاء، وهنا أرتدي واحدة.",
-      "ثمّ يأتي الربيع. ابتداءً من مارس يصير الجوّ أدفأ، وتصير الأيّام أطول، ويخضرّ كلّ شيء. هذا فصلي المفضّل، لأنّ كلّ يومٍ مشمس بعد الشتاء الطويل عيدٌ صغير.",
-      "وكيف الطقس عندكم؟ اكتبوا لي في التعليقات من فضلكم! وبالمناسبة تمطر هنا غداً. أسافر إلى تونس بعد أسبوع، وهناك الحرارة ثلاثون درجة. أنا متشوّق!",
-    ],
-    glossary: [
-      {
-        de: "das Wetter ändert sich",
-        ar: "الطقس يتبدّل",
-        noteAr: "فعل انعكاسيّ: sich ändern.",
-      },
-      {
-        de: "neblig",
-        ar: "ضبابيّ",
-        noteAr: "من der Nebel (الضباب).",
-      },
-      {
-        de: "der Wind weht",
-        ar: "تهبّ الريح",
-        noteAr: "عبارة باسم الطقس مع فعل.",
-      },
-      {
-        de: "bunt",
-        ar: "ملوّن، زاهي الألوان",
-        noteAr: "Die Blätter werden bunt.",
-      },
-      {
-        de: "der Regenschirm",
-        ar: "المظلّة",
-        noteAr: "مركّبة: Regen (مطر) + Schirm.",
-      },
-      {
-        de: "minus fünf Grad",
-        ar: "خمس درجات تحت الصفر",
-        noteAr: "في قياس الحرارة المعتاد يشيع fünf Grad؛ وللاسم جمع Grade في استعمالات أخرى.",
-      },
-      {
-        de: "mir ist kalt",
-        ar: "أشعر بالبرد",
-        noteAr: "تعبير ألماني عن الإحساس؛ لا يعني أن Ich bin kalt خطأ مطلق أو أن حالة Dativ تقابل إعراباً عربياً بعينه.",
-      },
-      {
-        de: "in der Nacht",
-        ar: "في الليل",
-        noteAr: "تركيب زمني مألوف يُحفظ كما هو.",
-      },
-      {
-        de: "ab März",
-        ar: "ابتداءً من مارس",
-        noteAr: "مدى مفتوح.",
-      },
-      {
-        de: "in einer Woche",
-        ar: "بعد أسبوع",
-        noteAr: "في هذا السياق تعني بعد أسبوع من نقطة الحديث؛ المعنى يتعلّق بالسياق.",
-      },
-      {
-        de: "die Lieblingsjahreszeit",
-        ar: "الفصل المفضّل",
-        noteAr: "Lieblings- مكوّن أول في مركّب يدلّ على «المفضّل»؛ وفي المثال يعني الفصل المفضّل.",
-      },
-      {
-        de: "hell / dunkel",
-        ar: "مضيء / مظلم",
-        noteAr: "Um zweiundzwanzig Uhr ist es noch hell.",
-      },
-    ],
-    questions: [
-      {
-        id: "rq1",
-        type: "multiple-choice",
-        instructionAr: "أجب عن السؤال بحسب النصّ:",
-        questionDe: "Wie lange wohnt Amine schon in Hamburg?",
-        errorType: "preposition",
-        options: [
-          "Seit einem Jahr",
-          "Seit einer Woche",
-          "Seit fünf Jahren",
-          "Seit einem Monat",
-        ],
-        correctIndex: 0,
-        paragraph: 0,
-        explanation:
-          "يذكر النص Seit einem Jahr wohne ich in Hamburg. يختبر السؤال استخراج المدة المصرّح بها، لا ترجمةً حرفية لحالة نحوية ألمانية إلى العربية.",
-        optionExplanations: [
-          undefined,
-          "لم يُذكر أسبوع «eine Woche»؛ والمدة «Seit einem Jahr».",
-          "خمس سنوات «fünf Jahren» غير مذكورة في النصّ.",
-          "لم يُذكر شهر «ein Monat» مدةً لإقامته في هامبورغ.",
-        ],
-      },
-      {
-        id: "rq2",
-        type: "multiple-choice",
-        instructionAr: "أجب عن السؤال بحسب النصّ:",
-        questionDe: "Was sagt Amine über den Sommer in Hamburg?",
-        errorType: "vocabulary",
-        options: [
-          "Er ist schön, aber kurz.",
-          "Er ist sehr lang.",
-          "Es regnet nie.",
-          "Es sind vierzig Grad.",
-        ],
-        correctIndex: 0,
-        paragraph: 1,
-        explanation:
-          "يذكر أن الشمس تشرق والأيام طويلة، ثم يقيّد وصفه الشخصي بعبارة Für mich ist der Sommer hier kurz.",
-        optionExplanations: [
-          undefined,
-          "عكس قوله «Für mich ist der Sommer hier kurz».",
-          "لم يقل إن المطر لا ينزل «Es regnet nie» في صيف هامبورغ.",
-          "لم تُذكر أربعون درجة «vierzig Grad» عن الصيف هناك.",
-        ],
-      },
-      {
-        id: "rq3",
-        type: "multiple-choice",
-        instructionAr: "أجب عن السؤال بحسب النصّ:",
-        questionDe: "Warum nimmt Amine im Herbst immer einen Regenschirm mit?",
-        errorType: "vocabulary",
-        options: [
-          "Denn das Wetter ändert sich schnell.",
-          "Denn es schneit dort immer im Winter.",
-          "Denn er hat keine warme Jacke.",
-          "Denn es ist viel zu heiß draußen.",
-        ],
-        correctIndex: 0,
-        paragraph: 2,
-        explanation:
-          "يذكر النص أن الطقس يتغير بسرعة؛ وفي هذا المثال تربط denn جملتين رئيسيتين ويبقى الفعل ist في موضعه المعتاد بعد الفاعل.",
-        optionExplanations: [
-          undefined,
-          "الثلج «es schneit … im Winter» عن الشتاء، لا سبب المظلة في الخريف.",
-          "لم يُذكر غياب سترة «keine warme Jacke» سبباً لحمل المظلة.",
-          "الحرّ «viel zu heiß» يناقض سبب حمل المظلة «Regenschirm».",
-        ],
-      },
-      {
-        id: "rq4",
-        type: "multiple-choice",
-        instructionAr: "أجب عن السؤال بحسب النصّ:",
-        questionDe: "Wie kalt ist es im Winter in der Nacht?",
-        errorType: "vocabulary",
-        options: ["Minus fünf Grad", "Fünf Grad", "Fünfzehn Grad", "Null Grad"],
-        correctIndex: 0,
-        paragraph: 3,
-        explanation:
-          "يذكر النص in der Nacht sind es minus fünf Grad؛ والإجابة تنقل قيمة الحرارة المكتوبة فيه.",
-        optionExplanations: [
-          undefined,
-          "القيمة في النصّ سالبة: «in der Nacht sind es minus fünf Grad».",
-          "خمس عشرة درجة «fünfzehn Grad» غير مذكورة في النصّ.",
-          "الصفر «Null Grad» ليس الرقم المذكور؛ بل «minus fünf Grad».",
-        ],
-      },
-      {
-        id: "rq5",
-        type: "multiple-choice",
-        instructionAr: "أجب عن السؤال بحسب النصّ:",
-        questionDe: "Welche Jahreszeit mag Amine am liebsten?",
-        errorType: "vocabulary",
-        options: ["Den Frühling", "Den Winter", "Den Herbst", "Den Sommer"],
-        correctIndex: 0,
-        paragraph: 4,
-        explanation:
-          "Das ist meine Lieblingsjahreszeit — يقولها عن الربيع، لأنّ كلّ يوم مشمس بعد الشتاء عيدٌ صغير.",
-        optionExplanations: [
-          undefined,
-          "الشتاء «der Winter» فصلٌ يصف قسوته؛ والربيع هو «meine Lieblingsjahreszeit».",
-          "الخريف «der Herbst» فصل المظلة، لا الفصل الأحبّ إليه.",
-          "الصيف «der Sommer» وصفه بالجمال والقِصر، لا بالتفضيل.",
-        ],
-      },
-    ],
-    redemittel: [
-      {
-        de: "Wie ist das Wetter heute?",
-        ar: "كيف الطقس اليوم؟",
-      },
-      {
-        de: "Es ist sonnig / bewölkt / neblig.",
-        ar: "الجوّ مشمس / غائم / ضبابيّ.",
-      },
-      {
-        de: "Es sind zwanzig Grad.",
-        ar: "الحرارة عشرون درجة.",
-      },
-      {
-        de: "Mir ist kalt / warm.",
-        ar: "أشعر بالبرد / بالدفء.",
-      },
-      {
-        de: "Es wird kälter / wärmer.",
-        ar: "يصير الجوّ أبرد / أدفأ.",
-      },
-      {
-        de: "Es regnet seit … Stunden.",
-        ar: "تمطر منذ … ساعات.",
-      },
-      {
-        de: "Morgen regnet es.",
-        ar: "تمطر غداً.",
-      },
-      {
-        de: "Nimm einen Regenschirm mit!",
-        ar: "خذ مظلّة معك!",
-      },
-    ],
-    discussionAr:
-      "تدريب كتابة حرّ اختياري غير مسجّل كدليل على هدف كتابة: صف طقس بلدك في الفصول الأربعة، واذكر الفصل المفضّل لديك ولماذا. يمكنك ربط جملك بـund و aber و denn واستعمال werden للتعبير عن التحوّل.",
-  };
-
+  id: "read-a1-12",
+  titleDe: "Wetter in den vier Jahreszeiten",
+  titleAr: "الطقس في الفصول الأربعة",
+  textType: "blog",
+  paragraphs: [
+    "Amine wohnt seit einem Jahr in Hamburg. Er schreibt einen Blog über das Wetter.",
+    "Der Sommer in Hamburg ist schön, aber kurz. Im Juli sind es oft zwanzig Grad.",
+    "Im Herbst nehme ich immer einen Regenschirm mit, denn das Wetter ändert sich schnell.",
+    "Der Winter ist kalt. In der Nacht sind es minus fünf Grad. Mir ist kalt, aber ich trage eine warme Jacke. Es ist wirklich kalt.",
+    "Der Frühling ist meine Lieblingsjahreszeit. Ab März wird es wärmer und die Blumen blühen.",
+    "Morgen regnet es. Nimm einen Regenschirm mit! Das Wetter wird bald besser. Das Wetter in Hamburg ist anders als in Tunesien.",
+  ],
+  paragraphsAr: [
+    "يسكن أمين في هامبورغ منذ سنة. وهو يكتب مدونة عن الطقس.",
+    "الصيف في هامبورغ جميل، لكنه قصير. في يوليو تكون الحرارة عشرين درجة غالباً.",
+    "في الخريف آخذ دائماً مظلة معي، لأن الطقس يتغير بسرعة.",
+    "الشتاء بارد. في الليل تكون الحرارة تحت الصفر بخمس درجات. أشعر بالبرد، لكني أرتدي سترة دافئة. الجوّ بارد حقاً.",
+    "الربيع فصلي المفضل. منذ مارس يصبح الجو أدفأ وتتفتح الأزهار.",
+    "غداً تمطر. خذ مظلة معك! سيتحسّن الطقس قريباً. الطقس في هامبورغ مختلف عن تونس.",
+  ],
+  glossary: [
+    {
+      de: "das Wetter ändert sich",
+      ar: "الطقس يتبدّل",
+      noteAr: "فعل انعكاسيّ: sich ändern.",
+    },
+    {
+      de: "minus fünf Grad",
+      ar: "خمس درجات تحت الصفر",
+      noteAr: "في قياس الحرارة المعتاد يشيع fünf Grad؛ وللاسم جمع Grade في استعمالات أخرى.",
+    },
+    {
+      de: "mir ist kalt",
+      ar: "أشعر بالبرد",
+      noteAr: "تعبير ألماني عن الإحساس؛ لا يعني أن Ich bin kalt خطأ مطلق أو أن حالة Dativ تقابل إعراباً عربياً بعينه.",
+    },
+    {
+      de: "in der Nacht",
+      ar: "في الليل",
+      noteAr: "تركيب زمني مألوف يُحفظ كما هو.",
+    },
+    {
+      de: "ab März",
+      ar: "ابتداءً من مارس",
+      noteAr: "مدى مفتوح.",
+    },
+    {
+      de: "die Lieblingsjahreszeit",
+      ar: "الفصل المفضّل",
+      noteAr: "Lieblings- مكوّن أول في مركّب يدلّ على «المفضّل»؛ وفي المثال يعني الفصل المفضّل.",
+    },
+    {
+      de: "der Regenschirm",
+      ar: "المظلّة",
+      noteAr: "مركّبة: Regen (مطر) + Schirm.",
+    },
+    {
+      de: "der Sommer",
+      ar: "الصيف",
+      noteAr: "مذكّر؛ وفي النص: Der Sommer in Hamburg ist schön.",
+    },
+    {
+      de: "der Winter",
+      ar: "الشتاء",
+      noteAr: "مذكّر؛ وفي النص: Der Winter ist kalt.",
+    },
+    {
+      de: "der Frühling",
+      ar: "الربيع",
+      noteAr: "مذكّر؛ وفي النص: Der Frühling ist meine Lieblingsjahreszeit.",
+    },
+    {
+      de: "der Herbst",
+      ar: "الخريف",
+      noteAr: "مذكّر؛ وفي النص: Im Herbst nehme ich immer einen Regenschirm mit.",
+    },
+    {
+      de: "warm",
+      ar: "دافئ / حار",
+      noteAr: "صفة؛ وبصيغة المقارنة: wärmer (أدفأ).",
+    },
+    {
+      de: "der Blog",
+      ar: "المدونة",
+      noteAr: "مذكّر؛ وفي النص: Er schreibt einen Blog über das Wetter.",
+    },
+  ],
+  questions: [
+    {
+      id: "rq1",
+      type: "multiple-choice",
+      instructionAr: "اقرأ الفقرة الأولى ثم اختر:",
+      questionDe: "Wie lange wohnt Amine schon in Hamburg?",
+      questionAr: "منذ متى يسكن أمين في هامبورغ؟",
+      options: [
+        "Seit zwei Monaten",
+        "Seit einer Woche",
+        "Seit einem Jahr",
+        "Seit dem Winter",
+      ],
+      correctIndex: 2,
+      explanation: "الفقرة الأولى: «seit einem Jahr».",
+      errorType: "vocabulary",
+      paragraph: 1,
+      optionExplanations: [
+        "لا — النصّ: «seit einem Jahr».",
+        "لا — النصّ: «seit einem Jahr»، لا «Seit einer Woche».",
+        undefined,
+        "لا — الشتاء ليس مدة الإقامة؛ النصّ: «seit einem Jahr».",
+      ],
+    },
+    {
+      id: "rq2",
+      type: "multiple-choice",
+      instructionAr: "اقرأ الفقرة الثانية ثم اختر:",
+      questionDe: "Was sagt Amine über den Sommer in Hamburg?",
+      questionAr: "ماذا يقول أمين عن الصيف في هامبورغ؟",
+      options: [
+        "Er ist kalt und lang",
+        "Er regnet nie",
+        "Er ist sehr heiß",
+        "Er ist schön, aber kurz",
+      ],
+      correctIndex: 3,
+      explanation: "الفقرة الثانية: «schön, aber kurz».",
+      errorType: "comprehension",
+      paragraph: 2,
+      optionExplanations: [
+        "لا — النصّ يقول «schön, aber kurz»، لا «kalt und lang».",
+        "لا — النصّ لا يقول «Er regnet nie»؛ بل «Morgen regnet es».",
+        "لا — ليس حاراً جداً؛ «im Juli sind es oft zwanzig Grad».",
+        undefined,
+      ],
+    },
+    {
+      id: "rq3",
+      type: "multiple-choice",
+      instructionAr: "اقرأ الفقرة الثالثة ثم اختر:",
+      questionDe: "Warum nimmt Amine im Herbst immer einen Regenschirm mit?",
+      questionAr: "لماذا يأخذ أمين مظلة في الخريف دائماً؟",
+      options: [
+        "Denn das Wetter ändert sich schnell",
+        "Weil er gern nass wird",
+        "Weil es im Herbst nie regnet",
+        "Weil der Schirm billig ist",
+      ],
+      correctIndex: 0,
+      explanation: "الفقرة الثالثة: «denn das Wetter ändert sich schnell» (denn = لأن).",
+      errorType: "vocabulary",
+      paragraph: 3,
+      optionExplanations: [
+        undefined,
+        "لا — لم يُذكر أنه يحب أن يتبلل.",
+        "لا — النصّ يقول إنه يأخذ المظلة، فلا يعني أن الخريف لا يمطر أبداً.",
+        "لا — لم يُذكر سعر المظلة.",
+      ],
+    },
+    {
+      id: "rq4",
+      type: "multiple-choice",
+      instructionAr: "اقرأ الفقرة الرابعة ثم اختر:",
+      questionDe: "Wie kalt ist es im Winter in der Nacht?",
+      questionAr: "كم تكون البرودة في الليل شتاءً؟",
+      options: [
+        "Fünf Grad plus",
+        "Minus fünf Grad",
+        "Zwanzig Grad",
+        "Minus zwanzig Grad",
+      ],
+      correctIndex: 1,
+      explanation: "الفقرة الرابعة: «In der Nacht sind es minus fünf Grad».",
+      errorType: "comprehension",
+      paragraph: 4,
+      optionExplanations: [
+        "لا — «Fünf Grad plus» تعني خمس درجات فوق الصفر، والنص: «minus fünf Grad».",
+        undefined,
+        "لا — عشرون درجة ذُكرت للصيف في يوليو، لا للشتاء.",
+        "لا — النصّ: «minus fünf Grad»، لا عشرين.",
+      ],
+    },
+    {
+      id: "rq5",
+      type: "multiple-choice",
+      instructionAr: "اقرأ الفقرة الخامسة ثم اختر:",
+      questionDe: "Welche Jahreszeit mag Amine am liebsten?",
+      questionAr: "أي فصل يحب أمين أكثر؟",
+      options: [
+        "Den Winter",
+        "Den Herbst",
+        "Den Frühling",
+        "Den Sommer",
+      ],
+      correctIndex: 2,
+      explanation: "الفقرة الخامسة: «Der Frühling ist meine Lieblingsjahreszeit».",
+      errorType: "vocabulary",
+      paragraph: 5,
+      optionExplanations: [
+        "لا — الشتاء وصفه بأنه بارد، لا المفضّل.",
+        "لا — الخريف ذُكر ولم يُعتبر المفضّل.",
+        undefined,
+        "لا — الصيف ذُكر بأنه قصير، لا المفضّل.",
+      ],
+    },
+  ],
+  redemittel: [
+    {
+      de: "Im Juli sind es oft zwanzig Grad.",
+      ar: "في يوليو تكون الحرارة عشرين درجة غالباً.",
+    },
+    {
+      de: "Mir ist kalt, aber ich trage eine warme Jacke.",
+      ar: "أشعر بالبرد، لكني أرتدي سترة دافئة.",
+    },
+    {
+      de: "Ab März wird es wärmer und die Blumen blühen.",
+      ar: "من مارس يصبح الجو أدفأ وتتفتح الأزهار.",
+    },
+    {
+      de: "Morgen regnet es.",
+      ar: "غداً تمطر.",
+    },
+    {
+      de: "Nimm einen Regenschirm mit!",
+      ar: "خذ مظلة معك!",
+    },
+    {
+      de: "In der Nacht sind es minus fünf Grad.",
+      ar: "في الليل تكون الحرارة خمس درجات تحت الصفر.",
+    },
+  ],
+  discussionAr: "تدريب كتابة حرّ اختياري غير مسجّل كدليل على هدف كتابة: صف طقس بلدك في الفصول الأربعة، واذكر الفصل المفضّل لديك ولماذا. يمكنك ربط جملك بـund و aber و denn واستعمال werden للتعبير عن التحوّل.",
+};
 
 export const listening: NonNullable<Lesson["listening"]> = {
     items: [
@@ -350,7 +355,7 @@ export const listening: NonNullable<Lesson["listening"]> = {
         questionAr: "كيف الطقس صيفاً في تونس؟",
         options: [
           "oft sehr heiß und sonnig",
-          "kalt und regnerisch",
+          "kalt, und es regnet",
           "windig",
           "es schneit",
         ],
@@ -369,7 +374,7 @@ export const listening: NonNullable<Lesson["listening"]> = {
         id: "q4", itemId: "l3", type: "multiple-choice",
         instructionAr: "اختر الإجابة الصحيحة بعد الاستماع:",
         questionDe: "Wie ist das Wetter am Samstagmorgen?", questionAr: "كيف سيكون الطقس صباح السبت؟",
-        options: ["bewölkt und kühl", "heiß und sonnig", "windig und regnerisch", "es schneit"], correctIndex: 0,
+        options: ["bewölkt und kühl", "heiß und sonnig", "windig, es regnet", "es schneit"], correctIndex: 0,
         explanation: "تذكر النشرة أن الصباح غائم وبارد قليلاً.", errorType: "vocabulary",
       },
       {

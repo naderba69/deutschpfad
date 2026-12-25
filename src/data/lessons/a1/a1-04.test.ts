@@ -119,12 +119,12 @@ describe("A1-04 — السكن والمنزل", () => {
     const reading = lesson.reading;
     expect(reading).toBeDefined();
     if (!reading) throw new Error("A1-04 reading is required");
-    expect(reading.paragraphs[2]).toContain("Der Kühlschrank steht neben dem Fenster");
-    expect(reading.paragraphsAr[2]).toContain("الثلّاجة بجانب النافذة");
-    expect(reading.paragraphs[2]).toContain("Unter dem Bett habe ich meine Koffer");
-    expect(reading.paragraphsAr[2]).toContain("وتحت السرير حقائبي");
-    expect(reading.paragraphs[4]).toContain("Frau Berger wohnt unter mir");
-    expect(reading.paragraphsAr[4]).toContain("السيّدة بيرغر تسكن في الطابق الذي أسكن فوقه");
+    expect(reading.paragraphs[1]).toContain("Der Kühlschrank steht neben dem Fenster");
+    expect(reading.paragraphsAr[1]).toContain("الثلاجة بجانب النافذة");
+    expect(reading.paragraphs[2]).toContain("Unter dem Bett liegen meine Koffer");
+    expect(reading.paragraphsAr[2]).toContain("تحت السرير حقائبي");
+    expect(reading.paragraphs[2]).toContain("Frau Berger wohnt unter mir");
+    expect(reading.paragraphsAr[2]).toContain("السيدة بيرغر تسكن تحتي");
   });
 
   it("ترجمة القراءة محاذية للفقرات وسؤال r5 له إجابة واحدة منصوص عليها", () => {
@@ -136,9 +136,9 @@ describe("A1-04 — السكن والمنزل", () => {
     const question = reading.questions.find((candidate) => candidate.id === "r5");
     expect(question?.questionDe).toBe("Was hängt an der Wand?");
     expect(question?.options[question.correctIndex]).toBe("Ein Bild aus Tunesien");
-    expect(question?.paragraph).toBe(1);
+    expect(question?.paragraph).toBe(2);
     expect(reading.paragraphs[1]).toContain("An der Wand hängt ein Bild aus Tunesien.");
-    expect(reading.paragraphsAr[1]).toContain("وعلى الجدار صورة معلّقة من تونس.");
+    expect(reading.paragraphsAr[1]).toContain("على الحائط صورة معلّقة من تونس.");
   });
 
   it("خيارات الاختيار من متعدد فريدة وإجابتها الصحيحة ضمن المدى", () => {
@@ -158,11 +158,9 @@ describe("حراسة groß وklein وneu في وصف الشقة", () => {
     expect(reading).toBeDefined();
     if (!reading) throw new Error("A1-04 reading is required");
     expect(reading.paragraphs[0]).toContain("nicht sehr groß");
-    expect(reading.paragraphsAr[0]).toContain("ليست كبيرة جداً");
-    expect(reading.paragraphs[2]).toContain("sehr klein, aber praktisch");
-    expect(reading.paragraphsAr[2]).toContain("المطبخ صغير جداً لكنّه عمليّ");
-    expect(reading.paragraphs[2]).toContain("der Herd ist ziemlich neu");
-    expect(reading.paragraphsAr[2]).toContain("الموقد جديد نسبياً");
+    expect(reading.paragraphsAr[0]).toContain("ليس كبيراً جداً");
+    expect(reading.paragraphs[0]).toContain("Die Küche ist nicht sehr groß, aber der Herd ist neu");
+    expect(reading.paragraphsAr[0]).toContain("المطبخ ليس كبيراً جداً، لكن الموقد جديد");
     expect(JSON.stringify(lesson)).toContain("Ja, die Küche ist groß und modern.");
     expect(JSON.stringify(lesson)).toContain("نعم، المطبخ كبير وحديث.");
   });

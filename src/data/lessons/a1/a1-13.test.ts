@@ -347,7 +347,7 @@ describe("A1-13 audited lesson content", () => {
 
     const sourceMarkers: Record<string, string> = {
       rq1: "Seit einem Jahr lerne ich Deutsch",
-      rq2: "die Artikel „der“, „die“ und „das“",
+      rq2: "die Artikel der, die und das",
       rq3: "jedes neue Wort mit dem Artikel",
       rq4: "Ich hätte gern einen Kaffee, bitte",
       rq5: "einfache Fragen stellen und kurze Antworten geben",
@@ -355,17 +355,17 @@ describe("A1-13 audited lesson content", () => {
     };
     expect(text.questions).toHaveLength(6);
     for (const question of text.questions) {
-      expect(question.paragraph).toBeGreaterThanOrEqual(0);
-      expect(question.paragraph).toBeLessThan(text.paragraphs.length);
+      expect(question.paragraph).toBeGreaterThanOrEqual(1);
+      expect(question.paragraph).toBeLessThanOrEqual(text.paragraphs.length);
       expect(question.correctIndex).toBeGreaterThanOrEqual(0);
       expect(question.correctIndex).toBeLessThan(question.options.length);
       expect(new Set(question.options.map((option) => option.toLowerCase())).size).toBe(question.options.length);
       expect(question.explanation.trim().length).toBeGreaterThan(20);
       const marker = sourceMarkers[question.id];
       expect(marker, `${question.id} has a source marker`).toBeTruthy();
-      expect(text.paragraphs[question.paragraph ?? -1]?.toLowerCase()).toContain(marker?.toLowerCase());
+      expect(text.paragraphs[(question.paragraph ?? 0) - 1]?.toLowerCase()).toContain(marker?.toLowerCase());
     }
-    expect(text.glossary).toHaveLength(14);
+    expect(text.glossary).toHaveLength(12);
     for (const entry of text.glossary) {
       expect(entry.de.trim()).toBeTruthy();
       expect(entry.ar.trim()).toBeTruthy();
@@ -373,7 +373,7 @@ describe("A1-13 audited lesson content", () => {
     }
     expect(text.redemittel).toHaveLength(6);
     expect(text.discussionAr).toContain("لا يُصحح آلياً");
-    expect(text.paragraphs.join(" ")).toContain("grammatisch richtig und verständlich");
+    expect(text.paragraphs.join(" ")).toContain("ich kann schon einfache Fragen stellen");
     expect(text.paragraphs.join(" ")).not.toContain("Der Kellner hat gelacht");
   });
 

@@ -17,6 +17,7 @@ const CHALLENGE_BANK: Exercise[] = [
   {
     id: "ch-1", type: "multiple-choice",
     instructionAr: "تحدي!",
+    instructionDe: "Herausforderung!",
     questionDe: "Ich ___ aus Tunesien.",
     options: ["bin", "bist", "ist", "sind"],
     correctIndex: 0, explanation: "مع ich: bin.",
@@ -25,6 +26,7 @@ const CHALLENGE_BANK: Exercise[] = [
   {
     id: "ch-2", type: "multiple-choice",
     instructionAr: "تحدي!",
+    instructionDe: "Herausforderung!",
     questionDe: "Das Buch liegt auf ___ Tisch.",
     options: ["dem", "den", "der", "das"],
     correctIndex: 0, explanation: "سكون مذكر: auf dem.",
@@ -33,6 +35,7 @@ const CHALLENGE_BANK: Exercise[] = [
   {
     id: "ch-3", type: "multiple-choice",
     instructionAr: "تحدي!",
+    instructionDe: "Herausforderung!",
     questionDe: "Ich habe gestern ein Buch ___.",
     options: ["gelesen", "lesen", "gelest", "liest"],
     correctIndex: 0, explanation: "lesen → gelesen.",
@@ -41,6 +44,7 @@ const CHALLENGE_BANK: Exercise[] = [
   {
     id: "ch-4", type: "multiple-choice",
     instructionAr: "تحدي!",
+    instructionDe: "Herausforderung!",
     questionDe: "Wenn ich Zeit ___, würde ich kommen.",
     options: ["hätte", "habe", "hatte", "haben"],
     correctIndex: 0, explanation: "Konjunktiv II: hätte.",
@@ -49,6 +53,7 @@ const CHALLENGE_BANK: Exercise[] = [
   {
     id: "ch-5", type: "multiple-choice",
     instructionAr: "تحدي!",
+    instructionDe: "Herausforderung!",
     questionDe: "Ich interessiere mich ___ Musik.",
     options: ["für", "auf", "von", "um"],
     correctIndex: 0, explanation: "sich interessieren für.",
@@ -57,6 +62,7 @@ const CHALLENGE_BANK: Exercise[] = [
   {
     id: "ch-6", type: "multiple-choice",
     instructionAr: "تحدي!",
+    instructionDe: "Herausforderung!",
     questionDe: "Der Zug ist ___ als der Bus.",
     options: ["schneller", "schnell", "am schnellsten", "schnelle"],
     correctIndex: 0, explanation: "مقارنة: schneller als.",

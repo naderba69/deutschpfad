@@ -68,7 +68,7 @@ describe("A1-12 audited lesson content", () => {
     expect(lessonA112.interaction).toHaveLength(1);
     expect(lessonA112.interaction?.[0].rounds).toHaveLength(2);
     expect(lessonA112.interaction?.[0].rounds[0]?.options[1]?.de).toBe(
-      "Heute ist es kalt und regnerisch.",
+      "Heute ist es kalt, und es regnet.",
     );
     expect(lessonA112.interaction?.[0].strategyAr).toContain("لا يقيس إنتاج كلام شفهي");
     for (const round of lessonA112.interaction?.[0].rounds ?? []) {

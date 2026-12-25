@@ -2,16 +2,27 @@
 
 import {PenLine} from "lucide-react";
 
+import {ProductionExerciseView} from "@/components/lesson/exercises/production";
+
 import {ExerciseRenderer} from "@/components/lesson/exercises/exercise-renderer";
 import {FreeWritingTrainer} from "@/components/lesson/sections/free-writing-trainer";
 import {recordEvent} from "@/lib/analytics/events";
 import {useExerciseSectionCompletion} from "@/components/session/use-exercise-section-completion";
-import type { Lesson, WritingExercise } from "@/types/lesson";
+import type { Lesson, ProductionExercise, WritingExercise } from "@/types/lesson";
 
 /**
  * 6) الكتابة (Schreiben) — إنشاء جمل، إكمال فراغات، إملاء، ومسودة للمراجعة الذاتية
  */
-export function SchreibenSection({ exercises, lesson }: { exercises: WritingExercise[]; lesson: Lesson }) {
+export function SchreibenSection({
+  exercises,
+  lesson,
+  production = [],
+}: {
+  exercises: WritingExercise[];
+  lesson: Lesson;
+  /** الإنتاج الحر (ب1): يُعرض هنا، ولا يُصحَّح آلياً ولا يدخل الدرجة */
+  production?: ProductionExercise[];
+}) {
   const {report} = useExerciseSectionCompletion(lesson.id, "schreiben", exercises.map((e) => e.id));
   return (
     <div className="space-y-5">
@@ -45,6 +56,16 @@ export function SchreibenSection({ exercises, lesson }: { exercises: WritingExer
           }}
         />
       ))}
+
+      {production.length > 0 && (
+        <div className="space-y-4 border-t pt-5">
+          <h3 className="font-de text-base font-bold">إنتاج حر (لا يُصحَّح آلياً)</h3>
+          <p className="text-sm text-muted-foreground">اكتب أولاً، ثم اكشف النموذج وقيّم نفسك. هذه الجمل لا تُسجَّل صحيحة أو خاطئة.</p>
+          {production.map((task) => (
+            <ProductionExerciseView key={task.id} exercise={task} />
+          ))}
+        </div>
+      )}
     </div>
   );
 }
