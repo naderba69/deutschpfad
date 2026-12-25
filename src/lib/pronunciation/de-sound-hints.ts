@@ -15,6 +15,8 @@
  *  - الكلمات المنتهية بـ -chen بعد صائت خلفي (rauchen مقابل Frauchen) تُتخطّى.
  *  - Euro يُنطق بصائت مفرد لا بمزدوج؛ تُتخطّى.
  *  - الموضع الدقيق للنبر والطول لا يُستنتج من النص؛ التوجيه يصف الصوت فقط.
+ *  - -ig في آخر الكلمة تُنطق [ç] (König، richtig) فتُعامَل كـ ich-Laut؛ أما -ige/-igen
+ *    فتُنطق بـ[g] فلا تُعطى هنا. (في الجنوب الألماني والنمسا قد تُنطق [ɪk]؛ لا يُعمَّم ذلك.)
  */
 
 export type GermanSoundKey = "ü" | "ö" | "eu" | "ei" | "ich" | "ach";
@@ -109,6 +111,10 @@ export function getGermanSoundHints(text: string): GermanSoundHint[] {
       if (sound) found.add(sound);
       i = word.indexOf("ch", i + 1);
     }
+
+    // -ig في آخر الكلمة تُنطق [ç] (König، richtig، billig) فتُعامَل كـ ich-Laut.
+    // -ige وإن كانت -igen لا تنتهي بـ ig فتبقى [g] فلا تُعطى هنا.
+    if (word.length > 2 && word.endsWith("ig")) found.add("ich");
   }
 
   const order: GermanSoundKey[] = ["ü", "ö", "eu", "ei", "ich", "ach"];

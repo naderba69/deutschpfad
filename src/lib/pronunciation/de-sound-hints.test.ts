@@ -75,3 +75,12 @@ describe("العبارات والتكرار", () => {
     }
   });
 });
+
+describe("-ig في آخر الكلمة → [ç] (ich-Laut)", () => {
+  it.each(["König", "billig", "wenig", "Käfig"])("%s → ich (ö/ä تُحسب في مكانها)", (w) => {
+    expect(chKeys(w)).toEqual(["ich"]);
+  });
+  it.each(["wenige", "Igel", "ignorieren", "Ige"])("%s: ليست -ig نهائية فلا تُعطى", (w) => {
+    expect(keys(w)).toEqual([]);
+  });
+});
