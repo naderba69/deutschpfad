@@ -343,6 +343,8 @@ export const DIALOGUE_IPA_A1: Record<string, Record<string, string[]>> = {
       "ʊnt vas haːpt iːɐ̯ daˈnaːx ɡəˈmaxt?",
       "daˈnaːx ˈhaːbən viːɐ̯ kaˈfeː ɡəˈtʁʊŋkən. am ˈaːbənt bɪn ɪç fʁyː naːx ˈhaʊ̯zə ɡəˈɡaŋən. ɪç vaːɐ̯ zeːɐ̯ ˈmyːdə",
     ],
+  },
+  "a1-14b": {
     "ls-a1-14-3": [
       "vas hast duː ˈlɛtstən ˈzamstaːk ɡəˈmaxt?",
       "ɪç bɪn mɪt deːm ʦuːk nax ˈsuːsə ɡəˈfaːʁən",

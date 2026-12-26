@@ -22,8 +22,8 @@ describe("ترتيب الدروس في lessons-order.config", () => {
     expect(blocks).toEqual([...LEVELS]);
   });
 
-  it("عدد الدروس ثابت عند 54 (المعلن في الواجهة)", () => {
-    expect(GLOBAL_ORDER.length).toBe(54);
+  it("عدد الدروس ثابت عند 55 (المعلن في الواجهة)", () => {
+    expect(GLOBAL_ORDER.length).toBe(55);
   });
 
   it("ترتيب الدروس داخل كل مستوى كما هو مثبت الآن (لا تغيير صامت)", () => {
@@ -31,7 +31,7 @@ describe("ترتيب الدروس في lessons-order.config", () => {
     // أي تغيير يحتاج قرار مراجعة، ويُحدَّث هذا الاختبار معه.
     const expected = [
       "a1-00","a1-01","a1-01b","a1-02","a1-03","a1-04","a1-05","a1-06","a1-07","a1-08",
-      "a1-09","a1-10","a1-11","a1-12","a1-14","a1-13",
+      "a1-09","a1-10","a1-11","a1-12","a1-14","a1-14b","a1-13",
     ];
     expect(GLOBAL_ORDER.filter((id) => id.startsWith("a1-"))).toEqual(expected);
   });

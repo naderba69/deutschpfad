@@ -31,9 +31,9 @@ describe("س102 — بطاقات b1-08 (fc2 وfc4)", () => {
   });
 });
 
-describe("س178 — شرح e23 في a1-14 بالعربية", () => {
+describe("س178 — شرح e23 في a1-14b بالعربية", () => {
   it("الشرح يبدأ بالعربية ولا يبدأ بجملة ألمانية", () => {
-    const s = read("lessons/a1/a1-14/practice.ts");
+    const s = read("lessons/a1/a1-14b/practice.ts");
     const start = s.indexOf('id: "e23"');
     const end = s.indexOf('id: "e24"');
     const block = s.slice(start, end);

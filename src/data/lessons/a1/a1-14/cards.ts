@@ -69,24 +69,9 @@ export const flashcards: NonNullable<Lesson["flashcards"]> = [
     { id: "fc8", de: "gewesen (sein)", ar: "كان", example: "Ich bin in Berlin gewesen.", exampleAr: "كنتُ في برلين.", level: "A1" },
     { id: "fc9", de: "geblieben (bleiben)", ar: "بقي", example: "Wir sind zu Hause geblieben.", exampleAr: "بقينا في البيت.", level: "A1" },
     { id: "fc10", de: "aufgestanden (aufstehen)", ar: "نهض من النوم", example: "Ich bin um sechs aufgestanden.", exampleAr: "نهضتُ في السادسة.", level: "A1" },
-    { id: "fc11", de: "angerufen (anrufen)", ar: "اتّصل هاتفياً", example: "Ich habe meine Mutter angerufen.", exampleAr: "اتّصلتُ بأمّي.", level: "A1" },
-    { id: "fc12", de: "besucht (besuchen)", ar: "زار", example: "Wir haben unsere Oma besucht.", exampleAr: "زرنا جدّتنا.", level: "A1" },
-    { id: "fc13", de: "verstanden (verstehen)", ar: "فهِم", example: "Ich habe das nicht verstanden.", exampleAr: "لم أفهم ذلك.", level: "A1" },
-    { id: "fc14", de: "studiert (studieren)", ar: "درس في الجامعة", example: "Sie hat in Tunis studiert.", exampleAr: "درستْ في تونس.", level: "A1" },
-    { id: "fc15", de: "wollen", ar: "يريد/ينوي بحسب السياق", example: "Ich will Deutsch lernen.", exampleAr: "أريد أن أتعلّم الألمانية.", level: "A1" },
-    { id: "fc16", de: "sollen", ar: "ينبغي/يُطلب منه بحسب السياق", example: "Der Arzt sagt, ich soll Wasser trinken.", exampleAr: "يقول الطبيب إنّ عليّ شرب الماء.", level: "A1" },
-    { id: "fc17", de: "gestern", ar: "أمس", example: "Gestern habe ich viel gearbeitet.", exampleAr: "أمس عملتُ كثيراً.", level: "A1" },
-    { id: "fc18", de: "letztes Wochenende", ar: "عطلة الأسبوع الماضية", example: "Letztes Wochenende bin ich gereist.", exampleAr: "عطلة الأسبوع الماضية سافرتُ.", level: "A1" },
-    { id: "fc19", de: "gefallen (hat gefallen)", ar: "أعجب", example: "Berlin hat mir sehr gefallen.", exampleAr: "أعجبتني برلين كثيراً.", level: "A1" },
-    { id: "fc20", de: "die Fahrt", ar: "الرحلة، السفرة", example: "Die Fahrt hat vier Stunden gedauert.", exampleAr: "استغرقت الرحلة أربع ساعات.", level: "A1" },
-    { id: "fc21", de: "treffen", ar: "يقابل، يلتقي", example: "In Berlin habe ich Nadia getroffen.", exampleAr: "في برلين قابلتُ نادية.", level: "A1" },
-    { id: "fc22", de: "probieren", ar: "يجرّب، يذوق", example: "Ich habe eine Currywurst probiert.", exampleAr: "جرّبتُ الكاري فورست.", level: "A1" },
-    { id: "fc23", de: "schmecken", ar: "يكون مذاقه (طيباً أو غير ذلك بحسب السياق)", example: "Es hat mir gut geschmeckt.", exampleAr: "كان مذاقه طيباً بالنسبة إليّ.", level: "A1" },
-    { id: "fc24", de: "deshalb", ar: "لذلك، لهذا السبب", example: "Es hat geregnet, deshalb sind wir ins Museum gegangen.", exampleAr: "أمطرت، لذلك ذهبنا إلى المتحف.", level: "A1" },
-    { id: "fc25", de: "das Museum", ar: "المتحف", example: "Im Museum habe ich viel gelernt.", exampleAr: "في المتحف تعلّمتُ كثيراً.", level: "A1" },
     { id: "gr1", de: "ich habe … gemacht (haben-Perfekt)", ar: "haben: das Hilfsverb an Position 2، das Partizip am Ende.", example: "Gestern habe ich viel gemacht.", exampleAr: "أمس فعلتُ الكثير.", level: "A1" },
     { id: "gr2", de: "ich bin … gekommen (sein-Perfekt)", ar: "sein: Bewegung أو تغيّر الحالة (kommen، gehen، werden).", example: "Er ist spät nach Hause gekommen.", exampleAr: "عاد إلى البيت متأخراً.", level: "A1" },
-    { id: "gr3", de: "anrufen → angerufen", ar: "منفصل: ge- بين البادئة والجذر.", example: "Ich habe meine Mutter angerufen.", exampleAr: "اتصلتُ بأمي.", level: "A1" },
+
   ];
 
 export const mediation: NonNullable<Lesson["mediation"]> = [

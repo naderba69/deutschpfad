@@ -9,13 +9,13 @@ import type { ProductionExercise } from "@/types/lesson";
 
 /**
  * §0.63 — الإنتاج الحر (ب1، §0.29 المرحلة 1 والتالية).
- * كل درس من الـ54 يحمل تمريناً إنتاجياً واحداً، لا يُصحَّح آلياً، ويُعرض في قسم الكتابة.
+ * كل درس من الـ55 يحمل تمريناً إنتاجياً واحداً، لا يُصحَّح آلياً، ويُعرض في قسم الكتابة.
  */
 const read = (p: string) => readFileSync(resolve(__dirname, "../..", p), "utf8");
 
 describe("تغطية الدروس بتمرين إنتاجي واحد", () => {
   it("كل درس في LESSONS يحوي تمريناً إنتاجياً واحداً بالضبط", () => {
-    expect(LESSONS.length).toBe(54);
+    expect(LESSONS.length).toBe(55);
     for (const lesson of LESSONS) {
       const prod = lesson.practiceBank.filter((e) => e.type === "production");
       expect(prod.length, lesson.id).toBe(1);
@@ -23,8 +23,8 @@ describe("تغطية الدروس بتمرين إنتاجي واحد", () => {
     }
   });
 
-  it("خريطة المهام تغطي الدروس الـ54 بلا تكرار", () => {
-    expect(PRODUCTION_TASKS.size).toBe(54);
+  it("خريطة المهام تغطي الدروس الـ55 بلا تكرار", () => {
+    expect(PRODUCTION_TASKS.size).toBe(55);
     const ids = LESSONS.map((l) => l.id).sort();
     expect([...PRODUCTION_TASKS.keys()].sort()).toEqual(ids);
   });

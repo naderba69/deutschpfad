@@ -89,6 +89,7 @@ describe("تعريفات الأقسام المعروضة", () => {
       reviewAvailable: false,
       hasRelatedResources: true,
       hasOralProduction: false, // الدرس بلا oralProduction
+      hasReading: false, // الدرس بلا reading (المدخل لا يملك قراءة)
     }));
   });
 

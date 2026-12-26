@@ -27,9 +27,9 @@ describe("اتساق أرقام الدروس (المرحلة 4)", () => {
     expect(new Set(metadataIds).size).toBe(metadataIds.length);
     expect(registryIds).toEqual(metadataIds);
   });
-  it("TOTAL_LESSONS يساوي عدد الدروس الفعلية (54 — لا 251 الوهمي)", () => {
+  it("TOTAL_LESSONS يساوي عدد الدروس الفعلية (55 — لا 251 الوهمي)", () => {
     expect(TOTAL_LESSONS).toBe(LESSON_META.length);
-    expect(TOTAL_LESSONS).toBe(54);
+    expect(TOTAL_LESSONS).toBe(55);
   });
 
   it("عدد دروس كل وحدة معروض = الدروس الفعلية لهذه الوحدة", () => {

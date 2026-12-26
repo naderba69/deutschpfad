@@ -8,8 +8,9 @@ import {evaluateExercise, normalizeText} from "@/lib/lesson/exercise-engine";
 import {getGoalEvidenceStatus} from "@/lib/lesson/goal-evidence";
 import {getListeningQuestionTaskId} from "@/lib/lesson/listening-evidence";
 import type {AnalyticsEvent} from "@/types/analytics";
-import type {Exercise} from "@/types/lesson";
+import type {Exercise, Lesson} from "@/types/lesson";
 import {lessonA114} from "./a1-14";
+import {lessonA114B} from "./a1-14b";
 
 function reading() {
   const value = lessonA114.reading;
@@ -17,14 +18,37 @@ function reading() {
   return value;
 }
 
+/** جزءا الدرس (تقسيم ب8): a1-14 يحمل المراجعة والقراءة، وa1-14b يكمل التمارين والاستماع. */
+const PARTS: Lesson[] = [lessonA114, lessonA114B];
+
+function allWriting(): Exercise[] {
+  return PARTS.flatMap((part) => part.writing ?? []);
+}
+
+function allListeningItems() {
+  return PARTS.flatMap((part) => part.listening?.items ?? []);
+}
+
+function allListeningQuestions() {
+  return PARTS.flatMap((part) => part.listening?.questions ?? []);
+}
+
+function allFlashcards() {
+  return PARTS.flatMap((part) => part.flashcards ?? []);
+}
+
+function goalsWithLesson() {
+  return PARTS.flatMap((part) => (part.lernziele ?? []).map((goal) => ({lesson: part, goal})));
+}
+
 function allTasks(): Exercise[] {
   return [
     ...(lessonA114.review ?? []),
-    ...lessonA114.practiceBank,
-    ...lessonA114.miniTest,
-    ...lessonA114.writing,
+    ...PARTS.flatMap((part) => part.practiceBank),
+    ...PARTS.flatMap((part) => part.miniTest),
+    ...allWriting(),
     ...reading().questions,
-    ...lessonA114.listening.questions,
+    ...allListeningQuestions(),
   ];
 }
 
@@ -153,26 +177,28 @@ function expectEveryDistractorRejected(task: Exercise) {
 }
 
 function recordedTaskIds(): Set<string> {
-  return new Set([
-    ...lessonA114.practiceBank.flatMap((task, index) => [
-      `practice:${lessonA114.id}:${task.id}`,
-      ...(index < Math.min(4, lessonA114.practiceBank.length)
-        ? [`practice:${lessonA114.id}:${task.id}`]
-        : []),
-    ]),
-    ...lessonA114.miniTest.map((task) => `mini-test:${lessonA114.id}:${task.id}`),
-    ...lessonA114.miniTest
-      .filter((task) => task.type === "multiple-choice")
-      .slice(0, 3)
-      .map((task) => `flow-mini-test:${lessonA114.id}:${task.id}`),
-    ...lessonA114.writing.map((task) => `writing:${lessonA114.id}:${task.id}`),
-    ...reading().questions.map((question) => `reading:${reading().id}:${question.id}`),
-    ...lessonA114.listening.questions.map((question) => `listening:${question.itemId}:${question.id}`),
-  ]);
+  const ids: string[] = [];
+  for (const part of PARTS) {
+    ids.push(
+      ...part.practiceBank.flatMap((task, index) => [
+        `practice:${part.id}:${task.id}`,
+        ...(index < Math.min(4, part.practiceBank.length) ? [`practice:${part.id}:${task.id}`] : []),
+      ]),
+      ...part.miniTest.map((task) => `mini-test:${part.id}:${task.id}`),
+      ...part.miniTest
+        .filter((task) => task.type === "multiple-choice")
+        .slice(0, 3)
+        .map((task) => `flow-mini-test:${part.id}:${task.id}`),
+      ...(part.writing ?? []).map((task) => `writing:${part.id}:${task.id}`),
+      ...(part.listening?.questions ?? []).map((question) => `listening:${question.itemId}:${question.id}`),
+    );
+  }
+  ids.push(...reading().questions.map((question) => `reading:${reading().id}:${question.id}`));
+  return new Set(ids);
 }
 
-function eventFor(goalId: string, exerciseId: string, correct: boolean): AnalyticsEvent {
-  const goal = lessonA114.lernziele.find((candidate) => candidate.id === goalId);
+function eventFor(part: Lesson, goalId: string, exerciseId: string, correct: boolean): AnalyticsEvent {
+  const goal = (part.lernziele ?? []).find((candidate) => candidate.id === goalId);
   const evidence = goal?.evidence;
   if (!evidence) throw new Error(`A1-14 goal ${goalId} has no evidence mapping`);
   const taskId = evidence.taskIds?.find((candidate) => candidate.endsWith(`:${exerciseId}`));
@@ -184,7 +210,7 @@ function eventFor(goalId: string, exerciseId: string, correct: boolean): Analyti
     exerciseType: taskById(exerciseId).type,
     correct,
     points: correct ? 10 : 0,
-    lessonId: lessonA114.id,
+    lessonId: part.id,
     taskId,
   };
 }
@@ -200,7 +226,7 @@ function hasDurationField(value: unknown): boolean {
 
 describe("A1-14 audited lesson content", () => {
   it("لا يختزل schmecken إلى المذاق الطيب وحده", () => {
-    const card = lessonA114.flashcards?.find(({ de }) => de === "schmecken");
+    const card = allFlashcards().find(({ de }) => de === "schmecken");
     expect(card?.ar).toContain("بحسب السياق");
     expect(card?.example).toBe("Es hat mir gut geschmeckt.");
     expect(card?.exampleAr).toBe("كان مذاقه طيباً بالنسبة إليّ.");
@@ -211,7 +237,8 @@ describe("A1-14 audited lesson content", () => {
     expect(lessonA114.einfuehrung.motivatingQuestionAr).toContain("من دون افتراض أن هذا السؤال يظهر في كل لقاء أو امتحان");
     expect(lessonA114.einfuehrung.contextAr).toContain("Präteritum أيضاً في الحديث والكتابة");
     expect(lessonA114.einfuehrung.connectionToPreviousAr).toContain("لا تعني إتقان Perfekt");
-    expect(lessonA114.lernziele).toHaveLength(7);
+    expect(lessonA114.lernziele?.map((goal) => goal.id)).toEqual(["z1", "z2", "z3", "z6", "z7"]);
+    expect(lessonA114B.lernziele?.map((goal) => goal.id)).toEqual(["z8", "z4", "z5", "z7"]);
     expect(hasDurationField(lessonA114)).toBe(false);
 
     const meta = getLessonMeta("a1-14");
@@ -225,7 +252,7 @@ describe("A1-14 audited lesson content", () => {
     const allExerciseIds = new Set(allTasks().map((task) => task.id));
     const validTaskIds = recordedTaskIds();
 
-    for (const goal of lessonA114.lernziele) {
+    for (const {lesson, goal} of goalsWithLesson()) {
       expect(goal.evidence?.completion, `${goal.id} completion`).toBe("all-correct");
       expect(goal.evidence?.exerciseIds.length, `${goal.id} exerciseIds`).toBeGreaterThan(0);
       expect(goal.evidence?.taskIds?.length, `${goal.id} taskIds`).toBeGreaterThan(0);
@@ -244,7 +271,7 @@ describe("A1-14 audited lesson content", () => {
       }
     }
 
-    expect(validTaskIds.has("practice:a1-14:e26")).toBe(true);
+    expect(validTaskIds.has("practice:a1-14b:e26")).toBe(true);
     expect(validTaskIds.has("flow-mini-test:a1-14:mt-a1-14-5")).toBe(true);
     expect(validTaskIds.has("flow-mini-test:a1-14:mt-a1-14-2")).toBe(false);
     expect(validTaskIds.has("flow-mini-test:a1-14:mt-a1-14-4")).toBe(false);
@@ -252,21 +279,21 @@ describe("A1-14 audited lesson content", () => {
   });
 
   it("requires correct performance for every task mapped to each all-correct objective", () => {
-    for (const goal of lessonA114.lernziele) {
+    for (const {lesson, goal} of goalsWithLesson()) {
       const evidence = goal.evidence;
       if (!evidence) throw new Error(`${goal.id} evidence is required`);
-      const correctEvents = evidence.exerciseIds.map((exerciseId) => eventFor(goal.id, exerciseId, true));
+      const correctEvents = evidence.exerciseIds.map((exerciseId) => eventFor(lesson, goal.id, exerciseId, true));
 
-      expect(getGoalEvidenceStatus(goal, lessonA114.id, []), `${goal.id} before answering`).toBe("pending");
+      expect(getGoalEvidenceStatus(goal, lesson.id, []), `${goal.id} before answering`).toBe("pending");
       expect(
-        getGoalEvidenceStatus(goal, lessonA114.id, correctEvents.slice(0, -1)),
+        getGoalEvidenceStatus(goal, lesson.id, correctEvents.slice(0, -1)),
         `${goal.id} before the final task`,
       ).toBe("pending");
-      expect(getGoalEvidenceStatus(goal, lessonA114.id, correctEvents), `${goal.id} completed`).toBe("evidenced");
+      expect(getGoalEvidenceStatus(goal, lesson.id, correctEvents), `${goal.id} completed`).toBe("evidenced");
 
       const oneIncorrect = [...correctEvents];
-      oneIncorrect[0] = eventFor(goal.id, evidence.exerciseIds[0]!, false);
-      expect(getGoalEvidenceStatus(goal, lessonA114.id, oneIncorrect), `${goal.id} with an incorrect answer`).toBe("pending");
+      oneIncorrect[0] = eventFor(lesson, goal.id, evidence.exerciseIds[0]!, false);
+      expect(getGoalEvidenceStatus(goal, lesson.id, oneIncorrect), `${goal.id} with an incorrect answer`).toBe("pending");
       expect(getGoalEvidenceStatus(goal, "a1-13", correctEvents), `${goal.id} wrong lesson`).toBe("pending");
       const wrongTaskContext = [...correctEvents];
       const firstEvent = wrongTaskContext[0];
@@ -275,55 +302,55 @@ describe("A1-14 audited lesson content", () => {
       }
       wrongTaskContext[0] = {
         ...firstEvent,
-        taskId: `practice:${lessonA114.id}:not-a-mapped-task`,
+        taskId: `practice:${lesson.id}:not-a-mapped-task`,
       };
       expect(
-        getGoalEvidenceStatus(goal, lessonA114.id, wrongTaskContext),
+        getGoalEvidenceStatus(goal, lesson.id, wrongTaskContext),
         `${goal.id} wrong task context`,
       ).toBe("pending");
     }
   });
 
   it("uses transcript-free listening IDs only for the listening objective", () => {
-    const goal = lessonA114.lernziele.find((candidate) => candidate.id === "z7");
-    const evidence = goal?.evidence;
-    if (!evidence) throw new Error("A1-14 z7 evidence is required");
+    const z7One = lessonA114.lernziele?.find((candidate) => candidate.id === "z7")?.evidence;
+    const z7Two = lessonA114B.lernziele?.find((candidate) => candidate.id === "z7")?.evidence;
+    if (!z7One || !z7Two) throw new Error("A1-14 z7 evidence is required in both parts");
 
-    const mappedListeningQuestions: Array<[string, string[]]> = [
-      ["ls-a1-14-1", ["lsq-a1-14-1", "lsq-a1-14-3"]],
-      ["ls-a1-14-2", ["lsq-a1-14-4", "lsq-a1-14-5", "lsq-a1-14-6"]],
-      ["ls-a1-14-3", ["lsq-a1-14-7", "lsq-a1-14-8", "lsq-a1-14-9"]],
+    const mappedListeningQuestions: Array<[string, string, string[], typeof z7One]> = [
+      [lessonA114.id, "ls-a1-14-1", ["lsq-a1-14-1", "lsq-a1-14-3"], z7One],
+      [lessonA114.id, "ls-a1-14-2", ["lsq-a1-14-4", "lsq-a1-14-5", "lsq-a1-14-6"], z7One],
+      [lessonA114B.id, "ls-a1-14-3", ["lsq-a1-14-7", "lsq-a1-14-8", "lsq-a1-14-9"], z7Two],
     ];
-    for (const [itemId, questionIds] of mappedListeningQuestions) {
+    for (const [lessonId, itemId, questionIds, evidence] of mappedListeningQuestions) {
       for (const questionId of questionIds) {
-        expect(getListeningQuestionTaskId(lessonA114.id, itemId, questionId, false)).toBe(
+        expect(getListeningQuestionTaskId(lessonId, itemId, questionId, false)).toBe(
           `listening:${itemId}:${questionId}`,
         );
-        expect(getListeningQuestionTaskId(lessonA114.id, itemId, questionId, true)).toBe(
-          `listening-transcript:${lessonA114.id}:${itemId}:${questionId}`,
+        expect(getListeningQuestionTaskId(lessonId, itemId, questionId, true)).toBe(
+          `listening-transcript:${lessonId}:${itemId}:${questionId}`,
         );
         expect(evidence.taskIds).toContain(`listening:${itemId}:${questionId}`);
-        expect(evidence.taskIds).not.toContain(`listening-transcript:${lessonA114.id}:${itemId}:${questionId}`);
+        expect(evidence.taskIds).not.toContain(`listening-transcript:${lessonId}:${itemId}:${questionId}`);
       }
     }
     const interaction = lessonA114.interaction ?? [];
     expect(interaction).toHaveLength(1);
     expect(interaction[0]?.rounds).toHaveLength(4);
     expect(lessonA114.pronunciation.items).toHaveLength(8);
-    expect(evidence.exerciseIds).not.toContain("int-a1-14-1");
+    expect(z7One.exerciseIds).not.toContain("int-a1-14-1");
   });
 
   it("discloses TTS across listening and pronunciation and checks generated audio assets structurally", () => {
-    expect(lessonA114.listening.items).toHaveLength(3);
-    for (const item of lessonA114.listening.items) {
+    expect(allListeningItems()).toHaveLength(3);
+    for (const item of allListeningItems()) {
       expect(item.audioNoteAr).toContain("TTS");
       expect(item.audioNoteAr).toContain("تسجيلاً بشرياً");
     }
-    const browserTtsItem = lessonA114.listening.items.find((item) => item.id === "ls-a1-14-1");
+    const browserTtsItem = allListeningItems().find((item) => item.id === "ls-a1-14-1");
     expect(browserTtsItem?.audioNoteAr).toContain("نطق المتصفح الاصطناعي");
     expect(browserTtsItem?.lines.every((line) => !line.audioSrc)).toBe(true);
     expect(lessonA114.pronunciation.tip).toContain("زر الاستماع يستخدم TTS المتصفح");
-    const item = lessonA114.listening.items.find((candidate) => candidate.id === "ls-a1-14-2");
+    const item = allListeningItems().find((candidate) => candidate.id === "ls-a1-14-2");
     expect(item?.audioNoteAr).toContain("مولّدة آلياً (TTS)");
     expect(item?.lines).toHaveLength(6);
     for (const line of item?.lines ?? []) {
@@ -332,8 +359,8 @@ describe("A1-14 audited lesson content", () => {
       const file = path.join(process.cwd(), "public", line.audioSrc!.slice(1));
       expect(isPlayableMp3(file), line.audioSrc).toBe(true);
     }
-    expect(lessonA114.listening.questions.filter((question) => question.itemId === "ls-a1-14-2")).toHaveLength(3);
-    const newItem = lessonA114.listening.items.find((candidate) => candidate.id === "ls-a1-14-3");
+    expect(allListeningQuestions().filter((question) => question.itemId === "ls-a1-14-2")).toHaveLength(3);
+    const newItem = allListeningItems().find((candidate) => candidate.id === "ls-a1-14-3");
     expect(newItem?.audioNoteAr).toContain("مولّدة آلياً (TTS)");
     expect(newItem?.audioNoteAr).toContain("ليست تسجيلاً بشرياً");
     expect(newItem?.lines).toHaveLength(6);
@@ -343,7 +370,7 @@ describe("A1-14 audited lesson content", () => {
       const file = path.join(process.cwd(), "public", line.audioSrc!.slice(1));
       expect(isPlayableMp3(file), line.audioSrc).toBe(true);
     }
-    expect(lessonA114.listening.questions.filter((question) => question.itemId === "ls-a1-14-3")).toHaveLength(3);
+    expect(allListeningQuestions().filter((question) => question.itemId === "ls-a1-14-3")).toHaveLength(3);
   });
 
   it("keeps reading/audio references, flashcards, and open activities internally consistent", () => {
@@ -355,14 +382,14 @@ describe("A1-14 audited lesson content", () => {
       expect(question.paragraph, `${question.id} source paragraph`).toBeLessThanOrEqual(passage.paragraphs.length);
     }
 
-    const listeningItemIds = new Set((lessonA114.listening.items ?? []).map((item) => item.id));
-    for (const question of lessonA114.listening.questions) {
+    const listeningItemIds = new Set(allListeningItems().map((item) => item.id));
+    for (const question of allListeningQuestions()) {
       expect(listeningItemIds.has(question.itemId), `${question.id} audio item`).toBe(true);
     }
 
     // 25 بطاقة مفردات + 3 بطاقات قواعد (gr1–gr3، ب6)
-    expect(lessonA114.flashcards).toHaveLength(28);
-    const flashcardIds = lessonA114.flashcards.map((card) => card.id);
+    expect(allFlashcards()).toHaveLength(28);
+    const flashcardIds = allFlashcards().map((card) => card.id);
     expect(new Set(flashcardIds).size).toBe(flashcardIds.length);
     expect(lessonA114.pronunciation.items).toHaveLength(8);
 
@@ -385,19 +412,28 @@ describe("A1-14 audited lesson content", () => {
       }
     }
 
-    const mappedIds = lessonA114.lernziele.flatMap((goal) => goal.evidence?.exerciseIds ?? []);
+    const mappedIds = PARTS.flatMap((part) => (part.lernziele ?? []).flatMap((goal) => goal.evidence?.exerciseIds ?? []));
     expect(mappedIds).not.toContain("med-a1-14-1");
     expect(mappedIds).not.toContain("int-a1-14-1");
+    expect(mappedIds).not.toContain("med-a1-14b-1");
+    expect(mappedIds).not.toContain("int-a1-14b-1");
+
+    for (const round of (lessonA114B.interaction ?? []).flatMap((activity) => activity.rounds)) {
+      expect(round.options.filter((option) => option.best), `${lessonA114B.id} speaking round`).toHaveLength(1);
+      expect(round.options).toHaveLength(2);
+    }
   });
 
-  it("checks the key and every listed distractor for all 46 review, practice, mini-test, writing, reading, and listening tasks", () => {
+  it("checks the key and every listed distractor for all 59 review, practice, mini-test, writing, reading, and listening tasks across both parts", () => {
     expect(lessonA114.review).toHaveLength(3);
-    expect(lessonA114.practiceBank).toHaveLength(26);
+    expect(lessonA114.practiceBank).toHaveLength(14);
+    expect(lessonA114B.practiceBank).toHaveLength(14);
     expect(lessonA114.miniTest).toHaveLength(5);
-    expect(lessonA114.writing).toHaveLength(3);
+    expect(lessonA114B.miniTest).toHaveLength(5);
+    expect(allWriting()).toHaveLength(3);
     expect(reading().questions).toHaveLength(6);
-    expect(lessonA114.listening.questions).toHaveLength(9);
-    expect(allTasks()).toHaveLength(52);
+    expect(allListeningQuestions()).toHaveLength(9);
+    expect(allTasks()).toHaveLength(59);
 
     const ids = allTasks().map((task) => task.id);
     expect(new Set(ids).size).toBe(ids.length);
@@ -419,9 +455,9 @@ describe("A1-14 audited lesson content", () => {
     const e22 = taskById("e22");
     const mt4 = taskById("mt-a1-14-4");
     const mt5 = taskById("mt-a1-14-5");
-    const wr1 = lessonA114.writing.find((task) => task.id === "wr-a1-14-1");
-    const wr2 = lessonA114.writing.find((task) => task.id === "wr-a1-14-2");
-    const wr3 = lessonA114.writing.find((task) => task.id === "wr-a1-14-3");
+    const wr1 = allWriting().find((task) => task.id === "wr-a1-14-1");
+    const wr2 = allWriting().find((task) => task.id === "wr-a1-14-2");
+    const wr3 = allWriting().find((task) => task.id === "wr-a1-14-3");
     if (
       e4.type !== "multiple-choice" ||
       e12.type !== "error-correction" ||
@@ -471,7 +507,7 @@ describe("A1-14 audited lesson content", () => {
     const rq6 = reading().questions.find((question) => question.id === "rq6");
     expect(rq6?.optionExplanations?.[1]).toContain("المرض والإنهاك لم يردا في هذا النص");
     expect(rq6?.optionExplanations?.[1]).not.toContain("Ich war krank");
-    expect(lessonA114.listening.questions.find((question) => question.id === "lsq-a1-14-6")?.questionDe)
+    expect(allListeningQuestions().find((question) => question.id === "lsq-a1-14-6")?.questionDe)
       .toContain("Wie hat sich Nadia");
 
     const noError = taskById("e25");
