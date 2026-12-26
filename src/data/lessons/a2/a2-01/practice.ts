@@ -136,7 +136,7 @@ export const practiceBank: NonNullable<Lesson["practiceBank"]> = [
       id: "e9",
       type: "multiple-choice",
       instructionAr: "اختر الحكم الدقيق على المساعد في المثال:",
-      questionDe: "Ich habe geschwommen.",
+      questionDe: "Welches Urteil zum Perfekt von „schwimmen“ ist richtig?",
       options: [
         "الصيغة ممكنة لنشاط السباحة؛ أما السباحة إلى وجهة فتأخذ sein، مثل Ich bin zur Insel geschwommen.",
         "الصيغة خطأ دائماً؛ schwimmen يأخذ sein فقط.",

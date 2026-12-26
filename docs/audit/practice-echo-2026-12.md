@@ -24,3 +24,9 @@
 - **الحارس** يثبت القائمة بالضبط: `["a2-01/e9", "a2-03/e16"]`.
 
 **ملاحظة:** هذه القائمة قياس سطحي، والاستبعاد الدلالي لا يُكشف بهذا الحارس. مراجعة الصياغات تحتاج مراجعاً ألمانياً.
+
+## تحديث 2026-12-20 (§0.79): أُغلقت الحالتان الباقيتان
+
+- **a2-01/e9:** صيغ السؤال من «Ich habe geschwommen.» إلى «Welches Urteil zum Perfekt von „schwimmen“ ist richtig؟». الخيارات و`correctIndex` لم يتغيّرا.
+- **a2-03/e16:** صيغ السؤال من «Welche Formulierung verwendet „Ich hätte gern“…» إلى «Welche Bestellung steht im Konjunktiv II؟». استُبدل المشتّت «Ich möchte» بـ«Ich will» لأن «möchte» كانت صحيحة أيضاً.
+- **الحارس** صار يثبت القائمة الفارغة: `[]`.
