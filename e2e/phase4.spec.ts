@@ -56,7 +56,7 @@ test("الرئيسية: تعرض 55 درساً (متسقة مع المسار)", 
   await page.goto("/", { waitUntil: "networkidle" });
   await page.waitForTimeout(800);
   const body = await page.locator("body").innerText();
-  await expect(page.getByText("54", { exact: true }).first()).toBeVisible();
+  await expect(page.getByText("55", { exact: true }).first()).toBeVisible();
   await expect(page.getByText("درس تفاعلي", { exact: true })).toBeVisible();
 });
 
