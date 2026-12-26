@@ -19,6 +19,15 @@ describe("ch: ich-Laut بعد الصوائت الأمامية والصوامت l
   );
 });
 
+describe("ch: مركّب Buch + st (Buchstabe)", () => {
+  it.each(["Buchstabe", "Buchstaben", "buchstabieren"])("%s → ach (ch+st مركّبة لا [ks])", (w) => {
+    expect(chKeys(w)).toEqual(["ach"]);
+  });
+  it("chs في كلمات أخرى تبقى مستثناة (Wachs، Lachs)", () => {
+    expect(chKeys("Wachs Lachs")).toEqual([]);
+  });
+});
+
 describe("ch: لاحقة -chen", () => {
   it("Mädchen بعد صائت أمامي → ich", () => {
     expect(keys("Mädchen")).toEqual(["ich"]);

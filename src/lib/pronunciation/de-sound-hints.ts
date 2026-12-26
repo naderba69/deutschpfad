@@ -66,12 +66,18 @@ const SKIP_WORDS = new Set(["euro"]);
 /** كلمات اقتراض تُنطق فيها eu طويلةً ([uː]/[øː]) لا مزدوجةً؛ تُتخطّى eu فيها فقط. */
 const EU_LOAN_PREFIXES = ["museum", "friseur", "ingenieur"];
 
+/**
+ * بادئات مركّبة تُقرأ فيها ch صوتاً ach-Laut مع st بعدها (Buch + Stabe)، لا [ks].
+ * قاعدة chs العامة تُطبَّق على الكلمات الأخرى (Wachs، Lachs، sechs).
+ */
+const CHS_IS_COMPOUND_PREFIXES = ["buchst"];
+
 /** الكلمات التي تحوي ch في موضع لا يصلح للتعميم (أصل يوناني/لاتيني أو chs). */
 function isChAmbiguous(word: string, index: number): boolean {
   // ch في أول الكلمة: Chef/Chemie/Chor/Charakter
   if (index === 0) return true;
-  // ch متبوعة بـ s: chs تُنطق [ks]
-  if (word[index + 2] === "s") return true;
+  // ch متبوعة بـ s: chs تُنطق [ks] إلا في مركّب Buch+st
+  if (word[index + 2] === "s" && !CHS_IS_COMPOUND_PREFIXES.some((p) => word.startsWith(p))) return true;
   // sch: ch هنا جزء من [ʃ]
   if (word[index - 1] === "s") return true;
   return false;
