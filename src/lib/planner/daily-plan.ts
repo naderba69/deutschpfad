@@ -106,6 +106,8 @@ export async function buildDailyPlan(input: {
   level: LevelCode;
   completedLessons: number;
   nextLesson?: { id: string; titleDe: string; titleAr: string };
+  /** آخر درس أُنجز (الأحدث): تذكير بقاعدته، لأن القواعد لا تدخل جدولة المراجعة (ب6) */
+  lastCompletedLesson?: { id: string; titleDe: string; titleAr: string };
   dueCards: number;
   /** محطات التدريب الموصى بها من المسار (تُحسب محلياً) */
   training?: readonly TrainingItem[];
@@ -167,6 +169,22 @@ export async function buildDailyPlan(input: {
       minutes: 12,
       emoji: "📖",
     });
+  }
+
+  // تذكير القاعدة (ب6): المفردات تُراجَع بالجدولة، أما قاعدة الدرس الأخير فلا منبّه لها.
+  const last = input.lastCompletedLesson;
+  if (last && last.id !== input.nextLesson?.id) {
+    const href = `/lesson/${last.id}`;
+    if (!activities.some((a) => a.href === href)) {
+      activities.push({
+        kind: "review",
+        title: `راجع قاعدة الدرس: ${last.titleDe}`,
+        sub: `${last.titleAr} — القاعدة تتبخر بلا مراجعة؛ اقرأ ملاحظاتها مرة أخرى`,
+        href,
+        minutes: 5,
+        emoji: "🔁",
+      });
+    }
   }
 
   // النشاط 3: حسب النمط أيضاً (تنويع) — يُستبدل بمحطات التدريب حين تتوفر

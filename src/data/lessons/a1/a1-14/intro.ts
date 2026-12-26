@@ -5,13 +5,14 @@
 import type { Lesson } from "@/types/lesson";
 
 export const lernziele: NonNullable<Lesson["lernziele"]> = [
+
     {
       id: "z1",
       de: "Ich kann einfache Vorgaben in Perfekt-Sätze umformen.",
       ar: "أن أحوّل مطالب قصيرة إلى جمل Perfekt في التمرين.",
       evidence: {
-        exerciseIds: ["wr-a1-14-1", "wr-a1-14-2", "e14", "e22"],
-        taskIds: ["writing:a1-14:wr-a1-14-1", "writing:a1-14:wr-a1-14-2", "practice:a1-14:e14", "practice:a1-14:e22"],
+        exerciseIds: ["wr-a1-14-1", "wr-a1-14-2", "e14"],
+        taskIds: ["writing:a1-14:wr-a1-14-1", "writing:a1-14:wr-a1-14-2", "practice:a1-14:e14"],
         labelAr: "إتمام تحويلي الكتابة المحددين، والإجابة الصحيحة عن تحويليْن في بنك التدريب؛ هذه مهام تحويل مضبوطة لا قياسٌ لسرد حر.",
         completion: "all-correct",
       },
@@ -21,9 +22,9 @@ export const lernziele: NonNullable<Lesson["lernziele"]> = [
       de: "Ich kann häufige Partizip-II-Formen in vorgegebenen Sätzen ergänzen.",
       ar: "أن أُكمل صيغ Partizip II شائعة في جمل معطاة.",
       evidence: {
-        exerciseIds: ["e1", "e2", "e7", "e8", "e9"],
-        taskIds: ["practice:a1-14:e1", "practice:a1-14:e2", "practice:a1-14:e7", "practice:a1-14:e8", "practice:a1-14:e9"],
-        labelAr: "إكمال خمس صيغ في جمل: فعل ضعيف، قوي، منفصل، غير منفصل، وفعل منتهٍ بـ-ieren.",
+        exerciseIds: ["e1", "e2"],
+        taskIds: ["practice:a1-14:e1", "practice:a1-14:e2"],
+        labelAr: "إكمال صيغتين شائعتين في جمل معطاة: فعل ضعيف وفعل قوي.",
         completion: "all-correct",
       },
     },
@@ -32,31 +33,9 @@ export const lernziele: NonNullable<Lesson["lernziele"]> = [
       de: "Ich kann in häufigen Beispielen das Perfekthilfsverb passend zum Verbgebrauch wählen.",
       ar: "أن أختار الفعل المساعد المناسب في أمثلة شائعة مع مراعاة معنى الفعل وسياقه.",
       evidence: {
-        exerciseIds: ["e3", "e4", "e12", "e21", "e24", "mt-a1-14-1"],
-        taskIds: ["practice:a1-14:e3", "practice:a1-14:e4", "practice:a1-14:e12", "practice:a1-14:e21", "practice:a1-14:e24", "mini-test:a1-14:mt-a1-14-1", "flow-mini-test:a1-14:mt-a1-14-1"],
+        exerciseIds: ["e3", "e4", "e12", "mt-a1-14-1"],
+        taskIds: ["practice:a1-14:e3", "practice:a1-14:e4", "practice:a1-14:e12", "mini-test:a1-14:mt-a1-14-1", "flow-mini-test:a1-14:mt-a1-14-1"],
         labelAr: "اختيار/تصحيح haben و sein في جمل انتقالية ونشاطية وأمثلة متقابلة، بما فيها فعل يتغير مساعده بحسب المعنى.",
-        completion: "all-correct",
-      },
-    },
-    {
-      id: "z4",
-      de: "Ich kann wollen und sollen in einfachen Sätzen passend konjugieren, den Infinitiv ans Ende stellen und eine häufige höfliche Bitte erkennen.",
-      ar: "أن أستعمل wollen و sollen في مطالب قصيرة، وأضع المصدر في آخر الجملة، وأتعرف على صيغة طلب مهذبة شائعة.",
-      evidence: {
-        exerciseIds: ["e15", "e16", "e17", "e18", "e19", "mt-a1-14-5"],
-        taskIds: ["practice:a1-14:e15", "practice:a1-14:e16", "practice:a1-14:e17", "practice:a1-14:e18", "practice:a1-14:e19", "mini-test:a1-14:mt-a1-14-5", "flow-mini-test:a1-14:mt-a1-14-5"],
-        labelAr: "إتمام تصريفات وجمل سياقية، واختيار عبارة طلب شائعة، وترتيب جملة ناقص مع مصدر.",
-        completion: "all-correct",
-      },
-    },
-    {
-      id: "z5",
-      de: "Ich kann vorgegebene Perfektformen in einer kurzen E-Mail-Vorlage ergänzen.",
-      ar: "أن أُكمل المساعدات وصيغ Partizip II المعطاة داخل قالب بريد قصير.",
-      evidence: {
-        exerciseIds: ["wr-a1-14-3"],
-        taskIds: ["writing:a1-14:wr-a1-14-3"],
-        labelAr: "إتمام جميع الفراغات في قالب البريد؛ لا يثبت هذا وحده القدرة على إنشاء بريد حر.",
         completion: "all-correct",
       },
     },
@@ -76,13 +55,12 @@ export const lernziele: NonNullable<Lesson["lernziele"]> = [
       de: "Ich kann zentrale Angaben aus drei kurzen Hörtexten entnehmen.",
       ar: "أن أستخرج معلومات أساسية من ثلاثة نصوص استماع قصيرة.",
       evidence: {
-        exerciseIds: ["lsq-a1-14-1", "lsq-a1-14-3", "lsq-a1-14-4", "lsq-a1-14-5", "lsq-a1-14-6", "lsq-a1-14-7", "lsq-a1-14-8", "lsq-a1-14-9"],
-        taskIds: ["listening:ls-a1-14-1:lsq-a1-14-1", "listening:ls-a1-14-1:lsq-a1-14-3", "listening:ls-a1-14-2:lsq-a1-14-4", "listening:ls-a1-14-2:lsq-a1-14-5", "listening:ls-a1-14-2:lsq-a1-14-6", "listening:ls-a1-14-3:lsq-a1-14-7", "listening:ls-a1-14-3:lsq-a1-14-8", "listening:ls-a1-14-3:lsq-a1-14-9"],
-        labelAr: "الإجابة الصحيحة عن أسئلة المشاهد الثلاثة قبل كشف النصوص؛ هذا دليل محدود على التفاصيل المستهدفة ولا يثبت إتقان الاستماع العام.",
+        exerciseIds: ["lsq-a1-14-1", "lsq-a1-14-3", "lsq-a1-14-4", "lsq-a1-14-5", "lsq-a1-14-6"],
+        taskIds: ["listening:ls-a1-14-1:lsq-a1-14-1", "listening:ls-a1-14-1:lsq-a1-14-3", "listening:ls-a1-14-2:lsq-a1-14-4", "listening:ls-a1-14-2:lsq-a1-14-5", "listening:ls-a1-14-2:lsq-a1-14-6"],
+        labelAr: "استخراج تفاصيل محددة من نصّي الاستماع ls-1 وls-2.",
         completion: "all-correct",
       },
-    },
-  ];
+    },  ];
 
 export const einfuehrung: NonNullable<Lesson["einfuehrung"]> = {
     motivatingQuestionAr:

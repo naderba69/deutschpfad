@@ -8,8 +8,8 @@ import {LESSONS} from "@/data/lessons";
 describe("قواعد بنية الدروس", () => {
   const lessons = LESSONS as any[];
 
-  it("عدد الدروس 54", () => {
-    expect(lessons.length).toBe(54);
+  it("عدد الدروس 55", () => {
+    expect(lessons.length).toBe(55);
   });
 
   it.each(lessons.map((l) => [l.id, l]))("%s يحقق بنية الدرس الإلزامية", (_id, l) => {

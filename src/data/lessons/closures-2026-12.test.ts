@@ -2,7 +2,7 @@
  * حارس إغلاقات §0.32 (docs/ALL-OPEN-ITEMS-AR.md):
  * - C14: الحقل `order` مفتاح فرز داخل الوحدة (sort في index.ts و level-loaders.ts)، وليس تسلسلاً عاماً 1..52.
  *   المطلوب: لا تكرار للقيمة داخل وحدة واحدة.
- * - I2: عدد الدروس المشتق من البيانات 54 (لا 52).
+ * - I2: عدد الدروس المشتق من البيانات 55 (لا 52).
  * - F2: تاريخ lastmod في الخريطة ليس في المستقبل.
  */
 import { describe, expect, it } from "vitest";
@@ -24,11 +24,11 @@ describe("C14: order داخل كل وحدة فريد", () => {
   });
 });
 
-describe("I2: عدد الدروس 54 من البيانات", () => {
-  it("LESSON_META يحوي 54 درساً بمعرّفات فريدة", () => {
+describe("I2: عدد الدروس 55 من البيانات", () => {
+  it("LESSON_META يحوي 55 درساً بمعرّفات فريدة", () => {
     const ids = LESSON_META.map((lesson) => lesson.id);
-    expect(ids).toHaveLength(54);
-    expect(new Set(ids).size).toBe(54);
+    expect(ids).toHaveLength(55);
+    expect(new Set(ids).size).toBe(55);
   });
 });
 

@@ -19,10 +19,11 @@ import {lessonA110} from "@/data/lessons/a1/a1-10";
 import {lessonA111} from "@/data/lessons/a1/a1-11";
 import {lessonA112} from "@/data/lessons/a1/a1-12";
 import {lessonA114} from "@/data/lessons/a1/a1-14";
+import {lessonA114B} from "@/data/lessons/a1/a1-14b";
 import {lessonA113} from "@/data/lessons/a1/a1-13";
 
 export const A1_RAW_LESSONS: Lesson[] = [
   lessonA100, lessonA101, lessonA101b, lessonA102, lessonA103, lessonA104, lessonA105,
   lessonA106, lessonA107, lessonA108, lessonA109, lessonA110, lessonA111, lessonA112,
-  lessonA114, lessonA113,
+  lessonA114, lessonA114B, lessonA113,
 ];

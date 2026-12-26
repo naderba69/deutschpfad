@@ -26,7 +26,19 @@ import {RecordAndCompare} from "./record-and-compare";
  *  · عند غياب الدعم يظهر بديل «سجّل واستمع لنفسك» يعمل في كل المتصفحات
  * ═══════════════════════════════════════════════════════════
  */
-export function SpeakAndScore({ target, compact }: { target: string; compact?: boolean }) {
+/**
+ * selfRecording (ب10): في البطاقات المضغوطة يعرض زر «سجّل نطقك واستمع لنفسك» دائماً،
+ * لأن المتعلم يسمع النموذج مراراً ولا يسمع صوته إلا إن فشل التعرف.
+ */
+export function SpeakAndScore({
+  target,
+  compact,
+  selfRecording,
+}: {
+  target: string;
+  compact?: boolean;
+  selfRecording?: boolean;
+}) {
   const [supported, setSupported] = React.useState<boolean | null>(null);
   const [listening, setListening] = React.useState(false);
   const [interim, setInterim] = React.useState("");
@@ -309,7 +321,7 @@ export function SpeakAndScore({ target, compact }: { target: string; compact?: b
           يظهر تلقائياً عند فشل/تعطل محرك التعرف فقط.
           في الوضع المضغوط (داخل سطور الكلمات) يُعرض زر صغير يفتح
           البديل عند الطلب — لا يزحم صناديق الجمل أبداً */}
-      {showFallback && (
+      {(showFallback || selfRecording) && (
         <div className="mt-1.5 w-full">
           {compact ? (
             <button
@@ -318,7 +330,13 @@ export function SpeakAndScore({ target, compact }: { target: string; compact?: b
               onClick={() => setOpenFallback((v) => !v)}
               className="inline-flex items-center gap-1 rounded-full border border-gold/40 bg-gold/10 px-2 py-1 text-[11px] font-bold text-gold-strong transition-colors hover:bg-gold/15"
             >
-              {openFallback ? "− إخفاء التسجيل البديل" : "التسجيل البديل (يعمل دائماً)"}
+              {selfRecording
+                ? openFallback
+                  ? "− إخفاء التسجيل"
+                  : "سجّل نطقك واستمع لنفسك"
+                : openFallback
+                  ? "− إخفاء التسجيل البديل"
+                  : "التسجيل البديل (يعمل دائماً)"}
             </button>
           ) : (
             <div className="flex items-center justify-between gap-2">

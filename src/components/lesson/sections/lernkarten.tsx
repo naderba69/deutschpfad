@@ -146,7 +146,7 @@ export function LernkartenSection({ lessonId, flashcards: sourceCards }: { lesso
                 >
                   <Volume2 className="h-3.5 w-3.5" aria-hidden="true" />
                 </button>
-                <SpeakAndScore target={card.de} compact />
+                <SpeakAndScore target={card.de} compact selfRecording />
               </div>
               <CardContent className="flex h-full min-h-40 flex-col items-center justify-center gap-3 p-5 text-center">
                 {!isFlipped ? (

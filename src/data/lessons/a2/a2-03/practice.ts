@@ -238,23 +238,23 @@ export const practiceBank: NonNullable<Lesson["practiceBank"]> = [
       id: "e16",
       type: "multiple-choice",
       instructionAr:
-        "حدّد الجملة التي تستعمل صيغة التدريب Ich hätte gern؛ المقصود اختيار التركيب، لا ترتيب الصيغ على سلّم ثابت.",
-      questionDe: "Welche Formulierung verwendet „Ich hätte gern“ für eine Bestellung?",
+        "حدّد الجملة المبنية على Konjunktiv II في طلب مهذّب؛ المقصود اختيار التركيب، لا ترتيب الصيغ على سلّم ثابت.",
+      questionDe: "Welche Bestellung steht im Konjunktiv II?",
       options: [
         "Ich hätte gern einen Kaffee, bitte.",
-        "Ich möchte einen Kaffee, bitte.",
+        "Ich will einen Kaffee, bitte.",
         "Ich nehme einen Kaffee.",
         "Ich mag einen Kaffee.",
       ],
       correctIndex: 0,
       explanation:
-        "الأولى تستعمل الصيغة المطلوبة. möchte و nehme بديلان صحيحان في سياقات مناسبة، و mag يعبّر هنا عن الميل لا عن طلب واضح؛ لا يعني ذلك أن البدائل الأخرى ممنوعة أو وقحة دائماً.",
+        "الأولى مبنية على Konjunktiv II (hätte، صيغة haben). الباقي كلها Indikativ Präsens: will وnehme وmag. ولا يعني ذلك أن البدائل الأخرى ممنوعة أو وقحة دائماً.",
       errorType: "vocabulary",
       optionExplanations: [
         undefined,
-        "صياغة صحيحة ومهذّبة لكنها تستعمل «möchte» لا الصيغة المطلوبة «Ich hätte gern».",
-        "«Ich nehme einen Kaffee» صيغة طلب معتادة، لكنها ليست «Ich hätte gern».",
-        "«Ich mag einen Kaffee» يعبّر عن الميل لا عن تركيب «hätte gern». ",
+        "«Ich will» Indikativ Präsens من wollen، وتبدو في الطلب مباشرة وأقل أدباً.",
+        "«Ich nehme einen Kaffee» Indikativ Präsens من nehmen؛ صيغة طلب معتادة، لكنها ليست Konjunktiv II.",
+        "«Ich mag einen Kaffee» Indikativ Präsens من mögen، ويعبّر عن الميل لا عن طلب مهذّب بـKonjunktiv II.",
       ],
     },
     {

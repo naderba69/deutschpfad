@@ -7,12 +7,12 @@ import { test, expect } from "@playwright/test";
  * ═══════════════════════════════════════════════════════════
  */
 
-test("مسار التعلم: يعرض 49 وحدة و54 درساً من فهرس الدروس (لا 251 الوهمي)", async ({ page }) => {
+test("مسار التعلم: يعرض 49 وحدة و55 درساً من فهرس الدروس (لا 251 الوهمي)", async ({ page }) => {
   await page.goto("/learning-path", { waitUntil: "networkidle" });
   await page.waitForTimeout(800);
   const body = await page.locator("body").innerText();
   expect(body).toContain("49 وحدة");
-  expect(body).toContain("54 درساً");
+  expect(body).toContain("55 درساً");
   expect(body).not.toContain("251");
   expect(body).not.toContain("45 وحدة");
 });
@@ -23,11 +23,11 @@ test("مسار التعلم: خطة 12 شهراً مرتبطة بالمسار", 
   await expect(page.getByText("اعرض مثالاً لجدول التدريب ←")).toBeVisible();
 });
 
-test("بطاقات الوحدات تعرض عدد الدروس الصحيح (A1 = 16)", async ({ page }) => {
+test("بطاقات الوحدات تعرض عدد الدروس الصحيح (A1 = 17)", async ({ page }) => {
   await page.goto("/learning-path", { waitUntil: "networkidle" });
   await page.waitForTimeout(800);
-  // أعداد A1/B1/B2 هي 16/12/11؛ نتحقق من شارة A1 ومن وجود وحدة بثلاثة دروس.
-  await expect(page.getByText("16 دروس").first()).toBeVisible();
+  // A1 = 17 بعد تقسيم a1-14 إلى a1-14 وa1-14b؛ نتحقق من شارة A1 ومن وجود وحدة بثلاثة دروس.
+  await expect(page.getByText("17 دروس").first()).toBeVisible();
   // الوحدة a1-01 تضم درس التعارف وجزأه الإضافي؛ نبحث عن شارة «3 دروس»
   const counts = await page.evaluate(() => {
     const spans = [...document.querySelectorAll("span")].filter((s) => /^\d+ دروس$/.test((s.textContent || "").trim()));
@@ -52,11 +52,11 @@ test("لوحة التحكم: لا تعرض إجماليات قديمة /45 أو 
   expect(body).not.toContain("/48");
 });
 
-test("الرئيسية: تعرض 54 درساً (متسقة مع المسار)", async ({ page }) => {
+test("الرئيسية: تعرض 55 درساً (متسقة مع المسار)", async ({ page }) => {
   await page.goto("/", { waitUntil: "networkidle" });
   await page.waitForTimeout(800);
   const body = await page.locator("body").innerText();
-  await expect(page.getByText("54", { exact: true }).first()).toBeVisible();
+  await expect(page.getByText("55", { exact: true }).first()).toBeVisible();
   await expect(page.getByText("درس تفاعلي", { exact: true })).toBeVisible();
 });
 

@@ -19,6 +19,15 @@ describe("ch: ich-Laut بعد الصوائت الأمامية والصوامت l
   );
 });
 
+describe("ch: مركّب Buch + st (Buchstabe)", () => {
+  it.each(["Buchstabe", "Buchstaben", "buchstabieren"])("%s → ach (ch+st مركّبة لا [ks])", (w) => {
+    expect(chKeys(w)).toEqual(["ach"]);
+  });
+  it("chs في كلمات أخرى تبقى مستثناة (Wachs، Lachs)", () => {
+    expect(chKeys("Wachs Lachs")).toEqual([]);
+  });
+});
+
 describe("ch: لاحقة -chen", () => {
   it("Mädchen بعد صائت أمامي → ich", () => {
     expect(keys("Mädchen")).toEqual(["ich"]);
@@ -82,5 +91,21 @@ describe("-ig في آخر الكلمة → [ç] (ich-Laut)", () => {
   });
   it.each(["wenige", "Igel", "ignorieren", "Ige"])("%s: ليست -ig نهائية فلا تُعطى", (w) => {
     expect(keys(w)).toEqual([]);
+  });
+});
+
+describe("مراجعة Duden: استثناءات eu وBahnsteig", () => {
+  it.each(["Museum", "Museen", "Friseur", "Friseurin", "Ingenieur", "Ingenieurin"])(
+    "%s: eu طويلة وليست مزدوجة فلا تُعطى eu",
+    (w) => expect(keys(w)).not.toContain("eu"),
+  );
+  it.each(["Verkäuferin", "Deutsch", "heute"])("%s: eu/äu مزدوجة تُعطى", (w) => {
+    expect(keys(w)).toEqual(["eu"]);
+  });
+  it("Bahnsteig: -steig تُنطق [k] فلا تُعطى ich", () => {
+    expect(keys("Bahnsteig")).toEqual(["ei"]);
+  });
+  it("-ig المجاورة لـ-steig لا تؤثر على -ig العادية", () => {
+    expect(chKeys("richtig")).toEqual(["ich"]);
   });
 });

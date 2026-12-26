@@ -17,6 +17,7 @@ import { lessonA111 } from "@/data/lessons/a1/a1-11";
 import { lessonA112 } from "@/data/lessons/a1/a1-12";
 import { lessonA113 } from "@/data/lessons/a1/a1-13";
 import { lessonA114 } from "@/data/lessons/a1/a1-14";
+import { lessonA114B } from "@/data/lessons/a1/a1-14b";
 import { lessonA201 } from "@/data/lessons/a2/a2-01";
 import { lessonA202 } from "@/data/lessons/a2/a2-02";
 import { lessonA203 } from "@/data/lessons/a2/a2-03";
@@ -60,7 +61,7 @@ import { balanceChoiceTree } from "@/lib/tests/balance-options";
 /**
  * ═══════════════════════════════════════════════════════════
  *  مكتبة الدروس — السجل المركزي الكامل
- *  A1 (16) + A2 (13) + B1 (12) + B2 (13) = 54 درساً
+ *  A1 (16) + A2 (13) + B1 (12) + B2 (13) = 55 درساً
  *  (A1-13 = المراجعة الشاملة التجميعية)
  *  — اكتمال المحتوى الأكاديمي (المراحل 6-9) —
  * ═══════════════════════════════════════════════════════════
@@ -69,7 +70,7 @@ import { balanceChoiceTree } from "@/lib/tests/balance-options";
 const RAW_LESSONS_SOURCE: Lesson[] = [
   /* A1 — 16 */
   lessonA100, lessonA101, lessonA101b, lessonA102, lessonA103, lessonA104, lessonA105,
-  lessonA106, lessonA107, lessonA108, lessonA109, lessonA110, lessonA111, lessonA112, lessonA114, lessonA113,
+  lessonA106, lessonA107, lessonA108, lessonA109, lessonA110, lessonA111, lessonA112, lessonA114, lessonA114B, lessonA113,
   /* A2 — 13 */
   lessonA201, lessonA202, lessonA203, lessonA204, lessonA205, lessonA206,
   lessonA207, lessonA208, lessonA209, lessonA210, lessonA211, lessonA212, lessonA213,

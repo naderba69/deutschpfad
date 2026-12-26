@@ -49,10 +49,14 @@ export function DailyPlanCard() {
 
         const [cards, dueCardsArr] = await Promise.all([getCardStats(), getDueCardsForReview()]);
 
+        // آخر درس أُنجز: الـ Set مبني من قائمة مرتبة بترتيب الإنجاز، فآخر عنصر هو الأحدث
+        const lastId = [...completedLessonsSet].at(-1);
+        const lastMeta = lastId ? LESSON_META.find((l) => l.id === lastId) : undefined;
         const p = await buildDailyPlan({
           level,
           completedLessons: doneLessons,
           nextLesson: nextLesson ? { id: nextLesson.id, titleDe: nextLesson.titleDe, titleAr: nextLesson.titleAr } : undefined,
+          lastCompletedLesson: lastMeta ? { id: lastMeta.id, titleDe: lastMeta.titleDe, titleAr: lastMeta.titleAr } : undefined,
           dueCards: Math.max(cards.due, dueCardsArr.length),
           training: training.items,
         });

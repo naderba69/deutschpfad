@@ -21,6 +21,8 @@ const requiredKeysFor = (lesson: (typeof all)[number]) => ({
 describe("لا يتوقف تقدّم البوابة بسبب قسم تمرين بلا مفاتيح", () => {
   it.each(all.map((l) => [l.id, l] as const))("%s: كل قسم تمرين ظاهر له مفتاح واحد على الأقل", (_id, lesson) => {
     for (const [section, keys] of Object.entries(requiredKeysFor(lesson))) {
+      // قسم القراءة لا يظهر في درس بلا نص قراءة (visibleSectionIds: hasReading)، فلا مفاتيح مطلوبة له
+      if (section === "lesetext" && !lesson.reading) continue;
       expect(keys.length, `${lesson.id}/${section}`).toBeGreaterThan(0);
     }
   });

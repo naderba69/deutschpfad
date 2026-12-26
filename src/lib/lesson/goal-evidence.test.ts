@@ -95,7 +95,7 @@ describe("lesson goal evidence", () => {
   });
 
   it("reports an unmapped goal instead of treating it as complete", () => {
-    const unmapped: Lernziel = {id: "z2", de: "...", ar: "..."};
+    const unmapped: Omit<Lernziel, "evidence"> = {id: "z2", de: "...", ar: "..."};
     expect(getGoalEvidenceStatus(unmapped, "a1-04", [])).toBe("unmapped");
   });
 

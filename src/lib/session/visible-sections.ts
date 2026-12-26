@@ -32,6 +32,8 @@ export interface VisibilityInput {
    * غير محدَّد ⇒ يُعرض القسم (توافق مع المستدعين القدامى).
    */
   hasOralProduction?: boolean;
+  /** هل للدرس نص قراءة بأسئلة؟ غير محدَّد ⇒ يُعرض القسم. بلا قراءة يُخفى. */
+  hasReading?: boolean;
 }
 
 export function visibleSectionIds(input: VisibilityInput): string[] {
@@ -44,7 +46,8 @@ export function visibleSectionIds(input: VisibilityInput): string[] {
       (def.id !== "wortschatz" || input.hasWortschatz) &&
       (def.id !== "landeskunde" || input.hasLandeskunde) &&
       (def.id !== "vertiefung" || input.hasRelatedResources) &&
-      (def.id !== "oral-production" || input.hasOralProduction !== false),
+      (def.id !== "oral-production" || input.hasOralProduction !== false) &&
+      (def.id !== "lesetext" || input.hasReading !== false),
   ).map((def) => def.id);
 }
 
@@ -64,6 +67,7 @@ export function visibleSectionDefs(
     wortschatz?: readonly VocabEntry[];
     landeskunde?: readonly CultureNote[];
     oralProduction?: readonly unknown[];
+    reading?: { questions?: readonly unknown[] } | null;
   },
   reviewAvailable: boolean,
   hasRelatedResources: boolean,
@@ -77,6 +81,7 @@ export function visibleSectionDefs(
       hasLandeskunde: landeskundeFor(lesson.id ?? "", lesson.landeskunde).length > 0,
       reviewAvailable,
       hasRelatedResources,
+      hasReading: !!lesson.reading && (lesson.reading.questions?.length ?? 0) > 0,
       hasOralProduction:
         (!!lesson.oralProduction && lesson.oralProduction.length > 0) || !!ORAL_PROMPTS_BY_LESSON[lesson.id ?? ""],
     }),

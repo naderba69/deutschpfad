@@ -49,7 +49,7 @@ describe("A2-03 audited lesson", () => {
     const requestQuestion = task("e16");
     if (requestQuestion.type !== "multiple-choice") throw new Error("e16 must remain multiple choice");
     expect(requestQuestion.instructionAr).toContain("لا ترتيب الصيغ على سلّم ثابت");
-    expect(requestQuestion.explanation).toContain("بديلان صحيحان");
+    expect(requestQuestion.explanation).toContain("مبنية على Konjunktiv II");
 
     const agreementQuestion = task("rq5");
     if (agreementQuestion.type !== "multiple-choice") throw new Error("rq5 must remain multiple choice");
