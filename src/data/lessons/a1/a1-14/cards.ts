@@ -69,8 +69,8 @@ export const flashcards: NonNullable<Lesson["flashcards"]> = [
     { id: "fc8", de: "gewesen (sein)", ar: "كان", example: "Ich bin in Berlin gewesen.", exampleAr: "كنتُ في برلين.", level: "A1" },
     { id: "fc9", de: "geblieben (bleiben)", ar: "بقي", example: "Wir sind zu Hause geblieben.", exampleAr: "بقينا في البيت.", level: "A1" },
     { id: "fc10", de: "aufgestanden (aufstehen)", ar: "نهض من النوم", example: "Ich bin um sechs aufgestanden.", exampleAr: "نهضتُ في السادسة.", level: "A1" },
-    { id: "gr1", de: "ich habe … gemacht (haben-Perfekt)", ar: "haben: das Hilfsverb an Position 2، das Partizip am Ende.", example: "Gestern habe ich viel gemacht.", exampleAr: "أمس فعلتُ الكثير.", level: "A1", kind: "grammar" },
-    { id: "gr2", de: "ich bin … gekommen (sein-Perfekt)", ar: "sein: Bewegung أو تغيّر الحالة (kommen، gehen، werden).", example: "Er ist spät nach Hause gekommen.", exampleAr: "عاد إلى البيت متأخراً.", level: "A1", kind: "grammar" },
+    { id: "gr1", de: "ich habe … gemacht (haben-Perfekt)", ar: "haben: das Hilfsverb an Position 2، das Partizip am Ende.", example: "Gestern habe ich viel gemacht.", exampleAr: "أمس فعلتُ الكثير.", level: "A1", kind: "grammar", transition: true },
+    { id: "gr2", de: "ich bin … gekommen (sein-Perfekt)", ar: "sein: Bewegung أو تغيّر الحالة (kommen، gehen، werden).", example: "Er ist spät nach Hause gekommen.", exampleAr: "عاد إلى البيت متأخراً.", level: "A1", kind: "grammar", transition: true },
 
   ];
 

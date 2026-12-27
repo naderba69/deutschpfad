@@ -78,7 +78,7 @@ export const flashcards: NonNullable<Lesson["flashcards"]> = [
     { id: "fc23", de: "schmecken", ar: "يكون مذاقه (طيباً أو غير ذلك بحسب السياق)", example: "Es hat mir gut geschmeckt.", exampleAr: "كان مذاقه طيباً بالنسبة إليّ.", level: "A1" },
     { id: "fc24", de: "deshalb", ar: "لذلك، لهذا السبب", example: "Es hat geregnet, deshalb sind wir ins Museum gegangen.", exampleAr: "أمطرت، لذلك ذهبنا إلى المتحف.", level: "A1" },
     { id: "fc25", de: "das Museum", ar: "المتحف", example: "Im Museum habe ich viel gelernt.", exampleAr: "في المتحف تعلّمتُ كثيراً.", level: "A1" },
-    { id: "gr3", de: "anrufen → angerufen", ar: "منفصل: ge- بين البادئة والجذر.", example: "Ich habe meine Mutter angerufen.", exampleAr: "اتصلتُ بأمي.", level: "A1", kind: "grammar" },
+    { id: "gr3", de: "anrufen → angerufen", ar: "منفصل: ge- بين البادئة والجذر.", example: "Ich habe meine Mutter angerufen.", exampleAr: "اتصلتُ بأمي.", level: "A1", kind: "grammar", transition: true },
 
   ];
 
