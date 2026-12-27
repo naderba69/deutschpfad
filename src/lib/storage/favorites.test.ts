@@ -33,6 +33,35 @@ describe("تخزين المفضلة", () => {
     vi.unstubAllGlobals();
   });
 
+  it("عند فشل الكتابة يُرجع toggleFavorite الحالة الفعلية لا المتمناة (§ب-s19)", () => {
+    const store = installLocalStorage();
+    const original = localStorage.setItem;
+    // التخزين ممتلئ: كل كتابة ترمي استثناءً
+    localStorage.setItem = () => {
+      throw new Error("QuotaExceededError");
+    };
+    try {
+      // إضافة تفشل: الحالة الفعلية ما زالت «غير مفضّلة» → false
+      expect(toggleFavorite("lesson", "b1-01")).toBe(false);
+      expect(isFavorite("lesson", "b1-01")).toBe(false);
+    } finally {
+      localStorage.setItem = original;
+    }
+    expect(store.size).toBe(0);
+
+    // عنصر موجود، والكتابة تفشل عند الحذف: الحالة الفعلية ما زالت «مفضّلة» → true
+    toggleFavorite("lesson", "b1-02");
+    localStorage.setItem = () => {
+      throw new Error("QuotaExceededError");
+    };
+    try {
+      expect(toggleFavorite("lesson", "b1-02")).toBe(true);
+      expect(isFavorite("lesson", "b1-02")).toBe(true);
+    } finally {
+      localStorage.setItem = original;
+    }
+  });
+
   it("يبدأ فارغاً", () => {
     expect(getFavorites()).toEqual([]);
     expect(countFavorites()).toBe(0);

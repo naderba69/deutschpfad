@@ -152,6 +152,11 @@ const nextConfig = {
         ],
       },
       {
+        // سكربت Service Worker: يُعاد التحقق منه عند كل تحميل حتى يصل التحديث (خارج Vercel لم يكن له ترويسة)
+        source: "/sw.js",
+        headers: [{ key: "Cache-Control", value: "no-cache" }],
+      },
+      {
         // صفحة عدم الاتصال: نسمح بالتخزين حتى تُعرض عند الطيران
         source: "/offline",
         headers: [
