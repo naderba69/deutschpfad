@@ -15,10 +15,12 @@ test("ب10: بطاقات النطق تعرض زر التسجيل الذاتي و
   const section = page.locator("#lesson-section-lernkarten");
   await section.scrollIntoViewIfNeeded();
 
+  // الاسم يتغيّر بعد النقر (من «سجّل نطقك…» إلى «إخفاء التسجيل»)، فنطابق الحالتين معاً.
   const selfRecord = section
-    .getByRole("button", { name: "سجّل نطقك واستمع لنفسك", exact: true })
+    .locator("button[aria-expanded]", { hasText: /سجّل نطقك واستمع لنفسك|إخفاء التسجيل/ })
     .first();
   await expect(selfRecord).toBeVisible();
+  await expect(selfRecord).toHaveText("سجّل نطقك واستمع لنفسك");
 
   const box = await selfRecord.boundingBox();
   const viewport = page.viewportSize();
