@@ -7,6 +7,7 @@
  * essen → isst مؤكدة في Duden («du isst»، وPerfekt بـ«hat»). بلا مراجع بشرية (موافقة المالك).
  */
 import type {Flashcard, Lesson} from "@/types/lesson";
+import {GRAMMAR_CARDS_A2} from "./grammar-cards-a2";
 
 const card = (
   id: string,
@@ -143,9 +144,9 @@ export const GRAMMAR_CARDS_A1: Record<string, Flashcard[]> = {
   ],
 };
 
-/** يضيف بطاقات القواعد A1 إلى بطاقات الدرس دون تكرار المعرّف. */
+/** يضيف بطاقات القواعد (A1 وA2) إلى بطاقات الدرس دون تكرار المعرّف. */
 export function withGrammarCards(lesson: Lesson): Lesson {
-  const extra = GRAMMAR_CARDS_A1[lesson.id];
+  const extra = GRAMMAR_CARDS_A1[lesson.id] ?? GRAMMAR_CARDS_A2[lesson.id];
   if (!extra) return lesson;
   const base = lesson.flashcards ?? [];
   const ids = new Set(base.map((c) => c.id));
