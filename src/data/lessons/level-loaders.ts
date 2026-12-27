@@ -18,6 +18,7 @@ import { balanceChoiceTree } from "@/lib/tests/balance-options";
 import { applyDialogueIpa } from "./dialogue-ipa";
 import { withProductionTask } from "./production-tasks";
 import { withGermanInstructions } from "./b2-instructions-de";
+import { withGrammarCards } from "./grammar-cards-a1";
 import { GLOBAL_ORDER } from "./lessons-order.config";
 
 export { GLOBAL_ORDER } from "./lessons-order.config";
@@ -49,7 +50,7 @@ export async function loadLessonsByLevel(level: string): Promise<Lesson[]> {
   return RAW.map(applyDialogueIpa).map((lesson) => {
     const globalIndex = GLOBAL_ORDER.indexOf(lesson.id);
     // بذرة الموازنة = الموضع العالمي + 1 (كما في RAW_LESSONS.map((item, i) => … i + 1))
-    return balanceChoiceTree(withGermanInstructions(withProductionTask(lesson)), globalIndex >= 0 ? globalIndex + 1 : 0);
+    return balanceChoiceTree(withGermanInstructions(withGrammarCards(withProductionTask(lesson))), globalIndex >= 0 ? globalIndex + 1 : 0);
   });
 }
 

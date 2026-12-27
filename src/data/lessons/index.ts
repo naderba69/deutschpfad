@@ -1,4 +1,5 @@
 import type { Lesson } from "@/types/lesson";
+import {withGrammarCards} from "./grammar-cards-a1";
 import { applyDialogueIpa } from "@/data/lessons/dialogue-ipa";
 import { withProductionTask } from "@/data/lessons/production-tasks";
 import { withGermanInstructions } from "@/data/lessons/b2-instructions-de";
@@ -91,6 +92,7 @@ export const RAW_LESSONS: Lesson[] = RAW_LESSONS_SOURCE.map(applyDialogueIpa);
  * التحويل لا يغيّر نصّ خيار ولا نصّ الصحيحة ولا شرحها — فقط الموضع.
  */
 export const LESSONS: Lesson[] = RAW_LESSONS.map(withProductionTask)
+  .map(withGrammarCards)
   .map(withGermanInstructions)
   .map((item, index) => balanceChoiceTree(item, index + 1));
 
