@@ -53,7 +53,7 @@ const expectedMultipleChoice: Record<
     key: "weniger Plastik zu kaufen",
   },
   q5: { options: ["Das Licht ausschalten, wenn man den Raum verlässt", "Die Fenster öffnen und die Heizung höher stellen", "Die Computer jeden Abend eingeschaltet lassen", "Alte Laptops in einem anderen Raum lagern"], key: "Das Licht ausschalten, wenn man den Raum verlässt" },
-  q6: { options: ["Sie werden repariert; funktionierende Geräte werden gespendet.", "Sie werden verkauft und durch neue Geräte ersetzt.", "Sie werden weggeworfen, weil sie nicht mehr gebraucht werden.", "Sie werden an die Stadt zurückgeschickt und geprüft."], key: "Sie werden repariert; funktionierende Geräte werden gespendet." },
+  q6: { options: ["Sie werden repariert; funktionierende Geräte werden gespendet.", "Sie werden verkauft und durch neue Geräte ersetzt.", "Sie werden weggeworfen, weil sie heute nicht mehr gebraucht werden.", "Sie werden an die Stadt zurückgeschickt und geprüft."], key: "Sie werden repariert; funktionierende Geräte werden gespendet." },
   q7: { options: ["Die Stadt übernimmt einen Teil der Kosten.", "Die Schule bezahlt alle Rechnungen selbst.", "Die Eltern sammeln Geld für die Reparatur.", "Ein Unternehmen spendet alle neuen Geräte."], key: "Die Stadt übernimmt einen Teil der Kosten." },
 };
 

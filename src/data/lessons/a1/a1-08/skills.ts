@@ -153,7 +153,7 @@ export const reading: NonNullable<Lesson["reading"]> = {
       options: [
         "Weil die Frage negativ war und die Jacke ihr gefällt",
         "Weil sie die Frage auf Deutsch nicht ganz versteht",
-        "Weil die Jacke zu teuer ist",
+        "Weil die Jacke für sie zu teuer ist und sie kein Geld hat",
         "Weil sie keine Größe hat",
       ],
       correctIndex: 0,
@@ -163,7 +163,7 @@ export const reading: NonNullable<Lesson["reading"]> = {
       optionExplanations: [
         undefined,
         "لا — النصّ لا يذكر أنها لم تفهم السؤال؛ «Doch» جواب على سؤال منفي.",
-        "لا — الجاكيت الخضراء سعرها 45 Euro، ولم تقل إنها غالية.",
+        "لا — الجاكيت الخضراء سعرها 45 Euro، ولم تقل إنها غالية أو إن المال ينقصها.",
         "لا — الحجم مناسب الآن: «die Größe jetzt richtig ist».",
       ],
     },
@@ -343,7 +343,7 @@ export const listening: NonNullable<Lesson["listening"]> = {
         questionAr: "ماذا تبحث منى؟",
         options: [
           "eine Jacke in Blau",
-          "ein Hemd",
+          "ein Hemd aus Baumwolle",
           "ein Kleid",
           "Schuhe aus Leder",
         ],
@@ -352,7 +352,7 @@ export const listening: NonNullable<Lesson["listening"]> = {
         errorType: "vocabulary",
         optionExplanations: [
           undefined,
-          "القميص «ein Hemd» ظهر في كلام الطرف الآخر، لا في طلبها «ich suche eine Jacke».",
+          "لا — «ein Hemd aus Baumwolle» لم تطلبه منى؛ القميص ظهر في كلام الطرف الآخر، لا في طلبها «ich suche eine Jacke».",
           "الفستان «ein Kleid» في الجملة الأخيرة عن آنا، لا عن بحث منى.",
           "لم تُذكر أحذية جلدية «Schuhe aus Leder» في الحوار.",
         ],
@@ -405,11 +405,11 @@ export const listening: NonNullable<Lesson["listening"]> = {
         instructionAr: "اختر الإجابة الصحيحة بعد الاستماع:",
         questionDe: "Was sucht Karim?",
         questionAr: "عمّ يبحث كريم؟",
-        options: ["Er sucht ein T-Shirt", "Er sucht eine Jacke", "Er sucht ein Hemd", "Er sucht ein Kleid"],
+        options: ["Er sucht ein T-Shirt", "Er sucht eine Jacke", "Er sucht ein langes Hemd", "Er sucht ein Kleid"],
         correctIndex: 0,
         explanation: "قال كريم: Ja, ich suche ein T-Shirt.",
         errorType: "vocabulary",
-        optionExplanations: [undefined, "السترة ظهرت في الحوار الآخر؛ كريم يبحث عن ein T-Shirt.", "القميص ذُكر في وصف ملابس كريم، لا في طلبه هنا.", "الفستان في حوار آنا؛ أما كريم فيبحث عن قميص قصير الأكمام."],
+        optionExplanations: [undefined, "السترة ظهرت في الحوار الآخر؛ كريم يبحث عن ein T-Shirt.", "لا — «ein langes Hemd» لم يُطلب؛ والقميص ذُكر في وصف ملابس كريم، لا في طلبه هنا.", "الفستان في حوار آنا؛ أما كريم فيبحث عن قميص قصير الأكمام."],
       },
       {
         id: "q5",
@@ -431,11 +431,11 @@ export const listening: NonNullable<Lesson["listening"]> = {
         instructionAr: "اختر الإجابة الصحيحة:",
         questionDe: "Wie viel kostet das schwarze T-Shirt?",
         questionAr: "كم ثمن القميص الأسود؟",
-        options: ["fünfzehn Euro", "zwanzig Euro", "zwölf Euro", "fünf Euro"],
+        options: ["fünfzehn Euro", "zwanzig Euro", "zwölf Euro", "fünfundzwanzig Euro"],
         correctIndex: 0,
         explanation: "قالت البائعة: Es kostet fünfzehn Euro.",
         errorType: "vocabulary",
-        optionExplanations: [undefined, "عشرون يورو لم تُذكر؛ السعر المسموع fünfzehn Euro.", "اثنا عشر يورو ليس السعر الذي قالته البائعة.", "خمسة يورو لم تُذكر؛ ثمن القميص خمسة عشر يورو."],
+        optionExplanations: [undefined, "عشرون يورو لم تُذكر؛ السعر المسموع fünfzehn Euro.", "اثنا عشر يورو ليس السعر الذي قالته البائعة.", "لا — خمسة وعشرون يورو لم تُذكر؛ السعر المسموع fünfzehn Euro."],
       },
     ],
   };

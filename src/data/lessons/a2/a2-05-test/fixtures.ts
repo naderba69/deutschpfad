@@ -60,7 +60,7 @@ export const expectedMultipleChoiceOptions: Record<string, string[]> = {
     "Die Rechnung für das Projekt.",
   ],
   rq4: ["Morgen um 11 Uhr.", "Heute um 10 Uhr.", "Morgen um 16 Uhr.", "Am Freitag um 9 Uhr."],
-  q1: ["Herr Schulz", "Frau Weber", "Sami", "Karim"],
+  q1: ["Herr Schulz", "Frau Weber", "Herr Sami Ben Ali", "Karim"],
   q2: ["Er ruft heute Nachmittag zurück.", "Er schickt sofort einen Bericht.", "Er kommt morgen ins Büro.", "Er spricht mit Karim."],
   q3: ["Er war krank.", "Er hatte Urlaub.", "Er hatte einen anderen Termin.", "Er musste länger arbeiten."],
   q4: [

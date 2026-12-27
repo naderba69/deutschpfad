@@ -16,7 +16,7 @@ describe("A1-04 listening content", () => {
       q3: { options: ["in der Küche", "auf dem Tisch", "im Schlafzimmer", "unter dem Bett"], answer: "in der Küche" },
       q4: { options: ["Neben dem Bad", "Vor dem Balkon", "Im Wohnzimmer", "In der Küche"], answer: "Neben dem Bad" },
       q5: { options: ["Neben dem Wohnzimmer", "Vor dem Schlafzimmer", "Neben dem Balkon", "Im Erdgeschoss"], answer: "Neben dem Wohnzimmer" },
-      q6: { options: ["Vor dem Wohnzimmer", "Hinter der Küche", "Neben dem Bad", "Auf dem Balkon"], answer: "Vor dem Wohnzimmer" },
+      q6: { options: ["Vor dem Wohnzimmer", "Hinter der Küche", "Neben dem Bad und der Küche", "Auf dem Balkon"], answer: "Vor dem Wohnzimmer" },
     };
     for (const question of lessonA104.listening.questions) {
       const item = expected[question.id as keyof typeof expected];

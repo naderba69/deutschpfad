@@ -88,7 +88,7 @@ export const reading: NonNullable<Lesson["reading"]> = {
           "Sie haben Tickets und Hotel im Voraus gebucht",
           "Sie sind ganz ohne Plan losgefahren",
           "Sie haben erst am Bahnhof alles gebucht",
-          "Sie sind mit dem Auto nach Italien gefahren",
+          "Sie sind mit dem Auto nach Italien und zurück gefahren",
         ],
         correctIndex: 0,
         explanation:
@@ -98,7 +98,7 @@ export const reading: NonNullable<Lesson["reading"]> = {
           undefined,
           "«ganz ohne Plan losgefahren» يناقض النصّ: «Wir haben die Zugtickets schon im Mai gebucht».",
           "«erst am Bahnhof alles gebucht» يناقض «schon im Mai» — الحجز قبل الرحلة لا في المحطة.",
-          "«mit dem Auto nach Italien gefahren» يبدّل الوسيلة؛ النصّ يقول «Zugtickets».",
+          "«mit dem Auto nach Italien und zurück gefahren» يبدّل الوسيلة؛ النصّ يقول «Zugtickets».",
         ],
       },
       {
@@ -386,7 +386,7 @@ export const listening: NonNullable<Lesson["listening"]> = {
         instructionAr: "اختر الإجابة الصحيحة بعد الاستماع:",
         questionDe: "Was hat Sami in Berlin probiert?",
         questionAr: "ماذا جرب سامي في برلين؟",
-        options: ["typisches Essen", "typisches Bier", "nur Kaffee", "nichts"],
+        options: ["typisches Essen", "typisches Bier", "nur Kaffee und Tee", "nichts"],
         correctIndex: 0,
         explanation:
           "قال سامي: Ich habe typisches Essen probiert — جربت طعاماً تقليدياً.",
@@ -394,7 +394,7 @@ export const listening: NonNullable<Lesson["listening"]> = {
         optionExplanations: [
           undefined,
           "«typisches Bier» يبدّل ما جُرّب؛ قوله «typisches Essen probiert».",
-          "«nur Kaffee» حصرٌ لم يقله سامي.",
+          "«nur Kaffee und Tee» حصرٌ لم يقله سامي.",
           "«nichts» ينفي التجربة المذكورة صراحةً في الحوار.",
         ],
       },

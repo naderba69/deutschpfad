@@ -13,7 +13,7 @@ describe("A1-05 listening content", () => {
     const expected = {
       q1: { options: ["um sechs Uhr", "um sieben Uhr", "um acht Uhr", "um zwölf Uhr"], answer: "um sechs Uhr" },
       q2: { options: ["fernsehen oder lesen", "arbeiten", "frühstücken", "schlafen bis zum Mittag"], answer: "fernsehen oder lesen" },
-      q3: { options: ["um sieben Uhr", "um sechs Uhr", "um neun Uhr", "um halb acht"], answer: "um sieben Uhr" },
+      q3: { options: ["um sieben Uhr", "um sechs Uhr", "um viertel nach neun", "um halb acht"], answer: "um sieben Uhr" },
       q4: { options: ["um acht Uhr", "um sieben Uhr", "um neun Uhr", "um halb acht"], answer: "um acht Uhr" },
       q5: { options: ["Er kauft ein und räumt sein Zimmer auf", "Er arbeitet und lernt heute Deutsch", "Er besucht seine Freunde und kocht", "Er schläft lange und sieht fern"], answer: "Er kauft ein und räumt sein Zimmer auf" },
       q6: { options: ["Er sieht am Abend fern", "Er liest lange ein Buch", "Er macht seine Hausaufgaben", "Er geht um sieben schlafen"], answer: "Er sieht am Abend fern" },

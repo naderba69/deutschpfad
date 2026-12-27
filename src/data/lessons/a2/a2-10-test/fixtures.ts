@@ -51,7 +51,7 @@ export const expectedMultipleChoiceOptions: Record<string, string[]> = {
   rq3: [
     "Die Öffnungszeiten der Bibliothek.",
     "Den Termin der Prüfung.",
-    "Die Kursgebühr.",
+    "Die Kursgebühr für den Sprachkurs.",
     "Den Stundenplan der Sprachschule.",
   ],
   rq4: [
@@ -79,7 +79,7 @@ export const expectedMultipleChoiceOptions: Record<string, string[]> = {
     "Wie viele Wörter er lernen muss.",
   ],
   q4: ["Ein bisschen nervös.", "Ganz ruhig und sicher.", "Wütend auf Mona.", "Müde und krank."],
-  q5: ["Um sechs Uhr.", "Um halb sieben.", "Um acht Uhr.", "Am Morgen."],
+  q5: ["Um sechs Uhr.", "Um halb sieben.", "Um acht Uhr.", "Am Morgen um zehn."],
   q6: ["Um halb sieben.", "Um sechs Uhr.", "Am Abend um acht.", "Nach dem Kurs."],
   q7: [
     "Allein, weil Amir zu Hause seine Ruhe hat.",

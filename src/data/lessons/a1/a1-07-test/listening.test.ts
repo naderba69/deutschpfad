@@ -14,7 +14,7 @@ describe("A1-07 listening content", () => {
     ]);
 
     const expected = {
-      q5: { options: ["einen Euro", "zwei Euro", "drei Euro", "fünf Euro"], answer: "einen Euro" },
+      q5: { options: ["einen Euro", "zwei Euro zwanzig", "drei Euro", "fünf Euro"], answer: "einen Euro" },
       q6: { options: ["zwei Flaschen", "drei Flaschen", "eine Flasche", "vier Flaschen"], answer: "zwei Flaschen" },
       q7: { options: ["drei Euro", "zwei Euro", "fünf Euro", "vier Euro"], answer: "drei Euro" },
     };

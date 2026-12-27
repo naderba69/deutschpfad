@@ -10,7 +10,7 @@ export const miniTest: NonNullable<Lesson["miniTest"]> = [
       type: "multiple-choice",
       instructionAr: "اختر أداة الاسم الصحيحة بعد es gibt:",
       questionDe: "Es gibt ___ Park in der Stadt.",
-      options: ["einen", "ein", "eine", "der"],
+      options: ["einen", "ein", "einem", "der"],
       correctIndex: 0,
       explanation:
         "Park مذكر مفرد؛ الصيغة المطلوبة في Akkusativ هي einen Park.",
@@ -18,7 +18,7 @@ export const miniTest: NonNullable<Lesson["miniTest"]> = [
       optionExplanations: [
         undefined,
         "«ein» مرفوع أو محايد؛ و«der Park» مذكر منصوب بعد «es gibt».",
-        "«eine» للمؤنث؛ و«der Park» مذكر.",
+        "«einem» Dativ، و«es gibt» يأخذ Akkusativ: «einen Park».",
         "«der» أداة تعريف مرفوعة؛ والمطلوب «einen» في Akkusativ. ",
       ],
     },

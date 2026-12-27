@@ -73,11 +73,11 @@ export const expectedMultipleChoiceOptions: Record<string, string[]> = {
   q1: [
     "Im Fernsehen läuft zu viel Werbung.",
     "Die Serien sind immer langweilig.",
-    "Die Zeitung ist zu teuer.",
+    "Die Zeitung ist im Moment viel zu teuer.",
     "Das Internet ist zu langsam.",
   ],
   q2: ["im Internet", "in der Zeitung", "im Fernsehen", "im Radio"],
-  q3: ["interessant", "langweilig", "kurz", "teuer"],
+  q3: ["interessant", "langweilig", "ziemlich kurz", "teuer"],
   q4: [
     "Schon im April, sagt die Zeitung.",
     "Im Mai, sagt die Zeitung.",
@@ -86,7 +86,7 @@ export const expectedMultipleChoiceOptions: Record<string, string[]> = {
   ],
   q5: [
     "Ein Interview mit dem Bürgermeister.",
-    "Eine Karte mit dem geplanten Weg.",
+    "Eine Karte mit dem geplanten Weg zum Strand.",
     "Ein Foto, das schon drei Jahre alt ist.",
     "Einen neuen Bericht über die Zeitung.",
   ],

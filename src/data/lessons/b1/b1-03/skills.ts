@@ -148,7 +148,7 @@ export const listening: Lesson["listening"] = {
         id: "q6", itemId: "l4", type: "multiple-choice",
         instructionAr: "اختر الإجابة الصحيحة:",
         questionDe: "Was geschieht mit den alten Laptops?", questionAr: "ماذا يحدث للحواسيب المحمولة القديمة؟",
-        options: ["Sie werden repariert; funktionierende Geräte werden gespendet.", "Sie werden verkauft und durch neue Geräte ersetzt.", "Sie werden weggeworfen, weil sie nicht mehr gebraucht werden.", "Sie werden an die Stadt zurückgeschickt und geprüft."], correctIndex: 0,
+        options: ["Sie werden repariert; funktionierende Geräte werden gespendet.", "Sie werden verkauft und durch neue Geräte ersetzt.", "Sie werden weggeworfen, weil sie heute nicht mehr gebraucht werden.", "Sie werden an die Stadt zurückgeschickt und geprüft."], correctIndex: 0,
         explanation: "يقول أمير إن الحواسيب تُصلح، والأجهزة التي تعمل تُمنح لمدرسة أخرى.",
         optionExplanations: [
           undefined,

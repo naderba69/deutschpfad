@@ -100,7 +100,7 @@ export const reading: NonNullable<Lesson["reading"]> = {
         instructionAr: "اقرأ الفقرة الأولى: لماذا كان الحجز فكرةً صائبة؟",
         options: [
           "Weil das Gasthaus am Abend voll war",
-          "Weil das Essen billiger war",
+          "Weil das Essen im Gasthaus viel billiger war",
           "Weil sie am Fenster sitzen wollten",
           "Weil der Kellner sie kannte",
         ],
@@ -147,7 +147,7 @@ export const reading: NonNullable<Lesson["reading"]> = {
           "Nur die Getränke",
           "Die Speisekarte",
           "Die Vorspeise",
-          "Die Rechnung",
+          "Die Rechnung am Ende",
         ],
         correctIndex: 0,
         explanation:
@@ -157,7 +157,7 @@ export const reading: NonNullable<Lesson["reading"]> = {
           undefined,
           "القائمة «die Speisekarte» جاءت بعد المشروبات في النص، لا أولاً.",
           "لم تُطلب مقبّلات «die Vorspeise» في القصة؛ الطلب طبق رئيسي.",
-          "«die Rechnung» آخر المشهد (21,40 يورو)، لا أول ما يُحضر. ",
+          "لا — الفاتورة «Die Rechnung am Ende» آخر المشهد (21,40 يورو)، لا أول ما يُحضر.",
         ],
       },
       {
@@ -388,7 +388,7 @@ export const listening: NonNullable<Lesson["listening"]> = {
         instructionAr: "أجب بعد الاستماع وقبل فتح التفريغ:",
         questionDe: "Was kann Mona nicht essen?",
         questionAr: "ماذا لا تستطيع منى أكل؟",
-        options: ["Fleisch", "Gemüse", "Salat", "Fisch"],
+        options: ["Fleisch", "Gemüse", "Salat", "Meeresfrüchte"],
         correctIndex: 0,
         explanation: "قالت منى: Ich kann kein Fleisch essen — لا أستطيع تناول اللحم.",
         errorType: "vocabulary",
@@ -396,7 +396,7 @@ export const listening: NonNullable<Lesson["listening"]> = {
           undefined,
           "الخضار «das Gemüse» ليس ممنوعاً عليها؛ قالت «Ich kann kein Fleisch essen».",
           "السلطة «der Salat» جزء من الطلب في الحوار، لا ما تعجز عن أكله.",
-          "المستثنى المذكور هو «Fleisch»، ولم يُستثن «der Fisch» صراحة. ",
+          "لا — المستثنى المذكور هو «Fleisch» فقط، ولم يُستثنَ «Meeresfrüchte» صراحة.",
         ],
       },
       {

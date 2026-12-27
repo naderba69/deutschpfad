@@ -31,7 +31,7 @@ const expectedMultipleChoice: Record<string, { options: string[]; key: string }>
     key: "eine Stiftung für Bildung",
   },
   q3: {
-    options: ["ein Wochenende ohne Handy", "mehr arbeiten und sparen", "Urlaub am Meer machen", "wieder sportlich werden"],
+    options: ["ein Wochenende ohne Handy", "mehr arbeiten und jeden Euro sparen", "Urlaub am Meer machen", "wieder sportlich werden"],
     key: "ein Wochenende ohne Handy",
   },
   q4: { options: ["jeden Abend", "am Wochenende", "vor der Schule", "in der Mittagspause"], key: "jeden Abend" },

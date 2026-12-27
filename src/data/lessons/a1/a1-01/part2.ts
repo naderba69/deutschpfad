@@ -82,14 +82,14 @@ export const readingA1B: ReadingText = {
       questionAr: "من أين تأتي سارة؟",
       options: [
         "Aus Italien",
-        "Aus Berlin",
+        "Aus Frankreich",
         "Aus Tunesien",
         "Aus Leipzig",
       ],
       correctIndex: 2,
       optionExplanations: [
         "لا — «Sara kommt aus Tunesien»؛ إيطاليا بلد ميلان.",
-        "لا — «Sara kommt aus Tunesien»، لا برلين.",
+        "لا — «Sara kommt aus Tunesien»، لا فرنسا.",
         undefined,
         "لا — لا علاقة لليبتسيغ بأصل ساره؛ النصّ: «Sara kommt aus Tunesien».",
       ],

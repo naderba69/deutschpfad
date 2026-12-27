@@ -87,10 +87,10 @@ export const readingB206: ReadingText = {
         "Das Ergebnis zählt; Anwesenheit ist nicht allein entscheidend.",
         "Die Zahl der eingegangenen Bewerbungen ist deutlich gesunken.",
         "Das Vorstellungsgespräch ist vollständig abgeschafft worden.",
-        "Die Einarbeitung neuer Leute dauert keine ganze Woche mehr.",
+        "Die Einarbeitung neuer Leute dauert seit Kurzem nur noch einen Tag.",
       ],
       correctIndex: 0,
-      optionExplanations: [undefined, "لا — العكس؛ فالطلباتُ في ازدياد: «Da die Zahl der Bewerbungen steigt».", "لا — إلغاءُ المقابلة لم يُذكر؛ بل هي باقيةٌ بموضوعٍ آخر: «geht es dann nicht mehr um die Unterlagen».", "لا — النصّ يقول إن المتقدمة في القصة لا تتعلم كل شيء في أسبوع."],
+      optionExplanations: [undefined, "لا — العكس؛ فالطلباتُ في ازدياد: «Da die Zahl der Bewerbungen steigt».", "لا — إلغاءُ المقابلة لم يُذكر؛ بل هي باقيةٌ بموضوعٍ آخر: «geht es dann nicht mehr um die Unterlagen».", "لا — النصّ يقول إن المتقدمة في القصة لا تتعلم كل شيء في أسبوع، والإدماج لا يُختصر في يوم."],
       paragraph: 4,
       explanation:
         "في حالة الشركة الافتراضية، تركز الإدارة على النتائج، لكن الحضور ليس المعيار الوحيد. لا يصف النص قاعدة عامة عن أماكن العمل.",

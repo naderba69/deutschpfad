@@ -36,7 +36,7 @@ export const expectedMultipleChoiceKeys: Record<string, string> = {
 };
 
 export const expectedMultipleChoiceOptions: Record<string, string[]> = {
-  r1: ["einen", "ein", "eine", "der"],
+  r1: ["einen", "ein", "einem", "der"],
   r2: ["المال", "الذهب", "البطاقة", "الحساب"],
   e1: ["eine", "ein", "einen", "der"],
   e2: ["keinen", "kein", "keine", "nicht"],
@@ -49,7 +49,7 @@ export const expectedMultipleChoiceOptions: Record<string, string[]> = {
   ],
   e12: ["hebe", "abhebe", "hebst", "heben"],
   e13: ["gab", "gibt", "geben", "gebe"],
-  m1: ["einen", "ein", "eine", "der"],
+  m1: ["einen", "ein", "einem", "der"],
   m2: ["mir", "mich", "dich", "dir"],
   rq1: [
     "Sie möchte ihre Miete regelmäßig per Überweisung bezahlen.",

@@ -30,7 +30,7 @@ const expectedMultipleChoice: Record<string, { options: string[]; key: string }>
     options: ["eine Entscheidung", "eine schwierige Frage", "einen kleinen Fehler", "eine lange Pause"],
     key: "eine Entscheidung",
   },
-  q4: { options: ["ihren Personalausweis", "einen warmen Mantel", "eine Liste mit Namen", "ein eigenes Fahrrad"], key: "ihren Personalausweis" },
+  q4: { options: ["ihren Personalausweis", "einen warmen Mantel", "eine Liste mit Namen", "ein Fahrrad und einen Helm"], key: "ihren Personalausweis" },
 };
 
 const expectedFillBlanks: Record<string, { correct: string[]; options: string[][] }> = {

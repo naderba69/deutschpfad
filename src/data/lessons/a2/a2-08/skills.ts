@@ -248,7 +248,7 @@ export const listening: NonNullable<Lesson["listening"]> = {
         instructionAr: "اختر بحسب المقارنة التي يقولها كريم، لا بوصفها حقيقة عامة:",
         questionDe: "Was ist in diesem Vergleich am schnellsten?",
         questionAr: "ما الوسيلة التي يقول كريم إنها الأسرع في هذه المقارنة؟",
-        options: ["Das Motorrad.", "Die U-Bahn.", "Das Fahrrad.", "Der Bus."],
+        options: ["Das Motorrad.", "Die U-Bahn.", "Das Fahrrad.", "Der Bus in der Stadt."],
         correctIndex: 0,
         explanation: "يذكر كريم رأيه في المقارنة الحوارية ويقول إن الدراجة النارية هي الأسرع؛ لا يعمم النص ذلك على كل طريق.",
         errorType: "comprehension",
@@ -256,7 +256,7 @@ export const listening: NonNullable<Lesson["listening"]> = {
           undefined,
           "لم يقل كريم إن قطار الأنفاق «Die U-Bahn» الأسرع في هذه المقارنة.",
           "الدراجة «Das Fahrrad» أبطأ في مقارنة كريم الحوارية.",
-          "الحافلة «Der Bus» ليست الأسرع في كلامه. ",
+          "الحافلة «Der Bus in der Stadt» ليست الأسرع في كلامه.",
         ],
       },
       {

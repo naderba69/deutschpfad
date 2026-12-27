@@ -85,7 +85,7 @@ export const reading: NonNullable<Lesson["reading"]> = {
         options: [
           "Die Öffnungszeiten der Bibliothek.",
           "Den Termin der Prüfung.",
-          "Die Kursgebühr.",
+          "Die Kursgebühr für den Sprachkurs.",
           "Den Stundenplan der Sprachschule.",
         ],
         correctIndex: 0,
@@ -95,7 +95,7 @@ export const reading: NonNullable<Lesson["reading"]> = {
         optionExplanations: [
           undefined,
           "موعد الامتحان «der Termin der Prüfung» معلوم؛ ما تحقّق منه «die Öffnungszeiten».",
-          "رسوم الدورة «die Kursgebühr» غير مذكورة في الفقرة.",
+          "رسوم الدورة «die Kursgebühr für den Sprachkurs» غير مذكورة في الفقرة.",
           "جدول المدرسة «der Stundenplan» ليس موضوع التحقق على موقع المكتبة. ",
         ],
       },
@@ -278,7 +278,7 @@ export const listening: Lesson["listening"] = {
         instructionAr: "استمع إلى Lisa واختر موعد بداية الدورة:",
         questionDe: "Wann beginnt der Kurs?",
         questionAr: "متى تبدأ الدورة؟",
-        options: ["Um sechs Uhr.", "Um halb sieben.", "Um acht Uhr.", "Am Morgen."],
+        options: ["Um sechs Uhr.", "Um halb sieben.", "Um acht Uhr.", "Am Morgen um zehn."],
         correctIndex: 1,
         explanation: "تقول Lisa إن الدورة تبدأ عند halb sieben، أي السادسة والنصف؛ أما السادسة فهو وقت وصول Amir إذا كانت الحافلة في موعدها.",
         errorType: "comprehension",
@@ -286,7 +286,7 @@ export const listening: Lesson["listening"] = {
           "السادسة هو الوقت الذي يتوقع Amir أن يصل فيه، لا بداية الدورة.",
           undefined,
           "لا يذكر الحوار بدايةً عند الثامنة.",
-          "لم يحدد الحوار موعداً صباحياً؛ الدورة مسائية.",
+          "لم يحدد الحوار موعداً صباحياً «Am Morgen um zehn»؛ الدورة مسائية.",
         ],
       },
       {

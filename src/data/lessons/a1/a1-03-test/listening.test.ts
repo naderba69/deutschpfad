@@ -11,10 +11,10 @@ describe("A1-03 listening content", () => {
     ]);
 
     const expected = {
-      q1: { options: ["einen Kaffee und ein Brötchen", "eine Milch und einen Kuchen", "einen Tee und ein Brötchen", "einen Kaffee und eine Banane"], answer: "einen Kaffee und ein Brötchen" },
+      q1: { options: ["einen Kaffee und ein Brötchen", "eine Milch und einen Kuchen", "einen Tee mit Milch und ein Brötchen", "einen Kaffee und eine Banane"], answer: "einen Kaffee und ein Brötchen" },
       q2: { options: ["fünf Euro", "vier Euro", "zehn Euro", "drei Euro"], answer: "fünf Euro" },
       q3: { options: ["einen Apfel und eine Banane", "ein Brot und die Milch", "einen Kaffee", "ein Brot"], answer: "einen Apfel und eine Banane" },
-      q4: { options: ["Zwei Brötchen und einen Apfel", "Ein Brot und eine Banane", "Einen Kaffee und Milch", "Zwei Äpfel und ein Brötchen"], answer: "Zwei Brötchen und einen Apfel" },
+      q4: { options: ["Zwei Brötchen und einen Apfel", "Ein Brot und eine Banane", "Einen Kaffee mit Milch und Zucker", "Zwei Äpfel und ein Brötchen"], answer: "Zwei Brötchen und einen Apfel" },
       q5: { options: ["Nein, er sagt Nein, danke", "Ja, zwei Bananen", "Ja, eine Banane", "Das Gespräch sagt es nicht"], answer: "Nein, er sagt Nein, danke" },
       q6: { options: ["Zwei Euro", "Drei Euro", "Ein Euro fünfzig", "Fünf Euro"], answer: "Zwei Euro" },
     };

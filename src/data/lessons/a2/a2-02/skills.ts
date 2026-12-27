@@ -390,7 +390,7 @@ export const listening: NonNullable<Lesson["listening"]> = {
         options: [
           "Er hat zu viel gearbeitet.",
           "Er hat geschwommen.",
-          "Er ist geflogen.",
+          "Er ist gestern nach Berlin geflogen.",
           "Er hat Fußball gespielt.",
         ],
         correctIndex: 0,
@@ -399,7 +399,7 @@ export const listening: NonNullable<Lesson["listening"]> = {
         optionExplanations: [
           undefined,
           "«Er hat geschwommen» سببٌ مختلقٌ لم يقله كريم.",
-          "«Er ist geflogen» لا صلة له بآلام الظهر في الحوار.",
+          "«Er ist gestern nach Berlin geflogen» لا صلة له بآلام الظهر في الحوار.",
           "«Er hat Fußball gespielt» غير مذكور؛ قوله «Ich habe zu viel gearbeitet».",
         ],
       },

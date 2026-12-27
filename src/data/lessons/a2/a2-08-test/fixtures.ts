@@ -37,7 +37,7 @@ export const expectedMultipleChoiceKeys: Record<string, string> = {
 
 export const expectedMultipleChoiceOptions: Record<string, string[]> = {
   r1: ["fünf", "vier", "sechs", "drei"],
-  r2: ["nach", "zu", "in", "aus"],
+  r2: ["nach", "zu", "in", "durch"],
   e1: ["schneller", "schnell", "am schnellsten", "schnellen"],
   e2: ["am schnellsten", "schneller", "schnell", "schnellste"],
   e8: ["ذهاب وعودة", "ذهاب فقط", "المسار الثالث", "موعد الوصول"],
@@ -73,7 +73,7 @@ export const expectedMultipleChoiceOptions: Record<string, string[]> = {
     "Eine Fahrkarte hin und zurück nach Hamburg.",
   ],
   q2: ["Um 10:25 Uhr.", "Um 10:05 Uhr.", "Um 11:25 Uhr.", "Um 9:25 Uhr."],
-  q3: ["Das Motorrad.", "Die U-Bahn.", "Das Fahrrad.", "Der Bus."],
+  q3: ["Das Motorrad.", "Die U-Bahn.", "Das Fahrrad.", "Der Bus in der Stadt."],
   q4: ["Von Gleis drei.", "Von Gleis fünf.", "Von Gleis sieben.", "Von Gleis zwei."],
   q5: ["In Bonn.", "In Berlin.", "In Bremen.", "In Köln."],
   q6: ["Um 14:05 Uhr.", "Um 15:05 Uhr.", "Um 15:50 Uhr.", "Um 16:05 Uhr."],

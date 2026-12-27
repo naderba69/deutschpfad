@@ -293,7 +293,7 @@ export const listening: NonNullable<Lesson["listening"]> = {
         options: [
           "Im Fernsehen läuft zu viel Werbung.",
           "Die Serien sind immer langweilig.",
-          "Die Zeitung ist zu teuer.",
+          "Die Zeitung ist im Moment viel zu teuer.",
           "Das Internet ist zu langsam.",
         ],
         correctIndex: 0,
@@ -303,7 +303,7 @@ export const listening: NonNullable<Lesson["listening"]> = {
         optionExplanations: [
           undefined,
           "لم يصف المسلسلات بالملل «Die Serien sind langweilig»؛ شكواه «zu viel Werbung».",
-          "لم يذكر ثمن الصحيفة «Die Zeitung ist zu teuer» في كلامه عن التلفاز.",
+          "لم يذكر ثمن الصحيفة «Die Zeitung ist im Moment viel zu teuer» في كلامه عن التلفاز.",
           "لم يشتكِ من بطء الإنترنت «Das Internet ist zu langsam». ",
         ],
       },
@@ -333,7 +333,7 @@ export const listening: NonNullable<Lesson["listening"]> = {
         instructionAr: "اختر رأي آنا في المقالات:",
         questionDe: "Welches Adjektiv benutzt Anna für die Artikel?",
         questionAr: "أي صفة تستعملها آنا لوصف المقالات؟",
-        options: ["interessant", "langweilig", "kurz", "teuer"],
+        options: ["interessant", "langweilig", "ziemlich kurz", "teuer"],
         correctIndex: 0,
         explanation:
           "الصفة التي تستعملها آنا فعلاً هي interessant؛ ولا يذكر الحوار الصفات الأخرى.",
@@ -341,7 +341,7 @@ export const listening: NonNullable<Lesson["listening"]> = {
         optionExplanations: [
           undefined,
           "لم تقل آنا «langweilig»؛ الصفة التي استعملتها «interessant».",
-          "لم تُذكر الصفة «kurz» في الحوار.",
+          "لم تُذكر الصفة «ziemlich kurz» في الحوار.",
           "لم تصف المقالات بـ«teuer». ",
         ],
       },
@@ -377,7 +377,7 @@ export const listening: NonNullable<Lesson["listening"]> = {
         questionAr: "ماذا رأى كريم على الإنترنت؟",
         options: [
           "Ein Interview mit dem Bürgermeister.",
-          "Eine Karte mit dem geplanten Weg.",
+          "Eine Karte mit dem geplanten Weg zum Strand.",
           "Ein Foto, das schon drei Jahre alt ist.",
           "Einen neuen Bericht über die Zeitung.",
         ],

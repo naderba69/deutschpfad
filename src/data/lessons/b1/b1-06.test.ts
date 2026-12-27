@@ -26,7 +26,7 @@ const expectedMultipleChoice: Record<string, { options: string[]; key: string }>
     options: ["der Kulturschock", "das Essen im Land", "das Wetter im Herbst", "die Musik der Stadt"],
     key: "der Kulturschock",
   },
-  q5: { options: ["ihre Heimat", "das Wetter", "die Arbeit", "das Essen"], key: "ihre Heimat" },
+  q5: { options: ["ihre Heimat", "das Wetter", "die Arbeit", "das Essen zu Hause"], key: "ihre Heimat" },
   q6: { options: ["Zeit und Offenheit", "Mut und neue Kontakte", "Arbeit und viele Reisen", "Sprache und gute Noten"], key: "Zeit und Offenheit" },
 };
 

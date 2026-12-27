@@ -147,7 +147,7 @@ export const review: NonNullable<Lesson["review"]> = [
       type: "multiple-choice",
       instructionAr: "مراجعة مستوى A1 من الدرس a1-07: اختر أداة الاسم المناسبة بعد الفعل kaufen:",
       questionDe: "Ich kaufe ___ Kaffee.",
-      options: ["einen", "ein", "eine", "der"],
+      options: ["einen", "ein", "einem", "der"],
       correctIndex: 0,
       explanation:
         "Kaffee مذكر هنا، و kaufen يأخذ مفعولاً في Akkusativ: einen Kaffee. لا تصلح ein أو eine لمطابقة الجنس، و der صيغة Nominativ.",
@@ -155,7 +155,7 @@ export const review: NonNullable<Lesson["review"]> = [
       optionExplanations: [
         undefined,
         "«ein» صيغة المرفوع أو المحايد؛ و«kaufen» ينصب المذكر ⇒ «einen Kaffee».",
-        "«eine» للمؤنث؛ و«der Kaffee» مذكر.",
+        "«einem» Dativ، و«kaufen» ينصب المفعول: «einen Kaffee».",
         "«der» أداة تعريف مرفوعة؛ والمطلوب تنكيرٌ في Akkusativ. ",
       ],
     },

@@ -97,7 +97,7 @@ export const reading: NonNullable<Lesson["reading"]> = {
         "Im Museum Bücher lesen",
         "Tee trinken",
         "Im Park Fußball spielen",
-        "Schwimmen",
+        "Im Schwimmbad schwimmen",
       ],
       correctIndex: 2,
       explanation: "الفقرة الثانية: «Am liebsten spiele ich im Park».",
@@ -107,7 +107,7 @@ export const reading: NonNullable<Lesson["reading"]> = {
         "لا — يوسف يحبّ الملعب: «Am liebsten spiele ich im Park»، لا القراءة في المتحف.",
         "لا — الشاي ورد في حوار أمين: «einen Tee»، لا في نشاطات يوسف.",
         undefined,
-        "لا — السباحة ذكرتها لينا أنها لا تستطيعها: «Ich kann leider nicht schwimmen».",
+        "لا — يوسف يحبّ الملعب: «Am liebsten spiele ich im Park Fußball»، لا السباحة في المسبح.",
       ],
     },
     {
@@ -141,7 +141,7 @@ export const reading: NonNullable<Lesson["reading"]> = {
       questionAr: "أي جملة في الإعلان موجهة لعدة أشخاص بصيغة ihr؟",
       options: [
         "Kommt bitte pünktlich!",
-        "Komm am Samstag!",
+        "Komm am Samstag pünktlich!",
         "Kommen Sie mit!",
         "Ich komme pünktlich.",
       ],

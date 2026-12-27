@@ -87,7 +87,7 @@ export const readingB212: ReadingText = {
         "Nach klaren Kriterien mit dokumentierten Leistungen.",
         "Nach dem Alter der Mitarbeiter und ihrer Erfahrung.",
         "Nach der Länge der Betriebszugehörigkeit allein.",
-        "Nach persönlicher Sympathie der Leitung.",
+        "Nach persönlicher Sympathie und guten Kontakten zur Leitung.",
       ],
       correctIndex: 0,
       optionExplanations: [undefined, "لا — العمر لم يُذكر معياراً؛ بل معايير واضحة وتوثيق الإنجازات.", "لا — مدة الخدمة وحدها ليست المعيار؛ بل معايير واضحة.", "لا — المحسوبية لم تُذكر؛ بل معايير واضحة."],

@@ -12,7 +12,7 @@ export const miniTest: NonNullable<Lesson["miniTest"]> = [
       questionDe: "Ich ___ einen Film ___.",
       options: [
         "habe ... gesehen",
-        "bin ... gesehen",
+        "bin ... angesehen",
         "habe ... geseht",
         "bin ... geseht",
       ],
@@ -21,7 +21,7 @@ export const miniTest: NonNullable<Lesson["miniTest"]> = [
       errorType: "grammar",
       optionExplanations: [
         undefined,
-        "«bin ... gesehen» — مشاهدة فيلمٍ فعلٌ متعدٍّ بمفعول («einen Film») فيأخذ haben.",
+        "«bin ... angesehen» — «ansehen» مع مفعول مثل «einen Film» يأخذ haben أيضاً.",
         "«habe ... geseht» — Partizip II لـ«sehen» هو «gesehen».",
         "«bin ... geseht» — خطأان معاً: مساعدٌ خاطئ و Partizip غير موجود.",
       ],

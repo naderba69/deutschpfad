@@ -182,7 +182,7 @@ export const review: NonNullable<Lesson["review"]> = [
       type: "multiple-choice",
       instructionAr: "مراجعة من A1 (درس a1-11 — التنقل في المدينة): اختر حرف الجر:",
       questionDe: "Ich fahre ___ Berlin. (Berlin = Zielort)",
-      options: ["nach", "zu", "in", "aus"],
+      options: ["nach", "zu", "in", "durch"],
       correctIndex: 0,
       explanation: "في هذا النمط، إذا كانت مدينة مثل Berlin هي الوجهة نقول عادةً *nach Berlin*. لا تعني الإجابة أن كل اسم جغرافي يأخذ *nach*؛ فالبلدان التي تأتي مع أداة لها تراكيب أخرى.",
       errorType: "preposition",
@@ -190,7 +190,7 @@ export const review: NonNullable<Lesson["review"]> = [
         undefined,
         "«zu» تأخذ Dativ وتُستعمل لأشخاص وأماكن محدّدة («zum Bahnhof»)؛ والمدن تُدخل «nach».",
         "«in» مع Akkusativ لدخول مكانٍ مغلق أو بلدٍ بأداة («in die Schweiz»)؛ و«Berlin» بلا أداة ⇒ «nach».",
-        "«aus» خروجٌ من المكان: «aus Berlin kommen»، لا وجهةً إليه. ",
+        "«durch» تعني المرور عبر المكان: «Ich fahre durch Berlin»، لا الوجهة.",
       ],
     },
     {

@@ -209,13 +209,13 @@ export const listening: NonNullable<Lesson["listening"]> = {
       {
         id: "q1", itemId: "l1", type: "multiple-choice",
         instructionAr: "اختر الإجابة بعد الاستماع:", questionDe: "Wo ist das Bad?", questionAr: "أين الحمّام؟",
-        options: ["neben dem Schlafzimmer", "neben der Küche", "hinter dem Wohnzimmer", "unter dem Bett"], correctIndex: 0,
+        options: ["neben dem Schlafzimmer", "neben der Küche", "hinter dem Wohnzimmer", "unter dem Bett im Schlafzimmer"], correctIndex: 0,
         explanation: "قال المؤجّر إن الحمّام بجانب غرفة النوم.", errorType: "preposition",
         optionExplanations: [
           undefined,
           "المطبخ «die Küche» ليس ما ذُكر؛ الحمام «neben dem Schlafzimmer».",
           "لم يُذكر «hinter dem Wohnzimmer» في الحوار.",
-          "«unter dem Bett» مستحيل المعنى هنا؛ الحمام غرفةٌ لا موضعٌ تحت سرير. ",
+          "«unter dem Bett im Schlafzimmer» مستحيل المعنى هنا؛ الحمام غرفةٌ لا موضعٌ تحت سرير.",
         ],
       },
       {

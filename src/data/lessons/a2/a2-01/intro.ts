@@ -128,7 +128,7 @@ export const review: NonNullable<Lesson["review"]> = [
       instructionAr:
         "مراجعة من A1 (درس a1-11 — التنقل في المدينة): اختر حرف الجر الصحيح:",
       questionDe: "Wir fahren von Tunis ___ Deutschland.",
-      options: ["nach", "zu", "in", "aus"],
+      options: ["nach", "zu", "in", "durch"],
       correctIndex: 0,
       explanation: "في هذا المثال Deutschland اسم بلد بلا أداة مع معنى الوجهة، لذا نقول nach Deutschland. وتوجد أسماء بلدان تأخذ أداة وتأتي معها تراكيب أخرى.",
       errorType: "preposition",
@@ -136,7 +136,7 @@ export const review: NonNullable<Lesson["review"]> = [
         undefined,
         "«zu» تأخذ Dativ وتُستعمل مع أشخاص ومبانٍ («zu Frau Huber», «zum Bahnhof») لا مع بلدٍ بلا أداة.",
         "«in» للوجهة تحتاج Accusativ مع أداة («in die Schweiz»)، و Deutschland هنا بلا أداة.",
-        "«aus» للأصل والخروج («Ich komme aus Tunesien») أي عكس الاتجاه المطلوب.",
+        "«durch» تعني المرور عبر المكان، لا الوجهة؛ و«nach» مع البلدان بلا أداة.",
       ],
     },
     {

@@ -44,7 +44,7 @@ export const reading: NonNullable<Lesson["reading"]> = {
         options: [
           "Weil die Post um zwölf Uhr schließt.",
           "Weil ihre Nachbarin auf sie wartet.",
-          "Weil die Bank bald öffnet.",
+          "Weil die Bank bald öffnet und sie Geld braucht.",
           "Weil sie zu spät zur Arbeit kommt.",
         ],
         correctIndex: 0,
@@ -53,7 +53,7 @@ export const reading: NonNullable<Lesson["reading"]> = {
         optionExplanations: [
           undefined,
           "الجارة التقتها لينا عارضاً في الطريق؛ السبب المذكور «Weil die Post um zwölf Uhr schließt».",
-          "البنك ورد لحاجتها إلى نقود سائلة، لا لأن «die Bank bald öffnet» سبباً للاستعجال.",
+          "لا — السبب المذكور للاستعجال هو إغلاق البريد؛ والبنك ورد لحاجتها إلى نقود سائلة، لا سبباً للاستعجال.",
           "لا يذكر النص تأخراً عن العمل «zu spät zur Arbeit». ",
         ],
       },
@@ -113,7 +113,7 @@ export const reading: NonNullable<Lesson["reading"]> = {
         options: [
           "Müde, aber zufrieden.",
           "wütend und unruhig.",
-          "gleichgültig.",
+          "traurig und enttäuscht.",
           "krank und erschöpft.",
         ],
         correctIndex: 0,
@@ -122,7 +122,7 @@ export const reading: NonNullable<Lesson["reading"]> = {
         optionExplanations: [
           undefined,
           "الغضب «wütend und unruhig» لا يوافق الرضا المذكور في نهاية اليوم.",
-          "ليست لامبالية «gleichgültig»؛ النص يقول إنها راضية «zufrieden».",
+          "ليست حزينة ومحبطة «traurig und enttäuscht»؛ النص يقول إنها راضية «zufrieden».",
           "لم تُذكر مريضة «krank»؛ التعب «müde» وحده مع الرضا. ",
         ],
       },
@@ -236,7 +236,7 @@ export const listening: Lesson["listening"] = {
         instructionAr: "اختر الإجابة الصحيحة:",
         questionDe: "Was bietet der Mitarbeiter als Lösung an?",
         questionAr: "ما الحل الذي يقترحه الموظف؟",
-        options: ["Wir reparieren es oder geben Ihnen ein neues", "Wir können Ihnen dabei leider nicht helfen", "Das ist leider nicht unser Problem.", "Kommen Sie bitte morgen noch einmal."],
+        options: ["Wir reparieren es oder geben Ihnen ein neues", "Wir können Ihnen dabei leider nicht helfen, tut uns leid", "Das ist leider nicht unser Problem.", "Kommen Sie bitte morgen noch einmal."],
         correctIndex: 0,
         explanation: "قال الموظف: Wir reparieren es oder geben Ihnen ein neues.",
         errorType: "comprehension",

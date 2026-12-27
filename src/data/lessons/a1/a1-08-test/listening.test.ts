@@ -11,9 +11,9 @@ describe("A1-08 listening content", () => {
     ]);
 
     const expected = {
-      q4: { options: ["Er sucht ein T-Shirt", "Er sucht eine Jacke", "Er sucht ein Hemd", "Er sucht ein Kleid"], answer: "Er sucht ein T-Shirt" },
+      q4: { options: ["Er sucht ein T-Shirt", "Er sucht eine Jacke", "Er sucht ein langes Hemd", "Er sucht ein Kleid"], answer: "Er sucht ein T-Shirt" },
       q5: { options: ["Die Farbe ist schwarz", "Die Farbe ist blau", "Die Farbe ist rot", "Die Farbe ist grün"], answer: "Die Farbe ist schwarz" },
-      q6: { options: ["fünfzehn Euro", "zwanzig Euro", "zwölf Euro", "fünf Euro"], answer: "fünfzehn Euro" },
+      q6: { options: ["fünfzehn Euro", "zwanzig Euro", "zwölf Euro", "fünfundzwanzig Euro"], answer: "fünfzehn Euro" },
     };
     for (const question of lessonA108.listening.questions.filter(({ id }) => ["q4", "q5", "q6"].includes(id))) {
       const item = expected[question.id as keyof typeof expected];

@@ -84,14 +84,14 @@ export const review: NonNullable<Lesson["review"]> = [
       instructionAr:
         "مراجعة من A1 (درس a1-03 — الطعام والشراب): اختر الصيغة الصحيحة (النصب):",
       questionDe: "Ich esse ___ Apfel.",
-      options: ["einen", "ein", "eine", "der"],
+      options: ["einen", "ein", "einem", "der"],
       correctIndex: 0,
       explanation: "بعد essen المذكر ein → einen (درس الطعام).",
       errorType: "case",
       optionExplanations: [
         undefined,
         "«ein» صيغة المرفوع أو المحايد؛ «Ich esse ein Apfel» خطأ لأن «der Apfel» مذكّر في منصوب.",
-        "«eine» للمؤنث، والاسم هنا «der Apfel» مذكّر فلا تظهر علامة «-e».",
+        "«einem» Dativ، و«essen» ينصب المفعول: «Ich esse einen Apfel».",
         "«der» أداة تعريف للمرفوع؛ الجملة عن تفاحة غير معيّنة فتحتاج تنكيراً في المنصوب: «einen». ",
       ],
     },

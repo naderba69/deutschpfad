@@ -359,7 +359,7 @@ export const listening: NonNullable<Lesson["listening"]> = {
         options: [
           "um sieben Uhr",
           "um sechs Uhr",
-          "um neun Uhr",
+          "um viertel nach neun",
           "um halb acht",
         ],
         correctIndex: 0,
@@ -368,7 +368,7 @@ export const listening: NonNullable<Lesson["listening"]> = {
         optionExplanations: [
           undefined,
           "السادسة وقت سامي «Ich stehe … um sechs Uhr auf»، لا وقت كريم.",
-          "لم تُذكر التاسعة «um neun Uhr» في الحوار.",
+          "لم تُذكر التاسعة وربعاً «um viertel nach neun» في الحوار.",
           "«halb acht» = 7:30، وكريم قال «um sieben Uhr» أي 7:00 بالضبط.",
         ],
       },

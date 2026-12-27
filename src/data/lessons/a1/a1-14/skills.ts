@@ -210,7 +210,7 @@ export const reading: NonNullable<Lesson["reading"]> = {
       options: [
         "Wütend und hungrig",
         "Krank im Bett",
-        "Sehr einsam",
+        "Sehr einsam und traurig",
         "Müde, aber glücklich",
       ],
       correctIndex: 3,
@@ -220,7 +220,7 @@ export const reading: NonNullable<Lesson["reading"]> = {
       optionExplanations: [
         "لا — لم يذكر النص الغضب أو الجوع.",
         "لا — المرض والإنهاك لم يردا في هذا النص؛ النص يذكر التعب مع السعادة فقط.",
-        "لا — لم يُذكر الشعور بالوحدة في هذا النص.",
+        "لا — لم يُذكر الشعور بالوحدة ولا الحزن في هذا النص.",
         undefined,
       ],
     },

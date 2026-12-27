@@ -192,7 +192,7 @@ export const reading: NonNullable<Lesson["reading"]> = {
       questionDe: "Welche Jahreszeit mag Amine am liebsten?",
       questionAr: "أي فصل يحب أمين أكثر؟",
       options: [
-        "Den Winter",
+        "Den kalten Winter",
         "Den Herbst",
         "Den Frühling",
         "Den Sommer",

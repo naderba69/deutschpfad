@@ -122,7 +122,7 @@ export const listening: Lesson["listening"] = {
         instructionAr: "اختر الإجابة الصحيحة بعد الاستماع:",
         questionDe: "Was vermisst Mona manchmal?",
         questionAr: "ماذا تشتاق إليه منى أحياناً؟",
-        options: ["ihre Heimat", "das Wetter", "die Arbeit", "das Essen"],
+        options: ["ihre Heimat", "das Wetter", "die Arbeit", "das Essen zu Hause"],
         correctIndex: 0,
         explanation: "قالت منى: Ich vermisse meine Heimat manchmal sehr.",
         errorType: "vocabulary",
@@ -130,7 +130,7 @@ export const listening: Lesson["listening"] = {
           undefined,
           "«das Wetter» لم تذكره منى بالاشتياق في الحوار.",
           "«die Arbeit» لم تذكرها منى بالاشتياق في الحوار.",
-          "«das Essen» لم تذكره منى بالاشتياق في الحوار.",
+          "«das Essen zu Hause» لم تذكره منى بالاشتياق في الحوار.",
         ],
       },
       {

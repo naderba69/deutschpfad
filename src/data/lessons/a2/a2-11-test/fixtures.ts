@@ -37,7 +37,7 @@ export const expectedMultipleChoiceOptions: Record<string, string[]> = {
   e14: ["mir", "mich", "dich", "sich"],
   q1: ["die Haare schneiden lassen", "einen Termin beim Friseur absagen", "sich beschweren und gehen", "ein neues Handy kaufen"],
   q2: ["Das Handy funktioniert nicht", "Die Haare sind zu kurz", "Der Termin ist zu spät", "Die Post ist zu teuer"],
-  q3: ["Wir reparieren es oder geben Ihnen ein neues", "Wir können Ihnen dabei leider nicht helfen", "Das ist leider nicht unser Problem.", "Kommen Sie bitte morgen noch einmal."],
+  q3: ["Wir reparieren es oder geben Ihnen ein neues", "Wir können Ihnen dabei leider nicht helfen, tut uns leid", "Das ist leider nicht unser Problem.", "Kommen Sie bitte morgen noch einmal."],
   q4: ["tunesisch", "deutsch", "französisch", "nichts"],
   q5: ["Nach Hamburg.", "Nach Berlin.", "Nach Bremen.", "Nach Bonn."],
   q6: ["Einen Tag.", "Zwei Tage.", "Drei Tage.", "Eine Woche."],
