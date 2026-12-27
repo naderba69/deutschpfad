@@ -90,6 +90,8 @@ export function LessonCompletion({ lesson }: { lesson: Lesson }) {
               className="gap-1.5"
               onClick={() => {
                 completeLesson(lesson.id);
+                // بطاقات القواعد تدخل المراجعة المتباعدة تلقائياً (ב7)؛ الإضافة idempotent
+                void import("@/lib/srs/grammar-schedule").then(({scheduleLessonGrammar}) => scheduleLessonGrammar(lesson));
                 // المكافأة (جواهر، نجوم، حدث) مرة واحدة لكل درس؛ التراجع ثم الإعادة لا تمنحها مجدداً
                 if (claimLessonCompletionReward(lesson.id)) {
                   void import("@/lib/analytics/events").then(({recordEvent}) =>

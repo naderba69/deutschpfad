@@ -200,6 +200,8 @@ export function LessonClient({ lesson }: { lesson: Lesson }) {
       (بعد إتمام كل المكونات الـ12 في وضع الخطوات) */
   const handleCompleteLesson = () => {
     completeLesson(lesson.id);
+    // بطاقات القواعد تدخل المراجعة المتباعدة تلقائياً (ב7)؛ الإضافة idempotent
+    void import("@/lib/srs/grammar-schedule").then(({scheduleLessonGrammar}) => scheduleLessonGrammar(lesson));
     if (claimLessonCompletionReward(lesson.id)) {
       void import("@/lib/analytics/events").then(({recordEvent}) =>
         recordEvent({ type: "lesson-completed", lessonId: lesson.id, unitId: lesson.unitId, ts: Date.now() }),

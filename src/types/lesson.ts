@@ -448,6 +448,11 @@ export interface Flashcard {
   example?: string;
   exampleAr?: string;
   level: LevelCode;
+  /**
+   * نوع البطاقة. «grammar» = بطاقة قاعدة تُجدوَل تلقائياً عند إتمام الدرس (ب7/ب6)،
+   * والمفردات الافتراضية بلا حقل.
+   */
+  kind?: "vocab" | "grammar";
 }
 
 /** ═══ مكوّن الوساطة (CEFR 2020) — نقل/تلخيص/تبسيط معلومات لجمهور آخر ═══ */
