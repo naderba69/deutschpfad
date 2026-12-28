@@ -11,6 +11,7 @@ import {
   pcm16ToWav,
   validateTtsText,
 } from "@/lib/llm/server/tts";
+import { isTrustedOrigin } from "@/lib/security/origin-check";
 
 export const runtime = "nodejs";
 export const maxDuration = 30;
@@ -26,6 +27,9 @@ const PROVIDER_TIMEOUT_MS = 25_000;
  * · عند أي فشل تُرجع JSON بحالة واضحة، فتعود الواجهة إلى صوت المتصفح
  */
 export async function POST(req: Request) {
+  if (!isTrustedOrigin(req, process.env.NEXT_PUBLIC_APP_URL ?? "")) {
+    return NextResponse.json({ ok: false, error: "origin" }, { status: 403 });
+  }
   const verdict = llmLimiter.hit(clientIp(req.headers, TRUST_PROXY));
   if (!verdict.allowed) {
     return NextResponse.json(

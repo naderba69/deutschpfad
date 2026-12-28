@@ -3,6 +3,7 @@ import { NextResponse } from "next/server";
 import { callAudioService, readAudioServiceConfig } from "@/lib/speech/server/audio-service";
 import { MAX_ASSESS_TEXT_CHARS, MAX_AUDIO_BYTES, multipartTooLarge } from "@/lib/speech/server/audio-upload";
 import { speechRateLimited } from "@/lib/speech/server/speech-limits";
+import { isTrustedOrigin } from "@/lib/security/origin-check";
 
 export const runtime = "nodejs";
 export const maxDuration = 30;
@@ -10,6 +11,9 @@ export const dynamic = "force-dynamic";
 
 /** POST /api/speech/assess — ملف WAV + النص المتوقع ← درجات النطق للصوت والكلمة والجملة. */
 export async function POST(req: Request) {
+  if (!isTrustedOrigin(req, process.env.NEXT_PUBLIC_APP_URL ?? "")) {
+    return NextResponse.json({ ok: false, error: "origin" }, { status: 403 });
+  }
   const limited = speechRateLimited(req);
   if (limited) return limited;
   if (multipartTooLarge(req)) {

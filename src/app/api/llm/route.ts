@@ -7,6 +7,7 @@ import { generateWithFallback } from "@/lib/llm/server/fallback";
 import { LLMProviderError } from "@/lib/llm/server/providers";
 import { isJsonObject, readRequestTextLimited } from "@/lib/llm/server/request-body";
 import type { LLMMessage } from "@/types/llm";
+import { isTrustedOrigin } from "@/lib/security/origin-check";
 
 export const runtime = "nodejs";
 export const maxDuration = 60;
@@ -42,6 +43,9 @@ const TOTAL_TIMEOUT_MS = 50_000;
  * · مهلة كلية واحدة عبر كل المحاولات
  */
 export async function POST(req: Request) {
+  if (!isTrustedOrigin(req, process.env.NEXT_PUBLIC_APP_URL ?? "")) {
+    return NextResponse.json({ ok: false, error: "origin" }, { status: 403 });
+  }
   // حد المعدل أولاً: قبل أي قراءة للجسم أو استدعاء مزود
   const verdict = llmLimiter.hit(clientIp(req.headers, TRUST_PROXY));
   if (!verdict.allowed) {

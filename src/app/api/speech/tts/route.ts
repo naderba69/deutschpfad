@@ -3,6 +3,7 @@ import { NextResponse } from "next/server";
 import { callAudioService, readAudioServiceConfig } from "@/lib/speech/server/audio-service";
 import { speechRateLimited } from "@/lib/speech/server/speech-limits";
 import { isJsonObject, readRequestTextLimited } from "@/lib/llm/server/request-body";
+import { isTrustedOrigin } from "@/lib/security/origin-check";
 
 export const runtime = "nodejs";
 export const maxDuration = 30;
@@ -17,6 +18,9 @@ const MAX_TEXT_CHARS = 300;
  * · أي فشل يُعاد كرمز قصير؛ لا تُكشف تفاصيل الخادم الداخلية
  */
 export async function POST(req: Request) {
+  if (!isTrustedOrigin(req, process.env.NEXT_PUBLIC_APP_URL ?? "")) {
+    return NextResponse.json({ ok: false, error: "origin" }, { status: 403 });
+  }
   const limited = speechRateLimited(req);
   if (limited) return limited;
 
