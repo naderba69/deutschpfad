@@ -106,10 +106,12 @@ describe("بنود مغلقة في الكود: حراس تمنع عودتها", 
     expect(layout).toContain(`color: "${m![1]}"`);
   });
 
-  it("البند 25: تعطيل قواعد react-hooks مقصور على الخمس الموثّقة", () => {
+  it("البند 25: لا تُطفأ قواعد react-hooks، والخمس الموثّقة تبقى تحذيراً", () => {
     const eslint = read("eslint.config.mjs");
-    const off = [...eslint.matchAll(/"(react-hooks\/[a-z-]+)":\s*"off"/g)].map((x) => x[1]).sort();
-    expect(off).toEqual([
+    const off = [...eslint.matchAll(/"(react-hooks\/[a-z-]+)":\s*"off"/g)].map((x) => x[1]);
+    expect(off).toEqual([]);
+    const warn = [...eslint.matchAll(/"(react-hooks\/[a-z-]+)":\s*"warn"/g)].map((x) => x[1]).sort();
+    expect(warn).toEqual([
       "react-hooks/immutability",
       "react-hooks/preserve-manual-memoization",
       "react-hooks/purity",
