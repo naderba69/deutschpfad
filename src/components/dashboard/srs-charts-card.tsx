@@ -56,6 +56,10 @@ export function SrsChartsCard() {
   const donut = (["mastered", "due", "scheduled"] as const)
     .map((k) => ({key: k, name: LABELS[k], value: counts[k]}));
   const bars = countByLevel(cards, now);
+  // وسيلة إيضاح للشريطي (مثل الدائري): ملخّص نصي لكل مستوى لقارئ الشاشة
+  const barsLabel = "توزيع البطاقات حسب المستوى: " + bars
+    .map((b) => `${b.level} متقنة ${b.mastered}، مستحقة ${b.due}، مجدولة ${b.scheduled}`)
+    .join("؛ ");
 
   return (
     <Card>
@@ -119,7 +123,7 @@ export function SrsChartsCard() {
           </div>
 
           {/* الشريطي المكدّس */}
-          <div className="h-64">
+          <div className="h-64" role="img" aria-label={barsLabel}>
             <ResponsiveContainer width="100%" height="100%">
               <BarChart data={bars} margin={{top: 8, right: 8, bottom: 0, left: 0}}>
                 <CartesianGrid strokeDasharray="3 3" vertical={false} />
