@@ -23,8 +23,8 @@ describe("F5: خادم التطوير لا يحمل ثغرة vite الحرجة",
 });
 
 describe("B3/B18: مدة امتحان B1 الكتابة 60 دقيقة", () => {
-  it("3 مهام × 20 دقيقة = 60", () => {
-    expect(B1_SCHREIBEN.map((t) => t.minutes)).toEqual([20, 20, 20]);
+  it("مدد المهام الرسمية 20 + 25 + 15 = 60 (B1 Modellsatz، Arbeitszeit لكل Aufgabe)", () => {
+    expect(B1_SCHREIBEN.map((t) => t.minutes)).toEqual([20, 25, 15]);
     expect(B1_SCHREIBEN.reduce((s, t) => s + t.minutes, 0)).toBe(60);
   });
 });

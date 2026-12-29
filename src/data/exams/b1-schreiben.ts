@@ -40,7 +40,7 @@ export const B1_SCHREIBEN: ExamSchreibaufgabe[] = [
     teil: 2,
     title: "Teil 2 — Meinung im Forum",
     titleAr: "الجزء 2 — رأي في منتدى",
-    minutes: 20,
+    minutes: 25,
     points: 33,
     aufgabeDe:
       "Im Forum wird diskutiert: Sollten Städte kostenlosen öffentlichen Nahverkehr anbieten? Schreiben Sie Ihre Meinung. Nennen Sie mindestens einen Grund und ein Beispiel.",
@@ -59,7 +59,7 @@ export const B1_SCHREIBEN: ExamSchreibaufgabe[] = [
     teil: 3,
     title: "Teil 3 — Beschwerde an die Hausverwaltung",
     titleAr: "الجزء 1 — شكوى إلى إدارة العمارة",
-    minutes: 20,
+    minutes: 15,
     points: 34,
     aufgabeDe:
       "In Ihrer Wohnung funktioniert die Heizung seit einer Woche nicht richtig. Schreiben Sie an die Hausverwaltung: Beschreiben Sie das Problem, nennen Sie die Folgen für Sie und bitten Sie um einen Termin für eine Reparatur.",
